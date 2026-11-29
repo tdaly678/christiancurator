@@ -107227,5 +107227,1958 @@
     },
     "scored_by": "claude",
     "clicks": 0
+  },
+  {
+    "url": "https://www.christianpost.com/news/christian-woman-to-face-criminal-trial-over-silent-prayer-in-uk.html",
+    "title": "Christian Woman Faces Trial for Silent Prayer Near Abortion Clinic",
+    "original_title": "Christian woman to face criminal trial over silent prayer in the UK",
+    "source_name": "The Christian Post",
+    "date_shown": "2026-11-29",
+    "final_score": 7.05,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "uk_prayer_clinic_prosecution",
+    "base_score": 7.0,
+    "importance": 7.05,
+    "depth": 2.0,
+    "base_importance": 7.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://christianpost.com/news/christian-woman-to-face-criminal-trial-over-silent-prayer-in-uk.html",
+    "perspective": "critical",
+    "boosts": {
+      "tier": -0.7,
+      "recency": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.crossway.org/articles/how-the-fall-of-jerusalem-fueled-the-spread-of-christianity/",
+    "title": "How the Fall of Jerusalem Fueled the Spread of Christianity",
+    "original_title": "How the Fall of Jerusalem Fueled the Spread of Christianity",
+    "source_name": "Crossway",
+    "date_shown": "2026-11-29",
+    "final_score": 8.0,
+    "tags": [
+      "theology",
+      "apologetics"
+    ],
+    "topic_cluster": "early_church_history_jerusalem",
+    "base_score": 6.0,
+    "importance": 8.0,
+    "depth": 7.0,
+    "base_importance": 6.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://crossway.org/articles/how-the-fall-of-jerusalem-fueled-the-spread-of-christianity",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "voice": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.thegospelcoalition.org/article/chinese-church-strengthen-prayer/",
+    "title": "Chinese House Church Prayers Offer Models for Western Believers",
+    "original_title": "Let the Chinese Church Strengthen Your Prayer Life",
+    "source_name": "The Gospel Coalition",
+    "date_shown": "2026-11-29",
+    "final_score": 5.0,
+    "tags": [
+      "prayer",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 5.0,
+    "depth": 6.0,
+    "base_importance": 3.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://thegospelcoalition.org/article/chinese-church-strengthen-prayer",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://religionnews.com/2026/11/29/join-us-at-the-table-a-conversation-across-religious-and-political-divisions/",
+    "title": "Join us at the table: A conversation across religious and political divisions",
+    "original_title": "Join us at the table: A conversation across religious and political divisions",
+    "source_name": "Religion News Service",
+    "date_shown": "2026-11-29",
+    "final_score": 6.5,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "religious_unity_civility",
+    "base_score": 5.0,
+    "importance": 6.5,
+    "depth": 6.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://religionnews.com/2026/11/29/join-us-at-the-table-a-conversation-across-religious-and-political-divisions",
+    "perspective": "supportive",
+    "boosts": {
+      "recency": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://seanmcdowell.org/blog/why-scholars-are-changing-their-minds-about-the-gospel-of-john",
+    "title": "Why Scholars Are Changing Their Minds About the Gospel of John",
+    "original_title": "Why Scholars Are Changing Their Minds About the Gospel of John",
+    "source_name": "Sean McDowell",
+    "date_shown": "2026-11-29",
+    "final_score": 4.75,
+    "tags": [
+      "theology",
+      "apologetics"
+    ],
+    "topic_cluster": "gospel_john_historicity",
+    "base_score": 7.0,
+    "importance": 4.75,
+    "depth": 3.0,
+    "base_importance": 7.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://seanmcdowell.org/blog/why-scholars-are-changing-their-minds-about-the-gospel-of-john",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.5,
+      "voice": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://feed.desiringgod.org/link/22977/17542462/prevail-with-god-in-prayer",
+    "title": "Prevail with God in Prayer",
+    "original_title": "Prevail with God in Prayer",
+    "source_name": "Desiring God",
+    "date_shown": "2026-11-29",
+    "final_score": 4.5,
+    "tags": [
+      "prayer",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 4.5,
+    "depth": 8.0,
+    "base_importance": 4.0,
+    "base_depth": 8.0,
+    "canonical_url": "https://feed.desiringgod.org/link/22977/17542462/prevail-with-god-in-prayer",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "voice": -1.5,
+      "trending": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://michaelfbird.substack.com/p/is-jesus-waiting-for-christians-to",
+    "title": "Is Jesus Waiting for Christians to Fix the World Before He Returns?",
+    "original_title": "Is Jesus Waiting for Christians to Fix the World Before He Returns?",
+    "source_name": "Michael Bird",
+    "date_shown": "2026-11-29",
+    "final_score": 2.75,
+    "tags": [
+      "theology",
+      "apologetics"
+    ],
+    "topic_cluster": "eschatology_faqs",
+    "base_score": 5.0,
+    "importance": 2.75,
+    "depth": 3.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://michaelfbird.substack.com/p/is-jesus-waiting-for-christians-to",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 1.0,
+      "voice": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://firstthings.com/will-america-survive-the-twenty-first-century/",
+    "title": "Will America Survive the Twenty-First Century?",
+    "original_title": "Will America Survive the Twenty-First Century?",
+    "source_name": "First Things",
+    "date_shown": "2026-11-29",
+    "final_score": 2.0,
+    "tags": [
+      "theology",
+      "politics"
+    ],
+    "topic_cluster": "christian_nationalism_debate",
+    "base_score": 7.0,
+    "importance": 2.0,
+    "depth": 2.0,
+    "base_importance": 7.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://firstthings.com/will-america-survive-the-twenty-first-century",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "voice": 0.5,
+      "previously_shown": -4.0,
+      "trending": 1.25,
+      "duplicate_topic": -3.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.wyattgraham.com/p/reading-job-skillfully",
+    "title": "Job's Speeches Answer Each Other, Writer Argues",
+    "original_title": "Reading Job Skillfully",
+    "source_name": "Wyatt Graham",
+    "date_shown": "2026-11-29",
+    "final_score": 2.0,
+    "tags": [
+      "theology"
+    ],
+    "topic_cluster": "biblical_exegesis",
+    "base_score": 5.0,
+    "importance": 2.0,
+    "depth": 3.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://wyattgraham.com/p/reading-job-skillfully",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.25,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.thegospelcoalition.org/article/baby-jesus-gentle-mighty/",
+    "title": "Baby Jesus, Gentle and Mighty",
+    "original_title": "Baby Jesus, Gentle and Mighty",
+    "source_name": "The Gospel Coalition",
+    "date_shown": "2026-11-29",
+    "final_score": 1.75,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.75,
+    "depth": 8.0,
+    "base_importance": 3.0,
+    "base_depth": 8.0,
+    "canonical_url": "https://thegospelcoalition.org/article/baby-jesus-gentle-mighty",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "voice": -1.5,
+      "trending": 1.5,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/culture/music/kb-has-a-warning-for-anyone-paid-to-talk-about-jesus-dont-get-good-at-doing-god/",
+    "title": "KB Warns Christian Influencers Against Performing Faith for Profit",
+    "original_title": "KB Has a Warning for Anyone Paid to Talk About Jesus: Don’t Get ‘Good at Doing God’",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "culture",
+      "apologetics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://relevantmagazine.com/culture/music/kb-has-a-warning-for-anyone-paid-to-talk-about-jesus-dont-get-good-at-doing-god",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "voice": -1.0,
+      "previously_shown": -1.0,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/thanksgiving-proclamation",
+    "title": "Governor Jonathan Trumbull Issues Thanksgiving Proclamation",
+    "original_title": "Thanksgiving Proclamation",
+    "source_name": "American Reformer",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://americanreformer.org/p/thanksgiving-proclamation",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "voice": -1.0,
+      "previously_shown": -1.25,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mereorthodoxy.com/thanksgiving/",
+    "title": "Christianity's Public Application Shapes Thanksgiving Practice, Writer Argues",
+    "original_title": "Thanksgiving",
+    "source_name": "Mere Orthodoxy",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 1.5,
+    "depth": 3.0,
+    "base_importance": 4.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://mereorthodoxy.com/thanksgiving",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "voice": -1.0,
+      "previously_shown": -3.25,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://matthewleeanderson.substack.com/p/798-gratitude-for-unorthodox-opinions",
+    "title": "Heresies Can Strengthen Christian Belief, Writer Argues",
+    "original_title": "798. Gratitude for Unorthodox Opinions",
+    "source_name": "Matthew Lee Anderson",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "theology",
+      "apologetics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 1.5,
+    "depth": 1.0,
+    "base_importance": 4.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://matthewleeanderson.substack.com/p/798-gratitude-for-unorthodox-opinions",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.5,
+      "previously_shown": -2.5,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://thecommon.place/p/ep205",
+    "title": "A Boarding School & a Suit of Armor",
+    "original_title": "A Boarding School & a Suit of Armor",
+    "source_name": "Tsh Oxenreider",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://thecommon.place/p/ep205",
+    "perspective": "news",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 5.0,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://dandarling.substack.com/p/thankfulness-in-season-and-out",
+    "title": "Gratitude Should Be a Constant Practice, Writer Argues",
+    "original_title": "Thankfulness in Season and Out",
+    "source_name": "Daniel Darling",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "devotional",
+      "theology"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.5,
+    "depth": 2.0,
+    "base_importance": 3.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://dandarling.substack.com/p/thankfulness-in-season-and-out",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.25,
+      "voice": -1.25,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://tomsugi.substack.com/p/the-word-of-god-saves",
+    "title": "Paul Exhorts Timothy on the Saving Power of God's Word",
+    "original_title": "The Word of God Saves",
+    "source_name": "Tom Sugimura",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "theology"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 6.0,
+    "importance": 1.5,
+    "depth": 3.0,
+    "base_importance": 6.0,
+    "base_depth": 8.0,
+    "canonical_url": "https://tomsugi.substack.com/p/the-word-of-god-saves",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.25,
+      "voice": -1.5,
+      "previously_shown": -2.75,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.spiritualtheology.net/p/spurgeon-saturday-187",
+    "title": "Spurgeon Saturday",
+    "original_title": "Spurgeon Saturday",
+    "source_name": "J.A. Medders",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 3.0,
+    "base_importance": 2.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://spiritualtheology.net/p/spurgeon-saturday-187",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.5,
+      "voice": -2.5,
+      "trending": 0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://ajswoboda.substack.com/p/cultivating-hospitable-gospel-community",
+    "title": "Churches Build Gospel Community Through Hospitality, Pastor Argues",
+    "original_title": "Cultivating Hospitable Gospel Community",
+    "source_name": "A.J. Swoboda",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "theology",
+      "church life"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://ajswoboda.substack.com/p/cultivating-hospitable-gospel-community",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": -1.5,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://newsletter.oalannoble.com/p/upon-discovering-that-i-am-middle",
+    "title": "Writer Reflects on Faith and Aging at 45",
+    "original_title": "Upon Discovering that I am Middle Aged",
+    "source_name": "O. Alan Noble",
+    "date_shown": "2026-11-29",
+    "final_score": 1.25,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.25,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://newsletter.oalannoble.com/p/upon-discovering-that-i-am-middle",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "previously_shown": -1.75,
+      "trending": 1.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://garythomas.com/2026/11/25/i-am-the-eternal-god/",
+    "title": "God's Eternality Contrasts With the Mortality of All Creation",
+    "original_title": "I Am…the Eternal God",
+    "source_name": "Gary Thomas",
+    "date_shown": "2026-11-29",
+    "final_score": 1.25,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.25,
+    "depth": 2.0,
+    "base_importance": 3.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://garythomas.com/2026/11/25/i-am-the-eternal-god",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "previously_shown": -1.75,
+      "trending": 1.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mitchchase.substack.com/p/the-good-exercise-of-thanksgiving",
+    "title": "Gratitude Functions as a Spiritual Muscle, Writer Argues",
+    "original_title": "The Good Exercise of Thanksgiving",
+    "source_name": "Mitchell Chase",
+    "date_shown": "2026-11-29",
+    "final_score": 1.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.0,
+    "depth": 1.0,
+    "base_importance": 3.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://mitchchase.substack.com/p/the-good-exercise-of-thanksgiving",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.75,
+      "previously_shown": -4.0,
+      "trending": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://feed.desiringgod.org/link/22977/17537497/cant-you-just-do-something-new",
+    "title": "Can’t You Just Do Something New?",
+    "original_title": "Can’t You Just Do Something New?",
+    "source_name": "Desiring God",
+    "date_shown": "2026-11-29",
+    "final_score": 0.75,
+    "tags": [
+      "theology",
+      "church life"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 0.75,
+    "depth": 2.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://feed.desiringgod.org/link/22977/17537497/cant-you-just-do-something-new",
+    "perspective": "critical",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": -3.0,
+      "trending": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://firstthings.com/scandalous-mary/",
+    "title": "Scandalous Mary",
+    "original_title": "Scandalous Mary",
+    "source_name": "First Things",
+    "date_shown": "2026-11-29",
+    "final_score": 0.75,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 6.0,
+    "importance": 0.75,
+    "depth": 4.0,
+    "base_importance": 6.0,
+    "base_depth": 8.0,
+    "canonical_url": "https://firstthings.com/scandalous-mary",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "voice": -2.5,
+      "previously_shown": -3.75,
+      "trending": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mereorthodoxy.com/greedy-dragonish-thoughts/",
+    "title": "Greed Cannot Be Harnessed, Writer Argues",
+    "original_title": "Greedy, Dragonish Thoughts",
+    "source_name": "Mere Orthodoxy",
+    "date_shown": "2026-11-29",
+    "final_score": 0.75,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 0.75,
+    "depth": 2.0,
+    "base_importance": 3.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://mereorthodoxy.com/greedy-dragonish-thoughts",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": -1.0,
+      "trending": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.russellmoore.com/2026/11/16/you-cant-just-move-on/",
+    "title": "You Can’t Just Move On",
+    "original_title": "You Can’t Just Move On",
+    "source_name": "Russell Moore",
+    "date_shown": "2026-11-29",
+    "final_score": 0.75,
+    "tags": [
+      "theology"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 0.75,
+    "depth": 0.0,
+    "base_importance": 4.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://russellmoore.com/2026/11/16/you-cant-just-move-on",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": -0.5,
+      "trending": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/11/being-normal-at-thanksgiving-politics-religion-conversations-family/",
+    "title": "Being Normal at Thanksgiving",
+    "original_title": "Being Normal at Thanksgiving",
+    "source_name": "Christianity Today",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://christianitytoday.com/2026/11/being-normal-at-thanksgiving-politics-religion-conversations-family",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": -1.0,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.russellmoore.com/2026/11/18/pete-docter-on-what-pixar-movies-teach-us-about-being-human/",
+    "title": "Pixar Films Explore Human Emotion and Meaning, Docter Says",
+    "original_title": "Pete Docter on What Pixar Movies Teach Us About Being Human",
+    "source_name": "Russell Moore",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://russellmoore.com/2026/11/18/pete-docter-on-what-pixar-movies-teach-us-about-being-human",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": 0.5,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.furtherup.net/p/oh-to-hell-with-all-this",
+    "title": "Oh to Hell With All This",
+    "original_title": "Oh to Hell With All This",
+    "source_name": "Bethel McGrew",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://furtherup.net/p/oh-to-hell-with-all-this",
+    "perspective": "critical",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.5,
+      "previously_shown": 3.5,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://bonniekristian.substack.com/p/fiddler-on-the-roof-is-a-thanksgiving",
+    "title": "Fiddler on the Roof Works as a Thanksgiving Film",
+    "original_title": "Fiddler on the Roof is a Thanksgiving movie",
+    "source_name": "Bonnie Kristian",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://bonniekristian.substack.com/p/fiddler-on-the-roof-is-a-thanksgiving",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.5,
+      "previously_shown": -0.5,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://nadyawilliams.substack.com/p/thanksgiving-with-harold-and-his",
+    "title": "Thanksgiving with Harold and his Purple Crayon",
+    "original_title": "Thanksgiving with Harold and his Purple Crayon",
+    "source_name": "Nadya Williams",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://nadyawilliams.substack.com/p/thanksgiving-with-harold-and-his",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://albertmohler.com/2026/11/25/in-the-library-james-wood/",
+    "title": "In the Library: James Wood",
+    "original_title": "In the Library: James Wood",
+    "source_name": "Albert Mohler",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://albertmohler.com/2026/11/25/in-the-library-james-wood",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://stephenmcalpine.substack.com/p/human-cambridge-dictionary-word-of",
+    "title": "Cambridge Dictionary Names \"Human\" Its Word of the Year",
+    "original_title": "HUMAN: Cambridge Dictionary Word of the Year 2026",
+    "source_name": "Stephen McAlpine",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://stephenmcalpine.substack.com/p/human-cambridge-dictionary-word-of",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.5,
+      "voice": -0.5,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://thebardowl.substack.com/p/christianity-today-and-the-sin-of",
+    "title": "Christianity Today and the Sin of Centrism",
+    "original_title": "Christianity Today and the Sin of Centrism",
+    "source_name": "Nicholas McDonald",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "culture",
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 6.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 6.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://thebardowl.substack.com/p/christianity-today-and-the-sin-of",
+    "perspective": "critical",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.5,
+      "previously_shown": -0.5,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.aaronrenn.com/p/post-bourgeois-america",
+    "title": "Generation Without Job Security Rejects Bootstrap Rhetoric, Writer Argues",
+    "original_title": "Post-Bourgeois America",
+    "source_name": "Aaron Renn",
+    "date_shown": "2026-11-29",
+    "final_score": 1.25,
+    "tags": [
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.25,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://aaronrenn.com/p/post-bourgeois-america",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "voice": -0.75,
+      "trending": 1.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://jemartisby.substack.com/p/lessons-in-liberty-from-the-black",
+    "title": "Black Political Tradition Offers Lessons on Civic Power Today",
+    "original_title": "Lessons In Liberty from the Black Political Tradition",
+    "source_name": "Jemar Tisby",
+    "date_shown": "2026-11-29",
+    "final_score": 0.5,
+    "tags": [
+      "culture",
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 0.5,
+    "depth": 0.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://jemartisby.substack.com/p/lessons-in-liberty-from-the-black",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.75,
+      "previously_shown": 1.25,
+      "trending": 1.25,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://careynieuwhof.com/episode-843/",
+    "title": "Christian Nationalism: Mark Batterson on the Sin of Self-Silencing",
+    "original_title": "Episode 843: Christian Nationalism: Mark Batterson on the Sin of Self-Silencing",
+    "source_name": "Carey Nieuwhof",
+    "date_shown": "2026-11-29",
+    "final_score": 0.0,
+    "tags": [
+      "culture",
+      "politics"
+    ],
+    "topic_cluster": "christian_nationalism_debate",
+    "base_score": 5.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 5.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://careynieuwhof.com/episode-843",
+    "perspective": "critical",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": -1.5,
+      "trending": 1.5,
+      "duplicate_topic": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.digitalliturgies.net/p/dont-let-influencers-make-a-fool",
+    "title": "Social Media Influencers Exploit Teen Audiences, Author Argues",
+    "original_title": "Don’t Let Influencers Make a Fool Out of You",
+    "source_name": "Samuel James",
+    "date_shown": "2026-11-29",
+    "final_score": 0.0,
+    "tags": [
+      "culture",
+      "work"
+    ],
+    "topic_cluster": "tech_habits_teens",
+    "base_score": 2.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://digitalliturgies.net/p/dont-let-influencers-make-a-fool",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "previously_shown": 3.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://stephenmcalpine.substack.com/p/the-sexular-age-is-no-longer-shouty",
+    "title": "The Sexular Age is no longer shouty because it no longer needs to be.",
+    "original_title": "The Sexular Age is no longer shouty because it no longer needs to be.",
+    "source_name": "Stephen McAlpine",
+    "date_shown": "2026-11-29",
+    "final_score": -0.75,
+    "tags": [
+      "culture",
+      "politics"
+    ],
+    "topic_cluster": "christian_nationalism_debate",
+    "base_score": 5.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 5.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://stephenmcalpine.substack.com/p/the-sexular-age-is-no-longer-shouty",
+    "perspective": "critical",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": -1.5,
+      "trending": 1.5,
+      "duplicate_topic": -1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/11/review-the-chosen-season-6/",
+    "title": "\"The Chosen\" Season 6 Deepens Its Treatment of the Supernatural",
+    "original_title": "Review: ‘The Chosen’ Season 6",
+    "source_name": "Christianity Today",
+    "date_shown": "2026-11-29",
+    "final_score": -0.75,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "the_chosen_series",
+    "base_score": 4.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 4.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://christianitytoday.com/2026/11/review-the-chosen-season-6",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "voice": -2.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://karenswallowprior.substack.com/p/frances-burneys-evelina-week-2",
+    "title": "Frances Burney’s Evelina: Week 2",
+    "original_title": "Frances Burney’s Evelina: Week 2",
+    "source_name": "Karen Swallow Prior",
+    "date_shown": "2026-11-29",
+    "final_score": -0.75,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "frances_burney_reading_club",
+    "base_score": 1.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://karenswallowprior.substack.com/p/frances-burneys-evelina-week-2",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "previously_shown": 4.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.digitalliturgies.net/p/life-is-too-good-to-be-a-scrolling",
+    "title": "Life is Too Good to be a Scrolling Sluggard",
+    "original_title": "Life is Too Good to be a Scrolling Sluggard",
+    "source_name": "Samuel James",
+    "date_shown": "2026-11-29",
+    "final_score": -0.75,
+    "tags": [
+      "culture",
+      "work"
+    ],
+    "topic_cluster": "tech_habits_teens",
+    "base_score": 2.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://digitalliturgies.net/p/life-is-too-good-to-be-a-scrolling",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "previously_shown": 3.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026/",
+    "title": "Carousel: Americans’ views of economic policy in 2026",
+    "original_title": "Carousel: Americans’ views of economic policy in 2026",
+    "source_name": "Pew Research",
+    "date_shown": "2026-11-29",
+    "final_score": -0.75,
+    "tags": [
+      "data"
+    ],
+    "topic_cluster": "economic_policy_polling",
+    "base_score": 1.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/to-whom-should-americans-be-thankful",
+    "title": "Presidential Thanksgiving Proclamations Reveal Competing American Values, Yenor Argues",
+    "original_title": "To Whom Should Americans Be Thankful? A Study of Presidential Thanksgiving Proclamations",
+    "source_name": "American Reformer",
+    "date_shown": "2026-11-29",
+    "final_score": -3.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "thanksgiving_americana",
+    "base_score": 4.0,
+    "importance": -3.0,
+    "depth": 0.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://americanreformer.org/p/to-whom-should-americans-be-thankful",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": -2.0,
+      "diversity_penalty": -3.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.aaronrenn.com/p/when-democrats-show-up-for-men",
+    "title": "Democrats Court Male Voters on Health and Social Issues",
+    "original_title": "When Democrats Show Up for Men",
+    "source_name": "Aaron Renn",
+    "date_shown": "2026-11-29",
+    "final_score": 0.5,
+    "tags": [
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 0.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://aaronrenn.com/p/when-democrats-show-up-for-men",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.75,
+      "previously_shown": 1.25,
+      "trending": 1.25,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianpost.com/news/christians-fight-back-against-turkeys-ban-on-missionaries.html",
+    "title": "Christian Missionaries Ask European Court to Overturn Turkey Ban",
+    "original_title": "Christians fight back against Turkey’s ban on missionaries, ask European court to intervene",
+    "source_name": "The Christian Post",
+    "date_shown": "2026-11-29",
+    "final_score": 8.3,
+    "tags": [
+      "news",
+      "missions"
+    ],
+    "topic_cluster": "religious_freedom_persecution",
+    "base_score": 7.0,
+    "importance": 8.3,
+    "depth": 5.0,
+    "base_importance": 7.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://christianpost.com/news/christians-fight-back-against-turkeys-ban-on-missionaries.html",
+    "perspective": "news",
+    "boosts": {
+      "tier": -0.7,
+      "recency": 1.5,
+      "voice": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews",
+    "title": "Canada's Supreme Court Upholds Quebec's Religious Symbols Ban",
+    "original_title": "Canada’s Supreme Court Upholds Quebec’s Religious-Symbols Ban",
+    "source_name": "Wall Street Journal",
+    "date_shown": "2026-11-29",
+    "final_score": 8.3,
+    "tags": [
+      "news",
+      "politics"
+    ],
+    "topic_cluster": "quebec_religious_symbols_ban",
+    "base_score": 7.0,
+    "importance": 8.3,
+    "depth": 4.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://wsj.com/world/americas/canadas-supreme-court-upholds-quebecs-religious-symbols-ban-c1d8371a?mod=rss_worldnews",
+    "perspective": "news",
+    "boosts": {
+      "tier": -0.7,
+      "recency": 0.75,
+      "voice": 1.0,
+      "stale_source": 0.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://roysreport.com/ergun-caner-removed-as-liberty-seminary-dean-over-contradictory-claims-says-hes-joining-valor-christian-college/",
+    "title": "Ergun Caner Joins Valor Christian College After Liberty Removal",
+    "original_title": "Ergun Caner, removed as Liberty seminary dean over contradictory claims, says he’s joining Valor Christian College",
+    "source_name": "The Roys Report",
+    "date_shown": "2026-11-29",
+    "final_score": 6.0,
+    "tags": [
+      "church life",
+      "news"
+    ],
+    "topic_cluster": "ergun_caner",
+    "base_score": 7.0,
+    "importance": 6.0,
+    "depth": 3.0,
+    "base_importance": 7.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://roysreport.com/ergun-caner-removed-as-liberty-seminary-dean-over-contradictory-claims-says-hes-joining-valor-christian-college",
+    "perspective": "news",
+    "boosts": {
+      "recency": 0.75,
+      "voice": -1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://religionnews.com/2026/11/28/a-live-conversation-with-kristin-du-mez-at-the-festival-of-faiths/",
+    "title": "Kristin Du Mez Discusses White Christian Women's History at Festival of Faiths",
+    "original_title": "A Live Conversation with Kristin Du Mez at the Festival of Faiths",
+    "source_name": "Religion News Service",
+    "date_shown": "2026-11-29",
+    "final_score": 5.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "christian_nationalism_debate",
+    "base_score": 4.0,
+    "importance": 5.25,
+    "depth": 5.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://religionnews.com/2026/11/28/a-live-conversation-with-kristin-du-mez-at-the-festival-of-faiths",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://wng.org/sift/u-k-trial-set-for-woman-who-prayed-near-abortion-facility-1795813517",
+    "title": "U.K. trial set for woman who prayed near abortion facility",
+    "original_title": "U.K. trial set for woman who prayed near abortion facility",
+    "source_name": "World Magazine",
+    "date_shown": "2026-11-29",
+    "final_score": 3.89,
+    "tags": [
+      "news",
+      "church life"
+    ],
+    "topic_cluster": "religious_liberty_uk",
+    "base_score": 7.0,
+    "importance": 3.89,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://wng.org/sift/u-k-trial-set-for-woman-who-prayed-near-abortion-facility-1795813517",
+    "perspective": "news",
+    "boosts": {
+      "tier": 0.14,
+      "recency": 0.75,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
+    "title": "Canada's Top Court Upholds Quebec Law Banning Religious Symbols for Public Workers",
+    "original_title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
+    "source_name": "The Guardian",
+    "date_shown": "2026-11-29",
+    "final_score": 3.35,
+    "tags": [
+      "news",
+      "politics"
+    ],
+    "topic_cluster": "quebec_religious_symbols_ban",
+    "base_score": 7.0,
+    "importance": 3.35,
+    "depth": 4.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
+    "perspective": "news",
+    "boosts": {
+      "tier": -1.4,
+      "recency": 0.75,
+      "duplicate_topic": -3.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://chrisgehrz.substack.com/p/that-was-the-week-that-was-c26",
+    "title": "That Was The Week That Was",
+    "original_title": "That Was The Week That Was",
+    "source_name": "Chris Gehrz",
+    "date_shown": "2026-11-29",
+    "final_score": 3.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 3.0,
+    "depth": 1.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://chrisgehrz.substack.com/p/that-was-the-week-that-was-c26",
+    "perspective": "news",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://feeds.ligonier.org/~/973865495/0/ligonierministriesblog",
+    "title": "Ligonier Launches AI Assistant for Biblical and Theological Questions",
+    "original_title": "Bring Your Questions, Get Biblical Answers: Ask Ligonier",
+    "source_name": "Ligonier Ministries",
+    "date_shown": "2026-11-29",
+    "final_score": 1.5,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://feeds.ligonier.org/~/973865495/0/ligonierministriesblog",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "trending": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://jemartisby.substack.com/p/the-blue-wave-was-black-too",
+    "title": "Black Voters Shaped the Blue Wave Election, Writer Argues",
+    "original_title": "The Blue Wave Was Black, Too",
+    "source_name": "Jemar Tisby",
+    "date_shown": "2026-11-29",
+    "final_score": 1.25,
+    "tags": [
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.25,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://jemartisby.substack.com/p/the-blue-wave-was-black-too",
+    "perspective": "news",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.75,
+      "previously_shown": 3.25,
+      "trending": 1.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://scotmcknight.substack.com/p/explain-this-one-for-us",
+    "title": "Explain This One For Us",
+    "original_title": "Explain This One For Us",
+    "source_name": "Scot McKnight",
+    "date_shown": "2026-11-29",
+    "final_score": 1.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://scotmcknight.substack.com/p/explain-this-one-for-us",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 1.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/culture/tv/apple-just-renewed-ted-lasso-for-a-fifth-season/",
+    "title": "Apple Just Renewed ‘Ted Lasso’ for a Fifth Season",
+    "original_title": "Apple Just Renewed ‘Ted Lasso’ for a Fifth Season",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2026-11-29",
+    "final_score": 0.75,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.75,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://relevantmagazine.com/culture/tv/apple-just-renewed-ted-lasso-for-a-fifth-season",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": 1.0,
+      "trending": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://feeds.ligonier.org/~/973078778/0/ligonierministriesblog",
+    "title": "Give Tabletalk This Christmas",
+    "original_title": "Give Tabletalk This Christmas",
+    "source_name": "Ligonier Ministries",
+    "date_shown": "2026-11-29",
+    "final_score": 0.75,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.75,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://feeds.ligonier.org/~/973078778/0/ligonierministriesblog",
+    "perspective": "news",
+    "boosts": {
+      "recency": -4.0,
+      "previously_shown": 3.0,
+      "trending": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/giving-tuesday-at-american-reformer",
+    "title": "American Reformer Matches Donations Up to $50,000 on Giving Tuesday",
+    "original_title": "Giving Tuesday at American Reformer: Every Gift Matched",
+    "source_name": "American Reformer",
+    "date_shown": "2026-11-29",
+    "final_score": 0.75,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.75,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://americanreformer.org/p/giving-tuesday-at-american-reformer",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": 1.0,
+      "trending": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://bonniekristian.substack.com/p/trump-hates-enemies-dog-bites-man",
+    "title": "Trump hates enemies; dog bites man",
+    "original_title": "Trump hates enemies; dog bites man",
+    "source_name": "Bonnie Kristian",
+    "date_shown": "2026-11-29",
+    "final_score": 0.75,
+    "tags": [
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 0.75,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://bonniekristian.substack.com/p/trump-hates-enemies-dog-bites-man",
+    "perspective": "news",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.5,
+      "previously_shown": 3.5,
+      "trending": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://chrisgehrz.substack.com/p/gearing-up-for-lindbergh100",
+    "title": "Gearing Up for #Lindbergh100",
+    "original_title": "Gearing Up for #Lindbergh100",
+    "source_name": "Chris Gehrz",
+    "date_shown": "2026-11-29",
+    "final_score": 0.5,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.5,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://chrisgehrz.substack.com/p/gearing-up-for-lindbergh100",
+    "perspective": "news",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.75,
+      "previously_shown": 2.25,
+      "trending": 1.25,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.theguardian.com/law/2026/nov/20/religion-should-removed-from-terrorism-definition-australian-law-gives-false-credibility-watchdog-ntwnfb",
+    "title": "National Security Monitor Calls for Removing Religion From Australian Terrorism Definition",
+    "original_title": "Religion should be removed from terrorism definition under Australian law as it gives ‘false credibility’, watchdog says",
+    "source_name": "The Guardian",
+    "date_shown": "2026-11-29",
+    "final_score": 0.45,
+    "tags": [
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 0.45,
+    "depth": 0.0,
+    "base_importance": 4.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://theguardian.com/law/2026/nov/20/religion-should-removed-from-terrorism-definition-australian-law-gives-false-credibility-watchdog-ntwnfb",
+    "perspective": "critical",
+    "boosts": {
+      "tier": -0.8,
+      "recency": -4.0,
+      "voice": 0.8,
+      "trending": 1.2,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/current/buzzworthy/the-thanksgiving-grandma-wrong-number-text-is-getting-a-lifetime-movie-10-years-later/",
+    "title": "Lifetime to Film 'Thanksgiving Grandma' Wrong-Number Text Story",
+    "original_title": "The ‘Thanksgiving Grandma’ Wrong-Number Text Is Getting a Lifetime Movie, 10 Years Later",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2026-11-29",
+    "final_score": 0.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://relevantmagazine.com/current/buzzworthy/the-thanksgiving-grandma-wrong-number-text-is-getting-a-lifetime-movie-10-years-later",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": 1.0,
+      "trending": 1.5,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/an-evening-with-american-reformer",
+    "title": "An Evening with American Reformer",
+    "original_title": "An Evening with American Reformer",
+    "source_name": "American Reformer",
+    "date_shown": "2026-11-29",
+    "final_score": 0.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://americanreformer.org/p/an-evening-with-american-reformer",
+    "perspective": "news",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 5.0,
+      "trending": 1.5,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://erlc.com/press/erlc-state-leaders-respond-to-nov-3-ballot-measure-successes-failures/",
+    "title": "ERLC, State Leaders Applaud Pro-Life Ballot Measure Results",
+    "original_title": "ERLC, state leaders respond to Nov. 3 ballot measure successes, failures",
+    "source_name": "ERLC",
+    "date_shown": "2026-11-29",
+    "final_score": 0.0,
+    "tags": [
+      "politics",
+      "news"
+    ],
+    "topic_cluster": "evangelical_advocacy_ballot_measures",
+    "base_score": 6.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 6.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://erlc.com/press/erlc-state-leaders-respond-to-nov-3-ballot-measure-successes-failures",
+    "perspective": "news",
+    "boosts": {
+      "recency": -6.0,
+      "response": 0.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://karenswallowprior.substack.com/p/frances-burneys-evelina-week-3",
+    "title": "Frances Burney’s Evelina: Week 3",
+    "original_title": "Frances Burney’s Evelina: Week 3",
+    "source_name": "Karen Swallow Prior",
+    "date_shown": "2026-11-29",
+    "final_score": 0.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "frances_burney_reading_club",
+    "base_score": 1.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://karenswallowprior.substack.com/p/frances-burneys-evelina-week-3",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.25,
+      "previously_shown": 0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://nijaykgupta.substack.com/p/nijays-report-from-sbl-2026-denver",
+    "title": "Nijay’s Report from SBL 2026 Denver",
+    "original_title": "Nijay’s Report from SBL 2026 Denver",
+    "source_name": "Nijay Gupta",
+    "date_shown": "2026-11-29",
+    "final_score": 0.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "conference_coverage",
+    "base_score": 2.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://nijaykgupta.substack.com/p/nijays-report-from-sbl-2026-denver",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "previously_shown": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.graphsaboutreligion.com/p/you-know-what-you-need-for-christmas",
+    "title": "You Know What You Need for Christmas? Graphs about Religion",
+    "original_title": "You Know What You Need for Christmas? Graphs about Religion",
+    "source_name": "Ryan Burge",
+    "date_shown": "2026-11-29",
+    "final_score": -0.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": -0.25,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://graphsaboutreligion.com/p/you-know-what-you-need-for-christmas",
+    "perspective": "news",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.75,
+      "previously_shown": -2.5,
+      "trending": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/11/elohim-creator-god/",
+    "title": "Elohim / Creator God",
+    "original_title": "Elohim / Creator God",
+    "source_name": "Christianity Today",
+    "date_shown": "2026-11-29",
+    "final_score": -2.25,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "names_of_god_series",
+    "base_score": 3.0,
+    "importance": -2.25,
+    "depth": 6.0,
+    "base_importance": 3.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://christianitytoday.com/2026/11/elohim-creator-god",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "voice": -1.0,
+      "diversity_penalty": -2.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.thegospelcoalition.org/podcasts/deep-dish/people-pleasing/",
+    "title": "People Pleasing (with Ruth Chou Simons)",
+    "original_title": "People Pleasing (with Ruth Chou Simons)",
+    "source_name": "The Gospel Coalition",
+    "date_shown": "2026-11-29",
+    "final_score": -0.5,
+    "tags": [
+      "devotional",
+      "family"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": -0.5,
+    "depth": 5.0,
+    "base_importance": 3.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://thegospelcoalition.org/podcasts/deep-dish/people-pleasing",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "trending": 1.5,
+      "diversity_penalty": -3.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://danielkwilliams.substack.com/p/why-the-democratic-party-lost-its",
+    "title": "Why the Democratic Party Lost Its Distinctive Religious Left in the 1990s",
+    "original_title": "Why the Democratic Party Lost Its Distinctive Religious Left in the 1990s",
+    "source_name": "Daniel K. Williams",
+    "date_shown": "2026-11-29",
+    "final_score": 3.5,
+    "tags": [
+      "politics",
+      "data"
+    ],
+    "topic_cluster": "religious_left_democratic_party",
+    "base_score": 6.0,
+    "importance": 3.5,
+    "depth": 1.0,
+    "base_importance": 6.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://danielkwilliams.substack.com/p/why-the-democratic-party-lost-its",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.25,
+      "voice": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.graphsaboutreligion.com/p/catholics-are-going-to-church-lessand",
+    "title": "Catholics Are Going to Church Less, and Voting Republican More",
+    "original_title": "Catholics Are Going to Church Less—and Voting Republican More",
+    "source_name": "Ryan Burge",
+    "date_shown": "2026-11-29",
+    "final_score": 1.75,
+    "tags": [
+      "data",
+      "politics"
+    ],
+    "topic_cluster": "catholic_voting_trends",
+    "base_score": 7.0,
+    "importance": 1.75,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://graphsaboutreligion.com/p/catholics-are-going-to-church-lessand",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.pewresearch.org/journalism/2026/11/23/election-news-2026-methodology/",
+    "title": "Methodology",
+    "original_title": "Methodology",
+    "source_name": "Pew Research",
+    "date_shown": "2026-11-29",
+    "final_score": 1.0,
+    "tags": [
+      "data"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://pewresearch.org/journalism/2026/11/23/election-news-2026-methodology",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "voice": 1.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
   }
 ]

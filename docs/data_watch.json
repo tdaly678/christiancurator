@@ -681,9 +681,9 @@
       }
     ]
   },
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "last_run": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "stories": [
       {
         "title": "Nearly 40% of Americans consider ministry as concerns over pastor shortage grow",
@@ -691,9 +691,7 @@
         "source": "The Christian Post",
         "signals": {
           "publishers": [],
-          "figures": [
-            "40%"
-          ],
+          "figures": [],
           "words": [
             "survey"
           ],
@@ -750,8 +748,8 @@
         ]
       },
       {
-        "title": "You Know What You Need for Christmas? Graphs about Religion",
-        "url": "https://www.graphsaboutreligion.com/p/you-know-what-you-need-for-christmas",
+        "title": "Catholics Are Going to Church Less—and Voting Republican More",
+        "url": "https://www.graphsaboutreligion.com/p/catholics-are-going-to-church-lessand",
         "source": "Ryan Burge",
         "signals": {
           "publishers": [
@@ -759,62 +757,17 @@
           ],
           "figures": [],
           "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 4.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "How Household Wealth Varies by Race and Ethnicity in the U.S.",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/24/how-household-wealth-varies-by-race-and-ethnicity-in-the-us/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "racial-reconciliation"
-        ],
-        "trend": 3.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-11-25 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "Carousel: Americans’ views of economic policy in 2026",
-        "url": "https://www.pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [
-            "survey"
-          ],
           "data_tag": true
         },
         "topics": [
           "politics-and-the-church"
         ],
-        "trend": 2.5,
+        "trend": 2.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "page already checked on 2026-11-26 (0 verified figure(s))"
+          "page already checked on 2026-11-23 (0 verified figure(s))"
         ]
       },
       {
@@ -838,13 +791,34 @@
         ]
       },
       {
-        "title": "2026 Christmas Gift Guide: Save on Resources for Everyone",
-        "url": "https://feeds.ligonier.org/~/972439013/0/ligonierministriesblog",
+        "title": "Methodology",
+        "url": "https://www.pewresearch.org/journalism/2026/11/23/election-news-2026-methodology/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Give Tabletalk This Christmas",
+        "url": "https://feeds.ligonier.org/~/973078778/0/ligonierministriesblog",
         "source": "Ligonier Ministries",
         "signals": {
           "publishers": [],
           "figures": [
-            "20%",
             "50%"
           ],
           "words": [],
@@ -856,33 +830,6 @@
         "on_digest": true,
         "actions": [
           "no topic page matched"
-        ]
-      },
-      {
-        "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
-        "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [
-            "data",
-            "research"
-          ],
-          "data_tag": true
-        },
-        "topics": [
-          "technology-and-discipleship",
-          "artificial-intelligence"
-        ],
-        "trend": 1.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-11-25 (0 verified figure(s))"
         ]
       },
       {
@@ -946,26 +893,24 @@
         ]
       },
       {
-        "title": "Catholics Are Going to Church Less—and Voting Republican More",
-        "url": "https://www.graphsaboutreligion.com/p/catholics-are-going-to-church-lessand",
-        "source": "Ryan Burge",
+        "title": "2026 Christmas Gift Guide: Save on Resources for Everyone",
+        "url": "https://feeds.ligonier.org/~/972439013/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
         "signals": {
-          "publishers": [
-            "Ryan Burge"
+          "publishers": [],
+          "figures": [
+            "20%",
+            "50%"
           ],
-          "figures": [],
           "words": [],
-          "data_tag": true
+          "data_tag": false
         },
-        "topics": [
-          "politics-and-the-church"
-        ],
+        "topics": [],
         "trend": 1.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-11-23 (0 verified figure(s))"
+          "no topic page matched"
         ]
       },
       {
@@ -993,6 +938,26 @@
         ]
       },
       {
+        "title": "You Know What You Need for Christmas? Graphs about Religion",
+        "url": "https://www.graphsaboutreligion.com/p/you-know-what-you-need-for-christmas",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 0.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "9 Most Popular Thanksgiving Bible Verses",
         "url": "https://research.lifeway.com/2026/11/20/9-most-popular-thanksgiving-bible-verses/",
         "source": "Lifeway Research",
@@ -1013,6 +978,31 @@
         ]
       },
       {
+        "title": "Carousel: Americans’ views of economic policy in 2026",
+        "url": "https://www.pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [
+          "politics-and-the-church"
+        ],
+        "trend": 0.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-11-26 (0 verified figure(s))"
+        ]
+      },
+      {
         "title": "10 Ways to Form Bold Disciples of Jesus",
         "url": "https://research.lifeway.com/2026/11/23/10-ways-to-form-bold-disciples-of-jesus/",
         "source": "Lifeway Research",
@@ -1024,14 +1014,12 @@
           "words": [],
           "data_tag": false
         },
-        "topics": [
-          "pastoral-ministry"
-        ],
+        "topics": [],
         "trend": 0.0,
         "outlets": 1,
         "on_digest": false,
         "actions": [
-          "page already checked on 2026-11-26 (0 verified figure(s))"
+          "no topic page matched"
         ]
       }
     ],
