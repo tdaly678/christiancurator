@@ -681,9 +681,9 @@
       }
     ]
   },
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "last_run": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "stories": [
       {
         "title": "Nearly 40% of Americans consider ministry as concerns over pastor shortage grow",
@@ -706,21 +706,19 @@
         ]
       },
       {
-        "title": "74% of U.S. Latinos Say They’ve Seen or Heard About ICE Activity in Their Local Area",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/23/74-of-us-latinos-say-theyve-seen-or-heard-about-ice-activity-in-their-local-area/",
-        "source": "Pew Research",
+        "title": "Why Busyness Backfires: 3 Kinds of Energy That Drain Forward Focus",
+        "url": "https://research.lifeway.com/2026/11/30/why-busyness-backfires-3-kinds-of-energy-that-drain-forward-focus/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Pew Research Center"
+            "Lifeway Research"
           ],
-          "figures": [
-            "74%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": false
         },
         "topics": [],
-        "trend": 6.25,
+        "trend": 8.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -771,6 +769,26 @@
         ]
       },
       {
+        "title": "9 Most Popular Thanksgiving Bible Verses",
+        "url": "https://research.lifeway.com/2026/11/20/9-most-popular-thanksgiving-bible-verses/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 2.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "Acknowledgments",
         "url": "https://www.pewresearch.org/global/2026/11/23/americans-increasingly-see-strains-in-us-germany-ties-acknowledgments/",
         "source": "Pew Research",
@@ -799,33 +817,11 @@
             "Pew Research Center"
           ],
           "figures": [],
-          "words": [
-            "survey"
-          ],
+          "words": [],
           "data_tag": true
         },
         "topics": [],
         "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Give Tabletalk This Christmas",
-        "url": "https://feeds.ligonier.org/~/973078778/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [],
-          "figures": [
-            "50%"
-          ],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 1.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -873,71 +869,6 @@
         ]
       },
       {
-        "title": "How Much Less Religious Is Australia Than the U.S.?",
-        "url": "https://www.graphsaboutreligion.com/p/how-much-less-religious-is-australia",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 1.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "2026 Christmas Gift Guide: Save on Resources for Everyone",
-        "url": "https://feeds.ligonier.org/~/972439013/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [],
-          "figures": [
-            "20%",
-            "50%"
-          ],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "ERLC, state leaders respond to Nov. 3 ballot measure successes, failures",
-        "url": "https://erlc.com/press/erlc-state-leaders-respond-to-nov-3-ballot-measure-successes-failures/",
-        "source": "ERLC",
-        "signals": {
-          "publishers": [],
-          "figures": [
-            "56 percent"
-          ],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "religious-liberty",
-          "abortion"
-        ],
-        "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-11-11 (0 verified figure(s))"
-        ]
-      },
-      {
         "title": "You Know What You Need for Christmas? Graphs about Religion",
         "url": "https://www.graphsaboutreligion.com/p/you-know-what-you-need-for-christmas",
         "source": "Ryan Burge",
@@ -950,27 +881,7 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 0.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "9 Most Popular Thanksgiving Bible Verses",
-        "url": "https://research.lifeway.com/2026/11/20/9-most-popular-thanksgiving-bible-verses/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 0.25,
+        "trend": 1.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -994,12 +905,53 @@
         "topics": [
           "politics-and-the-church"
         ],
-        "trend": 0.25,
+        "trend": 1.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
           "page already checked on 2026-11-26 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "Give Tabletalk This Christmas",
+        "url": "https://feeds.ligonier.org/~/973078778/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [],
+          "figures": [
+            "50%"
+          ],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 0.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "2026 Christmas Gift Guide: Save on Resources for Everyone",
+        "url": "https://feeds.ligonier.org/~/972439013/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [],
+          "figures": [
+            "20%",
+            "50%"
+          ],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": -0.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
         ]
       },
       {
@@ -1015,16 +967,42 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 0.0,
+        "trend": -0.75,
         "outlets": 1,
         "on_digest": false,
         "actions": [
           "no topic page matched"
         ]
+      },
+      {
+        "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
+        "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [
+            "data",
+            "research"
+          ],
+          "data_tag": true
+        },
+        "topics": [
+          "technology-and-discipleship",
+          "artificial-intelligence"
+        ],
+        "trend": -0.75,
+        "outlets": 1,
+        "on_digest": false,
+        "actions": [
+          "page already checked on 2026-11-25 (0 verified figure(s))"
+        ]
       }
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 16
+    "hits": 15
   }
 }

@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T10:01:37+00:00",
+  "run_at": "2026-11-30T10:03:05+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-11-29",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -42,7 +42,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-11-27",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
@@ -67,7 +67,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-11-29",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -87,7 +87,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-11-29",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -133,7 +133,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-11-28",
+      "newest_date": "2026-11-29",
       "bozo": false,
       "stale": false
     },
@@ -192,8 +192,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 21,
-      "newest_date": "2026-11-29",
+      "n_entries": 24,
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -203,7 +203,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 57,
-      "newest_date": "2026-11-29",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -212,8 +212,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 72,
-      "newest_date": "2026-11-29",
+      "n_entries": 73,
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -223,7 +223,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-28",
+      "newest_date": "2026-11-29",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -232,12 +232,13 @@
       "source": "Kyle Worley",
       "url": "https://sacredslang.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-11-10",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Phylicia Masonheimer",
@@ -254,13 +255,12 @@
       "source": "Laura Wifler",
       "url": "https://laurawifler.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-11-24",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Karen Swallow Prior",
@@ -289,11 +289,10 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 12,
-      "newest_date": "2026-11-24",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "sponsored_dropped": [
-        "The Metric That’s Killing Your Church’s Momentum",
-        "How Churches Can Use Technology Without Losing Sight of the Mission"
+        "The Metric That’s Killing Your Church’s Momentum"
       ],
       "stale": false
     },
@@ -313,7 +312,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-28",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -322,12 +321,13 @@
       "source": "Matthew Lee Anderson",
       "url": "https://matthewleeanderson.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-11-25",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "O. Alan Noble",
@@ -378,7 +378,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-11-23",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -493,13 +493,14 @@
       "source": "Kate Shellnutt",
       "url": "https://kateshellnutt.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 13,
+      "newest_date": "2026-10-30",
       "bozo": false,
       "via": "proxy",
       "retries": 4,
-      "error": "HTTP 429"
+      "user_agent": "reader",
+      "stale": false
     },
     {
       "source": "Albert Mohler",
@@ -507,7 +508,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 12,
-      "newest_date": "2026-11-25",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -515,11 +516,12 @@
       "source": "The Aquila Report",
       "url": "https://theaquilareport.com/feed/",
       "role": "discovery",
-      "http_status": 200,
-      "n_entries": 10,
-      "newest_date": "2026-11-29",
+      "http_status": 502,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 502"
     },
     {
       "source": "Jemar Tisby",
@@ -604,8 +606,6 @@
       "newest_date": "2026-11-23",
       "bozo": false,
       "via": "proxy",
-      "retries": 3,
-      "user_agent": "reader",
       "stale": false
     },
     {
@@ -625,7 +625,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-29",
+      "newest_date": "2026-11-30",
       "bozo": false,
       "stale": false
     },
@@ -645,7 +645,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-22",
+      "newest_date": "2026-11-29",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -669,6 +669,8 @@
       "newest_date": "2026-11-27",
       "bozo": false,
       "via": "proxy",
+      "retries": 4,
+      "user_agent": "reader",
       "stale": false
     },
     {
@@ -697,13 +699,13 @@
       "source": "Carmen Joy Imes",
       "url": "https://carmenjoyimes.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-11-23",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "retries": 1,
+      "stale": false
     },
     {
       "source": "Beth Felker Jones",
@@ -720,13 +722,12 @@
       "source": "Thomas Kidd",
       "url": "https://thomaskidd.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-10-23",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Chris Gehrz",
@@ -819,8 +820,8 @@
       "url": "https://feeds.simplecast.com/3NVmUWZO",
       "role": "media",
       "http_status": 200,
-      "n_entries": 551,
-      "newest_date": "2026-11-23",
+      "n_entries": 553,
+      "newest_date": "2026-11-30",
       "bozo": false,
       "apple_episode_urls": 50,
       "stale": false
@@ -858,30 +859,25 @@
     }
   ],
   "zero_streaks": {
-    "Laura Wifler": {
-      "since": "2026-11-29",
-      "last_date": "2026-11-29",
+    "Kyle Worley": {
+      "since": "2026-11-30",
+      "last_date": "2026-11-30",
       "days": 1
     },
-    "Kate Shellnutt": {
-      "since": "2026-11-29",
-      "last_date": "2026-11-29",
+    "Matthew Lee Anderson": {
+      "since": "2026-11-30",
+      "last_date": "2026-11-30",
+      "days": 1
+    },
+    "The Aquila Report": {
+      "since": "2026-11-30",
+      "last_date": "2026-11-30",
       "days": 1
     },
     "Faithfully Magazine": {
       "since": "2026-11-20",
-      "last_date": "2026-11-29",
-      "days": 10
-    },
-    "Carmen Joy Imes": {
-      "since": "2026-11-29",
-      "last_date": "2026-11-29",
-      "days": 1
-    },
-    "Thomas Kidd": {
-      "since": "2026-11-29",
-      "last_date": "2026-11-29",
-      "days": 1
+      "last_date": "2026-11-30",
+      "days": 11
     }
   }
 }
