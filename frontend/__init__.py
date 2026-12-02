@@ -222,7 +222,9 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
 
     # Homepage v2 (P1 Wave 2): lead + subleads, three-column board, debate,
     # Worth Your Time and Research & Data, all picked in frontend/layout.py.
-    from frontend.layout import build_homepage_layout, outbound_urls, pulse_line, updated_label
+    from frontend.layout import (FOOTER_TOPIC_SLUGS, HOMEPAGE_PER_SECTION, HOMEPAGE_TOPIC_SLUGS,
+                                 YOUTUBE_SUBSCRIBE_URL, build_homepage_layout, homepage_topics,
+                                 outbound_urls, pulse_line, updated_label)
     from frontend.site_stats import site_stats
     layout = build_homepage_layout(articles, pairings, research_articles or load_research_articles(),
                                    media_items=media_items, daily_summary=daily_summary)
@@ -256,6 +258,12 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
         pairings=template_pairings,
         yesterday_articles=yesterday_articles or [],
         date=date.today().strftime("%B %-d, %Y"),
+        weekday=date.today().strftime("%A"),
+        today_iso=date.today().isoformat(),
+        per_section=HOMEPAGE_PER_SECTION,
+        home_topics=homepage_topics(HOMEPAGE_TOPIC_SLUGS),
+        footer_topics=homepage_topics(FOOTER_TOPIC_SLUGS),
+        youtube_subscribe_url=YOUTUBE_SUBSCRIBE_URL,
         daily_summary=daily_summary,
         research_articles=research_articles or load_research_articles(),
         matched_topics=matched_topics,

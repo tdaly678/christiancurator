@@ -106,14 +106,16 @@ def test_site_stats_live_counts_are_positive():
     assert stats["voices_count"] > 0
 
 
-# ── masthead claim (Tom, 2026-11-12) ─────────────────────────────────────
+# ── masthead tagline (Tom, Dec 2026; replaced the Nov 12 masthead claim) ──
 
-def test_masthead_claim_names_no_source_count():
+def test_masthead_tagline_names_no_source_count():
+    # The calm redesign puts Tom's tagline directly under the masthead and drops
+    # the old claim line. docs/index.html follows on the next daily render.
     root = Path(__file__).resolve().parent.parent
-    for path in (root / "frontend" / "template.html", root / "docs" / "index.html"):
-        html = path.read_text(encoding="utf-8")
-        assert '<p class="cc-masthead-claim">A daily ranked front page from across the evangelical web.</p>' in html
-        assert "evangelical sources.</p>" not in html
+    html = (root / "frontend" / "template.html").read_text(encoding="utf-8")
+    assert '<p class="cc-tagline">Christian debates from every side</p>' in html
+    assert "cc-masthead-claim" not in html
+    assert "evangelical sources.</p>" not in html
 
 
 def test_descriptions_name_no_feed_count():
