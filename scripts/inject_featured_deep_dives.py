@@ -11,6 +11,10 @@ Demoted 2026-11-01: 3 picks plus a link to the full /topics/ hub, placed at
 the end of <main> (below the board). Blurbs are cut on sentence or clause
 boundaries only (frontend/text.py complete_blurb), never mid-word.
 
+Homepage redesign (Dec 2026): no topic count in the block (the homepage shows
+no counts), and the homepage template restyles it (body.cc-home .cc-fdd-*).
+It is still inserted right before </main>, after the compact topic row.
+
 Idempotent: if a previous block exists, replace it.
 """
 from __future__ import annotations
@@ -62,7 +66,9 @@ def parse_title(html: str) -> str:
     m = re.search(r"<title>([^<]+)</title>", html)
     if not m:
         return ""
-    return html_mod.unescape(m.group(1)).split(" — ")[0].strip()
+    # Drop the site suffix, whichever separator the page uses (" | " since the Oct 2026 title fixes).
+    title = html_mod.unescape(m.group(1))
+    return re.split(r"\s+(?:\u2014|\|)\s+Christian Curator\s*$", title)[0].split(" \u2014 ")[0].strip()
 
 
 def collect_topics() -> list[dict]:
@@ -164,11 +170,10 @@ def build_block(topics: list[dict], voices: list[dict], total_topics: int = 70) 
         f'  <section class="cc-fdd-section" aria-label="Featured deep dives">\n'
         f'    {style}\n'
         f'    <h2 class="cc-fdd-heading">Featured deep dives</h2>\n'
-        f'    <div class="cc-fdd-sub">Three guides from the topic library, changing daily.</div>\n'
         f'    <div class="cc-fdd-grid">\n'
         + "\n".join(rows)
         + f'\n    </div>\n'
-        f'    <div class="cc-fdd-more"><a href="/topics/">All {total_topics} topic guides &rarr;</a></div>\n'
+        f'    <div class="cc-fdd-more"><a href="/topics/">Browse every topic guide &rarr;</a></div>\n'
         f'  </section>\n'
         f'  {BLOCK_END}\n'
     )

@@ -50,13 +50,18 @@ from curator.dedup import canonical_url
 from curator.editorial import board_sort_key, content_kind, is_news_report, rank_lead_pool
 from curator.headline_voice import headline_has_claim, is_claimless_short, is_dated_briefing
 from curator.highlight import age_days, needs_featured_slot
-from curator.lanes import select_watch_and_listen, select_worth_your_time
+from curator.lanes import (drop_pinned_duplicates, pinned_video, select_watch_and_listen,
+                           select_worth_your_time)
 from curator.media_kind import looks_like_audio_video
 from curator.mission import is_off_mission
 from frontend.text import clean_copy, first_sentence
 
 SUBLEAD_COUNT = 3
 BOARD_PER_COLUMN = 22
+# The homepage displays only the first HOMEPAGE_PER_SECTION headlines of each
+# board column (calm redesign, Dec 2026), each with a More link. Selection and
+# history logging still use BOARD_PER_COLUMN.
+HOMEPAGE_PER_SECTION = 5
 BOARD_PER_SOURCE = 3  # per column, so one prolific feed can't stack a column
 DEBATE_MAX_PAIRS = 2
 RESEARCH_MAX = 4
@@ -64,6 +69,35 @@ RESEARCH_MAX = 4
 # (lead block + board). Audio and video belong in Watch and Listen.
 MAIN_LANE_MAX_AUDIO_VIDEO = 2
 VIDEO_HOSTS = ("youtube.com", "youtu.be", "vimeo.com")
+
+# Compact topic row under the board and the footer topic links (calm
+# redesign, Dec 2026). Every slug must exist in frontend/topics_data.py.
+HOMEPAGE_TOPIC_SLUGS = [
+    "biblical-literacy",
+    "eschatology",
+    "artificial-intelligence",
+    "christian-nationalism",
+    "complementarianism-egalitarianism",
+    "faith-deconstruction",
+    "apologetics",
+    "baptism",
+]
+FOOTER_TOPIC_SLUGS = [
+    "biblical-literacy",
+    "eschatology",
+    "artificial-intelligence",
+    "christian-nationalism",
+    "apologetics",
+    "prayer",
+]
+YOUTUBE_SUBSCRIBE_URL = "https://www.youtube.com/@ChristianCurator?sub_confirmation=1"
+
+
+def homepage_topics(slugs: list[str]) -> list[dict]:
+    """[{slug, name}] for each slug that is a live topic, in the given order."""
+    from frontend.topics_data import TOPICS_BY_SLUG
+    return [{"slug": s, "name": TOPICS_BY_SLUG[s]["name"]} for s in slugs if s in TOPICS_BY_SLUG]
+
 
 # Column keys, labels and the tags that route an article to each column.
 # Display order (Tom, 2026-11-12): ideas first, news second.
@@ -374,18 +408,31 @@ def build_homepage_layout(articles: list[dict], pairings: list[dict] | None = No
     worth_your_time = select_worth_your_time(articles, exclude_urls=placed | board_preview | clustered_away)
     placed |= {a["url"] for a in worth_your_time}
 
-    watch_listen = select_watch_and_listen(media_items or [], exclude_urls=placed)
+    # Our own topic video is pinned first in Watch and Listen on the page; a
+    # feed copy of the same video is dropped. The feed picks are unchanged (the
+    # email shows them all); the page shows HOMEPAGE_PER_SECTION items in total.
+    pinned = pinned_video()
+    if pinned:
+        from frontend.topics_data import TOPICS_BY_SLUG
+        pinned["topic_name"] = TOPICS_BY_SLUG.get(pinned["topic_slug"], {}).get("name", "")
+    watch_listen = select_watch_and_listen(drop_pinned_duplicates(media_items or [], pinned),
+                                           exclude_urls=placed)
     for a in watch_listen:
         a["duration_display"] = format_duration(a.get("duration_seconds"))
     placed |= {a["url"] for a in watch_listen}
+    if pinned:
+        placed.add(pinned["url"])
     # Podcast feeds and publisher feeds can link one episode with different
     # tracking params, so the board also compares canonical URLs to the lane.
     media_canon = {canonical_url(a["url"]) for a in watch_listen}
+    pinned_id = pinned["youtube_id"] if pinned else ""
 
     columns = {key: [] for key, _ in BOARD_COLUMNS}
     per_source: dict = {}
     for a in sorted(fresh, key=lambda a: board_sort_key(a, unclustered)):
         if a["url"] in placed or canonical_url(a["url"]) in media_canon:
+            continue
+        if pinned_id and pinned_id in a["url"]:
             continue
         key = board_column(a)
         src_key = (key, a.get("source_name", ""))
@@ -407,6 +454,8 @@ def build_homepage_layout(articles: list[dict], pairings: list[dict] | None = No
         "debate": debate,
         "worth_your_time": worth_your_time,
         "watch_listen": watch_listen,
+        # Pinned first Watch and Listen item (page only; not in the email or history).
+        "pinned_video": pinned,
         "board": board,
         "research": research,
         "siblings": siblings,

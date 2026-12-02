@@ -68,7 +68,7 @@ SHARED_HEADER = f"""{HDR_START}
 <p class="cc-tagline">The Christian conversation, in one place</p>
 </div>
 <nav class="cc-nav">
-<a href="/">Home</a>
+<a href="/">Today</a>
 <div class="cc-nav-dropdown">
 <button class="cc-nav-dropdown-toggle">Resources</button>
 <div class="cc-nav-dropdown-menu">

@@ -8,8 +8,11 @@ and source priority. Kept free of API clients so render-only scripts can import
 it without ANTHROPIC_API_KEY.
 """
 
+import json
+import re
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
+from pathlib import Path
 
 from curator.dedup import canonical_url
 from fetcher.sources import SOURCES
@@ -28,6 +31,53 @@ WATCH_LISTEN_FRESH_DAYS = 2   # items this new outrank older ones regardless of 
 
 # Editorial priority = order of the media sources in fetcher/sources.py.
 MEDIA_PRIORITY = {s["name"]: i for i, s in enumerate(x for x in SOURCES if x.get("role") == "media")}
+
+# Pinned first item in Watch and Listen (homepage redesign, Dec 2026): our own
+# full-length topic video, read from data/topic_video/<slug>.json. It links to
+# the YouTube watch page (never an embed), is never written to
+# article_history.json (outbound_articles() skips it) and takes one of the
+# lane's slots, so the feed picks drop to WATCH_LISTEN_MAX - 1.
+PINNED_VIDEO_TOPIC = "eschatology"
+TOPIC_VIDEO_DIR = Path(__file__).resolve().parent.parent / "data" / "topic_video"
+_YT_ID_RE = re.compile(r"(?:youtube\.com/(?:watch\?(?:.*&)?v=|shorts/|embed/)|youtu\.be/)([\w-]{11})")
+
+
+def youtube_id(url: str) -> str:
+    """The 11-character video id in a YouTube URL, else ""."""
+    m = _YT_ID_RE.search(url or "")
+    return m.group(1) if m else ""
+
+
+def pinned_video(topic: str = PINNED_VIDEO_TOPIC, video_dir: Path = TOPIC_VIDEO_DIR) -> dict | None:
+    """The pinned Watch and Listen item, or None when the data file is missing."""
+    try:
+        data = json.loads((video_dir / f"{topic}.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    video = data.get("video") or {}
+    vid = video.get("youtube_id") or ""
+    title = video.get("name") or video.get("headline") or ""
+    if not vid or not title:
+        return None
+    seconds = video.get("duration_seconds")
+    minutes = round(seconds / 60) if isinstance(seconds, (int, float)) and seconds > 0 else 0
+    return {
+        "youtube_id": vid,
+        "url": f"https://www.youtube.com/watch?v={vid}",
+        "title": title,
+        "source_name": "Christian Curator",
+        "media_format": "video",
+        "duration_display": f"{minutes} min" if minutes else "",
+        "thumbnail": video.get("thumbnail_path") or f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
+        "topic_slug": data.get("slug") or topic,
+    }
+
+
+def drop_pinned_duplicates(media_items: list[dict], pinned: dict | None) -> list[dict]:
+    """Media feed items other than the pinned video (matched by YouTube id)."""
+    if not pinned:
+        return list(media_items or [])
+    return [a for a in media_items or [] if youtube_id(a.get("url", "")) != pinned["youtube_id"]]
 
 
 def select_worth_your_time(
