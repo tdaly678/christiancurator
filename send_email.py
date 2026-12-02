@@ -12,7 +12,7 @@ Usage:
 import json
 import sys
 from pathlib import Path
-from curator.email_sender import send_email
+from curator.email_sender import email_skip_notice, send_email
 from frontend import load_research_articles
 from frontend.layout import build_homepage_layout
 from output import load_yesterday
@@ -21,6 +21,11 @@ OUTPUT_JSON = Path("output/articles.json")
 
 
 def main():
+    skip = email_skip_notice()
+    if skip:
+        # No-email dates (curator/email_skip_dates.py) win over --force.
+        print(skip)
+        return
     if not OUTPUT_JSON.exists():
         print("Error: output/articles.json not found. Run main.py first.")
         return

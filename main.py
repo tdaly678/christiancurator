@@ -36,6 +36,7 @@ from curator.title_rewriter import rewrite_titles, REWRITE_TITLES_ENABLED
 from curator.point_counterpoint import build_point_counterpoint, write_debate_summary
 from curator.daily_summary import generate_daily_summary, save_theme_history
 from curator.email_sender import (send_email, prepare_email, save_pending_email,
+                                   email_skip_notice,
                                    PENDING_EMAIL_PATH)
 from curator.voice_generator import generate_new_voice_pages
 from curator.ai_health import write_report as write_ai_health_report
@@ -68,6 +69,13 @@ def main():
         print(f"  ⚠️  Pipeline already ran today ({date.today().isoformat()}).")
         print("      Email will be skipped to avoid duplicates.")
         print("      To send anyway, re-run with: python main.py --force-email\n")
+        send_email_flag = False
+
+    # --- No-email dates (curator/email_skip_dates.py): the site still
+    #     publishes; no email is built, held or sent, even with --force-email.
+    email_skip = email_skip_notice()
+    if email_skip:
+        print(email_skip)
         send_email_flag = False
 
     # --- Load yesterday's top 3 for the digest ---
@@ -189,6 +197,8 @@ def main():
         send_email(articles, yesterday_articles, daily_summary=daily_summary,
                    research_articles=research_articles, layout=layout,
                    force=force_email)
+    elif email_skip:
+        print("\n[8/8] Email skipped: no-email date. The site still publishes.")
     else:
         print("\n[8/8] Email skipped (--no-email). Run send_email.py when ready to send.")
 

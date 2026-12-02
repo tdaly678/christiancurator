@@ -33,6 +33,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 from dotenv import load_dotenv
 
+from curator.email_skip_dates import EMAIL_SKIP_DATES
+
 load_dotenv()
 
 BREVO_API_KEY        = os.environ.get("BREVO_API_KEY", "")
@@ -110,6 +112,18 @@ def _now_et() -> datetime:
 def edition_date() -> date:
     """The edition's calendar date in New York, whatever the runner's clock says."""
     return _now_et().date()
+
+
+def email_skip_notice() -> str | None:
+    """A notice when today's Eastern edition is a no-email date, else None.
+
+    Dates live in curator/email_skip_dates.py. force_email never overrides this.
+    """
+    day = edition_date().isoformat()
+    if day not in EMAIL_SKIP_DATES:
+        return None
+    return (f"::notice::{day} is a no-email date (curator/email_skip_dates.py): "
+            "no daily email is built or sent. The site still publishes.")
 
 
 def _site_link(url: str, section: str) -> str:
@@ -922,7 +936,13 @@ def send_campaign(subject: str, html_content: str, *, force: bool = False) -> bo
     Unless `force`, refuses when Brevo already shows a campaign sent to the list
     on today's Eastern date, and refuses when Brevo cannot be asked (fails
     closed: a missed email can be sent by hand, a duplicate cannot be unsent).
+    On a date in curator/email_skip_dates.py it never calls Brevo, even with
+    `force`, and returns False (nothing was sent).
     """
+    skip = email_skip_notice()
+    if skip:
+        print(skip)
+        return False
     if not BREVO_API_KEY:
         print("  Warning: BREVO_API_KEY not set. Skipping email send.")
         return False
