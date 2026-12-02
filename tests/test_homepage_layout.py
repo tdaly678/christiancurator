@@ -135,6 +135,22 @@ def test_nav_markers_intact(html):
     assert 'class="cc-nav-dropdown"' in html
 
 
+def test_nav_first_item_is_today(html):
+    """Tom, Dec 2 2026: the top nav label is Today, not Home; the link stays /."""
+    nav = re.search(r'<nav class="cc-nav">.*?</nav>', html, re.S).group(0)
+    assert re.search(r'<a href="/" class="active">\s*Today\s*</a>', nav)
+    assert not re.search(r">\s*Home\s*</a>", nav)
+
+
+def test_nav_today_in_every_template():
+    for name in ("template.html", "archive_template.html", "daily_template.html",
+                 "digest_template.html"):
+        src = (ROOT / "frontend" / name).read_text(encoding="utf-8")
+        nav = re.search(r'<nav class="cc-nav">.*?</nav>', src, re.S).group(0)
+        assert re.search(r'<a href="/"[^>]*>\s*Today\s*</a>', nav), name
+        assert not re.search(r">\s*Home\s*</a>", nav), name
+
+
 # ── topics ─────────────────────────────────────────────────────────────────
 
 def test_no_topic_grid(html):

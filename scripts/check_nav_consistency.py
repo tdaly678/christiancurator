@@ -16,7 +16,8 @@ What it checks
 For every HTML file under `docs/`, it verifies the first `<nav class="cc-nav">`
 block contains all of these top-level items:
 
-  1. A "Home" link (`<a href="/">Home</a>` — also accepts `class="active"`)
+  1. A "Today" link to the homepage (`<a href="/">Today</a>`, also accepts
+     `class="active"`; the label was "Home" until Dec 2 2026)
   2. A plain Topics link to the hub (`<a href="/topics/">Topics</a>`; the
      dropdown was removed on Nov 20 2026)
   3. A Resources dropdown button (`>Resources<`)
@@ -50,7 +51,7 @@ DOCS = REPO_ROOT / "docs"
 # ── Required top-level nav items ─────────────────────────────────────
 # Each entry: (label, regex that must match inside the cc-nav block)
 REQUIRED = [
-    ("Home link",         re.compile(r'<a\s+href="/"[^>]*>\s*Home\s*</a>', re.I)),
+    ("Today link",        re.compile(r'<a\s+href="/"[^>]*>\s*Today\s*</a>', re.I)),
     ("Topics link",       re.compile(r'<a\s[^>]*href="/topics/"[^>]*>\s*Topics\s*</a>', re.I)),
     ("Resources dropdown", re.compile(r'<button[^>]*>\s*Resources\s*</button>', re.I)),
 ]
@@ -125,7 +126,7 @@ def main() -> int:
             for item in missing:
                 print(f"      – missing: {item}")
         print()
-        print("Fix: ensure the <nav class=\"cc-nav\"> block on each page includes Home, Topics, and Resources.")
+        print("Fix: ensure the <nav class=\"cc-nav\"> block on each page includes Today, Topics, and Resources.")
         print("Reference: frontend/archive_template.html has the canonical pattern.")
         return 1
 

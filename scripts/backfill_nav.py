@@ -88,9 +88,9 @@ def needs_backfill(html: str) -> bool:
     block = m.group(0)
     has_topics = bool(re.search(r"<button[^>]*>\s*Topics\s*</button>", block, re.I))
     has_resources = bool(re.search(r"<button[^>]*>\s*Resources\s*</button>", block, re.I))
-    # The validator requires a double-quoted Home link (single-quoted form is rejected).
-    has_canonical_home = bool(re.search(r'<a\s+href="/"[^>]*>\s*Home\s*</a>', block, re.I))
-    return not (has_topics and has_resources and has_canonical_home)
+    # The validator requires a double-quoted Today link (single-quoted form is rejected).
+    has_canonical_today = bool(re.search(r'<a\s+href="/"[^>]*>\s*Today\s*</a>', block, re.I))
+    return not (has_topics and has_resources and has_canonical_today)
 
 
 def main() -> int:

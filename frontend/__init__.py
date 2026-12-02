@@ -1033,7 +1033,7 @@ def render_archive_index(env: Environment):
         "        <p class='cc-tagline'>The Christian conversation, in one place</p>",
         '      </div>',
         '      <nav class="cc-nav">',
-        '        <a href="/">Home</a>',
+        '        <a href="/">Today</a>',
         '        <!-- CC-TOPICS-DROPDOWN:START -->',
         '        <a class="cc-nav-topics" href="/topics/">Topics</a>',
         '        <!-- CC-TOPICS-DROPDOWN:END -->',

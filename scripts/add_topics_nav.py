@@ -5,7 +5,7 @@ add_topics_nav.py
 Write the "Topics" item into every nav bar site-wide.
 
 Layout after patch:
-  Home | Topics | Resources ▾
+  Today | Topics | Resources ▾
 
 Topics is a plain link to the /topics/ hub on desktop and phones alike
 (Tom, Nov 20 2026: no dropdown, no featured topics). It is written between
