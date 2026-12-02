@@ -215,6 +215,24 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog": {
+      "date": "2026-12-02",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
+    },
+    "https://research.lifeway.com/2026/12/02/9-things-every-pastor-can-do-to-move-ministry-forward": {
+      "date": "2026-12-02",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
+    },
+    "https://spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan": {
+      "date": "2026-12-02",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
     }
   },
   "fresh": {
@@ -314,6 +332,12 @@
         "title": "Young Adults Say Church, Home, and Smartphones Have Shaped Their Faith",
         "url": "https://research.lifeway.com/2026/11/17/young-adults-say-church-home-and-smartphones-have-shaped-their-faith/",
         "source": "Lifeway Research"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "The State of Theology 2026",
+        "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
+        "source": "Ligonier Ministries"
       }
     ],
     "vocation-and-work": [
@@ -356,6 +380,12 @@
         "title": "YouVersion’s Biggest Problem Is Claude, ChatGPT Misquoting the Bible",
         "url": "https://www.christianitytoday.com/2026/11/youversion-bible-app-ai-claude-chatgpt-bobby-gruenewald/",
         "source": "Christianity Today"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
+        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
+        "source": "J.A. Medders"
       }
     ],
     "predestination-free-will": [
@@ -415,6 +445,12 @@
         "date": "2026-11-23",
         "title": "10 Ways to Form Bold Disciples of Jesus",
         "url": "https://research.lifeway.com/2026/11/23/10-ways-to-form-bold-disciples-of-jesus/",
+        "source": "Lifeway Research"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "9 Things Every Pastor Can Do to Move Ministry Forward",
+        "url": "https://research.lifeway.com/2026/12/02/9-things-every-pastor-can-do-to-move-ministry-forward/",
         "source": "Lifeway Research"
       }
     ],
@@ -715,10 +751,76 @@
       }
     ]
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "last_run": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "stories": [
+      {
+        "title": "Americans Celebrate Christmas, but Few Know the Biblical Story",
+        "url": "https://research.lifeway.com/2026/12/01/americans-celebrate-christmas-but-few-know-the-biblical-story/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 9.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "The State of Theology 2026",
+        "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [
+          "evangelicalism"
+        ],
+        "trend": 8.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
+        ]
+      },
+      {
+        "title": "9 Things Every Pastor Can Do to Move Ministry Forward",
+        "url": "https://research.lifeway.com/2026/12/02/9-things-every-pastor-can-do-to-move-ministry-forward/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "pastoral-ministry"
+        ],
+        "trend": 5.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
+        ]
+      },
       {
         "title": "Live and Let Live: How Americans Really Feel About Abortion",
         "url": "https://www.graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
@@ -737,32 +839,35 @@
           "christian-ethics",
           "abortion"
         ],
-        "trend": 10.0,
+        "trend": 5.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-01 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
+        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
+        "source": "J.A. Medders",
+        "signals": {
+          "publishers": [
+            "YouVersion"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "biblical-literacy"
+        ],
+        "trend": 4.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
           "no verifiable figure on the page: link only"
-        ]
-      },
-      {
-        "title": "Nearly 40% of Americans consider ministry as concerns over pastor shortage grow",
-        "url": "https://www.christianpost.com/news/2-in-5-americans-have-considered-ministry-seminary-or-chaplaincy.html",
-        "source": "The Christian Post",
-        "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "survey"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 8.05,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
         ]
       },
       {
@@ -809,6 +914,31 @@
         ]
       },
       {
+        "title": "Carousel: Americans’ views of economic policy in 2026",
+        "url": "https://www.pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [
+          "politics-and-the-church"
+        ],
+        "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-11-26 (0 verified figure(s))"
+        ]
+      },
+      {
         "title": "Methodology",
         "url": "https://www.pewresearch.org/journalism/2026/11/23/election-news-2026-methodology/",
         "source": "Pew Research",
@@ -835,7 +965,6 @@
         "signals": {
           "publishers": [],
           "figures": [
-            "50%",
             "50%"
           ],
           "words": [],
@@ -843,26 +972,6 @@
         },
         "topics": [],
         "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "The Most Religious Congressional Districts, and What They Mean for Tuesday",
-        "url": "https://www.graphsaboutreligion.com/p/the-most-religious-congressional",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 1.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -890,29 +999,6 @@
         ]
       },
       {
-        "title": "Carousel: Americans’ views of economic policy in 2026",
-        "url": "https://www.pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "politics-and-the-church"
-        ],
-        "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-11-26 (0 verified figure(s))"
-        ]
-      },
-      {
         "title": "ERLC, state leaders respond to Nov. 3 ballot measure successes, failures",
         "url": "https://erlc.com/press/erlc-state-leaders-respond-to-nov-3-ballot-measure-successes-failures/",
         "source": "ERLC",
@@ -925,9 +1011,7 @@
           "data_tag": false
         },
         "topics": [
-          "religious-liberty",
-          "suffering-and-providence",
-          "grief-and-lament"
+          "religious-liberty"
         ],
         "trend": 1.0,
         "outlets": 1,
@@ -938,28 +1022,51 @@
         ]
       },
       {
-        "title": "10 Ways to Form Bold Disciples of Jesus",
-        "url": "https://research.lifeway.com/2026/11/23/10-ways-to-form-bold-disciples-of-jesus/",
-        "source": "Lifeway Research",
+        "title": "Give Tabletalk This Christmas",
+        "url": "https://feeds.ligonier.org/~/973078778/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [],
+          "figures": [
+            "50%"
+          ],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": -1.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
+        "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Pew Research Center"
           ],
           "figures": [],
           "words": [],
           "data_tag": false
         },
-        "topics": [],
+        "topics": [
+          "technology-and-discipleship",
+          "artificial-intelligence"
+        ],
         "trend": -0.75,
         "outlets": 1,
         "on_digest": false,
         "actions": [
-          "no topic page matched"
+          "page already checked on 2026-11-25 (0 verified figure(s))"
         ]
       }
     ],
     "pages": [],
-    "fetched": 1,
-    "hits": 11
+    "fetched": 3,
+    "hits": 14
   }
 }
