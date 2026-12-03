@@ -1,0 +1,213 @@
+/* Christian Curator site skin (Dec 2026).
+   Gives every page that is not the homepage the homepage's chrome: cream
+   paper, masthead with the italic tagline, ruled nav, black tape section
+   labels and the shared footer. The homepage keeps its own inline styles
+   (frontend/template.html) and does not load this file.
+
+   Loaded last in <head> (between CC-SITE-SKIN markers, written by
+   frontend/site_skin.py), so a rule here beats an inline rule of the same
+   specificity. After editing, run scripts/apply_site_skin.py so the ?v=
+   hash on every page moves. */
+
+:root {
+  --cc-paper: #FAF2DF;
+  --cc-card: #FFFBF0;
+  --cc-ink: #141414;
+  --cc-muted: #5c574d;
+  --cc-rule: #e3d6b8;
+  --cc-green: #2C4A2E;
+  --cc-brown: #8B4513;
+  --cc-blue: #4A4A8B;
+  --cc-red: #8B1A1A;
+  --cc-serif: 'Lora', Georgia, serif;
+  --cc-sans: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+  --cc-mono: 'Courier New', Courier, 'American Typewriter', monospace;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--cc-paper); color: var(--cc-ink); overflow-x: hidden; }
+
+/* ---- Header ---- */
+.cc-header { border-bottom: 0; padding: 0; margin-bottom: 28px; }
+.cc-top-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 16px 0 0; margin: 0; font-family: var(--cc-sans); font-size: 14px;
+  letter-spacing: 0; color: var(--cc-muted);
+}
+.cc-top-bar > a:not(.cc-subscribe-btn), .cc-top-bar .cc-back-link {
+  font-size: 14px !important; font-weight: 600; color: var(--cc-ink) !important; text-decoration: none;
+}
+.cc-top-bar > a:not(.cc-subscribe-btn):hover { color: var(--cc-green) !important; }
+.cc-top-bar .cc-top-label, .cc-top-bar > span {
+  font-family: var(--cc-sans); font-size: 14px; font-weight: 400; letter-spacing: 0;
+  text-transform: none; color: var(--cc-muted);
+}
+.cc-top-bar .cc-subscribe-btn, a.cc-subscribe-btn {
+  display: inline-block; margin-left: auto; background: var(--cc-ink); color: var(--cc-paper);
+  font-family: var(--cc-sans); font-weight: 600; font-size: 14px; letter-spacing: 0;
+  padding: 8px 16px; border: 0; border-radius: 2px; text-decoration: none;
+}
+.cc-top-bar .cc-subscribe-btn:hover, a.cc-subscribe-btn:hover { background: var(--cc-green); color: var(--cc-paper); text-decoration: none; }
+
+.cc-masthead { text-align: center; padding: 18px 0 20px; border-bottom: 0; }
+.cc-masthead h1, .cc-masthead .cc-masthead-h1, .cc-masthead .cc-site { margin: 0; line-height: 1.1; font-size: inherit; }
+.cc-site-name, .cc-masthead .cc-site-name, .cc-header .cc-site-name {
+  font-family: var(--cc-serif); font-weight: 600; font-size: clamp(34px, 6vw, 54px);
+  letter-spacing: -0.01em; line-height: 1.1; color: var(--cc-ink); text-decoration: none;
+}
+.cc-site-name:hover, .cc-masthead .cc-site-name:hover { color: var(--cc-ink); text-decoration: none; }
+.cc-tagline, .cc-header .cc-tagline {
+  font-family: var(--cc-serif); font-style: italic; font-weight: 400; font-size: 18px;
+  letter-spacing: 0; text-transform: none; color: var(--cc-muted); margin: 6px 0 0;
+}
+/* Pages whose header has no masthead wrapper (older Daily Pulse pages) */
+.cc-header > .cc-site-name { display: block; text-align: center; padding-top: 18px; margin: 0; }
+.cc-header > .cc-tagline { display: block; text-align: center; padding-bottom: 20px; }
+
+.cc-nav {
+  display: flex; justify-content: center; align-items: center; gap: 34px;
+  border-top: 2px solid var(--cc-ink); border-bottom: 1px solid var(--cc-ink);
+  margin: 0; padding: 0; position: relative; z-index: 5;
+}
+.cc-nav a, .cc-nav .cc-nav-dropdown-toggle {
+  font-family: var(--cc-sans); font-weight: 600; font-size: 15px; letter-spacing: 0.02em;
+  text-transform: none; color: var(--cc-ink) !important; text-decoration: none;
+}
+.cc-nav a:hover, .cc-nav .cc-nav-dropdown-toggle:hover { color: var(--cc-green) !important; }
+.cc-nav .cc-nav-dropdown { position: relative; display: inline-block; }
+.cc-nav .cc-nav-dropdown-toggle { cursor: pointer; background: none; border: 0; padding: 0; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; }
+.cc-nav > a { display: inline-flex; align-items: center; min-height: 44px; }
+.cc-nav .cc-nav-dropdown-toggle::after { content: '\25BE'; font-size: 12px; letter-spacing: 0; }
+.cc-nav .cc-nav-dropdown-menu {
+  display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); z-index: 100;
+  background: var(--cc-card); border: 1px solid var(--cc-ink); border-radius: 0;
+  box-shadow: none; padding: 8px 0; min-width: 140px;
+}
+.cc-nav .cc-nav-dropdown-menu a {
+  font-size: 15px; font-weight: 400; letter-spacing: 0.02em; text-transform: none;
+  padding-left: 16px; padding-right: 16px;
+}
+.cc-nav .cc-nav-dropdown:hover .cc-nav-dropdown-menu,
+.cc-nav .cc-nav-dropdown:focus-within .cc-nav-dropdown-menu { display: block; }
+.cc-nav .cc-nav-dropdown-menu a { display: block; white-space: nowrap; padding-top: 10px; padding-bottom: 10px; }
+.cc-nav .cc-nav-dropdown-menu a:hover { background: var(--cc-paper); }
+.cc-nav a.active, .cc-nav a[aria-current="page"], .cc-nav a.cc-nav-topics[aria-current="page"] {
+  border-bottom: 0; padding-bottom: 0; text-decoration: underline;
+  text-decoration-thickness: 2px; text-underline-offset: 5px;
+}
+.cc-nav .cc-nav-dropdown-menu a.active { font-weight: 600; text-decoration: none; }
+
+/* ---- Tape labels: 17px, the homepage size ---- */
+.cc-tape,
+.cc-day-label, .cc-yesterday-label, .cc-section-label, .cc-headlines-label, .cc-featured-label,
+.cc-world-news-label, .cc-daily-label, .cc-related-label, .cc-page-label,
+.cc-vp-label, .cc-recent-label, .cc-faq-label, .cc-qf-label,
+.cc-debate-label, .cc-key-questions-label, .cc-synthesis-label, .cc-article-list-label,
+.cc-related-topics-label, .cc-topic-index-label, .cc-about-eyebrow, .cc-month-label, .cc-result-date {
+  display: inline-block; max-width: 100%; background: var(--cc-ink) !important; color: var(--cc-paper) !important;
+  font-family: var(--cc-mono) !important; font-weight: 700 !important; font-size: 17px !important;
+  letter-spacing: 0.12em !important; text-transform: uppercase; line-height: 1.3; padding: 6px 14px 5px; border: 0;
+  transform: rotate(-1.2deg); margin-top: 0; margin-bottom: 16px;
+}
+.cc-tape.alt, .cc-yesterday-label, .cc-recent-label, .cc-related-label, .cc-synthesis-label,
+.cc-related-topics-label, .cc-faq-label { transform: rotate(0.9deg); }
+.cc-result-date a, .cc-tape a { color: inherit; text-decoration: none; }
+/* Rows that held a small label above a rule keep the rule, lose the squeeze */
+.cc-day-heading, .cc-yesterday-heading, .cc-topic-index-header { border-bottom: 0; padding-bottom: 0; align-items: center; }
+.cc-day-heading .cc-day-label, .cc-yesterday-heading .cc-yesterday-label,
+.cc-topic-index-header .cc-topic-index-label { margin-bottom: 0; }
+.cc-month-label { border-bottom: 0; }
+
+/* ---- Headline lists (archive days, digest): homepage sizes ---- */
+.cc-article-list .cc-article-title { font-family: var(--cc-serif); font-size: 18.5px; font-weight: 500; line-height: 1.35; color: var(--cc-ink); }
+.cc-article-list .cc-article-meta, .cc-lead-meta { font-size: 14px; color: var(--cc-muted); }
+.cc-article-list .cc-article-num { font-size: 14px; color: var(--cc-muted); min-width: 30px; padding-top: 3px; }
+.cc-article-list .cc-article { border-bottom-color: var(--cc-rule); }
+.cc-meta-dot { color: var(--cc-muted); }
+.cc-article-author, .cc-lead-author { color: var(--cc-ink); }
+
+/* ---- Archive day page: section lists and day nav ---- */
+.cc-arch-jump {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px; margin: 2.25rem 0 0;
+  padding: 12px 0; border-top: 1px solid var(--cc-rule); border-bottom: 1px solid var(--cc-rule);
+  font-family: var(--cc-sans); font-size: 15px;
+}
+.cc-arch-jump-label { font-family: var(--cc-mono); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cc-muted); }
+.cc-arch-jump a { color: var(--cc-green); font-weight: 600; text-decoration: none; display: inline-block; padding: 3px 0; }
+.cc-arch-jump a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.cc-arch-sec { margin-top: 2.75rem; scroll-margin-top: 16px; }
+.cc-day-heading, .cc-yesterday-heading { scroll-margin-top: 16px; }
+.cc-arch-sec .cc-article-title { font-family: var(--cc-serif); font-size: 18.5px; font-weight: 500; line-height: 1.35; color: var(--cc-ink); }
+.cc-arch-sec .cc-article-meta, .cc-arch-sec .cc-article-num { font-size: 14px; color: var(--cc-muted); }
+.cc-arch-sec .cc-article-num { min-width: 30px; padding-top: 3px; }
+.cc-arch-sec .cc-article { padding: 13px 0; border-bottom: 1px solid var(--cc-rule); }
+.cc-arch-sec .cc-article:last-child { border-bottom: 0; }
+.cc-arch-sec .cc-article-author { color: var(--cc-ink); }
+.cc-digest-nav {
+  margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--cc-rule);
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+}
+.cc-digest-nav a, .cc-archive-nav-pulse a { font-size: 14.5px; color: var(--cc-green); text-decoration: none; font-weight: 600; }
+.cc-digest-nav a:hover, .cc-archive-nav-pulse a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.cc-archive-nav-pulse { margin: 14px 0 0; text-align: center; }
+
+/* ---- Body links on the Daily Pulse page ---- */
+.cc-daily-body a { color: var(--cc-ink); text-decoration: underline; text-decoration-color: #b9a77c; text-underline-offset: 3px; }
+.cc-daily-body a:hover { color: var(--cc-green); }
+
+/* ---- Footer ---- */
+.cc-footer {
+  display: block; margin-top: 3rem; border-top: 2px solid var(--cc-ink); padding: 24px 0 8px;
+  text-align: center; font-family: var(--cc-sans); font-size: 14px; color: var(--cc-muted);
+}
+.cc-footer .cc-footer-name { font-family: var(--cc-serif); font-weight: 600; font-size: 18px; color: var(--cc-ink); margin: 0; }
+.cc-footer .cc-footer-nav {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 24px; margin: 10px 0 4px;
+  font-size: 14px; font-weight: 600; color: var(--cc-ink);
+}
+.cc-footer .cc-footer-topics { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 18px; margin: 0 0 10px; color: var(--cc-ink); }
+.cc-footer a, .cc-footer .cc-footer-nav a, .cc-footer .cc-footer-topics a {
+  color: var(--cc-ink); font-size: 14px; letter-spacing: 0; text-transform: none; text-decoration: none;
+}
+.cc-footer .cc-footer-nav a { font-weight: 600; }
+.cc-footer .cc-footer-topics a { font-weight: 400; }
+.cc-footer a:hover { color: var(--cc-green); text-decoration: underline; text-underline-offset: 3px; }
+.cc-footer .cc-footer-tagline { font-size: 14px; color: var(--cc-muted); letter-spacing: 0; text-transform: none; }
+
+/* ---- Phone ---- */
+@media (max-width: 700px) {
+  .cc-nav { gap: 26px; }
+  .cc-header { margin-bottom: 20px; }
+}
+
+@media print {
+  body { background: #fff; }
+}
+
+/* ---- About page body links (were browser-default blue) ---- */
+.cc-about-section a:not([class]), .cc-about-hero a:not([class]) {
+  color: var(--cc-green); text-decoration: underline; text-decoration-color: #b9a77c; text-underline-offset: 3px;
+}
+.cc-about-section a:not([class]):hover { text-decoration-color: var(--cc-green); }
+
+/* ---- Featured deep dives off the homepage (digest page). The block carries
+   its own inline styles in the body, so these need the extra .cc-root. ---- */
+.cc-root .cc-fdd-section { margin: 2.5rem 0 0; padding: 40px 0 8px; border-top: 1px solid var(--cc-rule); border-bottom: 0; }
+.cc-root .cc-fdd-heading {
+  display: inline-block; background: var(--cc-ink); color: var(--cc-paper); font-family: var(--cc-mono);
+  font-weight: 700; font-size: 17px; letter-spacing: 0.12em; text-transform: uppercase;
+  padding: 6px 14px 5px; transform: rotate(0.9deg); margin-bottom: 18px; line-height: 1.3;
+}
+.cc-root .cc-fdd-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.cc-root .cc-fdd-card { background: none; border: 0; border-radius: 0; border-top: 3px solid var(--cc-ink); padding: 12px 0 0; box-shadow: none; }
+.cc-root .cc-fdd-card:nth-child(1) { border-top-color: var(--cc-green); }
+.cc-root .cc-fdd-card:nth-child(2) { border-top-color: var(--cc-brown); }
+.cc-root .cc-fdd-card:nth-child(3) { border-top-color: var(--cc-blue); }
+.cc-root .cc-fdd-card:hover { box-shadow: none; }
+.cc-root .cc-fdd-title { font-size: 19px; color: var(--cc-ink); }
+.cc-root .cc-fdd-desc { font-size: 15px; color: #3d3a34; }
+.cc-root .cc-fdd-more { margin-top: 16px; font-size: 14.5px; }
+@media (max-width: 700px) { .cc-root .cc-fdd-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; } }
+
+/* Older archive pages stack a label straight under the previous list */
+.cc-article-list + .cc-section-label, .cc-lead + .cc-section-label { margin-top: 28px; }

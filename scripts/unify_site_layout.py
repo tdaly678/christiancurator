@@ -65,10 +65,13 @@ SHARED_HEADER = f"""{HDR_START}
 </div>
 <div class="cc-masthead">
 <div class="cc-masthead-h1"><a href="/" class="cc-site-name">Christian Curator</a></div>
-<p class="cc-tagline">The Christian conversation, in one place</p>
+<p class="cc-tagline">Christian debates from every side</p>
 </div>
 <nav class="cc-nav">
 <a href="/">Today</a>
+<!-- CC-TOPICS-DROPDOWN:START -->
+<a class="cc-nav-topics" href="/topics/">Topics</a>
+<!-- CC-TOPICS-DROPDOWN:END -->
 <div class="cc-nav-dropdown">
 <button class="cc-nav-dropdown-toggle">Resources</button>
 <div class="cc-nav-dropdown-menu">
@@ -89,6 +92,7 @@ SHARED_FOOTER = f"""{FTR_START}
 <a href="/digest/">Daily Digest</a>
 <a href="/voices/">Voices</a>
 <a href="/archive/">Archive</a>
+<a href="/#cc-email-box">Subscribe</a>
 </div>
 <div class="cc-footer-tagline">The range of views, fairly told. Curated every day.</div>
 </footer>

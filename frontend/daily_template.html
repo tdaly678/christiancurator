@@ -196,8 +196,14 @@
   <div class="cc-root">
 
     <header class="cc-header">
-      <a href="https://www.christiancurator.com/" class="cc-site-name">Christian Curator</a>
-      <div class="cc-tagline">Daily Digest · The Christian conversation, in one place</div>
+      <div class="cc-top-bar">
+        <a href="/" class="cc-back-link">&larr; Today</a>
+        <a href="/#cc-email-box" class="cc-subscribe-btn">Get the Daily Digest</a>
+      </div>
+      <div class="cc-masthead">
+        <a href="/" class="cc-site-name">Christian Curator</a>
+        <p class="cc-tagline">Christian debates from every side</p>
+      </div>
       <nav class="cc-nav">
         <a href="/">Today</a>
         <!-- CC-TOPICS-DROPDOWN:START -->
@@ -251,7 +257,7 @@
 
     {% if matched_topics %}
     <div style="margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid #e0ddd8;">
-      <div style="font-size: 10px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #2C4A2E; margin-bottom: 0.9rem;">Go Deeper</div>
+      <div class="cc-tape">Go Deeper</div>
       <div style="display: flex; flex-direction: column; gap: 0.6rem;">
         {% for topic in matched_topics %}
         <a href="/topics/{{ topic.slug }}/" style="font-family: 'Lora', Georgia, serif; font-size: 15px; color: #1a1a1a; text-decoration: none; border-bottom: 1px solid #e0ddd8; padding-bottom: 0.6rem; display: block;">
@@ -265,7 +271,7 @@
 
     <footer class="cc-footer">
       <div class="cc-footer-name">Christian Curator</div>
-      <div>All links go to original sources. We curate; they create. &middot; <a href="/about/" style="color:#2C4A2E; text-decoration:none; font-weight:600;">About</a></div>
+      <div class="cc-footer-tagline">The range of views, fairly told. Curated every day.</div>
     </footer>
 
   </div>

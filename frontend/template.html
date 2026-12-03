@@ -363,7 +363,11 @@
 
   {#- Homepage display cap (frontend/layout.py HOMEPAGE_PER_SECTION). -#}
   {%- set n = per_section if per_section is defined and per_section else 5 -%}
-  {%- set day_archive = '/archive/' ~ today_iso ~ '/' if today_iso is defined and today_iso else '/archive/' -%}
+  {%- set has_day = today_iso is defined and today_iso -%}
+  {%- set day_archive = '/archive/' ~ today_iso ~ '/' if has_day else '/archive/' -%}
+  {#- Each More link lands on its section of the day's archive page. The ids
+      are frontend/archive_sections.py BOARD_ANCHORS and WORTH_YOUR_TIME_ANCHOR. -#}
+  {%- set more_anchor = {'church': 'church-theology', 'commentary': 'commentary-debate', 'news': 'news'} -%}
   {%- set has_pulse = daily_summary is defined and daily_summary and daily_summary.paragraphs_html -%}
 
   <!-- LEAD + DAILY PULSE -->
@@ -447,7 +451,7 @@
         </li>
         {% endfor %}
       </ul>
-      <a class="cc-more" href="{{ day_archive }}">More {{ col.label | e }}</a>
+      <a class="cc-more" href="{{ day_archive }}{% if has_day and more_anchor.get(col.key) %}#{{ more_anchor[col.key] }}{% endif %}">More {{ col.label | e }}</a>
     </section>
     {% endfor %}
 
@@ -466,7 +470,7 @@
         </li>
         {% endfor %}
       </ol>
-      <a class="cc-more" href="/archive/">More Worth Your Time</a>
+      <a class="cc-more" href="{{ day_archive }}{% if has_day %}#worth-your-time{% endif %}">More Worth Your Time</a>
     </section>
     {% endif %}
 

@@ -335,6 +335,7 @@
     .cc-about-subscribe a:hover { text-decoration: underline; }
   /* CC-A11Y:START */.cc-nav{padding-top:0;padding-bottom:0;}.cc-nav a,.cc-nav-dropdown-toggle{display:inline-flex;align-items:center;min-height:44px;}.cc-nav a.active,.cc-nav a[aria-current="page"],.cc-nav a.cc-nav-topics[aria-current="page"]{border-bottom:0;padding-bottom:0;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;}.cc-nav-dropdown-menu a{display:block;min-height:0;padding-top:10px;padding-bottom:10px;}.cc-breadcrumb a,.cc-footer a,.cc-footer-nav a,.cc-section-meta a,.cc-back,.cc-back-link,.cc-hub-jump a{display:inline-block;padding-top:3px;padding-bottom:3px;}.cc-hub-topic a{display:inline-block;padding:2px 0;}/* CC-A11Y:END */
 </style>
+<!-- CC-SITE-SKIN:START --><link rel="stylesheet" href="/assets/site.css?v=49436f40ec" /><!-- CC-SITE-SKIN:END -->
 </head>
 <body>
 <div class="cc-root">
@@ -347,7 +348,7 @@
     </div>
     <div class="cc-masthead">
       <h1><a href="/" class="cc-site-name">Christian Curator</a></h1>
-      <p class="cc-tagline">The Christian conversation, in one place</p>
+      <p class="cc-tagline">Christian debates from every side</p>
     </div>
     <nav class="cc-nav">
       <a href="/">Today</a>
@@ -415,8 +416,8 @@
       to find a cup of clean water.
     </p>
     <p>
-      Christian Curator exists to do that filtering work for you. Every morning we read about
-      seventy-six trusted Christian publishers, ministries, writers, podcasts, and video
+      Christian Curator exists to do that filtering work for you. Every morning we read a
+      maintained list of trusted Christian publishers, ministries, writers, podcasts, and video
       channels, and we surface what matters most: the news evangelicals need to know, the
       debates worth following, and the writing that will actually feed your soul.
     </p>
@@ -432,17 +433,18 @@
     <h3 class="cc-about-h2">The daily front page</h3>
     <p>
       The <a href="/">homepage</a> is rebuilt every morning, and the same picks go out in the
-      daily email. Each article links straight to the original publisher, under its original
-      headline. Here is what is on it:
+      daily email. Each article links straight to the original publisher.
+      Here is what is on it:
     </p>
     <ul class="cc-about-list">
       <li><strong>The Daily Pulse.</strong> A short summary of what the evangelical world is
         talking about today. Each day&rsquo;s Pulse is saved, so you can look back.</li>
       <li><strong>The Lead.</strong> The four most important stories of the day, each from a
         different source.</li>
-      <li><strong>The board.</strong> Three columns of headlines: <em>News</em>,
-        <em>Commentary &amp; Debate</em>, and <em>Church &amp; Theology</em>, with no single
-        publisher allowed to dominate a column.</li>
+      <li><strong>The board.</strong> Three sections of headlines: <em>Church &amp; Theology</em>,
+        <em>Commentary &amp; Debate</em>, and <em>News</em>. The front page shows the top
+        five in each, with a link to the day&rsquo;s full list, and no single publisher is
+        allowed to dominate a section.</li>
       <li><strong>The Debate.</strong> When two serious writers take opposing positions on the
         same question, we put them side by side, with each thesis stated plainly. Most days
         there is no genuine pairing, and then we leave the section out rather than force one.</li>
@@ -481,7 +483,7 @@
     <h3 class="cc-about-h2">How we choose sources and stories</h3>
     <h4 class="cc-about-h3">The sources</h4>
     <p>
-      Christian Curator pulls from a maintained list of about seventy-six RSS feeds: evangelical
+      Christian Curator pulls from a maintained list of RSS feeds: evangelical
       publishers and ministries (The Gospel Coalition, Desiring God, Christianity Today, Ligonier,
       9Marks, the ERLC, Mere Orthodoxy, and others), independent writers and Substacks, religion
       newsrooms, and a shorter set of podcasts and video channels for Watch and Listen. Tom sets
@@ -820,14 +822,24 @@
 </main>
 
 <footer class="cc-footer">
-  <div class="cc-footer-name">Christian Curator</div>
-  <div class="cc-footer-nav">
-    <a href="/about/">About</a>
-    <a href="/digest/">Daily Digest</a>
-    <a href="/voices/">Voices</a>
-    <a href="/archive/">Archive</a>
-  </div>
-  <div>The range of views, fairly told. Curated every day.</div>
+<div class="cc-footer-name">Christian Curator</div>
+<nav class="cc-footer-nav" aria-label="Footer">
+<a href="/about/">About</a>
+<a href="/digest/">Daily Digest</a>
+<a href="/voices/">Voices</a>
+<a href="/archive/">Archive</a>
+<a href="/#cc-email-box">Subscribe</a>
+</nav>
+<nav class="cc-footer-topics" aria-label="Topic guides">
+<a href="/topics/biblical-literacy/">Biblical Literacy</a>
+<a href="/topics/eschatology/">Eschatology &amp; End Times</a>
+<a href="/topics/artificial-intelligence/">Artificial Intelligence</a>
+<a href="/topics/christian-nationalism/">Christian Nationalism</a>
+<a href="/topics/apologetics/">Apologetics</a>
+<a href="/topics/prayer/">Prayer</a>
+<a href="/topics/">All topics</a>
+</nav>
+<div class="cc-footer-tagline">The range of views, fairly told. Curated every day.</div>
 </footer>
 
 </div>

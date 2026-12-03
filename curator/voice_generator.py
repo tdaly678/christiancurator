@@ -18,6 +18,7 @@ from pathlib import Path
 from curator.ai_health import record_failure
 from curator.headline_voice import strip_dashes
 from frontend.a11y_css import A11Y_BLOCK
+from frontend.site_skin import apply_chrome  # noqa: E402
 from curator.voice_filters import is_voice_worthy, source_creates_voices
 
 DOCS_DIR = Path(__file__).parent.parent / "docs"
@@ -95,12 +96,12 @@ NAV_CSS = """
 
 HEADER_HTML = """  <header class="cc-header">
     <div class="cc-top-bar">
-      <a href="/" style="font-size:12px;color:#2C4A2E;text-decoration:none;font-weight:600;">← Home</a>
+      <a href="/" class="cc-back-link">← Today</a>
       <a class="cc-subscribe-btn" href="/#cc-email-box">Get the Daily Digest</a>
     </div>
     <div class="cc-masthead">
       <a href="/" class="cc-site-name">Christian Curator</a>
-      <p class="cc-tagline">The Christian conversation, in one place</p>
+      <p class="cc-tagline">Christian debates from every side</p>
     </div>
 {nav}
   </header>"""
@@ -113,7 +114,7 @@ FOOTER_HTML = """  <footer class="cc-footer">
       <a href="/voices/">Voices</a>
       <a href="/archive/">Archive</a>
     </div>
-    <div>The range of views, fairly told. Curated every day.</div>
+    <div class="cc-footer-tagline">The range of views, fairly told. Curated every day.</div>
   </footer>"""
 
 SITE_URL = "https://www.christiancurator.com"
@@ -483,7 +484,12 @@ def mark_noindex(slug: str, path: Path = NOINDEX_LIST_PATH) -> None:
         path.write_text(json.dumps(sorted(slugs | {slug}), indent=2) + "\n", encoding="utf-8")
 
 
-def render_bio_page(author: dict, index: int) -> str:
+def render_bio_page(*args, **kwargs) -> str:
+    """The page with the shared site chrome applied (frontend/site_skin.py)."""
+    return apply_chrome(_render_bio_page_raw(*args, **kwargs))
+
+
+def _render_bio_page_raw(author: dict, index: int) -> str:
     name = author["name"]
     slug = author["slug"]
     role = author.get("role", "")
@@ -626,7 +632,12 @@ def render_bio_page(author: dict, index: int) -> str:
 </html>"""
 
 
-def render_voices_index(authors: list) -> str:
+def render_voices_index(*args, **kwargs) -> str:
+    """The page with the shared site chrome applied (frontend/site_skin.py)."""
+    return apply_chrome(_render_voices_index_raw(*args, **kwargs))
+
+
+def _render_voices_index_raw(authors: list) -> str:
     """Re-render the /voices/ index page with the full sorted author list."""
     def sort_key(a):
         parts = re.sub(r'\b(Jr\.?|Sr\.?|PhD\.?)\b', '', a["name"], flags=re.IGNORECASE).strip().split()

@@ -8,7 +8,9 @@ from jinja2 import Environment, FileSystemLoader
 
 from curator.original_titles import article_original_title, byline_title
 from frontend.a11y_css import A11Y_BLOCK
+from frontend.archive_sections import archive_sections, render_sections
 from frontend.favicon import FAVICON_LINKS
+from frontend.site_skin import SUPPORTING_LINE, TAGLINE, apply_chrome
 import hashlib
 import json
 import re
@@ -292,7 +294,8 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
     render_digest_page(articles, env, featured_topics=featured_topics, yesterday_articles=yesterday_articles)
 
     # Render the daily archive snapshot and update the archive index
-    render_archive_page(articles, template_pairings, env, yesterday_articles=yesterday_articles or [])
+    render_archive_page(articles, template_pairings, env, yesterday_articles=yesterday_articles or [],
+                        layout=layout)
     render_archive_index(env)
 
     # Backfill prev/next + crosslinks on pages predating this feature
@@ -398,7 +401,7 @@ def render_daily_page(daily_summary: dict, env: Environment, matched_topics: lis
 
     output_path = page_dir / "index.html"
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(html)
+        f.write(apply_chrome(html))
     print(f"  Rendered daily page to {output_path}")
 
     # Back-patch the previous daily page so its "next" link now points to today
@@ -462,9 +465,77 @@ def _patch_daily_next_link(target_slug: str, next_slug: str, next_display: str):
     print(f"  Updated daily nav on {page_path}")
 
 
+# The block archive_day_nav() writes, or the older cc-archive-nav block (which
+# may hold a nested Daily Pulse div).
+DAY_NAV_RE = re.compile(
+    r'<div class="cc-digest-nav">.*?</div>(?:\s*<p class="cc-archive-nav-pulse">.*?</p>)?'
+    r'|<div class="cc-archive-nav">(?:(?!<div).)*?(?:<div class="cc-archive-nav-pulse">.*?</div>\s*)?</div>',
+    re.DOTALL)
+
+
+def archive_day_nav(day_iso: str, prev_iso: str | None, next_iso: str | None,
+                    has_pulse: bool = False) -> str:
+    """Previous day / all archives / next day, plus the day's Daily Pulse link."""
+    def link(iso, arrow_left):
+        if not iso:
+            return "<span></span>"
+        label = _slug_to_display(iso)
+        text = f"&larr; {label}" if arrow_left else f"{label} &rarr;"
+        return f'<a href="/archive/{iso}/">{text}</a>'
+
+    out = ('<div class="cc-digest-nav">\n'
+           f'    {link(prev_iso, True)}\n'
+           '    <a href="/archive/">All archives</a>\n'
+           f'    {link(next_iso, False)}\n'
+           '  </div>')
+    if has_pulse:
+        out += (f'\n  <p class="cc-archive-nav-pulse"><a href="/daily/{day_iso}/">'
+                'Read the Daily Pulse for this day &rarr;</a></p>')
+    return out
+
+
+def archive_day_isos() -> list[str]:
+    """Every published archive day, oldest first."""
+    out = []
+    for p in ARCHIVE_DIR.iterdir() if ARCHIVE_DIR.exists() else []:
+        if p.is_dir() and (p / "index.html").exists():
+            try:
+                date.fromisoformat(p.name)
+            except ValueError:
+                continue
+            out.append(p.name)
+    return sorted(out)
+
+
+def refresh_archive_day_nav(day_iso: str, days: list[str] | None = None, write: bool = True) -> bool:
+    """Rewrite one published archive page's day nav in place. True if it changed.
+
+    Only the nav block is touched. A page with no nav block is left alone.
+    """
+    days = days if days is not None else archive_day_isos()
+    path = ARCHIVE_DIR / day_iso / "index.html"
+    if day_iso not in days or not path.exists():
+        return False
+    i = days.index(day_iso)
+    nav = archive_day_nav(day_iso, days[i - 1] if i else None,
+                          days[i + 1] if i + 1 < len(days) else None,
+                          (DAILY_DIR / day_iso / "index.html").exists())
+    content = path.read_text(encoding="utf-8")
+    new = DAY_NAV_RE.sub(lambda m: nav, content, count=1)
+    if new == content:
+        return False
+    if write:
+        path.write_text(new, encoding="utf-8")
+    return True
+
+
 def render_archive_page(articles: list[dict], pairings: list[dict], env: Environment,
-                        yesterday_articles: list[dict] = None):
-    """Render a daily archive snapshot to docs/archive/YYYY-MM-DD/index.html."""
+                        yesterday_articles: list[dict] = None, layout: dict = None):
+    """Render a daily archive snapshot to docs/archive/YYYY-MM-DD/index.html.
+
+    ``layout`` is the homepage layout: each of its sections becomes an
+    anchored list here, which is where the homepage More links land.
+    """
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
 
     # Top 10 of today's non-world-news articles by final_score
@@ -500,6 +571,7 @@ def render_archive_page(articles: list[dict], pairings: list[dict], env: Environ
     # Link to the daily pulse page for this date if one exists
     has_daily_pulse = (DAILY_DIR / date_iso / "index.html").exists()
 
+    voices_by_name = load_voices_by_name()
     template = env.get_template("archive_template.html")
     html = template.render(
         articles=today_top,
@@ -512,14 +584,16 @@ def render_archive_page(articles: list[dict], pairings: list[dict], env: Environ
         next_date_iso=None,
         next_date_display=None,
         daily_slug=date_iso if has_daily_pulse else None,
-        voices_by_name=load_voices_by_name(),
+        voices_by_name=voices_by_name,
+        sections_html=render_sections(archive_sections(layout), voices_by_name),
+        day_nav_html=archive_day_nav(date_iso, prev_date_iso, None, has_daily_pulse),
     )
 
     page_dir = ARCHIVE_DIR / date_iso
     page_dir.mkdir(parents=True, exist_ok=True)
     output_path = page_dir / "index.html"
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(html)
+        f.write(apply_chrome(html))
     print(f"  Rendered archive page to {output_path}")
 
     # Write slim metadata for the search/filter index
@@ -588,7 +662,7 @@ def render_digest_page(articles: list[dict], env: Environment,
 
     output_path = DIGEST_DIR / "index.html"
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(html)
+        f.write(apply_chrome(html))
     print(f"  Rendered digest page to {output_path}")
 
 
@@ -637,67 +711,14 @@ def _patch_archive_next_link(
     target_iso: str, next_iso: str, next_display: str,
     env: Environment, today_articles: list[dict], today_pairings: list[dict]
 ):
-    """Re-render a previous archive page with an updated next-day navigation link."""
-    page_dir = ARCHIVE_DIR / target_iso
-    output_path = page_dir / "index.html"
-    if not output_path.exists():
-        return
+    """Point a previous archive page's day nav at the new next day.
 
-    try:
-        target_date = date.fromisoformat(target_iso)
-        target_display = target_date.strftime("%B %-d, %Y")
-    except ValueError:
-        return
-
-    # Find that day's prev (one step earlier in the archive)
-    existing = sorted(
-        [p.name for p in ARCHIVE_DIR.iterdir() if p.is_dir() and (p / "index.html").exists()]
-    )
-    idx = existing.index(target_iso) if target_iso in existing else -1
-    prev_iso = existing[idx - 1] if idx > 0 else None
-    prev_display = None
-    if prev_iso:
-        try:
-            prev_display = date.fromisoformat(prev_iso).strftime("%B %-d, %Y")
-        except ValueError:
-            prev_iso = None
-
-    # We don't store each day's article data, so we re-read the existing HTML's
-    # article links via a lightweight string replacement of the nav section only.
-    # Simpler: just re-render with empty articles (the content is already written);
-    # instead, do a targeted string replace of the nav block.
-    with open(output_path, "r", encoding="utf-8") as f:
-        content = f.read()
-
-    # Replace the archive-nav block using a simple marker approach
-    import re
-    nav_pattern = re.compile(
-        r'(<div class="cc-archive-nav">)(.*?)(</div>)',
-        re.DOTALL
-    )
-
-    new_nav_inner = "\n"
-    if prev_iso:
-        new_nav_inner += f'      <a href="/archive/{prev_iso}/">← {prev_display}</a>\n'
-    new_nav_inner += '      <a href="/archive/">All Archives</a>\n'
-    new_nav_inner += f'      <a href="/archive/{next_iso}/">{next_display} →</a>\n'
-    # Preserve / add daily pulse crosslink if one exists for this archive day
-    if (DAILY_DIR / target_iso / "index.html").exists():
-        new_nav_inner += (
-            f'      <div class="cc-archive-nav-pulse">'
-            f'<a href="/daily/{target_iso}/">Read the editorial pulse for this day →</a>'
-            f'</div>\n'
-        )
-    new_nav_inner += '    '
-
-    new_content = nav_pattern.sub(
-        lambda m: m.group(1) + new_nav_inner + m.group(3),
-        content,
-        count=1
-    )
-    with open(output_path, "w", encoding="utf-8") as f:
-        f.write(new_content)
-    print(f"  Updated archive nav on {output_path}")
+    Only the nav block is rewritten (archive_day_nav); the page's articles are
+    left as published. Until Dec 2026 this looked for a ``cc-archive-nav``
+    block the template had stopped writing, so no page ever got a next link.
+    """
+    if refresh_archive_day_nav(target_iso):
+        print(f"  Updated archive nav on {ARCHIVE_DIR / target_iso / 'index.html'}")
 
 
 def _backfill_archive_meta():
@@ -1025,12 +1046,12 @@ def render_archive_index(env: Environment):
         '  <div class="cc-root">',
         '    <header class="cc-header">',
         '      <div class="cc-top-bar">',
-        "        <a href='/' class='cc-back-link'>← Today's Digest</a>",
+        "        <a href='/' class='cc-back-link'>← Today</a>",
         "        <a href='/#cc-email-box' class='cc-subscribe-btn'>Get the Daily Digest</a>",
         '      </div>',
         '      <div class="cc-masthead">',
         "        <a href='/' class='cc-site-name'>Christian Curator</a>",
-        "        <p class='cc-tagline'>The Christian conversation, in one place</p>",
+        f"        <p class='cc-tagline'>{TAGLINE}</p>",
         '      </div>',
         '      <nav class="cc-nav">',
         '        <a href="/">Today</a>',
@@ -1048,7 +1069,7 @@ def render_archive_index(env: Environment):
         '      </nav>',
         '    </header>',
         '    <h1>Archive</h1>',
-        f'    <p class="cc-archive-intro">Browse {len(days)} past issue{"s" if len(days) != 1 else ""} of Christian Curator.</p>',
+        '    <p class="cc-archive-intro">Browse past issues of Christian Curator by day, or filter by author, tag or outlet.</p>',
         '    <div class="cc-filter-bar">',
         '      <select id="cc-filter-author" onchange="ccApplyFilters()">',
         '        <option value="">All Authors</option>',
@@ -1084,8 +1105,8 @@ def render_archive_index(env: Environment):
     lines += [
         '    </div>',  # /cc-day-list
         '    <footer class="cc-footer">',
-        '      <p><a href="/">Christian Curator</a> · A daily digest of the best evangelical Christian writing.</p>',
-        '      <p style="margin-top:6px;"><a href="/#subscribe">Subscribe to the daily email</a></p>',
+        '      <div class="cc-footer-name">Christian Curator</div>',
+        f'      <div class="cc-footer-tagline">{SUPPORTING_LINE}</div>',
         '    </footer>',
         '  </div>',
         f'  <script>var ARCHIVE_DATA={archive_data_json};</script>',
@@ -1148,7 +1169,7 @@ def render_archive_index(env: Environment):
 
     output_path = ARCHIVE_DIR / "index.html"
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
+        f.write(apply_chrome("\n".join(lines) + "\n"))
     print(f"  Rendered archive index to {output_path} ({len(days)} days listed)")
 
 

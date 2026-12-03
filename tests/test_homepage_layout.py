@@ -105,9 +105,12 @@ def test_more_links_present_and_point_at_real_pages(full_layout):
            "research": [{"url": f"https://r.example/{i}", "title": f"Study {i}", "source_name": "Pew"}
                         for i in range(6)]}
     html = render(lay)
-    for label in ("Church &amp; Theology", "Commentary &amp; Debate", "News"):
-        assert f'<a class="cc-more" href="/archive/2026-12-02/">More {label}</a>' in html
-    assert '<a class="cc-more" href="/archive/">More Worth Your Time</a>' in html
+    # Each More link lands on its section of the day's archive page
+    # (frontend/archive_sections.py; site refresh, Dec 2026).
+    for label, anchor in (("Church &amp; Theology", "church-theology"),
+                          ("Commentary &amp; Debate", "commentary-debate"), ("News", "news")):
+        assert f'<a class="cc-more" href="/archive/2026-12-02/#{anchor}">More {label}</a>' in html
+    assert '<a class="cc-more" href="/archive/2026-12-02/#worth-your-time">More Worth Your Time</a>' in html
     assert ">More Research &amp; Data</a>" in html
     assert html.count('class="cc-wyt-item"') == HOMEPAGE_PER_SECTION
     assert html.count('class="cc-research-item"') == HOMEPAGE_PER_SECTION

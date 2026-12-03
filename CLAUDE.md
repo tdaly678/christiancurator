@@ -152,7 +152,7 @@ category hubs, run the topic data watch, refresh recent-articles sections, injec
 build the Pagefind index, commit, then ping IndexNow.
 
 ### Editorial scoring: two axes (P1 Wave 1, 2026-10-30)
-Product thesis (tagline since Nov 19 2026: "The Christian conversation, in one place." / "The range of views, fairly told. Curated every day."): one place for the whole Christian conversation and its range of views, like RealClear. The front page ranks by importance; formative depth goes
+Product thesis (masthead tagline since Dec 2 2026: "Christian debates from every side", on every page; "The Christian conversation, in one place" stays in the homepage `<title>` and meta description, and "The range of views, fairly told. Curated every day." is the footer line): one place for the whole Christian conversation and its range of views, like RealClear. The front page ranks by importance; formative depth goes
 to a separate Worth Your Time lane.
 
 - `curator/scorer.py` asks Claude for `importance` (news value, evangelical significance, debate heat) and
@@ -288,7 +288,8 @@ it, and `main.py` passes it to `send_email()` so page and email agree. Each URL 
    and layout, `layout["debate_notes"]`) is logged and written to the job summary by `write_debate_summary()` in
    `main.py`. History rows carry `perspective` and `opposing_pair`. Tests: `tests/test_debate_revival.py`
 5. Worth Your Time (depth lane), 6. Watch and Listen (media lane, below), 7. Research & Data
-   (`docs/research_articles.json`), then signup, then the 70-topic grid
+   (`docs/research_articles.json`), then signup, then a compact topic row (the 70-topic grid left the homepage
+   in the Dec 2 2026 calm redesign: two columns, five headlines per section, each with a More link)
 Headline clicks are tracked by one delegated gtag listener reading `data-pos` / `data-src`. Sample render: ~78 outbound
 article links. Since 2026-11-01 every rendered article (`outbound_articles(layout)`: lead, subleads, board, debate,
 lanes, research) is logged to history with url + canonical_url, one row per article per day (see Cross-day repeats).
@@ -716,15 +717,48 @@ schemas: `.christian-orchestrator/team/A-foundation-report.md`.
   "ai" no longer matches "said" or "faith" (this also tightened `crt`).
 - Tests: `tests/test_ai_topic_page.py`.
 
+## Site skin: every page matches the homepage (Dec 3 2026)
+The homepage (`frontend/template.html`) carries the approved design inline. Every other page keeps its own inline
+styles and loads `docs/assets/site.css` last in `<head>` (between `<!-- CC-SITE-SKIN:START/END -->`, with a `?v=`
+content hash). That one file restyles the header, the italic masthead tagline, the ruled nav, section labels (black
+tape, 17px, the homepage size), headline lists and the footer, in the cream paper palette.
+
+- `frontend/site_skin.py` `apply_chrome(html)` is idempotent and chrome only: skin link, masthead tagline
+  (`TAGLINE` = "Christian debates from every side"), the shared footer (`footer_html()`: About, Daily Digest, Voices,
+  Archive, Subscribe, the homepage's footer topic guides, the supporting line), `/#subscribe` to `/#cc-email-box`,
+  the top-bar back link ("Today"), and the header nav (added where missing, moved out of the top bar where an old
+  backfill nested it). It skips the homepage, redirect stubs and the email draft. Breadcrumbs keep "Home".
+- Every generator calls it before writing: `render_daily_page()`, `render_archive_page()`, `render_digest_page()`,
+  `render_archive_index()`, `voice_generator.render_bio_page()` / `render_voices_index()`,
+  `voice_pilot.render_pilot_page()`, `build_voice_hubs.render_hub()`, `build_topics_index.render_page()`.
+- `scripts/apply_site_skin.py` (dry run by default, `--apply`, `--check`) sweeps `docs/`. Run it after editing
+  `site.css` (the hash moves) or the footer, and after adding a hand-written page. `tests/test_site_refresh.py`
+  fails when a committed page is stale. Topic pages keep `topic.css`; `site.css` is separate, so no topic builder
+  needs a rerun.
+- Tape labels on older pages are mapped by class in `site.css` (`.cc-day-label`, `.cc-vp-label`,
+  `.cc-debate-label`, ...). New markup should use `class="cc-tape"` (`alt` tilts it the other way).
+
+### Archive sections and the homepage More links
+The homepage shows five headlines per section; each More link lands on that section of the day's archive page:
+`/archive/YYYY-MM-DD/#church-theology`, `#commentary-debate`, `#news`, `#worth-your-time` (also `#watch-listen`,
+`#top-stories`, `#yesterday`). `frontend/archive_sections.py` holds the ids (`BOARD_ANCHORS`), builds the sections
+from the homepage layout (the full board columns, under the publisher's headline) and renders the
+`<!-- CC-ARCHIVE-SECTIONS:START/END -->` block; `render_archive_page(..., layout=layout)` prints it. The ids are
+repeated in `frontend/template.html` (`more_anchor`); a test keeps them equal. `scripts/backfill_archive_sections.py`
+rebuilt the Dec 3 2026 page from `article_history.json` row order (dry run by default; it stops when the order
+cannot be confirmed) and, with `--day-nav`, repairs the previous / next links on every archive page
+(`archive_day_nav()`; until Dec 3 2026 the next-day patch looked for a `cc-archive-nav` block the template no longer
+wrote, so no page had a next link).
+
 ## Navigation Structure — canonical 3-item nav
 
 Every site page has **exactly three** top-level items in its `<nav class="cc-nav">`, in this order:
 
-1. **Home** — `<a href="/">Home</a>`
+1. **Today** — `<a href="/">Today</a>` (the label was "Home" until Dec 2 2026; the link target is still `/`)
 2. **Topics** — a plain link to the `/topics/` hub, desktop and mobile (Tom, Nov 20 2026: no dropdown, no featured topics)
 3. **Resources** — dropdown containing About, Voices, Archive
 
-No "Daily Digest" link in the top nav — users reach the digest via the Home link (home = today's digest) or the "Get the Daily Digest" subscribe button. The footer nav does still include a Daily Digest link; that's intentional.
+No "Daily Digest" link in the top nav — users reach the digest via the Today link (the homepage is today's digest) or the "Get the Daily Digest" subscribe button. The footer nav does still include a Daily Digest link; that's intentional.
 
 CSS class: `.cc-nav`. The canonical HTML pattern lives in `frontend/archive_template.html` — use this when creating new standalone pages. The Topics link (`<a class="cc-nav-topics" href="/topics/">Topics</a>`) is bracketed by `<!-- CC-TOPICS-DROPDOWN:START -->` / `<!-- CC-TOPICS-DROPDOWN:END -->` markers (old name, kept) in every template and page; `scripts/add_topics_nav.py` rewrites it in place. Topic links on the `/topics/` hub send the GA4 `article_click` event with `position` = `topics-hub`, `topic`, `topic_category` and `hub_filter` (`scripts/build_topics_index.py`).
 
@@ -737,9 +771,9 @@ python scripts/check_nav_consistency.py                   # full site
 python scripts/check_nav_consistency.py --only-standalone # just hand-written pages
 ```
 
-Exits non-zero if any page's `cc-nav` block is missing Home, the Topics link, or Resources. This catches drift like the April 2026 About-page launch (published without the Topics dropdown because it was hand-written rather than rendered from a Jinja template).
+Exits non-zero if any page's `cc-nav` block is missing the Today link, the Topics link, or Resources. This catches drift like the April 2026 About-page launch (published without the Topics dropdown because it was hand-written rather than rendered from a Jinja template).
 
-> **Known pre-existing drift:** 16 archive day pages dated 2026-03-22 through 2026-04-06 plus `docs/archive/index.html` pre-date the Topics dropdown and will fail the full-site check. Backfilling them is a separate task.
+> The full-site check passes on every page since the Dec 3 2026 site refresh (the spring 2026 archive pages that used to fail were repaired by `apply_chrome()`). `scripts/backfill_nav.py` and `scripts/backfill_voice_nav.py` use the same three patterns as the check; before Dec 3 2026 they still looked for a Topics dropdown button and would have rewritten every page.
 
 ## Topic Cards — hook vs. summary
 Each topic in `topics_data.py` has two description fields:
@@ -765,7 +799,7 @@ The digest page shows "Yesterday's top reads" below today's headlines. `save_yes
 Daily email via Brevo API, built in `curator/email_sender.py` after `render_html()` (which assigns `debate_topics`).
 Structure mirrors homepage v2 (same `layout` dict):
 1. Date line + "Forwarded to you? Subscribe Free" banner
-2. Masthead + tagline: *"The Christian conversation, in one place"* and the supporting line *"The range of views, fairly told. Curated every day."*
+2. Masthead + tagline: *"The Christian conversation, in one place"* and the supporting line *"The range of views, fairly told. Curated every day."* (the email still carries this older tagline; the site masthead is "Christian debates from every side" since Dec 2 2026)
 3. **The Lead**: lead + 3 subleads
 4. **The Daily Pulse**: `daily_summary["paragraphs_html"]` plus a link to `/daily/YYYY-MM-DD/`; omitted when the summary is missing or empty
 5. **Board**: Church & Theology, Commentary & Debate, News, 3 headlines each
