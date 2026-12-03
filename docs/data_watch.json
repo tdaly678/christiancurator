@@ -751,13 +751,13 @@
       }
     ]
   },
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "last_run": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "stories": [
       {
-        "title": "Americans Celebrate Christmas, but Few Know the Biblical Story",
-        "url": "https://research.lifeway.com/2026/12/01/americans-celebrate-christmas-but-few-know-the-biblical-story/",
+        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
+        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
         "source": "Lifeway Research",
         "signals": {
           "publishers": [
@@ -773,29 +773,6 @@
         "on_digest": true,
         "actions": [
           "no topic page matched"
-        ]
-      },
-      {
-        "title": "The State of Theology 2026",
-        "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "survey"
-          ],
-          "data_tag": true
-        },
-        "topics": [
-          "evangelicalism"
-        ],
-        "trend": 8.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
         ]
       },
       {
@@ -818,7 +795,7 @@
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
+          "page already checked on 2026-12-02 (0 verified figure(s))"
         ]
       },
       {
@@ -839,7 +816,7 @@
           "christian-ethics",
           "abortion"
         ],
-        "trend": 5.5,
+        "trend": 5.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -848,26 +825,23 @@
         ]
       },
       {
-        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
-        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
-        "source": "J.A. Medders",
+        "title": "Americans Celebrate Christmas, but Few Know the Biblical Story",
+        "url": "https://research.lifeway.com/2026/12/01/americans-celebrate-christmas-but-few-know-the-biblical-story/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "YouVersion"
+            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
-          "data_tag": false
+          "data_tag": true
         },
-        "topics": [
-          "biblical-literacy"
-        ],
+        "topics": [],
         "trend": 4.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
+          "no topic page matched"
         ]
       },
       {
@@ -891,6 +865,46 @@
         "actions": [
           "linked in Fresh From the Digest",
           "page already checked on 2026-11-23 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "The State of Theology 2026",
+        "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 2.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Acknowledgments",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/post-election-attitudes-acknowledgments/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 2.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
         ]
       },
       {
@@ -922,9 +936,7 @@
             "Pew Research Center"
           ],
           "figures": [],
-          "words": [
-            "survey"
-          ],
+          "words": [],
           "data_tag": true
         },
         "topics": [
@@ -936,26 +948,6 @@
         "actions": [
           "linked in Fresh From the Digest",
           "page already checked on 2026-11-26 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "Methodology",
-        "url": "https://www.pewresearch.org/journalism/2026/11/23/election-news-2026-methodology/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
         ]
       },
       {
@@ -999,51 +991,31 @@
         ]
       },
       {
-        "title": "ERLC, state leaders respond to Nov. 3 ballot measure successes, failures",
-        "url": "https://erlc.com/press/erlc-state-leaders-respond-to-nov-3-ballot-measure-successes-failures/",
-        "source": "ERLC",
+        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
+        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
+        "source": "J.A. Medders",
         "signals": {
-          "publishers": [],
-          "figures": [
-            "56 percent"
+          "publishers": [
+            "YouVersion"
           ],
+          "figures": [],
           "words": [],
           "data_tag": false
         },
         "topics": [
-          "religious-liberty"
+          "biblical-literacy"
         ],
         "trend": 1.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "page already checked on 2026-11-11 (0 verified figure(s))"
+          "page already checked on 2026-12-02 (0 verified figure(s))"
         ]
       },
       {
-        "title": "Give Tabletalk This Christmas",
-        "url": "https://feeds.ligonier.org/~/973078778/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [],
-          "figures": [
-            "50%"
-          ],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": -1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
-        "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+        "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
         "source": "Pew Research",
         "signals": {
           "publishers": [
@@ -1054,19 +1026,18 @@
           "data_tag": false
         },
         "topics": [
-          "technology-and-discipleship",
-          "artificial-intelligence"
+          "politics-and-the-church"
         ],
-        "trend": -0.75,
+        "trend": 3.5,
         "outlets": 1,
         "on_digest": false,
         "actions": [
-          "page already checked on 2026-11-25 (0 verified figure(s))"
+          "watching only (not on digest, score below 6)"
         ]
       }
     ],
     "pages": [],
-    "fetched": 3,
-    "hits": 14
+    "fetched": 0,
+    "hits": 13
   }
 }
