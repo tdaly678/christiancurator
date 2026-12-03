@@ -37,19 +37,14 @@ AVATAR_COLORS = [
     "#385e35", "#2a4a3a", "#506840", "#3b5e2e",
 ]
 
-# Fallback nav (pre-Topics). Used only if the canonical nav can't be read from
-# frontend/template.html. The canonical nav (Today + Topics link + Resources)
+# Fallback nav. Used only if the canonical nav can't be read from
+# frontend/template.html. The canonical nav (Today, Topics, Voices, About)
 # is the single source of truth and is loaded at import time below.
 _SIMPLE_NAV_HTML = """    <nav class="cc-nav">
       <a href="/">Today</a>
-      <div class="cc-nav-dropdown">
-        <button class="cc-nav-dropdown-toggle" style="color:#1a1a1a;">Resources</button>
-        <div class="cc-nav-dropdown-menu">
-          <a href="/about/">About</a>
-          <a href="/voices/" class="active">Voices</a>
-          <a href="/archive/">Archive</a>
-        </div>
-      </div>
+      <a class="cc-nav-topics" href="/topics/">Topics</a>
+      <a href="/voices/" class="active">Voices</a>
+      <a href="/about/">About</a>
     </nav>"""
 
 TEMPLATE_PATH = DOCS_DIR.parent / "frontend" / "template.html"
@@ -58,7 +53,7 @@ TEMPLATE_PATH = DOCS_DIR.parent / "frontend" / "template.html"
 def load_canonical_nav(active: str = "/voices/") -> tuple[str, str]:
     """Extract the canonical <nav class="cc-nav"> block and its Topics-link CSS
     from frontend/template.html so generated voice pages match the rest of the site
-    (Today + Topics link + Resources). `active` marks which top-level link/section
+    (Today, Topics, Voices, About). `active` marks which top-level link/section
     is current. Falls back to the simple nav if the template can't be read."""
     try:
         src = TEMPLATE_PATH.read_text(encoding="utf-8")

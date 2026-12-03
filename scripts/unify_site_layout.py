@@ -10,7 +10,7 @@ Problem solved:
 
 What this script does on each topic page:
   1. Replace the minimal <header class="cc-header"> block with the full
-     homepage header (top-bar + masthead + nav + Resources dropdown).
+     homepage header (top-bar + masthead + nav: Today, Topics, Voices, About).
   2. Replace the short footer with the homepage footer (name / nav / tagline).
   3. Replace the bottom <nav class="cc-topics-strip"> pills with a 4-column
      <nav class="cc-topic-index"> grid that matches the homepage, grouped
@@ -72,14 +72,8 @@ SHARED_HEADER = f"""{HDR_START}
 <!-- CC-TOPICS-DROPDOWN:START -->
 <a class="cc-nav-topics" href="/topics/">Topics</a>
 <!-- CC-TOPICS-DROPDOWN:END -->
-<div class="cc-nav-dropdown">
-<button class="cc-nav-dropdown-toggle">Resources</button>
-<div class="cc-nav-dropdown-menu">
-<a href="/about/">About</a>
 <a href="/voices/">Voices</a>
-<a href="/archive/">Archive</a>
-</div>
-</div>
+<a href="/about/">About</a>
 </nav>
 </header>
 {HDR_END}"""

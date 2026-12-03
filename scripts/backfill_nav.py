@@ -2,15 +2,15 @@
 backfill_nav.py: inject the canonical <nav class="cc-nav"> into pages whose
 nav is missing an item.
 
-The canonical nav (frontend/archive_template.html) is three items: a "Today"
-link to /, a plain "Topics" link to /topics/ (the Topics dropdown was removed
-on Nov 20 2026) and the Resources dropdown. needs_backfill() uses the same
-three patterns as scripts/check_nav_consistency.py, so a page that passes the
-check is never rewritten.
+The canonical nav (frontend/archive_template.html) is four plain links: Today
+(/), Topics (/topics/; the Topics dropdown was removed on Nov 20 2026), Voices
+and About (the Resources dropdown was removed on Dec 3 2026; Archive is in the
+footer). needs_backfill() uses check_nav_consistency.check_nav(), so a page
+that passes the check is never rewritten.
 
 Targets:
-  1. docs/archive/YYYY-MM-DD/index.html   (active = Archive)
-  2. docs/archive/index.html              (active = Archive)
+  1. docs/archive/YYYY-MM-DD/index.html   (no active item)
+  2. docs/archive/index.html              (no active item)
   3. docs/voices/<slug>/index.html        (active = Voices)
 
 Two scenarios per file:
@@ -29,6 +29,10 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from check_nav_consistency import check_nav  # noqa: E402
+
 DOCS = REPO_ROOT / "docs"
 TEMPLATE = REPO_ROOT / "frontend" / "archive_template.html"
 
@@ -53,13 +57,7 @@ def adjust_active(nav: str, page_kind: str) -> str:
         r'\1',
         nav,
     )
-    if page_kind in ("archive", "archive_index"):
-        nav = nav.replace(
-            '<a href="/archive/">',
-            '<a href="/archive/" class="active">',
-            1,
-        )
-    elif page_kind == "voices":
+    if page_kind == "voices":
         nav = nav.replace(
             '<a href="/voices/">',
             '<a href="/voices/" class="active">',
@@ -91,13 +89,8 @@ def needs_backfill(html: str) -> bool:
     m = NAV_RE.search(html)
     if not m:
         return True
-    block = m.group(0)
-    # Topics is a plain link to the hub since Nov 20 2026 (no dropdown button).
-    has_topics = bool(re.search(r'<a\s[^>]*href="/topics/"[^>]*>\s*Topics\s*</a>', block, re.I))
-    has_resources = bool(re.search(r"<button[^>]*>\s*Resources\s*</button>", block, re.I))
-    # The validator requires a double-quoted Today link (single-quoted form is rejected).
-    has_canonical_today = bool(re.search(r'<a\s+href="/"[^>]*>\s*Today\s*</a>', block, re.I))
-    return not (has_topics and has_resources and has_canonical_today)
+    # Same rules as the guardrail: Today, Topics, Voices, About; no Resources dropdown.
+    return bool(check_nav(m.group(0)))
 
 
 def main() -> int:

@@ -18,7 +18,8 @@ touches chrome only:
    list labels ("Top Stories", "The Day Before");
 6. the header nav: moved out of the top bar where an old backfill nested it
    (14 archive pages from spring 2026), and added where a page had none
-   (14 early Daily Pulse pages).
+   (14 early Daily Pulse pages), and the old Resources dropdown replaced by
+   plain Voices and About links (``flatten_nav()``; Archive is in the footer).
 
 It never touches the homepage (``<body class="cc-home">``), pages with no
 ``cc-header`` (redirect stubs, the email draft) or anything in the body copy.
@@ -99,16 +100,37 @@ CANONICAL_NAV = (
     '<!-- CC-TOPICS-DROPDOWN:START -->\n'
     '<a class="cc-nav-topics" href="/topics/">Topics</a>\n'
     '<!-- CC-TOPICS-DROPDOWN:END -->\n'
-    '<div class="cc-nav-dropdown">\n'
-    '<button class="cc-nav-dropdown-toggle">Resources</button>\n'
-    '<div class="cc-nav-dropdown-menu">\n'
-    '<a href="/about/">About</a>\n'
     '<a href="/voices/">Voices</a>\n'
-    '<a href="/archive/">Archive</a>\n'
-    '</div>\n'
-    '</div>\n'
+    '<a href="/about/">About</a>\n'
     '</nav>'
 )
+# Until Dec 3 2026 Voices, About and Archive sat in a "Resources" dropdown.
+# Voices and About are now plain top-level links; Archive lives in the footer.
+_NAV_RE = re.compile(r'<nav\s+class=["\']cc-nav["\'][^>]*>.*?</nav>', re.S | re.I)
+_RESOURCES_RE = re.compile(
+    r'(?P<indent>[ \t]*)<div\s+class=["\']cc-nav-dropdown["\'][^>]*>\s*'
+    r'<button[^>]*>\s*Resources\s*</button>\s*'
+    r'(?:<div\s+class=["\']cc-nav-dropdown-menu["\'][^>]*>(?P<menu>.*?)</div>\s*)?</div>', re.S | re.I)
+
+
+def _plain_links(m: re.Match) -> str:
+    menu = m.group("menu") or ""
+
+    def link(href: str, label: str) -> str:
+        tag = re.search(r'<a\b[^>]*href=["\']%s["\'][^>]*>' % re.escape(href), menu)
+        active = ' class="active"' if tag and "active" in tag.group(0) else ""
+        return f'{m.group("indent")}<a href="{href}"{active}>{label}</a>'
+
+    return link("/voices/", "Voices") + "\n" + link("/about/", "About")
+
+
+def flatten_nav(html: str) -> str:
+    """Replace the Resources dropdown in the top nav with Voices and About links.
+
+    Works on any page or template (the homepage too), touches only the
+    ``<nav class="cc-nav">`` block, keeps the active link, and is idempotent.
+    """
+    return _NAV_RE.sub(lambda n: _RESOURCES_RE.sub(_plain_links, n.group(0)), html, count=1)
 _HEADER_RE = re.compile(r'(<header class="cc-header">)(.*?)(</header>)', re.S)
 # Spring 2026 archive pages: an old backfill left the nav inside the top bar.
 _NESTED_NAV_RE = re.compile(
@@ -138,6 +160,7 @@ def apply_chrome(html: str) -> str:
     html = _SKIN_RE.sub("", html)
     html = html.replace("</head>", skin_link() + "\n</head>", 1)
     html = _HEADER_RE.sub(_fix_header, html, count=1)
+    html = flatten_nav(html)
     html = _TAGLINE_RE.sub(lambda m: m.group(1) + TAGLINE + m.group(4), html)
     if len(_FOOTER_RE.findall(html)) == 1:
         footer = footer_html()

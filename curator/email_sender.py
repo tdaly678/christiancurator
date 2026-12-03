@@ -757,7 +757,7 @@ def build_email_html(articles: list[dict], yesterday_articles: list[dict] = None
       </a>
       <div style="font-size:10.5px;letter-spacing:0.2em;text-transform:uppercase;
                   color:#aaa;margin-top:9px;font-weight:400;">
-        The Christian conversation, in one place
+        Christian debates from every side
       </div>
       <div style="font-family:Georgia,'Times New Roman',serif;font-size:13px;font-style:italic;
                   color:#888;margin-top:6px;">
@@ -802,7 +802,7 @@ def build_email_html(articles: list[dict], yesterday_articles: list[dict] = None
         </tr>
       </table>
       <div style="font-size:11px;color:#ccc;margin-top:8px;line-height:1.6;">
-        The Christian conversation, in one place.
+        Christian debates from every side.
       </div>
     </div>
 

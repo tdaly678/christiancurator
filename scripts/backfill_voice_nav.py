@@ -1,11 +1,11 @@
 """
 backfill_voice_nav.py: bring every /voices/<slug>/ page up to the canonical
-site chrome: the Today link, the plain Topics link and the Resources dropdown,
+site chrome: the plain Today, Topics, Voices and About links (no dropdown),
 plus the small Topics CSS block (CC-NAV-TOPICS-SUBMENU).
 
 The Topics mega-menu was removed on Nov 20 2026 and the first item was renamed
 from Home to Today on Dec 2 2026; a page counts as canonical when its nav has
-the plain Topics link.
+the plain Topics link and no Resources dropdown (removed Dec 3 2026).
 
 Background: voice pages were generated across two eras. Newer/older ones already
 carry the canonical Topics nav + submenu CSS (they pass check_nav_consistency);
@@ -37,7 +37,15 @@ from curator.voice_generator import NAV_HTML, TOPICS_SUBMENU_CSS  # noqa: E402
 VOICES_DIR = REPO_ROOT / "docs" / "voices"
 
 NAV_RE = re.compile(r'<nav class="cc-nav">.*?</nav>', re.DOTALL)
-TOPICS_BUTTON_RE = re.compile(r'<a\s[^>]*href="/topics/"[^>]*>\s*Topics\s*</a>', re.I)
+_TOPICS_LINK_RE = re.compile(r'<a\s[^>]*href="/topics/"[^>]*>\s*Topics\s*</a>', re.I)
+_RESOURCES_RE = re.compile(r'<button[^>]*>\s*Resources\s*</button>', re.I)
+
+
+def nav_is_canonical(nav: str) -> bool:
+    """True when the nav has the plain Topics link and no Resources dropdown."""
+    return bool(_TOPICS_LINK_RE.search(nav)) and not _RESOURCES_RE.search(nav)
+
+
 SUBMENU_CSS_MARKER = "CC-NAV-TOPICS-SUBMENU"
 
 
@@ -47,9 +55,9 @@ def process(path: Path) -> str:
     actions = []
 
     # 1. Ensure the canonical Topics nav (replace the whole cc-nav block if it
-    #    lacks the Topics link).
+    #    lacks the Topics link or still has the Resources dropdown).
     m = NAV_RE.search(html)
-    if m and not TOPICS_BUTTON_RE.search(m.group(0)):
+    if m and not nav_is_canonical(m.group(0)):
         html = html[: m.start()] + NAV_HTML.strip() + html[m.end():]
         actions.append("nav")
 
@@ -77,7 +85,7 @@ def main(argv: list[str]) -> None:
         if dry:
             html = page.read_text(encoding="utf-8")
             m = NAV_RE.search(html)
-            needs_nav = bool(m and not TOPICS_BUTTON_RE.search(m.group(0)))
+            needs_nav = bool(m and not nav_is_canonical(m.group(0)))
             needs_css = bool(TOPICS_SUBMENU_CSS and SUBMENU_CSS_MARKER not in html)
             if needs_nav or needs_css:
                 updated += 1

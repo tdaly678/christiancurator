@@ -26,7 +26,7 @@ from frontend.layout import BOARD_COLUMNS  # noqa: E402
 from scripts import apply_site_skin, backfill_archive_sections, backfill_nav, check_nav_consistency  # noqa: E402
 
 DOCS = ROOT / "docs"
-OLD_TAGLINE = "The Christian conversation, in one place"
+OLD_TAGLINE = "The Christian conversation, " + "in one place"  # retired Dec 3 2026; split so a repo search finds none
 DASH_RE = re.compile(r"[–—]|&mdash;|&ndash;|&#821[12];")
 
 PAGE = """<!DOCTYPE html><html><head><title>T</title><style>.a{}</style>
@@ -35,14 +35,14 @@ PAGE = """<!DOCTYPE html><html><head><title>T</title><style>.a{}</style>
 <div class="cc-top-bar"><a href="/" style="font-size:12px;">← Home</a>
 <a class="cc-subscribe-btn" href="/#subscribe">Subscribe</a></div>
 <div class="cc-masthead"><a href="/" class="cc-site-name">Christian Curator</a>
-<p class="cc-tagline">The Christian conversation, in one place</p></div>
+<p class="cc-tagline">OLD-TAGLINE-HERE</p></div>
 <nav class="cc-nav"><a href="/">Today</a>
 <a class="cc-nav-topics" href="/topics/">Topics</a>
-<div class="cc-nav-dropdown"><button class="cc-nav-dropdown-toggle">Resources</button></div></nav>
+<a href="/voices/">Voices</a><a href="/about/">About</a></nav>
 </header>
 <main><nav class="cc-breadcrumb"><a href="/">Home</a></nav><p>Body copy stays.</p></main>
 <footer class="cc-footer"><p>Curated perspectives, updated daily.</p></footer>
-</div></body></html>"""
+</div></body></html>""".replace("OLD-TAGLINE-HERE", OLD_TAGLINE)
 
 
 # ── shared skin ────────────────────────────────────────────────────────────
@@ -149,7 +149,70 @@ def test_today_is_still_the_required_first_nav_item():
     for nav in (skin.CANONICAL_NAV, backfill_nav.extract_canonical_nav()):
         assert all(rx.search(nav) for _, rx in check_nav_consistency.REQUIRED)
         assert not re.search(r">\s*Home\s*</a>", nav)
-    assert "CC-TOPICS-DROPDOWN:START" in skin.CANONICAL_NAV and 'class="cc-nav-dropdown"' in skin.CANONICAL_NAV
+    assert "CC-TOPICS-DROPDOWN:START" in skin.CANONICAL_NAV
+
+
+NAV_LABELS = ["Today", "Topics", "Voices", "About"]
+
+
+def _nav_labels(nav):
+    return re.findall(r"<a\b[^>]*>\s*([^<]+?)\s*</a>", nav)
+
+
+def test_canonical_nav_is_four_plain_links():
+    """Tom, Dec 3 2026: the Resources dropdown is gone; Voices then About sit in the top nav."""
+    assert _nav_labels(skin.CANONICAL_NAV) == NAV_LABELS
+    assert "<button" not in skin.CANONICAL_NAV and "cc-nav-dropdown" not in skin.CANONICAL_NAV
+    for name in ("template.html", "archive_template.html", "daily_template.html", "digest_template.html"):
+        src = (ROOT / "frontend" / name).read_text(encoding="utf-8")
+        nav = re.search(r'<nav class="cc-nav">.*?</nav>', src, re.S).group(0)
+        assert _nav_labels(nav) == NAV_LABELS, name
+        assert "<button" not in nav and "Resources" not in nav, name
+    from curator import voice_generator
+    for nav in (voice_generator.NAV_HTML, voice_generator._SIMPLE_NAV_HTML):
+        assert _nav_labels(nav) == NAV_LABELS
+        assert 'href="/voices/" class="active"' in nav
+
+
+def test_flatten_nav_replaces_the_resources_dropdown_and_keeps_the_active_link():
+    old = ('<header class="cc-header"><nav class="cc-nav">\n  <a href="/">Today</a>\n'
+           '  <a class="cc-nav-topics" href="/topics/">Topics</a>\n'
+           "  <div class='cc-nav-dropdown'>\n    <button class='cc-nav-dropdown-toggle' style='color:#1a1a1a;'>Resources</button>\n"
+           "    <div class='cc-nav-dropdown-menu'>\n      <a href='/about/'>About</a>\n"
+           '      <a class="active" href="/voices/">Voices</a>\n      <a href="/archive/">Archive</a>\n'
+           "    </div>\n  </div>\n</nav></header><main><button>Resources</button></main>")
+    new = skin.flatten_nav(old)
+    nav = re.search(r'<nav class="cc-nav">.*?</nav>', new, re.S).group(0)
+    assert _nav_labels(nav) == NAV_LABELS
+    assert '  <a href="/voices/" class="active">Voices</a>\n  <a href="/about/">About</a>' in nav
+    assert "<main><button>Resources</button></main>" in new  # body untouched
+    assert skin.flatten_nav(new) == new
+
+
+def test_nav_check_requires_voices_and_about_and_refuses_resources():
+    labels = [label for label, _ in check_nav_consistency.REQUIRED]
+    assert labels == ["Today link", "Topics link", "Voices link", "About link"]
+    assert check_nav_consistency.check_nav(skin.CANONICAL_NAV) == []
+    old = skin.CANONICAL_NAV.replace(
+        '<a href="/voices/">Voices</a>', '<div class="cc-nav-dropdown"><button class="cc-nav-dropdown-toggle">'
+        'Resources</button><div class="cc-nav-dropdown-menu"><a href="/voices/">Voices</a></div></div>')
+    assert any("Resources" in p for p in check_nav_consistency.check_nav(old))
+    assert "About link" in check_nav_consistency.check_nav(skin.CANONICAL_NAV.replace('<a href="/about/">About</a>\n', ""))
+
+
+def test_no_committed_page_or_template_keeps_the_resources_dropdown():
+    rx = re.compile(r"<button[^>]*>\s*Resources\s*</button>")
+    stale = [str(p.relative_to(ROOT)) for base in (DOCS, ROOT / "frontend")
+             for p in base.rglob("*.html") if rx.search(p.read_text(encoding="utf-8", errors="replace"))]
+    assert not stale, stale[:5]
+
+
+def test_footer_still_links_the_archive():
+    assert 'href="/archive/"' in skin.footer_html()
+    for rel in ("index.html", "about/index.html", "voices/index.html", "topics/eschatology/index.html"):
+        html = (DOCS / rel).read_text(encoding="utf-8")
+        footer = re.search(r"<footer.*?</footer>", html, re.S).group(0)
+        assert 'href="/archive/"' in footer, rel
 
 
 def test_backfill_nav_accepts_the_canonical_nav_and_flags_the_old_one():
@@ -158,6 +221,8 @@ def test_backfill_nav_accepts_the_canonical_nav_and_flags_the_old_one():
     assert backfill_nav.needs_backfill(f"<header>{canonical}</header>") is False
     assert backfill_nav.needs_backfill(canonical.replace(">Today<", ">Home<")) is True
     assert backfill_nav.needs_backfill(re.sub(r'<a class="cc-nav-topics".*?</a>', "", canonical)) is True
+    assert backfill_nav.needs_backfill(canonical.replace(
+        '<a href="/about/">About</a>', '<button class="cc-nav-dropdown-toggle">Resources</button>')) is True
     for rel in ("voices/kevin-deyoung/index.html", "archive/2026-12-03/index.html", "archive/index.html"):
         assert backfill_nav.needs_backfill((DOCS / rel).read_text(encoding="utf-8")) is False, rel
     voice_nav = (ROOT / "scripts" / "backfill_voice_nav.py").read_text(encoding="utf-8")
@@ -212,7 +277,7 @@ def test_sections_block_has_anchors_full_lists_and_publisher_headlines():
 
 
 def test_a_name_suffix_is_not_a_second_author():
-    assert sec.split_authors("R. Albert Mohler, Jr") == ["R. Albert Mohler, Jr"]
+    assert sec.split_authors("R. Albert Mohler, Jr") == ["R. Albert Mohler Jr."]
     assert sec.split_authors("Jemar Tisby, PhD") == ["Jemar Tisby, PhD"]
     assert sec.split_authors("Kenneth Berding, Keith R. Krell and Ann Lee") == [
         "Kenneth Berding", "Keith R. Krell", "Ann Lee"]

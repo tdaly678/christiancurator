@@ -113,15 +113,18 @@ STUB = """<!DOCTYPE html>
 URL_RE = re.compile(r'href="(https?://[^"]+)"')
 
 
+from curator.author_names import base_name, split_authors  # noqa: E402
+
+
 def split_names(author: str) -> list[str]:
-    parts = re.split(r",|;|\s+and\s+", author or "", flags=re.IGNORECASE)
-    return [p.strip(" \t\n\r.") for p in parts if p.strip(" \t\n\r.")]
+    # A suffix ("Jr.", "PhD") stays with its name: curator/author_names.py.
+    return split_authors(author)
 
 
 def byline_html(author: str, by_name: dict, css: str, strong: bool = True) -> str:
     out = []
     for name in split_names(author):
-        slug = by_name.get(name.lower(), "")
+        slug = by_name.get(name.lower(), "") or by_name.get(base_name(name).lower(), "")
         esc = html_mod.escape(name)
         text = f"<strong>{esc}</strong>" if strong else esc
         out.append(f'<a href="/voices/{slug}/" class="{css}">{text}</a>' if slug

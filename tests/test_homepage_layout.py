@@ -124,7 +124,7 @@ def test_more_links_present_and_point_at_real_pages(full_layout):
 def test_tagline_under_masthead(html):
     masthead = re.search(r'<div class="cc-masthead">.*?</div>', html, re.S).group(0)
     assert '<p class="cc-tagline">Christian debates from every side</p>' in masthead
-    assert "The Christian conversation, in one place</p>" not in masthead
+    assert "in one place</p>" not in masthead
 
 
 def test_updated_stamp_and_no_preview_banner(html):
@@ -135,7 +135,16 @@ def test_updated_stamp_and_no_preview_banner(html):
 
 def test_nav_markers_intact(html):
     assert "<!-- CC-TOPICS-DROPDOWN:START -->" in html and "<!-- CC-TOPICS-DROPDOWN:END -->" in html
-    assert 'class="cc-nav-dropdown"' in html
+
+
+def test_nav_is_four_plain_links_no_resources_dropdown(html):
+    """Tom, Dec 3 2026: Today | Topics | Voices | About; Archive is in the footer."""
+    nav = re.search(r'<nav class="cc-nav">.*?</nav>', html, re.S).group(0)
+    assert re.findall(r"<a\b[^>]*>\s*([^<]+?)\s*</a>", nav) == ["Today", "Topics", "Voices", "About"]
+    assert re.findall(r'<a\b[^>]*href="([^"]+)"', nav) == ["/", "/topics/", "/voices/", "/about/"]
+    assert "<button" not in nav and "cc-nav-dropdown" not in nav and "Resources" not in nav
+    footer = re.search(r"<footer.*?</footer>", html, re.S).group(0)
+    assert 'href="/archive/"' in footer
 
 
 def test_nav_first_item_is_today(html):

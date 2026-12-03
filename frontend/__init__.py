@@ -6,6 +6,7 @@ from pathlib import Path
 from datetime import date
 from jinja2 import Environment, FileSystemLoader
 
+from curator.author_names import split_authors, voice_slug
 from curator.original_titles import article_original_title, byline_title
 from frontend.a11y_css import A11Y_BLOCK
 from frontend.archive_sections import archive_sections, render_sections
@@ -41,6 +42,29 @@ def load_research_articles() -> list[dict]:
         return json.loads(RESEARCH_ARTICLES_PATH.read_text(encoding="utf-8"))
     except Exception:
         return []
+
+
+def format_author_links(author_str: str, voices: dict, css_class: str = "cc-author-link") -> str:
+    """Split a multi-author string and hyperlink each name that has a voice page.
+
+    Splits on commas, semicolons, and the word ' and ' (case-insensitive);
+    a suffix stays with its name ("R. Albert Mohler, Jr." is one writer,
+    shown as "R. Albert Mohler Jr."; see curator/author_names.py).
+    Linked authors render as <a class={css_class}><strong>Name</strong></a>;
+    unlinked authors render as <span class={css_class}><strong>Name</strong></span>
+    so per-location styling (color, weight) flows through regardless of voice match.
+    Authors are joined with ', '.
+    """
+    if not author_str:
+        return ""
+    linked = []
+    for name in split_authors(author_str):
+        slug = voice_slug(name, voices)
+        if slug:
+            linked.append(f'<a href="/voices/{slug}/" class="{css_class}"><strong>{name}</strong></a>')
+        else:
+            linked.append(f'<span class="{css_class}"><strong>{name}</strong></span>')
+    return ", ".join(linked)
 
 
 def load_voices_by_name() -> dict:
@@ -152,29 +176,6 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
     def article_anchor(url: str) -> str:
         """Convert an article URL into a stable 9-char HTML id (letter prefix + 8 hex chars)."""
         return "a" + hashlib.md5((url or "").encode()).hexdigest()[:8]
-
-    def format_author_links(author_str: str, voices: dict, css_class: str = "cc-author-link") -> str:
-        """Split a multi-author string and hyperlink each name that has a voice page.
-
-        Splits on commas, semicolons, and the word ' and ' (case-insensitive).
-        Linked authors render as <a class={css_class}><strong>Name</strong></a>;
-        unlinked authors render as <span class={css_class}><strong>Name</strong></span>
-        so per-location styling (color, weight) flows through regardless of voice match.
-        Authors are joined with ', '.
-        """
-        if not author_str:
-            return ""
-        parts = re.split(r',|;|\s+and\s+', author_str, flags=re.IGNORECASE)
-        parts = [p.strip(" \t\n\r.") for p in parts]
-        parts = [p for p in parts if p]
-        linked = []
-        for name in parts:
-            slug = voices.get(name.lower(), "") if voices else ""
-            if slug:
-                linked.append(f'<a href="/voices/{slug}/" class="{css_class}"><strong>{name}</strong></a>')
-            else:
-                linked.append(f'<span class="{css_class}"><strong>{name}</strong></span>')
-        return ", ".join(linked)
 
     env = Environment(loader=FileSystemLoader(str(TEMPLATE_DIR)))
     env.tests['contains'] = lambda value, item: item in (value or [])
@@ -668,10 +669,7 @@ def render_digest_page(articles: list[dict], env: Environment,
 
 def _split_author_names(author_str: str) -> list[str]:
     """Split a multi-author byline (commas, semicolons, ' and ') into clean individual names."""
-    if not author_str:
-        return []
-    parts = re.split(r',|;|\s+and\s+', author_str, flags=re.IGNORECASE)
-    return [p.strip(" \t\n\r.") for p in parts if p.strip(" \t\n\r.")]
+    return split_authors(author_str)
 
 
 def _write_archive_meta(page_dir: Path, articles: list[dict]):
@@ -1058,14 +1056,8 @@ def render_archive_index(env: Environment):
         '        <!-- CC-TOPICS-DROPDOWN:START -->',
         '        <a class="cc-nav-topics" href="/topics/">Topics</a>',
         '        <!-- CC-TOPICS-DROPDOWN:END -->',
-        "        <div class='cc-nav-dropdown'>",
-        "          <button class='cc-nav-dropdown-toggle'>Resources</button>",
-        "          <div class='cc-nav-dropdown-menu'>",
-        "            <a href='/about/'>About</a>",
-        "            <a href='/voices/'>Voices</a>",
-        "            <a href='/archive/' class='active'>Archive</a>",
-        "          </div>",
-        "        </div>",
+        '        <a href="/voices/">Voices</a>',
+        '        <a href="/about/">About</a>',
         '      </nav>',
         '    </header>',
         '    <h1>Archive</h1>',

@@ -23,6 +23,8 @@ from __future__ import annotations
 import html
 import re
 
+# A suffix stays with its name ("R. Albert Mohler Jr."); the rule lives in curator/author_names.py.
+from curator.author_names import split_authors, voice_slug  # noqa: F401
 from curator.original_titles import byline_title
 
 SECTIONS_START = "<!-- CC-ARCHIVE-SECTIONS:START -->"
@@ -73,28 +75,10 @@ def archive_sections(layout: dict | None) -> list[dict]:
     return out
 
 
-# "R. Albert Mohler, Jr" and "Jemar Tisby, PhD" are one writer each.
-_NAME_SUFFIX_RE = re.compile(r"^(?:jr|sr|ii|iii|iv|ph\.?d|d\.?min|th\.?d|m\.?d|m\.?div|esq)\.?$", re.I)
-
-
-def split_authors(author: str) -> list[str]:
-    """Split a byline into writers, keeping a suffix with its name."""
-    names: list[str] = []
-    for part in re.split(r",|;|\s+and\s+", author or "", flags=re.I):
-        part = part.strip(" \t\n\r.")
-        if not part:
-            continue
-        if names and _NAME_SUFFIX_RE.match(part):
-            names[-1] = f"{names[-1]}, {part}"
-        else:
-            names.append(part)
-    return names
-
-
 def _author_links(author: str, voices: dict) -> str:
     out = []
     for name in split_authors(author):
-        slug = (voices or {}).get(name.lower(), "") or (voices or {}).get(name.split(",")[0].lower(), "")
+        slug = voice_slug(name, voices)
         safe = html.escape(name)
         if slug:
             out.append(f'<a href="/voices/{slug}/" class="cc-author-link cc-article-author">'

@@ -20,7 +20,11 @@ block contains all of these top-level items:
      `class="active"`; the label was "Home" until Dec 2 2026)
   2. A plain Topics link to the hub (`<a href="/topics/">Topics</a>`; the
      dropdown was removed on Nov 20 2026)
-  3. A Resources dropdown button (`>Resources<`)
+  3. A plain Voices link (`<a href="/voices/">Voices</a>`)
+  4. A plain About link (`<a href="/about/">About</a>`)
+
+The Resources dropdown (About, Voices, Archive) was removed on Dec 3 2026;
+a nav that still carries it fails. Archive is reached from the footer.
 
 "Daily Digest" is permitted but not required — homepage and digest
 omit it; archive/daily/about pages include it.
@@ -53,7 +57,13 @@ DOCS = REPO_ROOT / "docs"
 REQUIRED = [
     ("Today link",        re.compile(r'<a\s+href="/"[^>]*>\s*Today\s*</a>', re.I)),
     ("Topics link",       re.compile(r'<a\s[^>]*href="/topics/"[^>]*>\s*Topics\s*</a>', re.I)),
-    ("Resources dropdown", re.compile(r'<button[^>]*>\s*Resources\s*</button>', re.I)),
+    ("Voices link",       re.compile(r'<a\s[^>]*href="/voices/"[^>]*>\s*Voices\s*</a>', re.I)),
+    ("About link",        re.compile(r'<a\s[^>]*href="/about/"[^>]*>\s*About\s*</a>', re.I)),
+]
+
+# Retired items: a nav that still has one fails.
+FORBIDDEN = [
+    ("Resources dropdown (retired Dec 3 2026)", re.compile(r'<button[^>]*>\s*Resources\s*</button>', re.I)),
 ]
 
 # Pages that are standalone / hand-written (not generated from a Jinja template).
@@ -87,10 +97,18 @@ def check_file(path: Path) -> list[str]:
         # pages, or HTML fragments that aren't full site pages).
         return []
 
+    return check_nav(nav)
+
+
+def check_nav(nav: str) -> list[str]:
+    """Problems in one cc-nav block (also used by scripts/backfill_nav.py)."""
     missing = []
     for label, pattern in REQUIRED:
         if not pattern.search(nav):
             missing.append(label)
+    for label, pattern in FORBIDDEN:
+        if pattern.search(nav):
+            missing.append(f"still has the {label}")
     return missing
 
 
@@ -124,9 +142,9 @@ def main() -> int:
             rel = path.relative_to(REPO_ROOT)
             print(f"  {rel}")
             for item in missing:
-                print(f"      – missing: {item}")
+                print(f"      - {item}" if item.startswith("still has") else f"      - missing: {item}")
         print()
-        print("Fix: ensure the <nav class=\"cc-nav\"> block on each page includes Today, Topics, and Resources.")
+        print("Fix: ensure the <nav class=\"cc-nav\"> block on each page has Today, Topics, Voices and About as plain links (no Resources dropdown).")
         print("Reference: frontend/archive_template.html has the canonical pattern.")
         return 1
 

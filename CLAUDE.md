@@ -152,7 +152,7 @@ category hubs, run the topic data watch, refresh recent-articles sections, injec
 build the Pagefind index, commit, then ping IndexNow.
 
 ### Editorial scoring: two axes (P1 Wave 1, 2026-10-30)
-Product thesis (masthead tagline since Dec 2 2026: "Christian debates from every side", on every page; "The Christian conversation, in one place" stays in the homepage `<title>` and meta description, and "The range of views, fairly told. Curated every day." is the footer line): one place for the whole Christian conversation and its range of views, like RealClear. The front page ranks by importance; formative depth goes
+Product thesis (masthead tagline since Dec 2 2026: "Christian debates from every side", on every page, and since Dec 3 2026 also in the homepage `<title>`, meta descriptions, the About page and the email masthead; the earlier "in one place" tagline is retired everywhere; "The range of views, fairly told. Curated every day." is the footer line): one place for the whole Christian conversation and its range of views, like RealClear. The front page ranks by importance; formative depth goes
 to a separate Worth Your Time lane.
 
 - `curator/scorer.py` asks Claude for `importance` (news value, evangelical significance, debate heat) and
@@ -446,6 +446,14 @@ plain text. Tests: `tests/test_retire_posting_accounts.py`.
 `scripts/fix_voice_titles.py` never touches pilot pages (`data-cc-voice-pilot`); their titles come from `page_title()`.
 Tests: `tests/test_first_things_bylines.py`, `tests/test_voice_redirects.py`.
 
+### Name suffixes stay with the name (Dec 3 2026)
+"R. Albert Mohler, Jr." is one writer. `curator/author_names.py` `split_authors()` is the only byline splitter
+(homepage, digest and archive author links via `frontend.format_author_links`, archive `meta.json` author lists,
+`archive_sections`, `reattribute_bylines.py`, `retire_posting_accounts.py`): generational suffixes join without a
+comma ("R. Albert Mohler Jr.", "Henry Jones III"), degrees keep it ("Jemar Tisby, PhD"), and `voice_slug()` looks the
+writer up by the bare name. `scripts/fix_split_suffix_bylines.py` (dry run by default, `--apply`, idempotent) repaired
+the published pages and meta files and re-rendered the archive index. Tests: `tests/test_author_names.py`.
+
 ### More posting accounts: CT, 9Marks, WORLD, Pew (voices cleanup, Nov 12 2026)
 `byline_from_page` is also set on Christianity Today, 9Marks, World Magazine and Pew Research. On CT pages
 `page_byline()` reads the visible byline (`ga4ArticleContext.byline`, cleaned by `clean_visible_byline()` of "Interview
@@ -697,6 +705,9 @@ schemas: `.christian-orchestrator/team/A-foundation-report.md`.
   `<!-- CC-GLOSSARY:START/END -->` (`id="glossary"`, a `<dl>` with `term-*` ids, its own small style block) plus a
   `DefinedTermSet` JSON-LD (`data-cc-marker="CC-GLOSSARY-SCHEMA"`). The jump nav links `#glossary` and
   `#key-documents` when a page has them.
+- **TL;DR and meta description source:** `output/aeo_enrichment.json` (`tldr`, `meta_description` per slug), applied by
+  `scripts/apply_aeo_upgrades.py`. Edit it together with the page (eschatology names all four millennial views since
+  Dec 3 2026), then run `build_topic_top.py --slug <slug>` so the Share text follows the TL;DR.
 - Tests: `tests/test_build_topic_top.py`, `tests/test_build_topic_charts.py`.
 
 ## Flagship AI page and retired topic slugs (Nov 14 2026)
@@ -750,13 +761,16 @@ cannot be confirmed) and, with `--day-nav`, repairs the previous / next links on
 (`archive_day_nav()`; until Dec 3 2026 the next-day patch looked for a `cc-archive-nav` block the template no longer
 wrote, so no page had a next link).
 
-## Navigation Structure — canonical 3-item nav
+## Navigation Structure: canonical 4-link nav
 
-Every site page has **exactly three** top-level items in its `<nav class="cc-nav">`, in this order:
+Every site page has **exactly four** top-level items in its `<nav class="cc-nav">`, in this order:
 
 1. **Today** — `<a href="/">Today</a>` (the label was "Home" until Dec 2 2026; the link target is still `/`)
 2. **Topics** — a plain link to the `/topics/` hub, desktop and mobile (Tom, Nov 20 2026: no dropdown, no featured topics)
-3. **Resources** — dropdown containing About, Voices, Archive
+3. **Voices**: `<a href="/voices/">Voices</a>`
+4. **About**: `<a href="/about/">About</a>`
+
+There is no dropdown in the top nav (Tom, Dec 3 2026: the Resources dropdown, which held About, Voices and Archive, was removed). Archive is reached from the shared footer (`footer_html()` in `frontend/site_skin.py`), never the top nav. `site_skin.flatten_nav()` turns an old Resources dropdown into the two plain links (it runs inside `apply_chrome()`), and the `.cc-nav-dropdown` CSS left in page styles is unused.
 
 No "Daily Digest" link in the top nav — users reach the digest via the Today link (the homepage is today's digest) or the "Get the Daily Digest" subscribe button. The footer nav does still include a Daily Digest link; that's intentional.
 
@@ -771,9 +785,9 @@ python scripts/check_nav_consistency.py                   # full site
 python scripts/check_nav_consistency.py --only-standalone # just hand-written pages
 ```
 
-Exits non-zero if any page's `cc-nav` block is missing the Today link, the Topics link, or Resources. This catches drift like the April 2026 About-page launch (published without the Topics dropdown because it was hand-written rather than rendered from a Jinja template).
+Exits non-zero if any page's `cc-nav` block is missing the Today, Topics, Voices or About link, or still carries the Resources dropdown. This catches drift like the April 2026 About-page launch (published without the Topics dropdown because it was hand-written rather than rendered from a Jinja template).
 
-> The full-site check passes on every page since the Dec 3 2026 site refresh (the spring 2026 archive pages that used to fail were repaired by `apply_chrome()`). `scripts/backfill_nav.py` and `scripts/backfill_voice_nav.py` use the same three patterns as the check; before Dec 3 2026 they still looked for a Topics dropdown button and would have rewritten every page.
+> The full-site check passes on every page since the Dec 3 2026 site refresh (the spring 2026 archive pages that used to fail were repaired by `apply_chrome()`). `scripts/backfill_nav.py` and `scripts/backfill_voice_nav.py` follow the same rules as the check; before Dec 3 2026 they still looked for a Topics dropdown button and would have rewritten every page.
 
 ## Topic Cards — hook vs. summary
 Each topic in `topics_data.py` has two description fields:
@@ -799,7 +813,7 @@ The digest page shows "Yesterday's top reads" below today's headlines. `save_yes
 Daily email via Brevo API, built in `curator/email_sender.py` after `render_html()` (which assigns `debate_topics`).
 Structure mirrors homepage v2 (same `layout` dict):
 1. Date line + "Forwarded to you? Subscribe Free" banner
-2. Masthead + tagline: *"The Christian conversation, in one place"* and the supporting line *"The range of views, fairly told. Curated every day."* (the email still carries this older tagline; the site masthead is "Christian debates from every side" since Dec 2 2026)
+2. Masthead + tagline: *"Christian debates from every side"* (the site masthead tagline; in the email since Dec 3 2026) and the supporting line *"The range of views, fairly told. Curated every day."*
 3. **The Lead**: lead + 3 subleads
 4. **The Daily Pulse**: `daily_summary["paragraphs_html"]` plus a link to `/daily/YYYY-MM-DD/`; omitted when the summary is missing or empty
 5. **Board**: Church & Theology, Commentary & Debate, News, 3 headlines each
