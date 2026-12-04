@@ -85,15 +85,25 @@ def load_voices_by_name() -> dict:
     # Retired posting accounts ("to": "", scripts/retire_posting_accounts.py)
     # are never linked.
     redirects_path = Path(__file__).parent / "voices_redirects.json"
+    retired: set = set()
     if redirects_path.exists():
         try:
             for r in json.loads(redirects_path.read_text(encoding="utf-8")).values():
                 if r.get("name") and not r.get("to"):
                     by_name.pop(r["name"].lower(), None)
+                    retired.add(r["name"].lower())
                 elif r.get("name"):
                     by_name.setdefault(r["name"].lower(), r["to"])
         except Exception:
             pass
+    # A page named with a suffix ("R. Albert Mohler Jr.") also answers to the
+    # bare name ("R. Albert Mohler"), unless that name is its own page, a
+    # merged name or a retired one (Dec 4 2026).
+    from curator.author_names import base_name
+    for name, slug in list(by_name.items()):
+        bare = base_name(name).lower()
+        if bare and bare != name and bare not in retired:
+            by_name.setdefault(bare, slug)
     return by_name
 
 

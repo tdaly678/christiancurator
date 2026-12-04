@@ -396,6 +396,17 @@ sources). Merged duplicate voices are
 recorded in `frontend/voices_redirects.json` (loser → survivor); the loser's page is a noindex meta-refresh stub, and
 `scripts/merge_duplicate_voices.py` holds the pair list.
 
+Voices cleanup (Tom, Dec 4 2026): two WORLD writers were merged under the name WORLD uses now (elizabeth-russell into
+elizabeth-black, bekah-mccallum into bekah-bernhardt; both in `PAIRS`), dan-perkins was retired (wrong person; its one
+piece, WORLD's "Is the West breaking up?", is Lauren Smyth's), r-albert-mohler displays "R. Albert Mohler Jr." (slug
+unchanged) and michael-brown has a website. `scripts/voices_cleanup_2026_12_04.py` (dry run by default, `--apply`,
+idempotent) did the hand steps: old-name bylines in archive pages and `meta.json`, the reattribution, the survivors'
+sourced records, the display name and the website; run it before the merge and retire scripts. A page named with a
+suffix also answers to the bare name: `load_voices_by_name()` indexes `base_name()`, so "R. Albert Mohler" still links.
+`extract_new_authors()` skips any slug or byline name in `voices_redirects.json`, so a merged or retired voice never
+gets a new page, even with its stub directory gone. Reruns of the merge and retire scripts leave old stubs unchanged
+(stubs are written with the favicon block). Tests: `tests/test_voices_cleanup_dec4.py`.
+
 ### Voices pilot (live Nov 12 2026; Tom approved all five drafts)
 - Voice page titles are `Name: Articles and Bio | Christian Curator` (shortened Nov 22 2026) (`voice_page_title()` in
   `curator/voice_generator.py`; `scripts/fix_voice_titles.py` applied it to existing pages). No em dashes in Voices templates.

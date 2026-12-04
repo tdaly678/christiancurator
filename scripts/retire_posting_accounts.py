@@ -51,6 +51,7 @@ from junk_review_list import (
 from delete_junk_voices import INDEX_PATH, card_re
 
 from fetcher.rss_fetcher import fetch_page_byline  # noqa: E402  (path set by junk_review_list)
+from frontend.favicon import add_favicon  # noqa: E402
 
 ARCHIVE_DIR = DOCS_DIR / "archive"
 REDIRECTS_PATH = REPO_ROOT / "frontend" / "voices_redirects.json"
@@ -89,6 +90,11 @@ ACCOUNTS = {
     # Overnight Nov 12 2026: no Christy Smith byline exists anywhere on the site; the page
     # began as an identity mix with the singer Christy Nockels (voices cleanup step 3).
     "christy-smith": ("Christy Smith", "", "no byline on the site; began as an identity mix with Christy Nockels"),
+    # Dec 4 2026 (Tom): the page described the cartoonist Dan Perkins (Tom Tomorrow), who has
+    # never written for WORLD. Its one archived piece (wng.org "Is the West breaking up?",
+    # 2026-04-17) is by Lauren Smyth per the WORLD page; scripts/voices_cleanup_2026_12_04.py
+    # fixed that byline first, so nothing is left here to reattribute.
+    "dan-perkins": ("Dan Perkins", "wng.org", "wrong person, not a posting account"),
 }
 
 # Retired as voices, but the name is the publisher's own byline: kept as plain
@@ -214,6 +220,11 @@ def main(argv=None) -> int:
     for r in redirects.values():
         if r.get("name") and r.get("to"):
             by_name.setdefault(r["name"].lower(), r["to"])
+    # A page named with a suffix also answers to the bare name (frontend.load_voices_by_name()).
+    gone = {r["name"].lower() for r in redirects.values() if r.get("name") and not r.get("to")}
+    for n, s in list(by_name.items()):
+        if base_name(n).lower() not in gone:
+            by_name.setdefault(base_name(n).lower(), s)
     by_name = {n: s for n, s in by_name.items() if s not in noindex and s not in ACCOUNTS}
 
     # Bylines are reattributed only for accounts not yet retired; on a rerun the
@@ -286,7 +297,8 @@ def main(argv=None) -> int:
     if args.apply:
         for slug, (name, _, *why) in ACCOUNTS.items():
             (VOICES_DIR / slug).mkdir(exist_ok=True)
-            (VOICES_DIR / slug / "index.html").write_text(STUB.format(site=SITE), encoding="utf-8")
+            # With the favicon block every page carries, so a rerun leaves old stubs as they are.
+            (VOICES_DIR / slug / "index.html").write_text(add_favicon(STUB.format(site=SITE)), encoding="utf-8")
             redirects[slug] = {"to": "", "name": name,
                                "retired": why[0] if why else "posting account, not a writer"}
         VOICES_DATA_PATH.write_text(json.dumps(kept, ensure_ascii=False, indent=2), encoding="utf-8")

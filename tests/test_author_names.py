@@ -123,3 +123,14 @@ def test_no_published_byline_lists_a_suffix_as_an_author():
     for path in (DOCS / "archive").glob("*/meta.json"):
         data = json.loads(path.read_text(encoding="utf-8"))
         assert not {"Jr", "Jr.", "PhD", "Ph.D"} & set(data.get("authors", [])), path
+
+
+def test_voice_named_with_a_suffix_answers_to_the_bare_name():
+    # Dec 4 2026: the r-albert-mohler page is named "R. Albert Mohler Jr.", and
+    # bylines written without the suffix must still link to it.
+    by_name = frontend.load_voices_by_name()
+    assert by_name["r. albert mohler jr."] == "r-albert-mohler"
+    assert by_name["r. albert mohler"] == "r-albert-mohler"
+    for byline in ("R. Albert Mohler", "R. Albert Mohler, Jr.", "R. Albert Mohler Jr."):
+        assert voice_slug(split_authors(byline)[0], by_name) == "r-albert-mohler"
+    assert by_name["mary mohler"] == "mary-mohler"
