@@ -468,6 +468,17 @@ credited with pieces they only edited, posting accounts); an unreadable page kee
 posting account. Retired with stubs (ACCOUNTS in `retire_posting_accounts.py`): jeri-choi, keegan-martin,
 arla-eicher, anna-jackson, beshay-sakla, reem-nadeem, sara-atske. Tests: `tests/test_posting_accounts.py`.
 
+WORLD bylines on the runner (Dec 4 2026): wng.org page reads fail on GitHub Actions most mornings (`feed_health.json`:
+every page `failed` on 16 of 22 runs, Nov 13 to Dec 4) while the feed itself answers 200, so WORLD pieces arrived with
+no writer. `_get_page()` in `fetcher/rss_fetcher.py` now sends browser headers, retries a timeout / 429 / 5xx once, then
+asks the `cc-feed-proxy` Worker for pages matching `_PROXY_PAGE_RE` (wng.org `/sift|roundups|articles|opinions/<slug>`;
+`allowedPageUrl()` in `worker/feed-proxy/proxy.js`, live only after `npx wrangler deploy` there). When the page still
+cannot be read, a source that lists `posting_accounts` (WORLD only: the editors who post other writers' pieces) keeps
+the feed item's `<author>` unless it is one of them; everyone else stays empty as before. The health row's
+`byline_from_page` gains `from_feed` and `errors` (reason -> count), which is where to look for the runner's actual
+failure. WORLD's feed author is the poster, not always the writer, so the page stays the first source. Tests:
+`tests/test_world_bylines.py` (fixtures in `tests/fixtures/world/`).
+
 ## P2: engagement and sourcing (2026-10-30)
 
 ### P2.1 Click tracking (GA4, no second analytics stack)
