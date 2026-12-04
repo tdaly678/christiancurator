@@ -412,7 +412,7 @@
     "affiliation": "FIRE School of Ministry",
     "bio": "Michael L. Brown is an American apologist, radio host, author, and proponent of Messianic Judaism and the Charismatic movement. Holding a Ph.D. in Near Eastern Languages and Literatures from New York University, Brown has served as visiting or adjunct professor at numerous institutions including Southern Evangelical Seminary, Gordon-Conwell, Trinity Evangelical Divinity School, and Fuller Seminary. His nationally syndicated radio show The Line of Fire reaches audiences throughout the United States addressing apologetics, cultural issues, and biblical faith.\n\nWidely recognized as the world's foremost Messianic Jewish apologist, Brown has debated Jewish rabbis, secular professors, and activists on radio, television, and college campuses. In the mid-1990s, he became a leader in the Brownsville Revival charismatic outpouring in Florida. His prolific writing and speaking engage contemporary culture with biblical wisdom while addressing controversy and defending Christian truth claims.",
     "education": "Cedarville University (BA); Trinity Evangelical Divinity School (MDiv)",
-    "website": "",
+    "website": "https://askdrbrown.org",
     "books": [
       {
         "title": "Has God Really Said?",
@@ -2545,7 +2545,7 @@
     "education": ""
   },
   {
-    "name": "R. Albert Mohler",
+    "name": "R. Albert Mohler Jr.",
     "slug": "r-albert-mohler",
     "bio": "R. Albert Mohler Jr. is president of The Southern Baptist Theological Seminary and its Centennial Professor of Christian Theology, according to his website (checked November 2026). He hosts The Briefing, a daily podcast of news analysis, and Thinking in Public, a series of conversations, and serves as editor of WORLD Opinions. His books include The Gathering Storm: Secularism, Culture, and the Church and The Apostles' Creed: Discovering Christianity in an Age of Counterfeits.",
     "affiliation": "The Southern Baptist Theological Seminary",
@@ -2856,26 +2856,6 @@
     "website": "https://restofworld.org/author/andre-paultre/",
     "books": [],
     "initials": "AP"
-  },
-  {
-    "name": "Dan Perkins",
-    "slug": "dan-perkins",
-    "bio": "Political cartoonist best known by pen name Tom Tomorrow, creating political satire through the syndicated cartoon This Modern World for over 25 years.",
-    "affiliation": "This Modern World",
-    "role": "Editorial Cartoonist",
-    "education": "",
-    "website": "https://thismodernworld.com",
-    "books": [
-      {
-        "title": "Tom Tomorrow: 25 Years of Tomorrow",
-        "amazon_url": "https://www.amazon.com/s?k=Tom+Tomorrow+25+Years+Perkins"
-      },
-      {
-        "title": "The Great Big Book of Tomorrow",
-        "amazon_url": "https://www.amazon.com/s?k=Great+Big+Book+Tomorrow+Tom+Tomorrow"
-      }
-    ],
-    "initials": "DP"
   },
   {
     "slug": "john-piper",
@@ -5016,23 +4996,6 @@
     "initials": "WSP",
     "deceased": true,
     "died": "1880-10-22"
-  },
-  {
-    "name": "Elizabeth Russell",
-    "slug": "elizabeth-russell",
-    "bio": "Elizabeth Russell writes news for WORLD, including briefs for The Sift.",
-    "affiliation": "WORLD",
-    "role": "News Writer",
-    "education": "",
-    "website": "https://wng.org/authors/elizabeth-russell",
-    "books": [],
-    "initials": "ER",
-    "faqs": [],
-    "bio_sources": [
-      "https://wng.org/authors/elizabeth-russell",
-      "https://wng.org/sift/pca-advances-report-denying-christian-nationalism-1782417754",
-      "https://wng.org/sift/doj-charges-18-in-n-c-with-voting-illegally-in-u-s-elections-1793374090"
-    ]
   },
   {
     "name": "Steven Erlanger",
@@ -7474,17 +7437,6 @@
       "https://crossway.org/authors/alyson-punzi",
       "https://www.crossway.org/press-room/he-always-hears-hccase/"
     ]
-  },
-  {
-    "name": "Bekah McCallum",
-    "slug": "bekah-mccallum",
-    "bio": "Bekah McCallum is a Christian author and speaker passionate about helping women navigate faith, motherhood, and modern life with biblical wisdom. She writes thoughtfully about grace, discipleship, and the everyday challenges of following Jesus in contemporary culture.",
-    "affiliation": "",
-    "role": "Author & Speaker",
-    "education": "",
-    "website": "",
-    "books": [],
-    "initials": "BM"
   },
   {
     "name": "Andrew Barber",
@@ -17079,13 +17031,17 @@
   {
     "name": "Bekah Bernhardt",
     "slug": "bekah-bernhardt",
-    "bio": "Bekah Bernhardt is a writer whose work appears in evangelical publications curated by Christian Curator.",
-    "affiliation": "",
-    "role": "Author & Writer",
-    "education": "",
-    "website": "",
+    "bio": "Bekah Bernhardt is a reviewer, reporter, and editorial assistant at WORLD. She is a commissioned Colson Fellow and a graduate of World Journalism Institute and Anderson University.",
+    "affiliation": "WORLD",
+    "role": "Reporter & Reviewer",
+    "website": "https://wng.org/authors/bekah-bernhardt",
     "books": [],
-    "initials": "BB"
+    "initials": "BB",
+    "deceased": false,
+    "bio_sources": [
+      "https://wng.org/authors/bekah-bernhardt"
+    ],
+    "education": ""
   },
   {
     "name": "Jonathan Cheng",
@@ -19525,13 +19481,19 @@
   {
     "name": "Elizabeth Black",
     "slug": "elizabeth-black",
-    "bio": "",
-    "affiliation": "",
-    "role": "",
-    "education": "",
+    "bio": "Elizabeth Black writes news for WORLD, including briefs for The Sift.",
+    "affiliation": "WORLD",
+    "role": "News Writer",
     "website": "",
     "books": [],
-    "initials": "EB"
+    "initials": "EB",
+    "deceased": false,
+    "bio_sources": [
+      "https://wng.org/authors/elizabeth-russell",
+      "https://wng.org/sift/abortion-abolitionist-plans-lawsuit-after-arrest-at-college-1795208255",
+      "https://wng.org/sift/pca-advances-report-denying-christian-nationalism-1782417754"
+    ],
+    "education": ""
   },
   {
     "name": "Sho Baraka",

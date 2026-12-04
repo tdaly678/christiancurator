@@ -70,6 +70,12 @@ SOURCES = [
             "Keegan Martin", "Arla Eicher", "Travis Kircher", "Stephen Kloosterman",
             "Daniel Devine", "Dan Perkins", "Bekah McCallum", "Bekah Bernhardt",
         ],
+        # WORLD now publishes Elizabeth Black; older feed items and some
+        # pages still say Elizabeth Russell. Applied after the page or feed
+        # author is chosen, so stored bylines use the current name.
+        "byline_aliases": {
+            "Elizabeth Russell": "Elizabeth Black",
+        },
         "media_url_pattern": r"wng\.org/podcasts/",
         "media_format": "podcast",
     },

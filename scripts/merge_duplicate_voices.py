@@ -36,6 +36,7 @@ from junk_review_list import (
 from curator.voice_filters import HUB_SLUGS  # noqa: E402  (path set by junk_review_list)
 from delete_junk_voices import INDEX_PATH, card_re
 import build_recent_articles as recent
+from frontend.favicon import add_favicon  # noqa: E402
 
 REDIRECTS_PATH = REPO_ROOT / "frontend" / "voices_redirects.json"
 
@@ -75,6 +76,13 @@ PAIRS = {
     "robert-ventura": "rob-ventura",
     "stanley-d-gale": "stan-gale",
     "walter-r-strickland-ii": "walter-strickland",
+    # Dec 4 2026 (Tom): WORLD writers who changed their names. The survivor is the
+    # name WORLD uses now: wng.org/authors/bekah-mccallum redirects (301) to
+    # /authors/bekah-bernhardt, and Elizabeth Russell's Sift briefs carry the
+    # byline Elizabeth Black since November 2026. The archive bylines were
+    # unified first by scripts/voices_cleanup_2026_12_04.py.
+    "elizabeth-russell": "elizabeth-black",
+    "bekah-mccallum": "bekah-bernhardt",
 }
 
 STUB = """<!DOCTYPE html>
@@ -148,7 +156,8 @@ def main() -> int:
     sitemap_removed = remove_from_sitemap(set(PAIRS), args.apply)
     if args.apply:
         for loser, to in PAIRS.items():
-            stub = STUB.format(name=html_mod.escape(by_slug[to]["name"]), site=SITE, to=to)
+            # With the favicon block every page carries, so a rerun leaves old stubs as they are.
+            stub = add_favicon(STUB.format(name=html_mod.escape(by_slug[to]["name"]), site=SITE, to=to))
             (VOICES_DIR / loser).mkdir(exist_ok=True)
             (VOICES_DIR / loser / "index.html").write_text(stub, encoding="utf-8")
         VOICES_DATA_PATH.write_text(json.dumps(kept, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -159,15 +168,19 @@ def main() -> int:
     # 5. Refresh survivors' Recent Articles blocks from the retargeted archive links.
     refreshed = 0
     if args.apply:
+        # Same rules as the daily refresh (build_recent_articles.update_voices()):
+        # nothing curated after a writer's death, up to VOICE_MAX_ITEMS pieces.
         by_voice = recent.collect_by_voice()
+        deaths = recent.death_dates()
         for to in sorted(set(PAIRS.values())):
-            items = by_voice.get(to)
+            items = recent.before_death(by_voice.get(to) or [], deaths.get(to))
             page = VOICES_DIR / to / "index.html"
             if not items:
                 continue
             html = page.read_text(encoding="utf-8")
             out = recent.inject(html, recent.render_section(
-                "From Our Daily Digest", f"Recent Articles by {by_slug[to]['name']}", items))
+                "From Our Daily Digest", f"Recent Articles by {by_slug[to]['name']}", items,
+                limit=recent.VOICE_MAX_ITEMS))
             if out and out != html:
                 page.write_text(out, encoding="utf-8")
                 refreshed += 1

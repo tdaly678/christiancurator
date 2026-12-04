@@ -286,6 +286,22 @@ def save_voices_data(data: list):
     )
 
 
+REDIRECTS_PATH = Path(__file__).parent.parent / "frontend" / "voices_redirects.json"
+
+
+def load_voice_redirects(path=None) -> dict:
+    """frontend/voices_redirects.json: merged ("to": survivor) and retired ("to": "") slugs."""
+    try:
+        data = json.loads((path or REDIRECTS_PATH).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def _name_key(name: str) -> str:
+    return " ".join((name or "").split()).lower()
+
+
 def get_existing_slugs() -> set:
     """Return slugs of authors who already have pages."""
     existing = set()
@@ -325,8 +341,16 @@ def normalize_author_name(raw: str) -> str:
     return re.sub(r'\s{2,}', ' ', raw).strip(' \t,;:()-')
 
 
-def extract_new_authors(articles: list, existing_slugs: set) -> list:
-    """Return list of (name, slug) tuples for authors not yet in the voices section."""
+def extract_new_authors(articles: list, existing_slugs: set, redirects=None) -> list:
+    """Return list of (name, slug) tuples for authors not yet in the voices section.
+
+    A merged or retired voice (frontend/voices_redirects.json) never mints a
+    page again, by slug or by byline name, even when its stub directory is
+    missing: a merged name is the survivor's, a retired name gets no page."""
+    if redirects is None:
+        redirects = load_voice_redirects()
+    redirected_names = {_name_key(r.get("name", "")) for r in redirects.values()
+                        if isinstance(r, dict) and r.get("name")}
     seen_names = set()
     new_authors = []
     for article in articles:
@@ -356,6 +380,8 @@ def extract_new_authors(articles: list, existing_slugs: set) -> list:
         # Denylist: co-bylines, staff/wire/org bylines, bare handles, emails,
         # placeholder names, hub slugs (curator/voice_filters.py)
         if not slug or not is_voice_worthy(slug, name):
+            continue
+        if slug in redirects or _name_key(name) in redirected_names:
             continue
         if slug not in existing_slugs:
             new_authors.append({"name": name, "slug": slug})
