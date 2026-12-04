@@ -150,13 +150,17 @@
   {
     "name": "Nick Batzig",
     "slug": "nick-batzig",
-    "bio": "Nick Batzig is a contributing editor at Ligonier Ministries and serves as pastor of New Covenant Presbyterian Church (PCA) in Richmond Hill, Georgia. A thoughtful expositor and Reformed theologian, he writes on covenant theology, biblical typology, and the doctrines of grace.",
-    "affiliation": "Ligonier Ministries",
-    "role": "Pastor & Contributing Editor",
-    "education": "",
-    "website": "",
+    "bio": "Nick Batzig is senior pastor of Church Creek PCA in Charleston, South Carolina. He was an associate editor for Ligonier Ministries from 2019 to 2024, and he planted and pastored a PCA church in the Savannah, Georgia, area from 2009 to 2018, according to his website, Feeding on Christ.",
+    "affiliation": "Church Creek PCA",
+    "role": "Pastor",
+    "website": "https://www.feedingonchrist.com",
     "books": [],
-    "initials": "NB"
+    "initials": "NB",
+    "deceased": false,
+    "bio_sources": [
+      "https://www.feedingonchrist.com/about/"
+    ],
+    "education": ""
   },
   {
     "slug": "voddie-baucham",
@@ -8579,22 +8583,22 @@
   {
     "name": "Scott Klusendorf",
     "slug": "scott-klusendorf",
-    "bio": "Scott Klusendorf is a leading pro-life apologist and founder of The Case for Life, dedicated to equipping Christians with thoughtful arguments for the sanctity of human life. He has spent decades training students, church leaders, and everyday believers to engage respectfully in conversations about abortion, drawing on both philosophical reasoning and biblical conviction.",
-    "affiliation": "The Case for Life",
+    "bio": "Scott Klusendorf is the president of Life Training Institute, where he trains pro-life advocates to persuasively defend their views, according to his Crossway author page. He is the author of The Case for Life.",
+    "affiliation": "Life Training Institute",
     "role": "Pro-Life Apologist & Author",
-    "education": "M.A. in Christian Apologetics, Biola University",
     "website": "https://www.caseforlife.com",
     "books": [
       {
-        "title": "The Case for Life: Equipping Christians to Engage the Culture",
+        "title": "The Case for Life",
         "amazon_url": "https://www.amazon.com/s?k=The+Case+for+Life+Scott+Klusendorf"
-      },
-      {
-        "title": "How to Use the Tools of Pro-Life Apologetics",
-        "amazon_url": "https://www.amazon.com/s?k=How+to+Use+the+Tools+of+Pro-Life+Apologetics+Scott+Klusendorf"
       }
     ],
-    "initials": "SK"
+    "initials": "SK",
+    "deceased": false,
+    "bio_sources": [
+      "https://www.crossway.org/authors/scott-klusendorf/"
+    ],
+    "education": ""
   },
   {
     "name": "Chris Buckley",
@@ -9497,13 +9501,17 @@
   {
     "name": "Erik Coonce",
     "slug": "erik-coonce",
-    "bio": "Erik Coonce is a Christian communicator and content creator dedicated to helping believers engage their faith in meaningful ways. His work focuses on discipleship, biblical teaching, and practical Christian living for contemporary audiences.",
-    "affiliation": "",
-    "role": "Christian Content Creator & Communicator",
-    "education": "",
+    "bio": "Erik Coonce is an assistant pastor at Ascension Church of Phoenix, according to his Mere Orthodoxy contributor page.",
+    "affiliation": "Ascension Church of Phoenix",
+    "role": "Assistant Pastor",
     "website": "",
     "books": [],
-    "initials": "EC"
+    "initials": "EC",
+    "deceased": false,
+    "bio_sources": [
+      "https://mereorthodoxy.com/tag/author-erik-coonce/"
+    ],
+    "education": ""
   },
   {
     "name": "Brad Wetherell",
@@ -15020,13 +15028,17 @@
   {
     "name": "Chris Carneal",
     "slug": "chris-carneal",
-    "bio": "Chris Carneal is a Christian communicator and content creator focused on helping believers deepen their faith and understanding of Scripture. Through various platforms and projects, he works to make biblical truth accessible and engaging for modern audiences seeking spiritual growth.",
-    "affiliation": "",
-    "role": "Content Creator & Christian Communicator",
-    "education": "",
+    "bio": "Chris Carneal is the founder and CEO of Booster, a school fundraising company, according to his Gospel Coalition profile.",
+    "affiliation": "Booster",
+    "role": "Founder and CEO, Booster",
     "website": "",
     "books": [],
-    "initials": "CC"
+    "initials": "CC",
+    "deceased": false,
+    "bio_sources": [
+      "https://www.thegospelcoalition.org/profile/chris-carneal/"
+    ],
+    "education": ""
   },
   {
     "name": "Jessica Cicali",
