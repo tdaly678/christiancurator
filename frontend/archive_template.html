@@ -4,16 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- CC-FAVICON:START --><link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><!-- CC-FAVICON:END -->
-  <title>Daily Digest, {{ date_display }} | Christian Curator</title>
-  <meta name="description" content="The best evangelical Christian writing curated for {{ date_display }}: theology, culture, church life, and more." />
+  {#- Title, description and the social tags below are placeholders: frontend/edition_head.py
+      apply_edition_head() rewrites them from the finished page (Pulse topic or lead headline). -#}
+  <title>Christian Curator, {{ date_display }}</title>
+  <meta name="description" content="The Christian Curator edition for {{ date_display }}: the day's reading on theology, church life and culture." />
   <link rel="canonical" href="https://www.christiancurator.com/archive/{{ date_iso }}/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Christian Curator" />
-  <meta property="og:title" content="Daily Digest, {{ date_display }} | Christian Curator" />
-  <meta property="og:description" content="The best evangelical Christian writing curated for {{ date_display }}." />
+  <meta property="og:title" content="Christian Curator, {{ date_display }}" />
+  <meta property="og:description" content="The Christian Curator edition for {{ date_display }}: the day's reading on theology, church life and culture." />
   <meta property="og:url" content="https://www.christiancurator.com/archive/{{ date_iso }}/" />
   <meta property="og:image" content="https://www.christiancurator.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Christian Curator, {{ date_display }}" />
+  <meta name="twitter:description" content="The Christian Curator edition for {{ date_display }}: the day's reading on theology, church life and culture." />
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3NJ5DSPFXL"></script>
   <script>
@@ -27,166 +32,108 @@
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
 
   <style>
+    /* Daily archive page. Cream paper palette and type sizes of the homepage;
+       the header, nav, tape labels and footer come from /assets/site.css. */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: 'Source Sans 3', sans-serif;
-      background: #faf9f7;
-      color: #1a1a1a;
-      font-size: 16px;
-      line-height: 1.5;
+      font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+      background: #FAF2DF;
+      color: #141414;
+      font-size: 17px;
+      line-height: 1.55;
     }
 
     .cc-root { max-width: 980px; margin: 0 auto; padding: 0 20px 3rem; }
-    main.cc-prose { max-width: 740px; margin: 0 auto; padding-top: 1.5rem; }
+    main.cc-prose { max-width: 740px; margin: 0 auto; padding-top: 0.5rem; }
 
-    /* Header */
-    .cc-header { border-bottom: 1px solid #e0ddd8; padding: 0.75rem 0 0; margin-bottom: 2rem; }
-    .cc-top-bar {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 0.75rem; font-size: 12px; color: #6b6b6b;
-    }
-    .cc-back-link { font-size: 12px; color: #2C4A2E; text-decoration: none; font-weight: 600; }
-    .cc-back-link:hover { text-decoration: underline; }
-    .cc-subscribe-btn {
-      background: #2C4A2E; color: #fff; border: none; padding: 5px 14px;
-      font-size: 12px; border-radius: 3px; cursor: pointer;
-      font-family: 'Source Sans 3', sans-serif; letter-spacing: 0.03em;
-      text-decoration: none; display: inline-block;
-    }
-    .cc-subscribe-btn:hover { background: #3a5f3c; }
-    .cc-masthead { text-align: center; padding: 0.5rem 0 1rem; border-bottom: 2.5px solid #1a1a1a; }
-    .cc-site-name {
-      font-family: 'Lora', Georgia, serif; font-size: 46px; font-weight: 600;
-      letter-spacing: -0.02em; line-height: 1; color: #1a1a1a; text-decoration: none;
-    }
-    .cc-site-name:hover { color: #2C4A2E; }
-    .cc-tagline {
-      font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
-      color: #6b6b6b; margin: 8px 0 0; font-weight: 300;
-    }
-    @media (max-width: 600px) { .cc-site-name { font-size: 32px; } }
+    /* Header (restyled by site.css) */
+    .cc-top-bar { display: flex; align-items: center; justify-content: space-between; }
+    .cc-masthead { text-align: center; }
+    .cc-site-name { font-family: 'Lora', Georgia, serif; font-weight: 600; color: #141414; text-decoration: none; }
+    .cc-subscribe-btn { text-decoration: none; display: inline-block; }
 
     /* Nav */
-    .cc-nav {
-      display: flex; justify-content: center; gap: 2rem;
-      padding: 0.6rem 0 0; border-top: 1px solid #e0ddd8; margin-top: 0.75rem;
-    }
-    .cc-nav a {
-      font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: #6b6b6b; text-decoration: none;
-    }
+    .cc-nav { display: flex; justify-content: center; gap: 2rem; }
+    .cc-nav a { font-weight: 600; color: #141414; text-decoration: none; }
     .cc-nav a:hover { color: #2C4A2E; }
-    .cc-nav a.active { color: #1a1a1a; border-bottom: 2px solid #1a1a1a; padding-bottom: 2px; }
     .cc-nav-dropdown { position: relative; display: inline-block; }
     .cc-nav-dropdown-toggle {
-      font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: #6b6b6b; text-decoration: none; cursor: pointer;
+      font-weight: 600; color: #141414; cursor: pointer;
       display: flex; align-items: center; gap: 4px; background: none; border: none;
       font-family: inherit; padding: 0;
     }
-    .cc-nav-dropdown-toggle:hover { color: #2C4A2E; }
-    .cc-nav-dropdown-toggle::after { content: '▾'; font-size: 10px; letter-spacing: 0; }
+    .cc-nav-dropdown-toggle::after { content: '▾'; font-size: 12px; letter-spacing: 0; }
     .cc-nav-dropdown-menu {
       display: none; position: absolute; top: 100%; left: 50%;
       transform: translateX(-50%);
-      background: #fff; border: 1px solid #e0ddd8; border-radius: 4px;
-      padding: 14px 0 6px; min-width: 140px; z-index: 100;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      background: #FFFBF0; border: 1px solid #141414;
+      padding: 8px 0; min-width: 140px; z-index: 100;
     }
     .cc-nav-dropdown:hover .cc-nav-dropdown-menu,
     .cc-nav-dropdown:focus-within .cc-nav-dropdown-menu { display: block; }
-    .cc-nav-dropdown-menu a {
-      display: block; padding: 7px 18px;
-      font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: #6b6b6b; text-decoration: none; white-space: nowrap;
-    }
-    .cc-nav-dropdown-menu a:hover { color: #2C4A2E; background: #f7f5f2; }
+    .cc-nav-dropdown-menu a { display: block; padding: 7px 18px; white-space: nowrap; }
 
     /* CC-NAV-TOPICS-SUBMENU:START */
     .cc-nav a.cc-nav-topics{white-space:nowrap;}
     .cc-nav a.cc-nav-topics[aria-current="page"]{color:#1a1a1a;border-bottom:2px solid #1a1a1a;padding-bottom:2px;}
     /* CC-NAV-TOPICS-SUBMENU:END */
-    .cc-nav-dropdown-menu a.active { color: #1a1a1a; }
 
     /* Day heading */
-    .cc-day-heading {
-      display: flex; align-items: baseline; justify-content: space-between;
-      border-bottom: 2px solid #1a1a1a; padding-bottom: 6px; margin: 1.75rem 0 1.25rem;
+    .cc-day-heading, .cc-yesterday-heading {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      margin: 1.75rem 0 1.25rem;
     }
-    .cc-day-label {
-      font-size: 10px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #1a1a1a;
-    }
-    .cc-day-date { font-size: 12px; color: #6b6b6b; }
-
-    /* Yesterday heading */
-    .cc-yesterday-heading {
-      display: flex; align-items: baseline; justify-content: space-between;
-      border-bottom: 1px solid #e0ddd8; padding-bottom: 6px; margin: 2.5rem 0 1.25rem;
-    }
-    .cc-yesterday-label {
-      font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #6b6b6b;
-    }
-    .cc-yesterday-date { font-size: 12px; color: #6b6b6b; }
+    .cc-yesterday-heading { margin-top: 3rem; }
+    .cc-day-date, .cc-yesterday-date { font-size: 14px; color: #5c574d; }
 
     /* Lead story */
-    .cc-lead {
-      padding-bottom: 1.25rem; border-bottom: 1px solid #e0ddd8; margin-bottom: 0.5rem;
-    }
+    .cc-lead { padding-bottom: 1.25rem; border-bottom: 1px solid #e3d6b8; margin-bottom: 0.5rem; }
     .cc-lead-title {
-      font-family: 'Lora', Georgia, serif; font-size: 24px; font-weight: 600;
-      line-height: 1.25; color: #1a1a1a; text-decoration: none; display: block; margin-bottom: 7px;
+      font-family: 'Lora', Georgia, serif; font-size: 30px; font-weight: 600;
+      line-height: 1.2; letter-spacing: -0.01em; color: #141414; text-decoration: none; display: block; margin-bottom: 8px;
     }
-    .cc-lead-title:hover { text-decoration: underline; text-decoration-color: #2C4A2E; }
-    .cc-lead-meta { font-size: 12px; color: #6b6b6b; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    .cc-lead-author { font-weight: 600; color: #555; }
-    .cc-meta-dot { color: #ddd; }
+    .cc-lead-title:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    .cc-lead-meta { font-size: 14px; color: #5c574d; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .cc-lead-author { font-weight: 600; color: #141414; }
+    .cc-meta-dot { color: #5c574d; }
     .cc-author-link { color: inherit; font-weight: 600; text-decoration: none; }
     .cc-author-link:hover { text-decoration: underline; color: #2C4A2E; }
-    .cc-pub-date { color: #6b6b6b; }
+    .cc-pub-date { color: #5c574d; }
 
     /* Article list */
     .cc-article-list { display: flex; flex-direction: column; }
     .cc-article {
-      display: flex; gap: 0; padding: 0.85rem 0;
-      border-bottom: 1px solid #e0ddd8; align-items: flex-start;
+      display: flex; gap: 0; padding: 13px 0;
+      border-bottom: 1px solid #e3d6b8; align-items: flex-start;
     }
     .cc-article:last-child { border-bottom: none; }
     .cc-article-num {
-      font-size: 12px; font-weight: 600; color: #6b6b6b;
-      min-width: 26px; padding-top: 2px; font-variant-numeric: tabular-nums;
+      font-size: 14px; font-weight: 600; color: #5c574d;
+      min-width: 30px; padding-top: 3px; font-variant-numeric: tabular-nums;
     }
-    .cc-article-content { flex: 1; }
+    .cc-article-content { flex: 1; min-width: 0; }
     .cc-article-title {
-      font-family: 'Lora', Georgia, serif; font-size: 15.5px; font-weight: 500;
-      line-height: 1.35; color: #1a1a1a; text-decoration: none; display: block; margin-bottom: 4px;
+      font-family: 'Lora', Georgia, serif; font-size: 18.5px; font-weight: 500;
+      line-height: 1.35; color: #141414; text-decoration: none; display: block; margin-bottom: 4px;
     }
-    .cc-article-title:hover { text-decoration: underline; text-decoration-color: #2C4A2E; }
-    .cc-article-meta { font-size: 12px; color: #6b6b6b; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    .cc-article-author { font-weight: 600; color: #6b6b6b; }
+    .cc-article-title:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    .cc-article-meta { font-size: 14px; color: #5c574d; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .cc-article-author { font-weight: 600; color: #141414; }
+    .cc-date-chip { font-size: 14px; color: #5c574d; }
 
-    /* Date chip */
-    .cc-date-chip {
-      font-size: 12px; color: #6b6b6b; font-weight: 600; letter-spacing: 0.04em;
-    }
-
-    /* Digest nav */
+    /* Day to day nav */
     .cc-digest-nav {
-      margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #e0ddd8;
+      margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #e3d6b8;
       display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
     }
-    .cc-digest-nav a {
-      font-size: 12.5px; color: #2C4A2E; text-decoration: none; font-weight: 600;
-    }
+    .cc-digest-nav a { font-size: 14.5px; color: #2C4A2E; text-decoration: none; font-weight: 600; }
     .cc-digest-nav a:hover { text-decoration: underline; }
 
-    /* Footer */
-    .cc-footer {
-      margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #e0ddd8;
-      text-align: center; font-size: 12px; color: #6b6b6b;
+    @media (max-width: 700px) {
+      body { font-size: 16px; }
+      .cc-lead-title { font-size: 25px; }
     }
-    .cc-footer a { color: #2C4A2E; text-decoration: none; font-weight: 600; }
-    .cc-footer a:hover { text-decoration: underline; }
   /* CC-A11Y:START */.cc-nav{padding-top:0;padding-bottom:0;}.cc-nav a,.cc-nav-dropdown-toggle{display:inline-flex;align-items:center;min-height:44px;}.cc-nav a.active,.cc-nav a[aria-current="page"],.cc-nav a.cc-nav-topics[aria-current="page"]{border-bottom:0;padding-bottom:0;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;}.cc-nav-dropdown-menu a{display:block;min-height:0;padding-top:10px;padding-bottom:10px;}.cc-breadcrumb a,.cc-footer a,.cc-footer-nav a,.cc-section-meta a,.cc-back,.cc-back-link,.cc-hub-jump a{display:inline-block;padding-top:3px;padding-bottom:3px;}.cc-hub-topic a{display:inline-block;padding:2px 0;}/* CC-A11Y:END */
 </style>
 </head>
@@ -195,32 +142,30 @@
 
   <header class="cc-header">
     <div class="cc-top-bar">
-      <a href="/" class="cc-back-link">← Christian Curator</a>
+      <a href="/" class="cc-back-link">← Today</a>
       <a href="/#cc-email-box" class="cc-subscribe-btn">Get the Daily Digest</a>
     </div>
     <div class="cc-masthead">
       <h1><a href="/" class="cc-site-name">Christian Curator</a></h1>
-      <p class="cc-tagline">The Christian conversation, in one place</p>
+      <p class="cc-tagline">Christian debates from every side</p>
     </div>
     <nav class="cc-nav">
       <a href="/">Today</a>
       <!-- CC-TOPICS-DROPDOWN:START -->
       <a class="cc-nav-topics" href="/topics/">Topics</a>
       <!-- CC-TOPICS-DROPDOWN:END -->
-      <div class="cc-nav-dropdown">
-        <button class="cc-nav-dropdown-toggle" style="color:#1a1a1a;">Resources</button>
-        <div class="cc-nav-dropdown-menu">
-          <a href="/about/">About</a>
-          <a href="/voices/">Voices</a>
-          <a href="/archive/" class="active">Archive</a>
-        </div>
-      </div>
+      <a href="/voices/">Voices</a>
+      <a href="/about/">About</a>
     </nav>
   </header>
 <main class="cc-prose">
 
 
   <div data-pagefind-body>
+
+    {#- The day's full Daily Pulse (frontend/pulse_block.py), above the board.
+        Empty on a day with no Pulse, so no box is printed. -#}
+    {{ pulse_html | default('', true) | safe }}
 
     {# Macro: render author · source · date byline #}
     {% macro byline(article, vbn=None) %}
@@ -242,8 +187,8 @@
 
     <!-- Today's digest -->
     {% if articles %}
-    <div class="cc-day-heading">
-      <div class="cc-day-label">Today&rsquo;s Best</div>
+    <div class="cc-day-heading" id="top-stories">
+      <h2 class="cc-day-label">Top Stories</h2>
       <div class="cc-day-date">{{ date_display }}</div>
     </div>
 
@@ -289,10 +234,14 @@
     </div>
     {% endif %}
 
+    {#- One anchored list per homepage section (frontend/archive_sections.py);
+        the homepage More links land on these ids. -#}
+    {{ sections_html | default('', true) | safe }}
+
     <!-- Yesterday's digest -->
     {% if yesterday_articles %}
-    <div class="cc-yesterday-heading">
-      <div class="cc-yesterday-label">Yesterday&rsquo;s Best</div>
+    <div class="cc-yesterday-heading" id="yesterday">
+      <h2 class="cc-yesterday-label">The Day Before</h2>
       {% if prev_date_display %}
       <div class="cc-yesterday-date">{{ prev_date_display }}</div>
       {% endif %}
@@ -315,25 +264,13 @@
 
   </div>
 
-  <!-- Navigation between days -->
-  <div class="cc-digest-nav">
-    {% if prev_date_iso %}
-      <a href="/archive/{{ prev_date_iso }}/">&larr; {{ prev_date_display }}</a>
-    {% else %}
-      <span></span>
-    {% endif %}
-    <a href="/">Back to home</a>
-    {% if next_date_iso %}
-      <a href="/archive/{{ next_date_iso }}/">{{ next_date_display }} &rarr;</a>
-    {% else %}
-      <span></span>
-    {% endif %}
-  </div>
+  {#- Previous day, all past editions, next day (frontend/__init__.py archive_day_nav). -#}
+  {{ day_nav_html | default('', true) | safe }}
 
   </main>
 <footer class="cc-footer">
-    <p><a href="/">Christian Curator</a> &middot; Curated perspectives, updated daily.</p>
-    <p style="margin-top:6px;"><a href="/about/">About</a> &middot; <a href="/#cc-email-box">Subscribe to the daily email</a></p>
+    <div class="cc-footer-name">Christian Curator</div>
+    <div class="cc-footer-tagline">The range of views, fairly told. Curated every day.</div>
   </footer>
 
 </div>

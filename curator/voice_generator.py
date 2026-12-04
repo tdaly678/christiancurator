@@ -18,6 +18,7 @@ from pathlib import Path
 from curator.ai_health import record_failure
 from curator.headline_voice import strip_dashes
 from frontend.a11y_css import A11Y_BLOCK
+from frontend.site_skin import apply_chrome  # noqa: E402
 from curator.voice_filters import is_voice_worthy, source_creates_voices
 
 DOCS_DIR = Path(__file__).parent.parent / "docs"
@@ -36,19 +37,14 @@ AVATAR_COLORS = [
     "#385e35", "#2a4a3a", "#506840", "#3b5e2e",
 ]
 
-# Fallback nav (pre-Topics). Used only if the canonical nav can't be read from
-# frontend/template.html. The canonical nav (Today + Topics link + Resources)
+# Fallback nav. Used only if the canonical nav can't be read from
+# frontend/template.html. The canonical nav (Today, Topics, Voices, About)
 # is the single source of truth and is loaded at import time below.
 _SIMPLE_NAV_HTML = """    <nav class="cc-nav">
       <a href="/">Today</a>
-      <div class="cc-nav-dropdown">
-        <button class="cc-nav-dropdown-toggle" style="color:#1a1a1a;">Resources</button>
-        <div class="cc-nav-dropdown-menu">
-          <a href="/about/">About</a>
-          <a href="/voices/" class="active">Voices</a>
-          <a href="/archive/">Archive</a>
-        </div>
-      </div>
+      <a class="cc-nav-topics" href="/topics/">Topics</a>
+      <a href="/voices/" class="active">Voices</a>
+      <a href="/about/">About</a>
     </nav>"""
 
 TEMPLATE_PATH = DOCS_DIR.parent / "frontend" / "template.html"
@@ -57,7 +53,7 @@ TEMPLATE_PATH = DOCS_DIR.parent / "frontend" / "template.html"
 def load_canonical_nav(active: str = "/voices/") -> tuple[str, str]:
     """Extract the canonical <nav class="cc-nav"> block and its Topics-link CSS
     from frontend/template.html so generated voice pages match the rest of the site
-    (Today + Topics link + Resources). `active` marks which top-level link/section
+    (Today, Topics, Voices, About). `active` marks which top-level link/section
     is current. Falls back to the simple nav if the template can't be read."""
     try:
         src = TEMPLATE_PATH.read_text(encoding="utf-8")
@@ -95,12 +91,12 @@ NAV_CSS = """
 
 HEADER_HTML = """  <header class="cc-header">
     <div class="cc-top-bar">
-      <a href="/" style="font-size:12px;color:#2C4A2E;text-decoration:none;font-weight:600;">← Home</a>
+      <a href="/" class="cc-back-link">← Today</a>
       <a class="cc-subscribe-btn" href="/#cc-email-box">Get the Daily Digest</a>
     </div>
     <div class="cc-masthead">
       <a href="/" class="cc-site-name">Christian Curator</a>
-      <p class="cc-tagline">The Christian conversation, in one place</p>
+      <p class="cc-tagline">Christian debates from every side</p>
     </div>
 {nav}
   </header>"""
@@ -111,9 +107,9 @@ FOOTER_HTML = """  <footer class="cc-footer">
       <a href="/about/">About</a>
       <a href="/digest/">Daily Digest</a>
       <a href="/voices/">Voices</a>
-      <a href="/archive/">Archive</a>
+      <a href="/archive/">Past editions</a>
     </div>
-    <div>The range of views, fairly told. Curated every day.</div>
+    <div class="cc-footer-tagline">The range of views, fairly told. Curated every day.</div>
   </footer>"""
 
 SITE_URL = "https://www.christiancurator.com"
@@ -483,7 +479,12 @@ def mark_noindex(slug: str, path: Path = NOINDEX_LIST_PATH) -> None:
         path.write_text(json.dumps(sorted(slugs | {slug}), indent=2) + "\n", encoding="utf-8")
 
 
-def render_bio_page(author: dict, index: int) -> str:
+def render_bio_page(*args, **kwargs) -> str:
+    """The page with the shared site chrome applied (frontend/site_skin.py)."""
+    return apply_chrome(_render_bio_page_raw(*args, **kwargs))
+
+
+def _render_bio_page_raw(author: dict, index: int) -> str:
     name = author["name"]
     slug = author["slug"]
     role = author.get("role", "")
@@ -626,7 +627,12 @@ def render_bio_page(author: dict, index: int) -> str:
 </html>"""
 
 
-def render_voices_index(authors: list) -> str:
+def render_voices_index(*args, **kwargs) -> str:
+    """The page with the shared site chrome applied (frontend/site_skin.py)."""
+    return apply_chrome(_render_voices_index_raw(*args, **kwargs))
+
+
+def _render_voices_index_raw(authors: list) -> str:
     """Re-render the /voices/ index page with the full sorted author list."""
     def sort_key(a):
         parts = re.sub(r'\b(Jr\.?|Sr\.?|PhD\.?)\b', '', a["name"], flags=re.IGNORECASE).strip().split()

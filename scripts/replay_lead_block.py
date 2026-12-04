@@ -3,7 +3,7 @@ replay_lead_block.py: rerun the homepage lead block offline for past editions.
 
 Builds each day's candidate pool from the article_history.json rows shown that
 day (the full scored pool is not committed), adds authors from that day's
-homepage in git, rebuilds the Daily Pulse from docs/daily/<date>/index.html,
+homepage in git, rebuilds the Daily Pulse from docs/archive/<date>/index.html,
 then prints the Lead and the email's top 8 (lead block, then the first board
 rows in email order) under the layout at a git ref ("before") and the working
 tree ("after"). Each row is tagged ideas / commentary / news / scandal and
@@ -53,14 +53,15 @@ def authors_from_homepage(commit: str) -> dict:
 
 
 def pulse_from_daily_page(day: str) -> dict | None:
-    path = ROOT / "docs" / "daily" / day / "index.html"
+    # Since Dec 3 2026 the Pulse sits on the day's edition page; /daily/ is a stub.
+    from frontend.pulse_block import extract_pulse
+    path = ROOT / "docs" / "archive" / day / "index.html"
     if not path.exists():
         return None
-    body = path.read_text()
-    m = re.search(r'<div class="cc-daily-body">(.*?)</div>', body, re.S)
-    if not m:
+    pulse = extract_pulse(path.read_text())
+    if not pulse:
         return None
-    paras = [p.strip() for p in re.findall(r"<p>(.*?)</p>", m.group(1), re.S)]
+    paras = pulse["paragraphs_html"]
     plain = [re.sub(r"<[^>]+>", "", p) for p in paras]
     return {"paragraphs_html": paras, "paragraphs_plain": plain, "slug": day}
 

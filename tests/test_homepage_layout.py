@@ -105,9 +105,12 @@ def test_more_links_present_and_point_at_real_pages(full_layout):
            "research": [{"url": f"https://r.example/{i}", "title": f"Study {i}", "source_name": "Pew"}
                         for i in range(6)]}
     html = render(lay)
-    for label in ("Church &amp; Theology", "Commentary &amp; Debate", "News"):
-        assert f'<a class="cc-more" href="/archive/2026-12-02/">More {label}</a>' in html
-    assert '<a class="cc-more" href="/archive/">More Worth Your Time</a>' in html
+    # Each More link lands on its section of the day's archive page
+    # (frontend/archive_sections.py; site refresh, Dec 2026).
+    for label, anchor in (("Church &amp; Theology", "church-theology"),
+                          ("Commentary &amp; Debate", "commentary-debate"), ("News", "news")):
+        assert f'<a class="cc-more" href="/archive/2026-12-02/#{anchor}">More {label}</a>' in html
+    assert '<a class="cc-more" href="/archive/2026-12-02/#worth-your-time">More Worth Your Time</a>' in html
     assert ">More Research &amp; Data</a>" in html
     assert html.count('class="cc-wyt-item"') == HOMEPAGE_PER_SECTION
     assert html.count('class="cc-research-item"') == HOMEPAGE_PER_SECTION
@@ -121,7 +124,7 @@ def test_more_links_present_and_point_at_real_pages(full_layout):
 def test_tagline_under_masthead(html):
     masthead = re.search(r'<div class="cc-masthead">.*?</div>', html, re.S).group(0)
     assert '<p class="cc-tagline">Christian debates from every side</p>' in masthead
-    assert "The Christian conversation, in one place</p>" not in masthead
+    assert "in one place</p>" not in masthead
 
 
 def test_updated_stamp_and_no_preview_banner(html):
@@ -132,7 +135,16 @@ def test_updated_stamp_and_no_preview_banner(html):
 
 def test_nav_markers_intact(html):
     assert "<!-- CC-TOPICS-DROPDOWN:START -->" in html and "<!-- CC-TOPICS-DROPDOWN:END -->" in html
-    assert 'class="cc-nav-dropdown"' in html
+
+
+def test_nav_is_four_plain_links_no_resources_dropdown(html):
+    """Tom, Dec 3 2026: Today | Topics | Voices | About; Archive is in the footer."""
+    nav = re.search(r'<nav class="cc-nav">.*?</nav>', html, re.S).group(0)
+    assert re.findall(r"<a\b[^>]*>\s*([^<]+?)\s*</a>", nav) == ["Today", "Topics", "Voices", "About"]
+    assert re.findall(r'<a\b[^>]*href="([^"]+)"', nav) == ["/", "/topics/", "/voices/", "/about/"]
+    assert "<button" not in nav and "cc-nav-dropdown" not in nav and "Resources" not in nav
+    footer = re.search(r"<footer.*?</footer>", html, re.S).group(0)
+    assert 'href="/archive/"' in footer
 
 
 def test_nav_first_item_is_today(html):

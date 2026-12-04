@@ -83,9 +83,12 @@ META_DIV_RE = re.compile(r'(<div class="cc-(article|lead|headline)-meta">)(.*?)(
 DOT = '<span class="cc-meta-dot">·</span>'
 
 
+from curator.author_names import base_name, split_authors  # noqa: E402
+
+
 def split_names(author: str) -> list[str]:
-    parts = re.split(r",|;|\s+and\s+|\s+&\s+", author or "", flags=re.IGNORECASE)
-    return [p.strip(" \t\n\r.") for p in parts if p.strip(" \t\n\r.")]
+    # A suffix ("Jr.", "PhD") stays with its name: curator/author_names.py.
+    return split_authors(author, ampersand=True)
 
 
 def same_byline(a: str, b: str) -> bool:
@@ -138,7 +141,7 @@ def byline_html(author: str, by_name: dict, kind: str) -> str:
     css = {"lead": "cc-author-link cc-lead-author"}.get(kind, "cc-author-link cc-article-author")
     out = []
     for name in split_names(author):
-        slug = by_name.get(name.lower(), "")
+        slug = by_name.get(name.lower(), "") or by_name.get(base_name(name).lower(), "")
         esc = html_mod.escape(name)
         out.append(f'<a href="/voices/{slug}/" class="{css}"><strong>{esc}</strong></a>' if slug
                    else f'<span class="{css}"><strong>{esc}</strong></span>')

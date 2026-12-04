@@ -27,6 +27,7 @@ from datetime import date
 from pathlib import Path
 
 from frontend.a11y_css import A11Y_BLOCK
+from frontend.site_skin import apply_chrome  # noqa: E402
 from curator.voice_generator import (
     FOOTER_HTML,
     HEADER_HTML,
@@ -273,7 +274,12 @@ BASE_CSS = """
     @media(max-width:600px){.cc-site-name{font-size:32px;}}"""
 
 
-def render_pilot_page(entry: dict, *, recent_html: str, voice_names: dict[str, str],
+def render_pilot_page(*args, **kwargs) -> str:
+    """The page with the shared site chrome applied (frontend/site_skin.py)."""
+    return apply_chrome(_render_pilot_page_raw(*args, **kwargs))
+
+
+def _render_pilot_page_raw(entry: dict, *, recent_html: str, voice_names: dict[str, str],
                       topic_names: dict[str, str], last_updated: str) -> str:
     slug, name = entry["slug"], entry["name"]
     title = page_title(entry)

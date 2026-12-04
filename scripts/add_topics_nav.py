@@ -5,7 +5,7 @@ add_topics_nav.py
 Write the "Topics" item into every nav bar site-wide.
 
 Layout after patch:
-  Today | Topics | Resources ▾
+  Today | Topics | Voices | About   (the Resources dropdown was removed Dec 3 2026)
 
 Topics is a plain link to the /topics/ hub on desktop and phones alike
 (Tom, Nov 20 2026: no dropdown, no featured topics). It is written between
@@ -115,8 +115,9 @@ def _patch_html(text: str) -> tuple[str, bool, bool]:
     # ── HTML: ensure Topics block is present & current ─────────────────────
     if HTML_BLOCK_RE.search(text):
         # Replace the existing block contents in place.
-        match = RESOURCES_DROPDOWN_RE.search(text)
-        indent = match.group("indent") if match else "      "
+        # Keep the block's own indent (there is no Resources dropdown to copy it from).
+        own = re.search(r"^([ \t]*)" + re.escape(HTML_START), text, re.M)
+        indent = own.group(1) if own else "      "
         new_block = build_topics_html(indent=indent)
         new_text = HTML_BLOCK_RE.sub(new_block.rstrip("\n") + "\n", text)
         if new_text != text:
@@ -246,7 +247,7 @@ def main() -> int:
             continue
 
         # Skip files that don't have the existing nav at all.
-        if "cc-nav-dropdown-toggle" not in text or ">Resources</button>" not in text:
+        if HTML_START not in text and ">Resources</button>" not in text:
             continue
 
         new_text, h_changed, c_changed = _patch_html(text)
@@ -266,7 +267,7 @@ def main() -> int:
     print(f"Scanned: {total} HTML files")
     print(f"  HTML inserted/updated: {html_patched}")
     print(f"  CSS  inserted/updated: {css_patched}")
-    print(f"  Skipped (no Resources anchor found): {skipped_no_anchor}")
+    print(f"  Skipped (no nav anchor found): {skipped_no_anchor}")
     print(f"frontend/__init__.py: html_changed={init_h}, css_changed={init_c}")
     return 0
 

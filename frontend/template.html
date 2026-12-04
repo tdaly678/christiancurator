@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- CC-FAVICON:START --><link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><!-- CC-FAVICON:END -->
-  <title>Christian Curator: The Christian Conversation, in One Place</title>
-  <meta name="description" content="The Christian conversation, in one place: news, commentary and theology from across the Christian web. The range of views, fairly told. Curated every day." />
+  <title>Christian Curator: Christian Debates from Every Side</title>
+  <meta name="description" content="Christian debates from every side: news, commentary and theology from across the Christian web. The range of views, fairly told. Curated every day." />
   <link rel="canonical" href="https://www.christiancurator.com/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Christian Curator" />
-  <meta property="og:title" content="Christian Curator: The Christian Conversation, in One Place" />
-  <meta property="og:description" content="The Christian conversation, in one place: news, commentary and theology from across the Christian web. The range of views, fairly told. Curated every day." />
+  <meta property="og:title" content="Christian Curator: Christian Debates from Every Side" />
+  <meta property="og:description" content="Christian debates from every side: news, commentary and theology from across the Christian web. The range of views, fairly told. Curated every day." />
   <meta property="og:url" content="https://www.christiancurator.com/" />
   <meta property="og:image" content="https://www.christiancurator.com/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -20,8 +20,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Christian Curator: The Christian Conversation, in One Place" />
-  <meta name="twitter:description" content="The Christian conversation, in one place. The range of views, fairly told. Curated every day." />
+  <meta name="twitter:title" content="Christian Curator: Christian Debates from Every Side" />
+  <meta name="twitter:description" content="Christian debates from every side. The range of views, fairly told. Curated every day." />
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -30,7 +30,7 @@
     "@type": "WebSite",
     "name": "Christian Curator",
     "url": "https://www.christiancurator.com/",
-    "description": "The Christian conversation, in one place. The range of views, fairly told. Curated every day.",
+    "description": "Christian debates from every side. The range of views, fairly told. Curated every day.",
     "publisher": {
       "@type": "Organization",
       "name": "Christian Curator"
@@ -321,14 +321,8 @@
       <!-- CC-TOPICS-DROPDOWN:START -->
       <a class="cc-nav-topics" href="/topics/">Topics</a>
       <!-- CC-TOPICS-DROPDOWN:END -->
-      <div class="cc-nav-dropdown">
-        <button class="cc-nav-dropdown-toggle">Resources</button>
-        <div class="cc-nav-dropdown-menu">
-          <a href="/about/">About</a>
-          <a href="/voices/">Voices</a>
-          <a href="/archive/">Archive</a>
-        </div>
-      </div>
+      <a href="/voices/">Voices</a>
+      <a href="/about/">About</a>
     </nav>
     <div class="cc-dateline">
       <span>{% if weekday is defined and weekday %}{{ weekday }}, {% endif %}{{ date }}</span>
@@ -363,7 +357,11 @@
 
   {#- Homepage display cap (frontend/layout.py HOMEPAGE_PER_SECTION). -#}
   {%- set n = per_section if per_section is defined and per_section else 5 -%}
-  {%- set day_archive = '/archive/' ~ today_iso ~ '/' if today_iso is defined and today_iso else '/archive/' -%}
+  {%- set has_day = today_iso is defined and today_iso -%}
+  {%- set day_archive = '/archive/' ~ today_iso ~ '/' if has_day else '/archive/' -%}
+  {#- Each More link lands on its section of the day's archive page. The ids
+      are frontend/archive_sections.py BOARD_ANCHORS and WORTH_YOUR_TIME_ANCHOR. -#}
+  {%- set more_anchor = {'church': 'church-theology', 'commentary': 'commentary-debate', 'news': 'news'} -%}
   {%- set has_pulse = daily_summary is defined and daily_summary and daily_summary.paragraphs_html -%}
 
   <!-- LEAD + DAILY PULSE -->
@@ -405,7 +403,7 @@
         <p>{{ p | safe }}</p>
         {% endfor %}
       </div>
-      {% if daily_summary.slug %}<a class="cc-more" href="/daily/{{ daily_summary.slug }}/">Read the full Pulse</a>{% endif %}
+      {% if daily_summary.slug %}<a class="cc-more" href="/archive/{{ daily_summary.slug }}/#daily-pulse">Read the full Pulse</a>{% endif %}
     </aside>
     {% endif %}
   </section>
@@ -447,7 +445,7 @@
         </li>
         {% endfor %}
       </ul>
-      <a class="cc-more" href="{{ day_archive }}">More {{ col.label | e }}</a>
+      <a class="cc-more" href="{{ day_archive }}{% if has_day and more_anchor.get(col.key) %}#{{ more_anchor[col.key] }}{% endif %}">More {{ col.label | e }}</a>
     </section>
     {% endfor %}
 
@@ -466,7 +464,7 @@
         </li>
         {% endfor %}
       </ol>
-      <a class="cc-more" href="/archive/">More Worth Your Time</a>
+      <a class="cc-more" href="{{ day_archive }}{% if has_day %}#worth-your-time{% endif %}">More Worth Your Time</a>
     </section>
     {% endif %}
 
@@ -727,7 +725,7 @@
       <a href="/about/">About</a>
       <a href="/digest/">Daily Digest</a>
       <a href="/voices/">Voices</a>
-      <a href="/archive/">Archive</a>
+      <a href="/archive/">Past editions</a>
       <a href="#cc-email-box">Subscribe</a>
     </nav>
     {% if footer_topics is defined and footer_topics %}

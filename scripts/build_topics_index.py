@@ -43,6 +43,7 @@ PAGE_URL = f"{SITE}/topics/"
 sys.path.insert(0, str(REPO_ROOT))
 from frontend.topics_hub import hub_sections  # noqa: E402
 from frontend.a11y_css import A11Y_BLOCK  # noqa: E402
+from frontend.site_skin import apply_chrome  # noqa: E402
 
 TITLE = "Topics | Christian Curator"
 DESCRIPTION = ("Every Christian Curator topic guide in one place: Scripture, doctrine, "
@@ -227,12 +228,12 @@ PAGE = """<!DOCTYPE html>
 <div class="cc-root">
   <header class="cc-header">
     <div class="cc-top-bar">
-      <a href="/" class="cc-back-link">&larr; Christian Curator</a>
+      <a href="/" class="cc-back-link">&larr; Today</a>
       <a href="/#cc-email-box" class="cc-subscribe-btn">Get the Daily Digest</a>
     </div>
     <div class="cc-masthead">
       <p class="cc-site"><a href="/" class="cc-site-name">Christian Curator</a></p>
-      <p class="cc-tagline">The Christian conversation, in one place</p>
+      <p class="cc-tagline">Christian debates from every side</p>
     </div>
 {nav_block}
   </header>
@@ -254,7 +255,7 @@ PAGE = """<!DOCTYPE html>
   </main>
 
   <footer class="cc-footer">
-    <p><a href="/">Christian Curator</a> &middot; <a href="/about/">About</a> &middot; <a href="/voices/">Voices</a> &middot; <a href="/archive/">Archive</a> &middot; <a href="/#cc-email-box">Subscribe to the daily email</a></p>
+    <p><a href="/">Christian Curator</a> &middot; <a href="/about/">About</a> &middot; <a href="/voices/">Voices</a> &middot; <a href="/archive/">Past editions</a> &middot; <a href="/#cc-email-box">Subscribe to the daily email</a></p>
     <p style="margin-top:6px;">&copy; {year} Christian Curator</p>
   </footer>
 </div>
@@ -322,7 +323,12 @@ PAGE = """<!DOCTYPE html>
 """
 
 
-def render_page(sections: list[dict]) -> str:
+def render_page(*args, **kwargs) -> str:
+    """The page with the shared site chrome applied (frontend/site_skin.py)."""
+    return apply_chrome(_render_page_raw(*args, **kwargs))
+
+
+def _render_page_raw(sections: list[dict]) -> str:
     return PAGE.format(
         title=esc(TITLE),
         description=esc(DESCRIPTION),

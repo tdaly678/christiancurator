@@ -30,6 +30,7 @@ sys.path.insert(0, str(REPO_ROOT))
 
 from curator.voice_generator import load_canonical_nav, avatar_color  # noqa: E402
 from frontend.a11y_css import A11Y_BLOCK  # noqa: E402
+from frontend.site_skin import apply_chrome  # noqa: E402
 
 DOCS_DIR = REPO_ROOT / "docs"
 VOICES_DIR = DOCS_DIR / "voices"
@@ -221,7 +222,12 @@ def sibling_chips(current_slug: str, groups: dict[str, list[dict]]) -> str:
     return "\n        ".join(chips)
 
 
-def render_hub(cat: dict, members: list[dict], groups: dict[str, list[dict]]) -> str:
+def render_hub(*args, **kwargs) -> str:
+    """The page with the shared site chrome applied (frontend/site_skin.py)."""
+    return apply_chrome(_render_hub_raw(*args, **kwargs))
+
+
+def _render_hub_raw(cat: dict, members: list[dict], groups: dict[str, list[dict]]) -> str:
     nav_html, nav_css = load_canonical_nav(active="/voices/")
     cards = "".join(render_card(v, i) for i, v in enumerate(members))
     today = date.today().strftime("%B %d, %Y")
@@ -288,11 +294,11 @@ def render_hub(cat: dict, members: list[dict], groups: dict[str, list[dict]]) ->
   <header class="cc-header">
     <div class="cc-top-bar">
       <span>{today}</span>
-      <a class="cc-subscribe-btn" href="/#subscribe">Subscribe</a>
+      <a class="cc-subscribe-btn" href="/#cc-email-box">Get the Daily Digest</a>
     </div>
     <div class="cc-masthead">
       <a class="cc-site-name" href="/">Christian Curator</a>
-      <p class="cc-tagline">The Christian conversation, in one place</p>
+      <p class="cc-tagline">Christian debates from every side</p>
     </div>
     {nav_html}
   </header>
@@ -317,7 +323,7 @@ def render_hub(cat: dict, members: list[dict], groups: dict[str, list[dict]]) ->
   </main>
   <footer class="cc-footer">
     <span>© Christian Curator</span>
-    <span><a href="/about/">About</a> · <a href="/topics/">Topics</a> · <a href="/voices/">Voices</a> · <a href="/archive/">Archive</a></span>
+    <span><a href="/about/">About</a> · <a href="/topics/">Topics</a> · <a href="/voices/">Voices</a> · <a href="/archive/">Past editions</a></span>
   </footer>
 </div>
 </body>

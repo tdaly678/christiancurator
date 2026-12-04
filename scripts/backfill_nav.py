@@ -1,15 +1,21 @@
 """
-backfill_nav.py — Inject canonical <nav class="cc-nav"> into pages
-that pre-date the Topics + Resources dropdowns.
+backfill_nav.py: inject the canonical <nav class="cc-nav"> into pages whose
+nav is missing an item.
+
+The canonical nav (frontend/archive_template.html) is four plain links: Today
+(/), Topics (/topics/; the Topics dropdown was removed on Nov 20 2026), Voices
+and About (the Resources dropdown was removed on Dec 3 2026; Archive is in the
+footer). needs_backfill() uses check_nav_consistency.check_nav(), so a page
+that passes the check is never rewritten.
 
 Targets:
-  1. docs/archive/YYYY-MM-DD/index.html   (active = Archive)
-  2. docs/archive/index.html              (active = Archive)
+  1. docs/archive/YYYY-MM-DD/index.html   (no active item)
+  2. docs/archive/index.html              (no active item)
   3. docs/voices/<slug>/index.html        (active = Voices)
 
 Two scenarios per file:
-  A. Existing <nav class="cc-nav">…</nav> block — replace in place.
-  B. No nav block at all — insert before </header>.
+  A. Existing <nav class="cc-nav">…</nav> block: replace in place.
+  B. No nav block at all: insert before </header>.
 
 Usage:
     python scripts/backfill_nav.py
@@ -23,6 +29,10 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from check_nav_consistency import check_nav  # noqa: E402
+
 DOCS = REPO_ROOT / "docs"
 TEMPLATE = REPO_ROOT / "frontend" / "archive_template.html"
 
@@ -47,13 +57,7 @@ def adjust_active(nav: str, page_kind: str) -> str:
         r'\1',
         nav,
     )
-    if page_kind in ("archive", "archive_index"):
-        nav = nav.replace(
-            '<a href="/archive/">',
-            '<a href="/archive/" class="active">',
-            1,
-        )
-    elif page_kind == "voices":
+    if page_kind == "voices":
         nav = nav.replace(
             '<a href="/voices/">',
             '<a href="/voices/" class="active">',
@@ -85,12 +89,8 @@ def needs_backfill(html: str) -> bool:
     m = NAV_RE.search(html)
     if not m:
         return True
-    block = m.group(0)
-    has_topics = bool(re.search(r"<button[^>]*>\s*Topics\s*</button>", block, re.I))
-    has_resources = bool(re.search(r"<button[^>]*>\s*Resources\s*</button>", block, re.I))
-    # The validator requires a double-quoted Today link (single-quoted form is rejected).
-    has_canonical_today = bool(re.search(r'<a\s+href="/"[^>]*>\s*Today\s*</a>', block, re.I))
-    return not (has_topics and has_resources and has_canonical_today)
+    # Same rules as the guardrail: Today, Topics, Voices, About; no Resources dropdown.
+    return bool(check_nav(m.group(0)))
 
 
 def main() -> int:
@@ -110,6 +110,11 @@ def main() -> int:
         html = path.read_text(encoding="utf-8")
         new_nav = adjust_active(canonical, kind)
 
+        # Redirect stubs (merged or retired voices) have no site header at all.
+        if not HEADER_END_RE.search(html):
+            skipped.append(path)
+            continue
+
         if not needs_backfill(html):
             skipped.append(path)
             continue
@@ -121,7 +126,7 @@ def main() -> int:
                 continue
             rewritten.append(path)
         else:
-            # No nav at all — inject before </header>
+            # No nav at all: inject before </header>
             insertion = "    " + new_nav + "\n  "
             new_html, n = HEADER_END_RE.subn(
                 insertion + "</header>", html, count=1
@@ -136,7 +141,7 @@ def main() -> int:
 
     print(f"Rewritten (replaced existing nav): {len(rewritten)}")
     print(f"Inserted  (no nav was present):    {len(inserted)}")
-    print(f"Skipped   (already canonical):     {len(skipped)}")
+    print(f"Skipped   (canonical, or a stub):  {len(skipped)}")
     print(f"Failed:                            {len(failed)}")
 
     if failed:
