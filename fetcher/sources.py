@@ -61,6 +61,15 @@ SOURCES = [
         # episode, Arla Eicher on roundups). Bylines come from the page;
         # podcast episodes are media items, never bylines.
         "byline_from_page": True,
+        # When the page cannot be read (the GitHub runner is refused on most
+        # mornings), the feed author is kept unless it is one of these: the
+        # editors who post other writers' pieces. In the archive every wrong
+        # feed credit but one (Dec 3 and 4 2026 sweeps, 662 pieces) was one of
+        # these names. They may write too; a later page read restores those.
+        "posting_accounts": [
+            "Keegan Martin", "Arla Eicher", "Travis Kircher", "Stephen Kloosterman",
+            "Daniel Devine", "Dan Perkins", "Bekah McCallum", "Bekah Bernhardt",
+        ],
         "media_url_pattern": r"wng\.org/podcasts/",
         "media_format": "podcast",
     },
