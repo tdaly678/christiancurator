@@ -73,7 +73,7 @@ def write_report(daily_summary_ok: bool) -> dict:
 
     lines = []
     if not daily_summary_ok:
-        lines.append("Daily Pulse summary was NOT generated — no /daily/ page today.")
+        lines.append("Daily Pulse summary was NOT generated: today's edition page has no Pulse.")
     for step, f in _failures.items():
         lines.append(f"{step}: {f['count']} failure(s) [{f['kind']}] — {HINTS[f['kind']]}")
 

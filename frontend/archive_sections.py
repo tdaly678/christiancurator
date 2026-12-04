@@ -102,13 +102,21 @@ def _byline(a: dict, voices: dict) -> str:
     return ' <span class="cc-meta-dot">·</span> '.join(bits)
 
 
-def render_sections(sections: list[dict], voices: dict | None = None) -> str:
-    """The marker block: a jump line, then one anchored list per section."""
+PULSE_JUMP = '<a href="#daily-pulse">Daily Pulse</a>'
+
+
+def render_sections(sections: list[dict], voices: dict | None = None, pulse: bool = False) -> str:
+    """The marker block: a jump line, then one anchored list per section.
+
+    ``pulse`` adds a jump link to the day's Daily Pulse at the top of the page.
+    """
     if not sections:
         return SECTIONS_START + SECTIONS_END
     lines = [SECTIONS_START,
              '<nav class="cc-arch-jump" aria-label="Sections on this page">',
              '<span class="cc-arch-jump-label">On this page</span>']
+    if pulse:
+        lines.append(PULSE_JUMP)
     lines += [f'<a href="#{s["id"]}">{html.escape(s["label"])}</a>' for s in sections]
     lines.append("</nav>")
     for i, s in enumerate(sections):

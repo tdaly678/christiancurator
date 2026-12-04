@@ -34,6 +34,7 @@ from zoneinfo import ZoneInfo
 from dotenv import load_dotenv
 
 from curator.email_skip_dates import EMAIL_SKIP_DATES
+from frontend.pulse_block import PULSE_ANCHOR, retarget_pulse_links
 
 load_dotenv()
 
@@ -524,12 +525,13 @@ def _render_pulse(daily_summary: dict | None) -> str:
     slug = daily_summary.get("slug") or date.today().isoformat()
     body = "".join(
         f'<p style="margin:0 0 12px;font-family:Georgia,\'Times New Roman\',serif;'
-        f'font-size:15px;line-height:1.6;color:#333;">{_tag_site_hrefs(p, "pulse")}</p>'
+        f'font-size:15px;line-height:1.6;color:#333;">{_tag_site_hrefs(retarget_pulse_links(p), "pulse")}</p>'
         for p in paragraphs
     )
-    # The fallback Pulse has no /daily/ page behind it.
+    # The full Pulse sits at the top of the day's edition page. The fallback
+    # Pulse is email only, so it gets no link.
     more = "" if daily_summary.get("fallback") else f"""
-      <a href="{_site_link(f"{SITE_URL}/daily/{slug}/", "pulse")}"
+      <a href="{_site_link(f"{SITE_URL}/archive/{slug}/#{PULSE_ANCHOR}", "pulse")}"
          style="font-size:12px;color:#2C4A2E;font-weight:700;text-decoration:none;">
         Read today&rsquo;s Pulse on the site &rarr;
       </a>"""

@@ -11,6 +11,7 @@ from curator.original_titles import article_original_title, byline_title
 from frontend.a11y_css import A11Y_BLOCK
 from frontend.archive_sections import archive_sections, render_sections
 from frontend.favicon import FAVICON_LINKS
+from frontend.pulse_block import daily_index_stub, daily_redirect_stub, page_has_pulse, render_pulse_block
 from frontend.site_skin import SUPPORTING_LINE, TAGLINE, apply_chrome
 import hashlib
 import json
@@ -287,7 +288,8 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
         f.write(html)
     print(f"  Rendered HTML to {OUTPUT_HTML}")
 
-    # Render the standalone daily summary page if we have one
+    # /daily/YYYY-MM-DD/ is a redirect stub: the Pulse is printed on the day's
+    # edition page (render_archive_page below).
     if daily_summary:
         render_daily_page(daily_summary, env, matched_topics=matched_topics)
 
@@ -296,13 +298,10 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
 
     # Render the daily archive snapshot and update the archive index
     render_archive_page(articles, template_pairings, env, yesterday_articles=yesterday_articles or [],
-                        layout=layout)
+                        layout=layout, daily_summary=daily_summary, matched_topics=matched_topics)
     render_archive_index(env)
 
-    # Backfill prev/next + crosslinks on pages predating this feature
-    _backfill_crosslinks()
-
-    # Regenerate sitemap to include all daily and archive pages
+    # Regenerate the sitemaps (the day's edition page is in sitemap-archive.xml)
     regenerate_sitemap()
 
     return layout
@@ -372,111 +371,48 @@ def _slug_to_display(slug: str) -> str:
         return slug
 
 
-def render_daily_page(daily_summary: dict, env: Environment, matched_topics: list = None):
-    """Render a standalone daily pulse page to docs/daily/YYYY-MM-DD/index.html."""
-    DAILY_DIR.mkdir(parents=True, exist_ok=True)
+def render_daily_page(daily_summary: dict, env: Environment = None, matched_topics: list = None):
+    """Write the redirect stub at docs/daily/YYYY-MM-DD/index.html.
+
+    Until Dec 3 2026 this was a second full page holding the Pulse. The Pulse
+    now sits at the top of the day's edition page, /archive/YYYY-MM-DD/
+    (render_archive_page), and the old address only points there: meta
+    refresh, canonical link and a visible link (frontend/pulse_block.py).
+    """
     slug = daily_summary["slug"]
     page_dir = DAILY_DIR / slug
     page_dir.mkdir(parents=True, exist_ok=True)
-
-    # Compute prev/next slugs from existing daily pages
-    existing = sorted([
-        p.name for p in DAILY_DIR.iterdir()
-        if p.is_dir() and len(p.name) == 10 and p.name != slug
-    ])
-    all_slugs = sorted(existing + [slug])
-    idx = all_slugs.index(slug)
-    prev_slug = all_slugs[idx - 1] if idx > 0 else None
-    next_slug = all_slugs[idx + 1] if idx < len(all_slugs) - 1 else None
-
-    template = env.get_template("daily_template.html")
-    html = template.render(
-        **daily_summary,
-        prev_slug=prev_slug,
-        prev_date=_slug_to_display(prev_slug) if prev_slug else None,
-        next_slug=next_slug,
-        next_date=_slug_to_display(next_slug) if next_slug else None,
-        archive_date_iso=slug,  # archive is always generated in the same pipeline run
-        matched_topics=matched_topics or [],
-    )
-
     output_path = page_dir / "index.html"
-    with open(output_path, "w", encoding="utf-8") as f:
-        f.write(apply_chrome(html))
-    print(f"  Rendered daily page to {output_path}")
-
-    # Back-patch the previous daily page so its "next" link now points to today
-    if prev_slug:
-        _patch_daily_next_link(prev_slug, slug, _slug_to_display(slug))
-
-
-def _patch_daily_next_link(target_slug: str, next_slug: str, next_display: str):
-    """Re-patch an existing daily page to add or update its prev/next nav block."""
-    page_path = DAILY_DIR / target_slug / "index.html"
-    if not page_path.exists():
-        return
-
-    # Recompute prev for the target page
-    all_slugs = sorted([
-        p.name for p in DAILY_DIR.iterdir()
-        if p.is_dir() and len(p.name) == 10
-    ])
-    idx = all_slugs.index(target_slug) if target_slug in all_slugs else -1
-    prev_slug = all_slugs[idx - 1] if idx > 0 else None
-
-    prev_html = (
-        f'<a href="/daily/{prev_slug}/">← {_slug_to_display(prev_slug)}</a>'
-        if prev_slug else ''
-    )
-    next_html = f'<a href="/daily/{next_slug}/">{next_display} →</a>'
-    has_archive = (ARCHIVE_DIR / target_slug / "index.html").exists()
-    archive_line = (
-        f'\n      <p class="cc-archive-crosslink">'
-        f'<a href="/archive/{target_slug}/">See the articles from this day →</a></p>'
-        if has_archive else ""
-    )
-
-    new_nav = (
-        f'<div class="cc-daily-nav">\n'
-        f'        <span>{prev_html}</span>\n'
-        f'        <span>{next_html}</span>\n'
-        f'      </div>{archive_line}'
-    )
-
-    content = page_path.read_text(encoding="utf-8")
-    nav_pattern = re.compile(r'<div class="cc-daily-nav">.*?</div>', re.DOTALL)
-    if nav_pattern.search(content):
-        # Replace existing nav div (but preserve any archive crosslink that follows)
-        new_content = nav_pattern.sub(
-            f'<div class="cc-daily-nav">\n'
-            f'        <span>{prev_html}</span>\n'
-            f'        <span>{next_html}</span>\n'
-            f'      </div>',
-            content, count=1
-        )
-    else:
-        # Insert before the cc-back link
-        new_content = content.replace(
-            '      <a class="cc-back"',
-            f'      {new_nav}\n\n      <a class="cc-back"',
-            1
-        )
-
-    page_path.write_text(new_content, encoding="utf-8")
-    print(f"  Updated daily nav on {page_path}")
+    has_pulse = bool(daily_summary.get("paragraphs_html")) and not daily_summary.get("fallback")
+    output_path.write_text(daily_redirect_stub(slug, pulse=has_pulse), encoding="utf-8")
+    print(f"  Wrote daily redirect stub to {output_path}")
+    # /daily/ itself sends the reader to Past editions, so the old section
+    # address never 404s.
+    index_path = DAILY_DIR / "index.html"
+    if not index_path.exists() or index_path.read_text(encoding="utf-8") != daily_index_stub():
+        index_path.write_text(daily_index_stub(), encoding="utf-8")
 
 
-# The block archive_day_nav() writes, or the older cc-archive-nav block (which
-# may hold a nested Daily Pulse div).
+def edition_has_pulse(day_iso: str) -> bool:
+    """True when the day's published edition page carries a Daily Pulse."""
+    path = ARCHIVE_DIR / day_iso / "index.html"
+    try:
+        return page_has_pulse(path.read_text(encoding="utf-8"))
+    except OSError:
+        return False
+
+
+# The block archive_day_nav() writes (with the Daily Pulse link it carried
+# until the Pulse moved onto the page itself), or the older cc-archive-nav
+# block (which may hold a nested Daily Pulse div).
 DAY_NAV_RE = re.compile(
     r'<div class="cc-digest-nav">.*?</div>(?:\s*<p class="cc-archive-nav-pulse">.*?</p>)?'
     r'|<div class="cc-archive-nav">(?:(?!<div).)*?(?:<div class="cc-archive-nav-pulse">.*?</div>\s*)?</div>',
     re.DOTALL)
 
 
-def archive_day_nav(day_iso: str, prev_iso: str | None, next_iso: str | None,
-                    has_pulse: bool = False) -> str:
-    """Previous day / all archives / next day, plus the day's Daily Pulse link."""
+def archive_day_nav(day_iso: str, prev_iso: str | None, next_iso: str | None) -> str:
+    """Previous day / all past editions / next day."""
     def link(iso, arrow_left):
         if not iso:
             return "<span></span>"
@@ -484,15 +420,11 @@ def archive_day_nav(day_iso: str, prev_iso: str | None, next_iso: str | None,
         text = f"&larr; {label}" if arrow_left else f"{label} &rarr;"
         return f'<a href="/archive/{iso}/">{text}</a>'
 
-    out = ('<div class="cc-digest-nav">\n'
-           f'    {link(prev_iso, True)}\n'
-           '    <a href="/archive/">All archives</a>\n'
-           f'    {link(next_iso, False)}\n'
-           '  </div>')
-    if has_pulse:
-        out += (f'\n  <p class="cc-archive-nav-pulse"><a href="/daily/{day_iso}/">'
-                'Read the Daily Pulse for this day &rarr;</a></p>')
-    return out
+    return ('<div class="cc-digest-nav">\n'
+            f'    {link(prev_iso, True)}\n'
+            '    <a href="/archive/">All past editions</a>\n'
+            f'    {link(next_iso, False)}\n'
+            '  </div>')
 
 
 def archive_day_isos() -> list[str]:
@@ -519,8 +451,7 @@ def refresh_archive_day_nav(day_iso: str, days: list[str] | None = None, write: 
         return False
     i = days.index(day_iso)
     nav = archive_day_nav(day_iso, days[i - 1] if i else None,
-                          days[i + 1] if i + 1 < len(days) else None,
-                          (DAILY_DIR / day_iso / "index.html").exists())
+                          days[i + 1] if i + 1 < len(days) else None)
     content = path.read_text(encoding="utf-8")
     new = DAY_NAV_RE.sub(lambda m: nav, content, count=1)
     if new == content:
@@ -531,11 +462,15 @@ def refresh_archive_day_nav(day_iso: str, days: list[str] | None = None, write: 
 
 
 def render_archive_page(articles: list[dict], pairings: list[dict], env: Environment,
-                        yesterday_articles: list[dict] = None, layout: dict = None):
-    """Render a daily archive snapshot to docs/archive/YYYY-MM-DD/index.html.
+                        yesterday_articles: list[dict] = None, layout: dict = None,
+                        daily_summary: dict = None, matched_topics: list = None):
+    """Render the day's edition page to docs/archive/YYYY-MM-DD/index.html.
 
-    ``layout`` is the homepage layout: each of its sections becomes an
-    anchored list here, which is where the homepage More links land.
+    One page per day: the full Daily Pulse (``daily_summary``, the same dict
+    the homepage and email use) at ``#daily-pulse``, then the board. A day
+    with no Pulse prints the board only. ``layout`` is the homepage layout:
+    each of its sections becomes an anchored list here, which is where the
+    homepage More links land.
     """
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -569,8 +504,11 @@ def render_archive_page(articles: list[dict], pairings: list[dict], env: Environ
         except ValueError:
             prev_date_iso = None
 
-    # Link to the daily pulse page for this date if one exists
-    has_daily_pulse = (DAILY_DIR / date_iso / "index.html").exists()
+    # The day's full Pulse. The email's one-line fallback is not a Pulse.
+    summary = daily_summary if daily_summary and not daily_summary.get("fallback") else {}
+    pulse_html = render_pulse_block(summary.get("paragraphs_html"), date_iso,
+                                    related_days=summary.get("related_days"),
+                                    matched_topics=matched_topics)
 
     voices_by_name = load_voices_by_name()
     template = env.get_template("archive_template.html")
@@ -584,10 +522,10 @@ def render_archive_page(articles: list[dict], pairings: list[dict], env: Environ
         prev_date_display=prev_date_display,
         next_date_iso=None,
         next_date_display=None,
-        daily_slug=date_iso if has_daily_pulse else None,
+        pulse_html=pulse_html,
         voices_by_name=voices_by_name,
-        sections_html=render_sections(archive_sections(layout), voices_by_name),
-        day_nav_html=archive_day_nav(date_iso, prev_date_iso, None, has_daily_pulse),
+        sections_html=render_sections(archive_sections(layout), voices_by_name, pulse=bool(pulse_html)),
+        day_nav_html=archive_day_nav(date_iso, prev_date_iso, None),
     )
 
     page_dir = ARCHIVE_DIR / date_iso
@@ -795,102 +733,6 @@ def _backfill_archive_meta():
             print(f"  Warning: could not backfill meta for {day_dir.name}: {e}")
 
 
-def _backfill_crosslinks():
-    """Backfill prev/next + archive links on existing daily pages that predate this feature,
-    and add daily pulse links to existing archive pages that are missing them."""
-
-    # --- Daily pages: add prev/next nav + archive crosslink ---
-    if not DAILY_DIR.exists():
-        return
-    all_daily_slugs = sorted([
-        p.name for p in DAILY_DIR.iterdir()
-        if p.is_dir() and len(p.name) == 10 and (p / "index.html").exists()
-    ])
-
-    patched_daily = 0
-    for idx, slug in enumerate(all_daily_slugs):
-        page_path = DAILY_DIR / slug / "index.html"
-        content = page_path.read_text(encoding="utf-8")
-        if 'cc-daily-nav' in content:
-            continue  # already has nav from new template
-
-        prev_slug = all_daily_slugs[idx - 1] if idx > 0 else None
-        next_slug = all_daily_slugs[idx + 1] if idx < len(all_daily_slugs) - 1 else None
-        has_archive = (ARCHIVE_DIR / slug / "index.html").exists()
-
-        prev_html = (
-            f'<a href="/daily/{prev_slug}/">← {_slug_to_display(prev_slug)}</a>'
-            if prev_slug else ''
-        )
-        next_html = (
-            f'<a href="/daily/{next_slug}/">{_slug_to_display(next_slug)} →</a>'
-            if next_slug else ''
-        )
-        nav_html = (
-            f'<div class="cc-daily-nav">\n'
-            f'        <span>{prev_html}</span>\n'
-            f'        <span>{next_html}</span>\n'
-            f'      </div>'
-        )
-        if has_archive:
-            nav_html += (
-                f'\n      <p class="cc-archive-crosslink">'
-                f'<a href="/archive/{slug}/">See the articles from this day →</a></p>'
-            )
-
-        if '      <a class="cc-back"' in content:
-            new_content = content.replace(
-                '      <a class="cc-back"',
-                f'      {nav_html}\n\n      <a class="cc-back"',
-                1
-            )
-            page_path.write_text(new_content, encoding="utf-8")
-            patched_daily += 1
-
-    if patched_daily:
-        print(f"  Backfilled crosslinks on {patched_daily} daily page(s).")
-
-    # --- Archive pages: add daily pulse link to nav if missing ---
-    if not ARCHIVE_DIR.exists():
-        return
-
-    patched_archive = 0
-    nav_pattern = re.compile(r'(<div class="cc-archive-nav">)(.*?)(</div>)', re.DOTALL)
-    for day_dir in sorted(ARCHIVE_DIR.iterdir()):
-        if not day_dir.is_dir() or not (day_dir / "index.html").exists():
-            continue
-        try:
-            date.fromisoformat(day_dir.name)
-        except ValueError:
-            continue
-        slug = day_dir.name
-        if not (DAILY_DIR / slug / "index.html").exists():
-            continue  # no daily pulse for this date
-
-        page_path = day_dir / "index.html"
-        content = page_path.read_text(encoding="utf-8")
-        if 'cc-archive-nav-pulse' in content:
-            continue  # already has the link
-
-        pulse_div = (
-            f'<div class="cc-archive-nav-pulse">'
-            f'<a href="/daily/{slug}/">Read the editorial pulse for this day →</a>'
-            f'</div>\n    '
-        )
-        m = nav_pattern.search(content)
-        if m:
-            new_content = (
-                content[:m.start(3)] +
-                '\n      ' + pulse_div +
-                content[m.start(3):]
-            )
-            page_path.write_text(new_content, encoding="utf-8")
-            patched_archive += 1
-
-    if patched_archive:
-        print(f"  Backfilled daily pulse links on {patched_archive} archive page(s).")
-
-
 def render_archive_index(env: Environment):
     """Regenerate docs/archive/index.html — a filterable chronological listing of all archive days."""
     ARCHIVE_DIR.mkdir(parents=True, exist_ok=True)
@@ -927,6 +769,7 @@ def render_archive_index(env: Environment):
         all_sources.update(sources)
         all_tags.update(tags)
         days.append({
+            "pulse":    edition_has_pulse(day_dir.name),
             "iso":      day_dir.name,
             "display":  d.strftime("%B %-d, %Y"),
             "weekday":  d.strftime("%A"),
@@ -970,8 +813,8 @@ def render_archive_index(env: Environment):
         '  <meta charset="UTF-8" />',
         '  <meta name="viewport" content="width=device-width, initial-scale=1.0" />',
         '  ' + FAVICON_LINKS,
-        '  <title>Archive | Christian Curator</title>',
-        '  <meta name="description" content="Browse all past issues of Christian Curator, a daily digest of evangelical Christian news, theology, and culture." />',
+        '  <title>Past Editions | Christian Curator</title>',
+        '  <meta name="description" content="Every past edition of Christian Curator. Each one has the Daily Pulse, when there was one, and every story from that day." />',
         '  <link rel="canonical" href="https://www.christiancurator.com/archive/" />',
         '  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3NJ5DSPFXL"></script>',
         '  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-3NJ5DSPFXL");</script>',
@@ -1006,6 +849,7 @@ def render_archive_index(env: Environment):
         '    .cc-day-link:hover .cc-day-display{text-decoration:underline;text-decoration-color:#2C4A2E;}',
         '    .cc-day-weekday{font-size:12px;color:#6b6b6b;min-width:60px;}',
         '    .cc-day-display{font-family:"Lora",Georgia,serif;font-size:15px;font-weight:500;}',
+        '    .cc-day-pulse{margin-left:auto;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#2C4A2E;white-space:nowrap;}',
         '    .cc-result-group{margin-bottom:2rem;}',
         '    .cc-result-date{font-size:10px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#2C4A2E;padding-bottom:0.5rem;border-bottom:1px solid #e0ddd8;margin-bottom:0.75rem;}',
         '    .cc-result-date a{color:#2C4A2E;text-decoration:none;}',
@@ -1060,8 +904,8 @@ def render_archive_index(env: Environment):
         '        <a href="/about/">About</a>',
         '      </nav>',
         '    </header>',
-        '    <h1>Archive</h1>',
-        '    <p class="cc-archive-intro">Browse past issues of Christian Curator by day, or filter by author, tag or outlet.</p>',
+        '    <h1>Past editions</h1>',
+        '    <p class="cc-archive-intro">Each edition includes the Daily Pulse, when there was one, and every story from that day. Browse by day, or filter by author, tag or outlet.</p>',
         '    <div class="cc-filter-bar">',
         '      <select id="cc-filter-author" onchange="ccApplyFilters()">',
         '        <option value="">All Authors</option>',
@@ -1090,7 +934,8 @@ def render_archive_index(env: Environment):
                 f'        <a href="/archive/{day["iso"]}/" class="cc-day-link">'
                 f'<span class="cc-day-weekday">{day["weekday"]}</span>'
                 f'<span class="cc-day-display">{day["display"]}</span>'
-                f'</a>'
+                + ('<span class="cc-day-pulse">Daily Pulse</span>' if day["pulse"] else '')
+                + '</a>'
             )
         lines.append('      </div>')
 
@@ -1213,14 +1058,15 @@ def load_noindex_voices() -> set:
 def regenerate_sitemap():
     """Regenerate sitemap.xml as a sitemap-index pointing to per-section sitemaps.
 
-    Sections: core (home/digest/about/hub indexes), topics, voices, daily, archive.
+    Sections: core (home/digest/about/hub indexes), topics, voices, archive
+    (the per-day edition pages). /daily/ redirect stubs are not listed.
     lastmod is the page's dateModified, else the date its visible content last
     changed (frontend/sitemap_lastmod.py, state in data/sitemap_lastmod.json);
-    the homepage, digest and archive index change every day. Daily and archive
-    snapshots use their own date. The index lastmod is the newest in each child.
+    the homepage, digest and archive index change every day. Edition pages
+    use their own date. The index lastmod is the newest in each child.
 
     Priority/changefreq tuned to favor deep evergreen content (topics, voices)
-    over high-volume frozen content (daily/archive individual snapshots).
+    over high-volume frozen content (the per-day edition pages).
     """
     from frontend.sitemap_lastmod import LastmodState
     today_iso = date.today().isoformat()
@@ -1276,18 +1122,14 @@ def regenerate_sitemap():
                 url = f"{base}/voices/{voice_dir.name}/"
                 voice_entries.append((url, "monthly", "0.9", page_lastmod(url, idx)))
 
-    # --- Daily pulse pages (frozen snapshots, lower priority to preserve crawl budget) ---
-    daily_entries = []
-    if DAILY_DIR.exists():
-        for day_dir in sorted(DAILY_DIR.iterdir()):
-            idx = day_dir / "index.html"
-            if day_dir.is_dir() and idx.exists():
-                daily_entries.append((
-                    f"{base}/daily/{day_dir.name}/",
-                    "never", "0.5", day_dir.name,
-                ))
+    # /daily/YYYY-MM-DD/ pages are redirect stubs to the day's edition page
+    # (frontend/pulse_block.py) and are never listed. sitemap-daily.xml, which
+    # listed them until Dec 3 2026, is removed.
+    stale_daily_sitemap = SITEMAP_DIR / "sitemap-daily.xml"
+    if stale_daily_sitemap.exists():
+        stale_daily_sitemap.unlink()
 
-    # --- Individual archive pages ---
+    # --- Edition pages: one per day, the Daily Pulse plus that day's board ---
     archive_entries = []
     if ARCHIVE_DIR.exists():
         for day_dir in sorted(ARCHIVE_DIR.iterdir()):
@@ -1303,7 +1145,6 @@ def regenerate_sitemap():
         ("sitemap-core.xml",    core_entries),
         ("sitemap-topics.xml",  topic_entries),
         ("sitemap-voices.xml",  voice_entries),
-        ("sitemap-daily.xml",   daily_entries),
         ("sitemap-archive.xml", archive_entries),
     ]
     written = []
@@ -1314,11 +1155,10 @@ def regenerate_sitemap():
         written.append((filename, len(entries), max(e[3] for e in entries)))
     state.save()
 
-    # Write sitemap index at /sitemap.xml. The daily and archive sitemaps are
-    # still written (and their pages stay crawlable via links), but they are
-    # not submitted: 300+ frozen snapshot pages dilute crawl budget that should
-    # go to topics and voices.
-    unlisted = {"sitemap-daily.xml", "sitemap-archive.xml"}
+    # Write sitemap index at /sitemap.xml. The archive sitemap is still written
+    # (and its pages stay crawlable via links), but it is not submitted: 250+
+    # frozen edition pages dilute crawl budget that should go to topics and voices.
+    unlisted = {"sitemap-archive.xml"}
     idx_lines = ['<?xml version="1.0" encoding="UTF-8"?>',
                  '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for filename, _count, newest in written:

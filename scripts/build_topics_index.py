@@ -255,7 +255,7 @@ PAGE = """<!DOCTYPE html>
   </main>
 
   <footer class="cc-footer">
-    <p><a href="/">Christian Curator</a> &middot; <a href="/about/">About</a> &middot; <a href="/voices/">Voices</a> &middot; <a href="/archive/">Archive</a> &middot; <a href="/#cc-email-box">Subscribe to the daily email</a></p>
+    <p><a href="/">Christian Curator</a> &middot; <a href="/about/">About</a> &middot; <a href="/voices/">Voices</a> &middot; <a href="/archive/">Past editions</a> &middot; <a href="/#cc-email-box">Subscribe to the daily email</a></p>
     <p style="margin-top:6px;">&copy; {year} Christian Curator</p>
   </footer>
 </div>

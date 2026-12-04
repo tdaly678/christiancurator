@@ -13,10 +13,10 @@ Curate evangelical Christian content from across the web and become the #1 autho
 - `docs/` — all static HTML served by GitHub Pages
   - `docs/index.html` — homepage (featured topic cards + curated headlines + browse grid)
   - `docs/digest/index.html` — Daily Digest page (featured topic cards + today's top 10 + yesterday's top 10, re-rendered daily)
-  - `docs/archive/index.html` — Archive index listing all past days
-  - `docs/archive/YYYY-MM-DD/index.html` — per-day archive snapshots
+  - `docs/archive/index.html`: "Past editions" index listing every day (rows with a Pulse are marked)
+  - `docs/archive/YYYY-MM-DD/index.html`: the day's single edition page: the full Daily Pulse (when there was one) at `#daily-pulse`, then the board (see "One page per day" below)
   - `docs/topics/[slug]/index.html` — 70 topic pages
-  - `docs/daily/[date]/index.html` — daily editorial pulse pages
+  - `docs/daily/[date]/index.html`: redirect stubs to `/archive/[date]/` (the Pulse lived here until Dec 3 2026); `docs/daily/index.html` redirects to `/archive/`
   - `docs/sitemap.xml` — SEO sitemap (auto-generated daily)
 - `frontend/` — Jinja2 templates + rendering code
   - `frontend/template.html` — homepage template
@@ -102,7 +102,7 @@ has `timeout-minutes: 60`. Report: `.christian-orchestrator/audit/robustness-rep
 
 What it commits: `docs/index.html`, `docs/topics/`, `docs/digest/`, `docs/yesterday.json`, `docs/email_draft.html`,
 `docs/article_history.json`, `docs/research_articles.json`, all five sitemaps (`sitemap.xml`, `sitemap-core.xml`,
-`sitemap-topics.xml`, `sitemap-voices.xml`, `sitemap-archive.xml`, `sitemap-daily.xml`), `docs/archive/`, `docs/daily/`,
+`sitemap-topics.xml`, `sitemap-voices.xml`, `sitemap-archive.xml`), `docs/archive/`, `docs/daily/` (redirect stubs),
 `docs/_pagefind/`, `docs/voices/`, `docs/voices_data.json`, `docs/spotlight_topic_log.json`, `docs/feed_health.json`,
 `docs/data_watch.json`, `data/` (topic data files updated by the data watch).
 
@@ -358,10 +358,12 @@ A compact homepage and email section of 3 to 5 videos and podcast episodes from 
 - Picks shown are written to `article_history.json` with `scored_by: "media"`, so the lane rotates. Exclude those rows
   when tuning the scorer.
 
-### Sitemaps — there are six files, not one
+### Sitemaps: there are five files, not one
 `docs/sitemap.xml` is an **index** that points at three children: `sitemap-core.xml` (6 URLs), `sitemap-topics.xml` (70),
-`sitemap-voices.xml` (204 since the Nov 12 2026 voices cleanup). `sitemap-daily.xml` and `sitemap-archive.xml` are still written by `regenerate_sitemap()` but,
-since 2026-10-26, are deliberately **not listed** in the index (crawl budget goes to topics and voices). Anything that
+`sitemap-voices.xml` (204 since the Nov 12 2026 voices cleanup). `sitemap-archive.xml` (every `/archive/YYYY-MM-DD/` edition page) is still written by `regenerate_sitemap()` but,
+since 2026-10-26, is deliberately **not listed** in the index (crawl budget goes to topics and voices).
+`sitemap-daily.xml` is gone (Dec 3 2026): `/daily/` pages are noindex redirect stubs and are never listed;
+`regenerate_sitemap()` deletes a leftover copy. Anything that
 suppresses a page must also remove it from the relevant child sitemap, or the signals conflict.
 
 **Voice indexing rule (Nov 12 2026).** `curator/voice_pilot.py` `needs_noindex(entry, credited_urls)` is the rule for
@@ -736,10 +738,10 @@ tape, 17px, the homepage size), headline lists and the footer, in the cream pape
 
 - `frontend/site_skin.py` `apply_chrome(html)` is idempotent and chrome only: skin link, masthead tagline
   (`TAGLINE` = "Christian debates from every side"), the shared footer (`footer_html()`: About, Daily Digest, Voices,
-  Archive, Subscribe, the homepage's footer topic guides, the supporting line), `/#subscribe` to `/#cc-email-box`,
+  Past editions (href `/archive/`), Subscribe, the homepage's footer topic guides, the supporting line), `/#subscribe` to `/#cc-email-box`,
   the top-bar back link ("Today"), and the header nav (added where missing, moved out of the top bar where an old
   backfill nested it). It skips the homepage, redirect stubs and the email draft. Breadcrumbs keep "Home".
-- Every generator calls it before writing: `render_daily_page()`, `render_archive_page()`, `render_digest_page()`,
+- Every generator calls it before writing: `render_archive_page()`, `render_digest_page()`,
   `render_archive_index()`, `voice_generator.render_bio_page()` / `render_voices_index()`,
   `voice_pilot.render_pilot_page()`, `build_voice_hubs.render_hub()`, `build_topics_index.render_page()`.
 - `scripts/apply_site_skin.py` (dry run by default, `--apply`, `--check`) sweeps `docs/`. Run it after editing
@@ -748,6 +750,37 @@ tape, 17px, the homepage size), headline lists and the footer, in the cream pape
   needs a rerun.
 - Tape labels on older pages are mapped by class in `site.css` (`.cc-day-label`, `.cc-vp-label`,
   `.cc-debate-label`, ...). New markup should use `class="cc-tape"` (`alt` tilts it the other way).
+
+### One page per day: the Pulse lives on the edition page (Dec 3 2026)
+`/archive/YYYY-MM-DD/` is the day's single edition page. `/daily/YYYY-MM-DD/`, the old Pulse permalink, only redirects.
+- `frontend/pulse_block.py` `render_pulse_block()` builds the block between `<!-- CC-DAILY-PULSE:START/END -->`:
+  `id="daily-pulse"`, a "The Daily Pulse" tape label, every paragraph, then the related days and topic guides the old
+  Pulse page showed. Its styles are inline in the block. `render_archive_page(..., daily_summary=, matched_topics=)`
+  prints it first inside `data-pagefind-body`, above `#top-stories`; `render_html()` passes the same `daily_summary`
+  the homepage and email use. No Pulse (or only the email's `fallback` line) means no block. The jump line gets a
+  Daily Pulse link (`render_sections(..., pulse=True)`).
+- `render_daily_page()` writes `daily_redirect_stub()`: meta refresh to `/archive/<day>/#daily-pulse`, canonical to
+  `/archive/<day>/`, robots noindex, follow, and a visible "This edition has moved" link. A day with no Pulse
+  (`pulse=False`; only 2026-11-29 among the old pages) lands on `/archive/<day>/` with no anchor. It also keeps
+  `docs/daily/index.html` (`daily_index_stub()`), which sends the bare `/daily/` address to `/archive/`. The site is GitHub Pages
+  (no `_redirects`, no Cloudflare Pages), so the stub is the redirect. `frontend/daily_template.html` is retired
+  and unused.
+- Links: homepage "Read the full Pulse", the email's "Read today's Pulse on the site" and the Pulse prompt's links
+  to earlier days all go to `/archive/<day>/#daily-pulse`; `retarget_pulse_links()` rewrites an old
+  `christiancurator.com/daily/<day>/` link inside Pulse text. Never write a new `/daily/` link.
+- "Does this day have a Pulse?" is `frontend.edition_has_pulse(day)` (the marker on the edition page), not a file
+  under `docs/daily/`. The Past editions index marks those rows (`cc-day-pulse`). `extract_pulse()` reads the text
+  back (used by `scripts/replay_lead_block.py`).
+- Backfill: `scripts/merge_pulse_into_editions.py` (dry run by default, `--apply`, idempotent) moved the 162
+  published Pulses: 160 into existing edition pages, 2026-03-21 into a new Pulse-only edition page, and 2026-11-29
+  nowhere (see next line). It refuses to write when anything outside the block would change.
+- Dashes: `pulse_without_dashes()` runs `strip_dashes()` on every paragraph `render_pulse_block()` prints (tags are
+  set aside, so link addresses are untouched). Pulses written before the dash ban were cleaned in the backfill
+  (254 paragraphs on 128 edition pages); the words are unchanged.
+- String bug: on Apr 15, May 2 and Nov 29 2026 Claude returned `paragraphs` as one string and the page and email
+  printed one letter per paragraph. `daily_summary.as_paragraphs()` now coerces it. The first two were rejoined in
+  the backfill; Nov 29 kept only one copy of each letter, so that day is board only.
+- Tests: `tests/test_merged_editions.py`.
 
 ### Archive sections and the homepage More links
 The homepage shows five headlines per section; each More link lands on that section of the day's archive page:
@@ -770,7 +803,7 @@ Every site page has **exactly four** top-level items in its `<nav class="cc-nav"
 3. **Voices**: `<a href="/voices/">Voices</a>`
 4. **About**: `<a href="/about/">About</a>`
 
-There is no dropdown in the top nav (Tom, Dec 3 2026: the Resources dropdown, which held About, Voices and Archive, was removed). Archive is reached from the shared footer (`footer_html()` in `frontend/site_skin.py`), never the top nav. `site_skin.flatten_nav()` turns an old Resources dropdown into the two plain links (it runs inside `apply_chrome()`), and the `.cc-nav-dropdown` CSS left in page styles is unused.
+There is no dropdown in the top nav (Tom, Dec 3 2026: the Resources dropdown, which held About, Voices and Archive, was removed). Archive, labelled "Past editions" since Dec 3 2026, is reached from the shared footer (`footer_html()` in `frontend/site_skin.py`), never the top nav. `site_skin.flatten_nav()` turns an old Resources dropdown into the two plain links (it runs inside `apply_chrome()`), and the `.cc-nav-dropdown` CSS left in page styles is unused.
 
 No "Daily Digest" link in the top nav — users reach the digest via the Today link (the homepage is today's digest) or the "Get the Daily Digest" subscribe button. The footer nav does still include a Daily Digest link; that's intentional.
 
@@ -815,7 +848,7 @@ Structure mirrors homepage v2 (same `layout` dict):
 1. Date line + "Forwarded to you? Subscribe Free" banner
 2. Masthead + tagline: *"Christian debates from every side"* (the site masthead tagline; in the email since Dec 3 2026) and the supporting line *"The range of views, fairly told. Curated every day."*
 3. **The Lead**: lead + 3 subleads
-4. **The Daily Pulse**: `daily_summary["paragraphs_html"]` plus a link to `/daily/YYYY-MM-DD/`; omitted when the summary is missing or empty
+4. **The Daily Pulse**: `daily_summary["paragraphs_html"]` plus a link to the day's edition page, `/archive/YYYY-MM-DD/#daily-pulse`; omitted when the summary is missing or empty
 5. **Board**: Church & Theology, Commentary & Debate, News, 3 headlines each
 6. **The Debate** (when pairs exist), **Worth Your Time**, **Watch and Listen** (when it has picks)
 7. CTA to the homepage, then the **Go Deeper** spotlight topic (rotation logged in `docs/spotlight_topic_log.json`, no repeats for 70 days)

@@ -85,7 +85,7 @@ SHARED_FOOTER = f"""{FTR_START}
 <a href="/about/">About</a>
 <a href="/digest/">Daily Digest</a>
 <a href="/voices/">Voices</a>
-<a href="/archive/">Archive</a>
+<a href="/archive/">Past editions</a>
 <a href="/#cc-email-box">Subscribe</a>
 </div>
 <div class="cc-footer-tagline">The range of views, fairly told. Curated every day.</div>

@@ -197,8 +197,8 @@ RECENT THEOLOGICAL CONVERSATIONS (from previous days; use these to create contin
 {history_lines}
 
 If today's content revisits one of these themes, weave in a natural reference in your prose,
-e.g. "Earlier this week we were watching [this same tension](https://www.christiancurator.com/daily/SLUG/) play out..."
-or "That question hasn't gone away. [On March 19](https://www.christiancurator.com/daily/2026-03-19/) several
+e.g. "Earlier this week we were watching [this same tension](https://www.christiancurator.com/archive/SLUG/#daily-pulse) play out..."
+or "That question hasn't gone away. [On March 19](https://www.christiancurator.com/archive/2026-03-19/#daily-pulse) several
 writers approached it from a different angle."
 Only reference previous days when it's genuinely relevant and adds insight. Don't force it.
 A callback to an earlier day must advance today's theme like any other sentence.
@@ -287,6 +287,21 @@ def _markdown_links_to_html(text: str) -> str:
         r'<a href="\2" target="_blank" rel="noopener">\1</a>',
         text
     )
+
+
+def as_paragraphs(value) -> list[str]:
+    """The reply's "paragraphs" as a list of strings.
+
+    Claude has returned one string instead of a list (Apr 15, May 2 and Nov 29
+    2026). Looping over a string yields letters, so those days went out with
+    one letter per paragraph on the page and in the email. A string is split
+    on blank lines instead.
+    """
+    if isinstance(value, str):
+        value = re.split(r"\n\s*\n", value)
+    if not isinstance(value, (list, tuple)):
+        return []
+    return [p.strip() for p in value if isinstance(p, str) and p.strip()]
 
 
 def sanitize_pulse(text: str) -> str:
@@ -481,7 +496,7 @@ def generate_daily_summary(articles: list[dict]) -> dict | None:
 
     if recent:
         history_lines = "\n".join(
-            f"- {h['date']} (https://www.christiancurator.com/daily/{h['slug']}/): "
+            f"- {h['date']} (https://www.christiancurator.com/archive/{h['slug']}/#daily-pulse): "
             f"{', '.join(h['themes'])}: \"{sanitize_pulse(h['excerpt'][:120])}...\""
             for h in reversed(recent)  # most recent first
         )
@@ -515,7 +530,7 @@ def generate_daily_summary(articles: list[dict]) -> dict | None:
             record_failure("daily_summary", f"JSON parse error after retry: {json_err}")
             return None
         paragraphs_raw = drop_repeated_sentences(
-            [sanitize_pulse(p) for p in data.get("paragraphs", [])])
+            [sanitize_pulse(p) for p in as_paragraphs(data.get("paragraphs"))])
         themes = data.get("themes", [])
         subject = sanitize_pulse(str(data.get("subject") or "")).strip()
 

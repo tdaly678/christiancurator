@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- CC-FAVICON:START --><link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><!-- CC-FAVICON:END -->
   <title>Daily Digest, {{ date_display }} | Christian Curator</title>
-  <meta name="description" content="The best evangelical Christian writing curated for {{ date_display }}: theology, culture, church life, and more." />
+  <meta name="description" content="{% if pulse_html %}The Daily Pulse and every story curated for {{ date_display }}{% else %}The best evangelical Christian writing curated for {{ date_display }}{% endif %}: theology, culture, church life, and more." />
   <link rel="canonical" href="https://www.christiancurator.com/archive/{{ date_iso }}/" />
 
   <meta property="og:type" content="website" />
@@ -158,6 +158,10 @@
 
   <div data-pagefind-body>
 
+    {#- The day's full Daily Pulse (frontend/pulse_block.py), above the board.
+        Empty on a day with no Pulse, so no box is printed. -#}
+    {{ pulse_html | default('', true) | safe }}
+
     {# Macro: render author · source · date byline #}
     {% macro byline(article, vbn=None) %}
       {% set auth = article.author | default('') | trim %}
@@ -255,8 +259,7 @@
 
   </div>
 
-  {#- Previous day, all archives, next day, and the day's Daily Pulse
-      (frontend/__init__.py archive_day_nav). -#}
+  {#- Previous day, all past editions, next day (frontend/__init__.py archive_day_nav). -#}
   {{ day_nav_html | default('', true) | safe }}
 
   </main>

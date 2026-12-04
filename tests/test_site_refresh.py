@@ -89,7 +89,7 @@ def test_footer_matches_the_homepage_footer():
     home = (ROOT / "frontend" / "template.html").read_text(encoding="utf-8")
     home_footer = re.search(r'<footer class="cc-footer">.*?</footer>', home, re.S).group(0)
     labels = re.findall(r'<a href="[^"]+">([^<{]+)</a>', home_footer)
-    for label in ("About", "Daily Digest", "Voices", "Archive", "Subscribe", "All topics"):
+    for label in ("About", "Daily Digest", "Voices", "Past editions", "Subscribe", "All topics"):
         assert label in labels and f">{label}</a>" in footer
     assert skin.SUPPORTING_LINE in home_footer and skin.SUPPORTING_LINE in footer
     for t in skin.footer_topics():
@@ -110,7 +110,7 @@ def test_skin_stylesheet_has_the_homepage_tape_size_and_palette():
 def test_committed_pages_carry_the_current_skin():
     assert apply_site_skin.stale_pages() == []
     for rel in ("about/index.html", "404.html", "digest/index.html", "archive/index.html",
-                "archive/2026-12-03/index.html", "daily/2026-12-03/index.html", "topics/index.html",
+                "archive/2026-12-03/index.html", "archive/2026-03-21/index.html", "topics/index.html",
                 "topics/eschatology/index.html", "voices/index.html", "voices/pastors/index.html",
                 "voices/kevin-deyoung/index.html"):
         html = (DOCS / rel).read_text(encoding="utf-8")
@@ -297,21 +297,21 @@ def test_archive_template_prints_the_section_anchors():
         articles=[_art(i) for i in range(3)], yesterday_articles=[_art(9)],
         date_iso="2026-12-02", date_display="December 2, 2026", prev_date_display="December 1, 2026",
         sections_html=sec.render_sections(sec.archive_sections(LAYOUT)),
-        day_nav_html=frontend.archive_day_nav("2026-12-02", "2026-12-01", None, True))
+        day_nav_html=frontend.archive_day_nav("2026-12-02", "2026-12-01", None))
     ids = set(re.findall(r'\bid="([^"]+)"', html))
     for anchor in ("top-stories", "church-theology", "commentary-debate", "news", "worth-your-time", "yesterday"):
         assert anchor in ids, anchor
     assert html.index('id="top-stories"') < html.index('id="church-theology"') < html.index('id="yesterday"')
     assert f'<p class="cc-tagline">{skin.TAGLINE}</p>' in html
     assert '<a href="/archive/2026-12-01/">&larr; December 1, 2026</a>' in html
-    assert 'href="/daily/2026-12-02/"' in html
+    assert "/daily/" not in html  # the Pulse is on this page; nothing links to the old address
     assert "Today&rsquo;s Best" not in html and "Yesterday&rsquo;s Best" not in html
 
 
 def test_render_archive_page_passes_the_layout_through():
     src = (ROOT / "frontend" / "__init__.py").read_text(encoding="utf-8")
-    assert "layout=layout)" in src
-    assert "render_sections(archive_sections(layout), voices_by_name)" in src
+    assert "layout=layout, daily_summary=daily_summary" in src
+    assert "render_sections(archive_sections(layout), voices_by_name, pulse=bool(pulse_html))" in src
 
 
 def test_homepage_more_links_carry_the_section_hashes():
@@ -391,8 +391,6 @@ def test_archive_day_nav_links_both_ways(tmp_path, monkeypatch):
         d.joinpath("index.html").write_text(
             '<main>KEEP<div class="cc-digest-nav">\n<a href="/archive/x/">old</a>\n<span></span>\n</div></main>',
             encoding="utf-8")
-    (tmp_path / "daily" / "2026-12-02").mkdir(parents=True)
-    (tmp_path / "daily" / "2026-12-02" / "index.html").write_text("x", encoding="utf-8")
     monkeypatch.setattr(frontend, "ARCHIVE_DIR", tmp_path / "archive")
     monkeypatch.setattr(frontend, "DAILY_DIR", tmp_path / "daily")
     assert frontend.archive_day_isos() == ["2026-12-01", "2026-12-02", "2026-12-03"]
@@ -401,7 +399,8 @@ def test_archive_day_nav_links_both_ways(tmp_path, monkeypatch):
     mid = (tmp_path / "archive" / "2026-12-02" / "index.html").read_text(encoding="utf-8")
     assert '<a href="/archive/2026-12-01/">&larr; December 1, 2026</a>' in mid
     assert '<a href="/archive/2026-12-03/">December 3, 2026 &rarr;</a>' in mid
-    assert 'href="/daily/2026-12-02/"' in mid and "KEEP" in mid and "old" not in mid
+    assert "/daily/" not in mid and "KEEP" in mid and "old" not in mid
+    assert '<a href="/archive/">All past editions</a>' in mid
     assert frontend.refresh_archive_day_nav("2026-12-02") is False  # already current
     frontend.refresh_archive_day_nav("2026-12-03")
     last = (tmp_path / "archive" / "2026-12-03" / "index.html").read_text(encoding="utf-8")
@@ -429,7 +428,7 @@ def test_no_dashes_in_the_files_this_refresh_wrote(rel):
 def test_no_dashes_or_counts_in_generated_chrome():
     chrome = skin.footer_html() + skin.CANONICAL_NAV + skin.TAGLINE + sec.render_sections(sec.archive_sections(LAYOUT))
     assert not DASH_RE.search(chrome) and "#" not in skin.TAGLINE
-    nav = frontend.archive_day_nav("2026-12-02", "2026-12-01", "2026-12-03", True)
+    nav = frontend.archive_day_nav("2026-12-02", "2026-12-01", "2026-12-03")
     assert not DASH_RE.search(nav)
     index_src = (ROOT / "frontend" / "__init__.py").read_text(encoding="utf-8")
     assert "Browse {len(days)}" not in index_src

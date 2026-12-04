@@ -83,7 +83,7 @@ def footer_html() -> str:
         '<a href="/about/">About</a>\n'
         '<a href="/digest/">Daily Digest</a>\n'
         '<a href="/voices/">Voices</a>\n'
-        '<a href="/archive/">Archive</a>\n'
+        '<a href="/archive/">Past editions</a>\n'
         f'<a href="{SIGNUP_HREF}">Subscribe</a>\n'
         '</nav>\n'
         '<nav class="cc-footer-topics" aria-label="Topic guides">\n'

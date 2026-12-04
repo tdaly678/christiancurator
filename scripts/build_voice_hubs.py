@@ -323,7 +323,7 @@ def _render_hub_raw(cat: dict, members: list[dict], groups: dict[str, list[dict]
   </main>
   <footer class="cc-footer">
     <span>© Christian Curator</span>
-    <span><a href="/about/">About</a> · <a href="/topics/">Topics</a> · <a href="/voices/">Voices</a> · <a href="/archive/">Archive</a></span>
+    <span><a href="/about/">About</a> · <a href="/topics/">Topics</a> · <a href="/voices/">Voices</a> · <a href="/archive/">Past editions</a></span>
   </footer>
 </div>
 </body>

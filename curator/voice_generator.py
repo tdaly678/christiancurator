@@ -107,7 +107,7 @@ FOOTER_HTML = """  <footer class="cc-footer">
       <a href="/about/">About</a>
       <a href="/digest/">Daily Digest</a>
       <a href="/voices/">Voices</a>
-      <a href="/archive/">Archive</a>
+      <a href="/archive/">Past editions</a>
     </div>
     <div class="cc-footer-tagline">The range of views, fairly told. Curated every day.</div>
   </footer>"""

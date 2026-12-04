@@ -3,6 +3,7 @@
 
 Run: python3 -m unittest discover -s tests
 """
+import re
 import sys
 import unittest
 from datetime import date, datetime, timezone
@@ -240,9 +241,15 @@ class Links(unittest.TestCase):
                                        'yesterday</a> and <a href="https://example.com/a">this</a>.'],
                    "slug": "2026-10-30"}
         out = es._render_pulse(summary)
-        self.assertIn("/daily/2026-10-29/?utm_source=cc_email", out)
+        # A link to an earlier day's Pulse lands on that day's edition page.
+        self.assertIn("/archive/2026-10-29/?utm_source=cc_email", out)
         self.assertIn('href="https://example.com/a"', out)
-        self.assertIn("/daily/2026-10-30/?utm_source", out)
+        # "Read today's Pulse on the site" goes to the merged edition page.
+        m = re.search(r'href="([^"]+)"[^>]*>\s*Read today&rsquo;s Pulse on the site', out)
+        self.assertIsNotNone(m)
+        self.assertTrue(m.group(1).startswith("https://www.christiancurator.com/archive/2026-10-30/?utm_source"))
+        self.assertTrue(m.group(1).endswith("#daily-pulse"))
+        self.assertNotIn("/daily/", out)
 
 
 class EditorNote(unittest.TestCase):

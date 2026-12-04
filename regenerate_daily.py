@@ -78,7 +78,7 @@ def main():
     render_html(articles, pairings, yesterday_articles, daily_summary=daily_summary,
                 media_items=media_items)
 
-    print("\n=== Done. index.html and docs/daily/ updated. ===")
+    print("\n=== Done. index.html and the day's edition page (docs/archive/) updated. ===")
     print("Remember to: git add docs/ && git commit -m '...' && git push")
 
 
