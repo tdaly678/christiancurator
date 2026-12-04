@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { allowedFeedUrl, handle, keyMatches } from "./proxy.js";
+import { allowedFeedUrl, allowedPageUrl, handle, keyMatches } from "./proxy.js";
 
 const env = { FEED_PROXY_KEY: "s3cret" };
 
@@ -103,4 +103,45 @@ test("follows redirects only inside the allowlist", async () => {
   const r = await handle(req("https://old.substack.com/feed"), env, out);
   assert.equal(r.status, 502);
   assert.deepEqual(out.calls, ["https://old.substack.com/feed"]);
+});
+
+test("page allowlist accepts only wng.org article pages", () => {
+  const page = "https://wng.org/sift/a-story-1796338793";
+  assert.equal(allowedPageUrl(page), page);
+  assert.equal(allowedPageUrl("https://wng.org/roundups/a-roundup-1"), "https://wng.org/roundups/a-roundup-1");
+  for (const bad of [
+    "http://wng.org/sift/a-story-1",
+    "https://wng.org/",
+    "https://wng.org/account/login",
+    "https://wng.org/sift/a-story-1?x=1",
+    "https://wng.org/sift/a/b",
+    "https://wng.org/sift/../account",
+    "https://www4.wng.org/sift/a-story-1",
+    "https://wng.org.evil.com/sift/a-story-1",
+    "https://user@wng.org/sift/a-story-1",
+    "https://example.com/sift/a-story-1",
+  ]) {
+    assert.equal(allowedPageUrl(bad), null, bad);
+  }
+});
+
+test("passes a WORLD page through and keeps redirects on the page allowlist", async () => {
+  const page = "https://wng.org/sift/a-story-1";
+  const f = fakeFetch({ [page]: { body: "<html>by A Writer</html>", headers: { "Content-Type": "text/html" } } });
+  const r = await handle(req(page), env, f);
+  assert.equal(r.status, 200);
+  assert.equal(await r.text(), "<html>by A Writer</html>");
+  assert.equal(r.headers.get("X-CC-Upstream-Status"), "200");
+
+  const out = fakeFetch({ [page]: { status: 302, headers: { Location: "https://wng.org/account/login" } } });
+  assert.equal((await handle(req(page), env, out)).status, 502);
+  const toFeed = fakeFetch({ [page]: { status: 302, headers: { Location: "https://a.substack.com/feed" } } });
+  assert.equal((await handle(req(page), env, toFeed)).status, 502);
+});
+
+test("a refused WORLD page reports the upstream status", async () => {
+  const page = "https://wng.org/sift/a-story-1";
+  const r = await handle(req(page), env, fakeFetch({ [page]: { status: 403 } }));
+  assert.equal(r.status, 403);
+  assert.equal(r.headers.get("X-CC-Upstream-Status"), "403");
 });
