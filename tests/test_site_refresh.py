@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 import frontend  # noqa: E402
+from frontend.bylines import register_filters as register_byline_filters
 from curator.original_titles import byline_title  # noqa: E402
 import importlib  # noqa: E402
 
@@ -287,6 +288,7 @@ def _archive_env():
     env = Environment(loader=FileSystemLoader(str(ROOT / "frontend")))
     env.filters["pub_title"] = byline_title
     env.filters["format_author_links"] = lambda author, voices, cls="": author
+    register_byline_filters(env)
     return env
 
 

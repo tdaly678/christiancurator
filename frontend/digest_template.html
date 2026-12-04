@@ -416,13 +416,13 @@
             {{ article|pub_title }}
           </a>
           <span class="cc-featured-article-source">
-            {%- set auth = article.author | default('') | trim -%}
+            {%- set auth = article | byline_author -%}{%- set outlet = article | byline_outlet -%}
             {%- set src  = article.source_name | default('') | trim -%}
             {%- set pub  = article.published_display | default('') | trim -%}
-            {%- if auth and auth | lower != src | lower -%}
-              {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}) }} &middot;
+            {%- if auth -%}
+              {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}) }}{% if outlet %} &middot;{% endif %}
             {%- endif -%}
-            {{ src }}
+            {{ outlet if auth else src }}
             {%- if pub %} &middot; <span class="cc-pub-date">{{ pub }}</span>{%- endif -%}
           </span>
         </div>
@@ -451,11 +451,11 @@
         {{ lead|pub_title }}
       </a>
       <div class="cc-headline-lead-meta">
-        {%- set auth = lead.author | default('') | trim -%}
+        {%- set auth = lead | byline_author -%}{%- set outlet = lead | byline_outlet -%}
         {%- set src  = lead.source_name | default('') | trim -%}
         {%- set pub  = lead.published_display | default('') | trim -%}
-        {%- if auth and auth | lower != src | lower -%}
-          {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-headline-lead-author') }} &middot; <span>{{ src }}</span>
+        {%- if auth -%}
+          {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-headline-lead-author') }}{% if outlet %} &middot; <span>{{ outlet }}</span>{% endif %}
         {%- else -%}
           <span class="cc-headline-lead-author">{{ src }}</span>
         {%- endif -%}
@@ -474,11 +474,11 @@
             {{ article|pub_title }}
           </a>
           <div class="cc-headline-meta">
-            {%- set auth = article.author | default('') | trim -%}
+            {%- set auth = article | byline_author -%}{%- set outlet = article | byline_outlet -%}
             {%- set src  = article.source_name | default('') | trim -%}
             {%- set pub  = article.published_display | default('') | trim -%}
-            {%- if auth and auth | lower != src | lower -%}
-              {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-headline-author') }} &middot; <span>{{ src }}</span>
+            {%- if auth -%}
+              {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-headline-author') }}{% if outlet %} &middot; <span>{{ outlet }}</span>{% endif %}
             {%- else -%}
               <span>{{ src }}</span>
             {%- endif -%}
@@ -509,11 +509,11 @@
             {{ article|pub_title }}
           </a>
           <div class="cc-world-news-meta">
-            {%- set auth = article.author | default('') | trim -%}
+            {%- set auth = article | byline_author -%}{%- set outlet = article | byline_outlet -%}
             {%- set src  = article.source_name | default('') | trim -%}
             {%- set pub  = article.published_display | default('') | trim -%}
-            {%- if auth and auth | lower != src | lower -%}
-              {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-world-news-author') }} &middot; <span>{{ src }}</span>
+            {%- if auth -%}
+              {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-world-news-author') }}{% if outlet %} &middot; <span>{{ outlet }}</span>{% endif %}
             {%- else -%}
               <span>{{ src }}</span>
             {%- endif -%}
@@ -542,11 +542,11 @@
         {{ ylead|pub_title }}
       </a>
       <div class="cc-headline-lead-meta">
-        {%- set auth = ylead.author | default('') | trim -%}
+        {%- set auth = ylead | byline_author -%}{%- set outlet = ylead | byline_outlet -%}
         {%- set src  = ylead.source_name | default('') | trim -%}
         {%- set pub  = ylead.published_display | default('') | trim -%}
-        {%- if auth and auth | lower != src | lower -%}
-          {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-headline-lead-author') }} &middot; <span>{{ src }}</span>
+        {%- if auth -%}
+          {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-headline-lead-author') }}{% if outlet %} &middot; <span>{{ outlet }}</span>{% endif %}
         {%- else -%}
           <span class="cc-headline-lead-author">{{ src }}</span>
         {%- endif -%}
@@ -565,11 +565,11 @@
             {{ article|pub_title }}
           </a>
           <div class="cc-headline-meta">
-            {%- set auth = article.author | default('') | trim -%}
+            {%- set auth = article | byline_author -%}{%- set outlet = article | byline_outlet -%}
             {%- set src  = article.source_name | default('') | trim -%}
             {%- set pub  = article.published_display | default('') | trim -%}
-            {%- if auth and auth | lower != src | lower -%}
-              {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-headline-author') }} &middot; <span>{{ src }}</span>
+            {%- if auth -%}
+              {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-headline-author') }}{% if outlet %} &middot; <span>{{ outlet }}</span>{% endif %}
             {%- else -%}
               <span>{{ src }}</span>
             {%- endif -%}

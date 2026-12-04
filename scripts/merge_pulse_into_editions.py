@@ -34,6 +34,7 @@ sys.path.insert(0, str(ROOT))
 from jinja2 import Environment, FileSystemLoader  # noqa: E402
 
 import frontend  # noqa: E402
+from frontend.bylines import register_filters as register_byline_filters
 from curator.original_titles import byline_title  # noqa: E402
 from frontend import pulse_block as pb  # noqa: E402
 from frontend.archive_sections import PULSE_JUMP  # noqa: E402
@@ -47,6 +48,7 @@ def _env() -> Environment:
     env = Environment(loader=FileSystemLoader(str(ROOT / "frontend")))
     env.filters["pub_title"] = byline_title
     env.filters["format_author_links"] = lambda author, voices, cls="": author
+    register_byline_filters(env)
     return env
 
 

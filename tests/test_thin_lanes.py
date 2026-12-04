@@ -81,6 +81,8 @@ def test_homepage_template_renders_small_lanes():
     env.tests["contains"] = lambda value, item: item in (value or [])
     for name in ("strip_html", "article_anchor", "pub_title", "format_author_links"):
         env.filters[name] = lambda v, *a, **k: str(v or "")
+    from frontend.bylines import register_filters
+    register_filters(env)
     layout = {"lead": None, "subleads": [], "board": [], "debate": [], "research": [], "siblings": {},
               "worth_your_time": [essay(1, 5)],
               "watch_listen": [media(1, "Mere Fidelity"), media(2, "Truth Unites (Gavin Ortlund)", "video")]}

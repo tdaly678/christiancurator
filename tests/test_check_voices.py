@@ -29,6 +29,11 @@ def test_audit_noindex_pages_are_out_of_the_sitemap():
     # Pilot guides follow needs_noindex() and may leave the list once they earn the index.
     from curator import voice_pilot as vp
     slugs = [s for s in slugs if s not in vp.pilot_slugs()]
+    # So may a legacy page given a sourced bio (ryan-burge, Dec 4 2026); the
+    # "bar" check above holds every indexable page to needs_noindex().
+    data = json.loads((ROOT / "docs" / "voices_data.json").read_text())
+    earned = {v["slug"] for v in data if vp.has_sourced_bio(v) and v["slug"] not in listed}
+    slugs = [s for s in slugs if s not in earned]
     assert set(slugs) <= listed
     assert not [s for s in slugs if f"/voices/{s}/<" in sitemap]
     # Pages stay on disk; only the index status changes.

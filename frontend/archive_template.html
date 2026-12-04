@@ -169,13 +169,17 @@
 
     {# Macro: render author · source · date byline #}
     {% macro byline(article, vbn=None) %}
-      {% set auth = article.author | default('') | trim %}
+      {# Who is credited: frontend/bylines.py #}
+      {% set auth = article | byline_author %}
+      {% set outlet = article | byline_outlet %}
       {% set src  = article.source_name | default('') | trim %}
       {% set pub  = article.published_display | default('') | trim if article.published_display is defined else '' %}
-      {% if auth and auth | lower != src | lower %}
+      {% if auth %}
         {{ auth | format_author_links(vbn if vbn else {}, 'cc-author-link cc-article-author') }}
+        {% if outlet %}
         <span class="cc-meta-dot">·</span>
-        <span>{{ src }}</span>
+        <span>{{ outlet }}</span>
+        {% endif %}
       {% else %}
         <span>{{ src }}</span>
       {% endif %}
@@ -200,13 +204,16 @@
         {{ lead|pub_title }}
       </a>
       <div class="cc-lead-meta">
-        {% set auth = lead.author | default('') | trim %}
+        {% set auth = lead | byline_author %}
+        {% set outlet = lead | byline_outlet %}
         {% set src  = lead.source_name | default('') | trim %}
         {% set pub  = lead.published_display | default('') | trim if lead.published_display is defined else '' %}
-        {% if auth and auth | lower != src | lower %}
+        {% if auth %}
           {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}, 'cc-author-link cc-lead-author') }}
+          {% if outlet %}
           <span class="cc-meta-dot">·</span>
-          <span>{{ src }}</span>
+          <span>{{ outlet }}</span>
+          {% endif %}
         {% else %}
           <span class="cc-lead-author">{{ src }}</span>
         {% endif %}
