@@ -438,15 +438,17 @@
   {
     "name": "Ryan Burge",
     "slug": "ryan-burge",
-    "bio": "Ryan Burge is a political scientist and statistician at Washington University in St. Louis specializing in the study of religion's impact on American politics and society. His research on religious demographics and the rise of the religiously unaffiliated has shaped how evangelicals understand cultural change.",
-    "affiliation": "Washington University in St. Louis",
-    "role": "Political Scientist & Author",
-    "education": "PhD in Political Science, Southern Illinois University",
+    "bio": "Ryan Burge is a professor of practice at the John C. Danforth Center on Religion and Politics at Washington University in St. Louis, and he writes the data newsletter Graphs about Religion. He previously taught political science at Eastern Illinois University and earned a Ph.D. in political science from Southern Illinois University, Carbondale. His books include The Nones (Fortress Press) and The Great Dechurching (Zondervan, with Michael Graham and Jim Davis). He served as a pastor in the American Baptist Church for more than twenty years.",
+    "affiliation": "Graphs about Religion",
+    "role": "Professor of Practice, Washington University in St. Louis",
+    "education": "Ph.D. and M.A. in political science, Southern Illinois University, Carbondale; undergraduate degree, Greenville University",
     "website": "https://www.graphsaboutreligion.com",
     "books": [
       {
         "title": "The Nones",
-        "amazon_url": "https://www.amazon.com/s?k=The+Nones+Ryan+Burge"
+        "amazon_url": "https://www.amazon.com/s?k=The+Nones+Ryan+Burge",
+        "publisher": "Fortress Press",
+        "publisher_url": "https://www.fortresspress.com/store/product/9781506488240/The-Nones"
       },
       {
         "title": "The Great Dechurching",
@@ -457,7 +459,12 @@
         "amazon_url": "https://www.amazon.com/s?k=20+Myths+about+Religion+and+Politics+America+Ryan+Burge"
       }
     ],
-    "initials": "RB"
+    "initials": "RB",
+    "bio_sources": [
+      "https://rap.wustl.edu/people/ryan-burge/",
+      "https://www.graphsaboutreligion.com/about",
+      "https://www.fortresspress.com/store/product/9781506488240/The-Nones"
+    ]
   },
   {
     "name": "Josh Burnett",

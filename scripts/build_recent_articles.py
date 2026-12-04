@@ -128,12 +128,44 @@ def original_title_for(url: str, meta_titles: dict[str, str]) -> str | None:
     return meta_titles.get(url) or lookup(url)
 
 
+def eponymous_voice_slugs() -> dict[str, str]:
+    """Source name -> voice slug for independent writers whose source carries
+    their own name (fetcher/sources.py ``independent: True``, e.g. Ryan Burge)
+    and who have a live voice page. Retired slugs are never returned."""
+    from fetcher.sources import SOURCES
+    from frontend import load_voices_by_name
+    voices = load_voices_by_name()
+    out = {}
+    for s in SOURCES:
+        if s.get("independent") and s.get("name"):
+            slug = voices.get(s["name"].strip().lower())
+            if slug:
+                out[s["name"].strip()] = slug
+    return out
+
+
+def block_voice_slugs(block: str, source: str, eponymous: dict[str, str]) -> set[str]:
+    """Voice slugs an archive article block credits.
+
+    Normally the byline's /voices/ links. Archive pages rendered before Dec 4
+    2026 printed an independent writer's own newsletter as the bare, unlinked
+    source name ("Ryan Burge"); such a block, with no author printed at all,
+    is credited to that writer. A block that names any author (linked or not)
+    is never reassigned, so a guest post stays with its guest."""
+    slugs = set(VOICE_RE.findall(block))
+    if slugs or "cc-author-link" in block:
+        return slugs
+    slug = eponymous.get(html_mod.unescape(source or "").strip())
+    return {slug} if slug else set()
+
+
 def collect_by_voice(*, dropped: list | None = None) -> dict[str, list[dict]]:
     """Archive pieces per voice slug, newest first, with publisher headlines.
 
     Pieces whose publisher headline is unknown are skipped (and appended to
     `dropped` when given)."""
     by_voice: dict[str, dict[str, dict]] = {}
+    eponymous = eponymous_voice_slugs()
     if not ARCHIVE_DIR.exists():
         return {}
     for day_dir in sorted(ARCHIVE_DIR.iterdir()):
@@ -151,14 +183,15 @@ def collect_by_voice(*, dropped: list | None = None) -> dict[str, list[dict]]:
             url = t.group(1)
             src = SOURCE_RE.search(b)
             source = src.group(1) if src else ""
+            slugs = block_voice_slugs(b, source, eponymous)
             original = original_title_for(url, meta_titles)
             if not original:
-                if dropped is not None and VOICE_RE.search(b):
+                if dropped is not None and slugs:
                     dropped.append({"date": date_iso, "url": url,
-                                    "slugs": sorted(set(VOICE_RE.findall(b)))})
+                                    "slugs": sorted(slugs)})
                 continue
             title = publisher_title(original, source, url)
-            for slug in set(VOICE_RE.findall(b)):
+            for slug in slugs:
                 entry = {"date": date_iso, "title": title, "url": url, "source": source}
                 cur = by_voice.setdefault(slug, {})
                 prev = cur.get(url)

@@ -26,6 +26,7 @@ import re
 # A suffix stays with its name ("R. Albert Mohler Jr."); the rule lives in curator/author_names.py.
 from curator.author_names import split_authors, voice_slug  # noqa: F401
 from curator.original_titles import byline_title
+from frontend.bylines import byline_parts
 
 SECTIONS_START = "<!-- CC-ARCHIVE-SECTIONS:START -->"
 SECTIONS_END = "<!-- CC-ARCHIVE-SECTIONS:END -->"
@@ -89,10 +90,9 @@ def _author_links(author: str, voices: dict) -> str:
 
 
 def _byline(a: dict, voices: dict) -> str:
-    author = (a.get("author") or "").strip()
-    source = (a.get("source_name") or a.get("source") or "").strip()
+    author, source = byline_parts(a)
     bits = []
-    if author and author.lower() != source.lower():
+    if author:
         bits.append(_author_links(author, voices))
     if source:
         bits.append(f"<span>{html.escape(source)}</span>")

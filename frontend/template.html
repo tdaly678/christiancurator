@@ -344,12 +344,15 @@
   {%- endif %}
   {%- endmacro %}
   {% macro source_line(a, show_author=true) -%}
-  {%- set auth = a.author | default('') | trim -%}
+  {#- Who is credited: frontend/bylines.py (an independent writer's own
+      newsletter credits the writer, linked, and does not repeat the outlet). -#}
+  {%- set auth = a | byline_author -%}
+  {%- set outlet = a | byline_outlet -%}
   {%- set src  = a.source_name | default('') | trim -%}
   {%- set pub  = a.published_display | default('') | trim -%}
   <div class="cc-src">
-    {%- if show_author and auth and auth | lower != src | lower -%}
-      {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}) }}, {{ src }}
+    {%- if show_author and auth -%}
+      {{ auth | format_author_links(voices_by_name if voices_by_name is defined else {}) }}{% if outlet %}, {{ outlet }}{% endif %}
     {%- else -%}<strong>{{ src }}</strong>{%- endif -%}
     {%- if pub %} &middot; <span class="cc-pub-date">{{ pub }}</span>{%- endif -%}
   </div>

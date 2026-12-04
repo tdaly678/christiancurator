@@ -456,6 +456,18 @@ comma ("R. Albert Mohler Jr.", "Henry Jones III"), degrees keep it ("Jemar Tisby
 writer up by the bare name. `scripts/fix_split_suffix_bylines.py` (dry run by default, `--apply`, idempotent) repaired
 the published pages and meta files and re-rendered the archive index. Tests: `tests/test_author_names.py`.
 
+### Independent writers are credited by name (Dec 4 2026)
+`frontend/bylines.py` `byline_parts(article)` is the one rule for who a byline credits (homepage `source_line`,
+archive and digest templates through the `byline_author` / `byline_outlet` filters, `archive_sections._byline`,
+archive `meta.json`). An `independent: True` source is named after its writer (Ryan Burge), so the writer is
+always shown and linked: the feed byline when there is one, else the source name, and the outlet is not repeated
+when the two match. Outlets are unchanged (no author, or author equal to the outlet, prints the outlet alone).
+Any hand-built Jinja `Environment` that loads those templates must call `bylines.register_filters(env)`.
+Archive pages rendered before this still print the bare source name; `build_recent_articles.block_voice_slugs()`
+credits such a block (no author printed at all) to the writer's voice slug, so no archive page was rewritten.
+Ryan Burge's page has a sourced bio (`bio_sources` in `voices_data.json`, source links on the page) and is
+indexable under `needs_noindex()`, not `reviewed`. Tests: `tests/test_eponymous_bylines.py`.
+
 ### More posting accounts: CT, 9Marks, WORLD, Pew (voices cleanup, Nov 12 2026)
 `byline_from_page` is also set on Christianity Today, 9Marks, World Magazine and Pew Research. On CT pages
 `page_byline()` reads the visible byline (`ga4ArticleContext.byline`, cleaned by `clean_visible_byline()` of "Interview

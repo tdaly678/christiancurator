@@ -115,6 +115,8 @@ def check_digest_template() -> list[str]:
         sys.path.insert(0, str(REPO_ROOT))
     from curator.original_titles import byline_title
     env.filters["pub_title"] = byline_title
+    from frontend.bylines import register_filters
+    register_filters(env)
     try:
         tpl = env.get_template("digest_template.html")
     except Exception as e:

@@ -10,6 +10,7 @@ from curator.author_names import split_authors, voice_slug
 from curator.original_titles import article_original_title, byline_title
 from frontend.a11y_css import A11Y_BLOCK
 from frontend.archive_sections import archive_sections, render_sections
+from frontend.bylines import byline_author, register_filters as register_byline_filters
 from frontend.edition_head import apply_edition_head
 from frontend.favicon import FAVICON_LINKS
 from frontend.pulse_block import daily_index_stub, daily_redirect_stub, page_has_pulse, render_pulse_block
@@ -184,6 +185,7 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
     env.filters['strip_html'] = strip_html
     env.filters['article_anchor'] = article_anchor
     env.filters['format_author_links'] = format_author_links
+    register_byline_filters(env)
     env.filters['pub_title'] = byline_title
     template = env.get_template("template.html")
 
@@ -617,16 +619,11 @@ def _write_archive_meta(page_dir: Path, articles: list[dict]):
     """Write a slim meta.json alongside the archive page for the filter index."""
     non_world = [a for a in articles if a.get("source_type") != "world_news"]
 
-    def _author(a):
-        auth = (a.get("author") or "").strip()
-        src  = (a.get("source_name") or "").strip()
-        return auth if auth and auth.lower() != src.lower() else ""
-
     article_data = []
     for a in non_world:
         if not a.get("url"):
             continue
-        auth_str = _author(a)
+        auth_str = byline_author(a)  # an eponymous independent keeps the writer
         article_data.append({
             "title":   a.get("rewritten_title") or a.get("title", ""),
             "original_title": article_original_title(a),

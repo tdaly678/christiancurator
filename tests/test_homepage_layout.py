@@ -56,6 +56,8 @@ def render(layout, **ctx):
     env.tests["contains"] = lambda value, item: item in (value or [])
     for name in ("strip_html", "article_anchor", "pub_title", "format_author_links"):
         env.filters[name] = lambda v, *a, **k: str(v or "")
+    from frontend.bylines import register_filters
+    register_filters(env)
     base = {"layout": layout, "stats": {}, "date": "December 2, 2026", "weekday": "Wednesday",
             "today_iso": "2026-12-02", "updated_label": "Updated 5:07 AM ET",
             "per_section": HOMEPAGE_PER_SECTION,
