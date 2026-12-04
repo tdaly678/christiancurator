@@ -240,11 +240,43 @@ def ghost_visible_byline(page: str) -> str | None:
     return " and ".join(names)
 
 
+_ERLC_AUTHORS_START = re.compile(r'<div class="post_authors"\s*>')
+_ERLC_AUTHOR_NAME_RE = re.compile(
+    r'<p class="author_name[^"]*"\s*>\s*(?:<a\b[^>]*>)?\s*([^<]+?)\s*(?:</a>)?\s*</p>', re.S)
+
+
+def erlc_visible_byline(page: str) -> str | None:
+    """ERLC (erlc.com): the feed creator is the staff member who posted the
+    piece (Amanda Hays, Lauren Pratt, Lindsay Nicolet), not the writer. The
+    writer is in the page's first `post_authors` block, one
+    `post_author auth_num_N` entry per writer. A desk credit ("Policy Staff")
+    names no writer, and neither does a podcast page, whose blocks list the
+    host, the guest and the people on other episodes. None when the page has
+    no such block (SCOTUS case pages carry no byline at all)."""
+    start = _ERLC_AUTHORS_START.search(page)
+    if not start:
+        return None
+    nxt = _ERLC_AUTHORS_START.search(page, start.end())
+    block = page[start.end():nxt.start() if nxt else start.end() + 20000]
+    names = []
+    for entry in re.split(r'<div class="post_author auth_num_\d+"\s*>', block)[1:]:
+        m = _ERLC_AUTHOR_NAME_RE.search(entry)
+        if not m:
+            continue
+        n = " ".join(html.unescape(m.group(1)).split())
+        if not n or re.search(r"\bstaff$", n, re.I) or n.upper() == "ERLC":
+            continue
+        if n not in names:
+            names.append(n)
+    return " and ".join(names)
+
+
 # Outlet themes whose visible byline beats the page metadata: (reader, strict).
 # A reader returns None when the page is not its theme. Strict: an empty
 # visible byline means the page names no writer (the metadata is a posting
 # account); otherwise an empty one falls back to the metadata.
-VISIBLE_BYLINE_READERS = ((ct_visible_byline, False), (ghost_visible_byline, True))
+VISIBLE_BYLINE_READERS = ((ct_visible_byline, False), (ghost_visible_byline, True),
+                          (erlc_visible_byline, True))
 
 
 def page_byline(page: str) -> str:

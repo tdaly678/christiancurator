@@ -12,6 +12,9 @@ the feed creator is not the writer:
   - Mere Orthodoxy (Nov 13 2026): the page metadata names "Mere Orthodoxy"
     or Jake Meador (the editor) on essays by others; page_byline() reads the
     visible Ghost byline (the post's author-* tags).
+  - ERLC (Dec 3 2026): the feed creator is the staff member who posted the
+    piece (Amanda Hays, Lauren Pratt, Lindsay Nicolet); page_byline() reads
+    the page's post_authors block. Case pages and desk credits name nobody.
 Plus single pieces the voices audit found miscredited elsewhere (EXTRA_URLS)
 and pieces whose visible byline was checked by hand (BYLINE_OVERRIDES).
 
@@ -56,7 +59,8 @@ ARCHIVE = DOCS / "archive"
 YESTERDAY = DOCS / "yesterday.json"
 REPORT = REPO_ROOT / ".christian-orchestrator" / "reattribution-2026-11-12.json"
 
-DOMAINS = ("christianitytoday.com", "9marks.org", "wng.org", "pewresearch.org", "mereorthodoxy.com")
+DOMAINS = ("christianitytoday.com", "9marks.org", "wng.org", "pewresearch.org", "mereorthodoxy.com",
+           "erlc.com")
 PODCAST_RE = re.compile(r"wng\.org/podcasts/")
 # Pieces the audit found credited to someone the page does not name.
 EXTRA_URLS = {
