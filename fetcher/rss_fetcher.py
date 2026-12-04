@@ -388,8 +388,15 @@ def is_posting_account(author: str, accounts) -> bool:
     return any(_name_key(n) in keys for n in re.split(r"\s+and\s+|\s*[,&;]\s*", author) if n.strip())
 
 
+def apply_byline_alias(author: str, aliases) -> str:
+    """Replace a stored byline when the source lists a current name for it."""
+    if not author or not aliases:
+        return author
+    return aliases.get(author, author)
+
+
 def apply_page_bylines(articles: list[dict], health: dict, fetch=read_page_byline,
-                       posting_accounts=None) -> None:
+                       posting_accounts=None, aliases=None) -> None:
     """For sources whose feed author is a posting account: set each article's
     author from its page. A page that names no writer leaves the author empty.
 
@@ -397,7 +404,8 @@ def apply_page_bylines(articles: list[dict], health: dict, fetch=read_page_bylin
     its `posting_accounts` (the editors who post other people's pieces): then
     the feed author is kept when it is not one of them, since on those feeds
     a reporter's name is the reporter's own piece. A posting account is never
-    credited."""
+    credited. aliases maps an old stored name to the name used now
+    (Elizabeth Russell to Elizabeth Black on WORLD)."""
     urls = [a["url"] for a in articles if a.get("url")]
     with ThreadPoolExecutor(max_workers=BYLINE_WORKERS) as pool:
         found = dict(zip(urls, pool.map(fetch, urls)))
@@ -417,7 +425,7 @@ def apply_page_bylines(articles: list[dict], health: dict, fetch=read_page_bylin
                 from_feed += 1
         elif byline:
             resolved += 1
-        a["author"] = byline or ""
+        a["author"] = apply_byline_alias(byline or "", aliases)
     health["byline_from_page"] = {"resolved": resolved, "no_byline": len(articles) - resolved - failed,
                                   "failed": failed}
     if from_feed:
@@ -628,7 +636,8 @@ def fetch_feed(source: dict) -> tuple[list[dict], dict]:
 
     written = [a for a in articles if a["role"] != "media"]
     if source.get("byline_from_page") and written:
-        apply_page_bylines(written, health, posting_accounts=source.get("posting_accounts"))
+        apply_page_bylines(written, health, posting_accounts=source.get("posting_accounts"),
+                           aliases=source.get("byline_aliases"))
 
     if newest:
         health["newest_date"] = newest.date().isoformat()

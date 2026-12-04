@@ -7,10 +7,12 @@
      authors and the day's author list) and docs/yesterday.json. Only byline
      fields and byline links are touched, never a mention in running text.
        Elizabeth Russell -> Elizabeth Black   (WORLD)
-       Bekah McCallum    -> Bekah Bernhardt   (WORLD)
-  2. One wrong byline (REATTRIBUTE): WORLD's "Is the West breaking up?" was
-     credited to Dan Perkins; the WORLD page names Lauren Smyth. Plain text
-     byline, no voice page.
+     Bekah McCallum is not renamed here. The two archive pieces stored under
+     her name were other writers' work (see REATTRIBUTE). The voice-page merge
+     itself is still in merge_duplicate_voices.py and voices_redirects.json.
+  2. Wrong bylines (REATTRIBUTE): these WORLD URLs were credited to a posting
+     editor; the publisher's page names the writer. Plain text when the writer
+     has no voice page.
   3. Survivor records (SURVIVOR_ROWS): sourced bio, role, affiliation and
      website for elizabeth-black and bekah-bernhardt, written with the
      apply_voice_bios.py helpers (record, page, /voices/ card).
@@ -55,12 +57,17 @@ YESTERDAY = DOCS / "yesterday.json"
 # old byline name -> (new byline name, old slug, surviving slug)
 RENAMES = {
     "Elizabeth Russell": ("Elizabeth Black", "elizabeth-russell", "elizabeth-black"),
-    "Bekah McCallum": ("Bekah Bernhardt", "bekah-mccallum", "bekah-bernhardt"),
 }
 
-# article url -> (wrong byline, byline on the publisher's page)
+# article url -> (wrong byline or bylines, byline on the publisher's page, Dec 4 2026)
 REATTRIBUTE = {
     "https://wng.org/articles/is-the-west-breaking-up-1776133640": ("Dan Perkins", "Lauren Smyth"),
+    "https://wng.org/articles/faith-fueled-fractures-1778712751": (
+        ("Bekah McCallum", "Bekah Bernhardt"), "A.S. Ibrahim"),
+    "https://wng.org/articles/dwelling-in-willful-unknowing-1787258151": (
+        ("Bekah McCallum", "Bekah Bernhardt"), "Douglas Groothuis"),
+    "https://wng.org/articles/drummer-boy-1793989737": (
+        ("Bekah McCallum", "Bekah Bernhardt"), "Joseph Holmes"),
 }
 
 # Research rows in the scripts/apply_voice_bios.py format.
@@ -142,7 +149,8 @@ def fix_meta(meta: dict) -> tuple[bool, set[str]]:
         mapping = dict(renames)
         if a.get("url") in REATTRIBUTE:
             wrong, right = REATTRIBUTE[a["url"]]
-            mapping[wrong] = right
+            for name in (wrong if isinstance(wrong, (list, tuple)) else (wrong,)):
+                mapping[name] = right
         author = a.get("author") or ""
         new_author = rename_author(author, mapping)
         new_authors = [mapping.get(n, n) for n in a.get("authors") or []]
@@ -156,10 +164,13 @@ def fix_meta(meta: dict) -> tuple[bool, set[str]]:
         return False, urls
     if isinstance(meta.get("authors"), list):
         listed = {n for a in meta.get("articles", []) for n in (a.get("authors") or split_authors(a.get("author") or ""))}
-        gone = set(renames) | {wrong for wrong, _ in REATTRIBUTE.values()}
+        gone = set(renames)
+        rights = set()
+        for wrong, right in REATTRIBUTE.values():
+            gone.update(wrong if isinstance(wrong, (list, tuple)) else (wrong,))
+            rights.add(right)
         kept = [n for n in meta["authors"] if n not in gone or n in listed]
-        added = [n for n in listed if n not in kept and (n in renames.values()
-                                                         or n in {r for _, r in REATTRIBUTE.values()})]
+        added = [n for n in listed if n not in kept and (n in renames.values() or n in rights)]
         merged = kept + added
         meta["authors"] = sorted(merged) if meta["authors"] == sorted(meta["authors"]) else merged
     return True, urls

@@ -203,16 +203,21 @@ def test_byline_link_is_renamed_and_retargeted_but_text_mentions_are_not():
             '<strong>Elizabeth Russell</strong></a> <p>Elizabeth Russell said so.</p>'
             '<a href="/voices/bekah-mccallum/" class="cc-author-link">Bekah McCallum</a>')
     out, n = cleanup.rename_page_bylines(html)
-    assert n == 2
+    assert n == 1
     assert ('<a href="/voices/elizabeth-black/" class="cc-author-link cc-article-author">'
             '<strong>Elizabeth Black</strong></a>') in out
     assert "<p>Elizabeth Russell said so.</p>" in out
-    assert '<a href="/voices/bekah-bernhardt/" class="cc-author-link">Bekah Bernhardt</a>' in out
+    # McCallum archive bylines are not rewritten: the two stored under her name
+    # were other writers' pieces (see test_page_verified_world_authors_are_kept).
+    assert '<a href="/voices/bekah-mccallum/" class="cc-author-link">Bekah McCallum</a>' in out
     assert cleanup.rename_page_bylines(out) == (out, 0)
 
 
-def test_meta_rows_are_renamed_and_the_one_piece_reattributed():
+def test_meta_rows_are_renamed_and_wrong_credits_reattributed():
     url = "https://wng.org/articles/is-the-west-breaking-up-1776133640"
+    fractures = "https://wng.org/articles/faith-fueled-fractures-1778712751"
+    unknowing = "https://wng.org/articles/dwelling-in-willful-unknowing-1787258151"
+    drummer = "https://wng.org/articles/drummer-boy-1793989737"
     meta = {"authors": ["Bekah McCallum", "Dan Perkins", "Elizabeth Russell", "Zed Writer"],
             "articles": [
                 {"url": "https://wng.org/a", "author": "Elizabeth Russell", "authors": ["Elizabeth Russell"]},
@@ -220,14 +225,38 @@ def test_meta_rows_are_renamed_and_the_one_piece_reattributed():
                  "authors": ["Bekah McCallum", "Zed Writer"]},
                 {"url": url, "author": "Dan Perkins"},
                 {"url": "https://example.com/c", "author": "Dan Perkins", "authors": ["Dan Perkins"]},
+                {"url": fractures, "author": "Bekah McCallum", "authors": ["Bekah McCallum"]},
+                {"url": unknowing, "author": "Bekah Bernhardt", "authors": ["Bekah Bernhardt"]},
+                {"url": drummer, "author": "Bekah Bernhardt", "authors": ["Bekah Bernhardt"]},
             ]}
     changed, urls = cleanup.fix_meta(meta)
-    assert changed and urls == {"https://wng.org/a", "https://wng.org/b", url}
+    assert changed and urls == {"https://wng.org/a", url, fractures, unknowing, drummer}
     rows = meta["articles"]
     assert (rows[0]["author"], rows[0]["authors"]) == ("Elizabeth Black", ["Elizabeth Black"])
-    assert (rows[1]["author"], rows[1]["authors"]) == ("Bekah Bernhardt and Zed Writer",
-                                                      ["Bekah Bernhardt", "Zed Writer"])
+    assert (rows[1]["author"], rows[1]["authors"]) == ("Bekah McCallum and Zed Writer",
+                                                      ["Bekah McCallum", "Zed Writer"])
     assert (rows[2]["author"], rows[2]["authors"]) == ("Lauren Smyth", ["Lauren Smyth"])
     assert rows[3]["author"] == "Dan Perkins"      # only the named URL is reattributed
-    assert meta["authors"] == ["Bekah Bernhardt", "Dan Perkins", "Elizabeth Black", "Lauren Smyth", "Zed Writer"]
+    assert (rows[4]["author"], rows[4]["authors"]) == ("A.S. Ibrahim", ["A.S. Ibrahim"])
+    assert (rows[5]["author"], rows[5]["authors"]) == ("Douglas Groothuis", ["Douglas Groothuis"])
+    assert (rows[6]["author"], rows[6]["authors"]) == ("Joseph Holmes", ["Joseph Holmes"])
+    assert meta["authors"] == ["A.S. Ibrahim", "Bekah McCallum", "Dan Perkins", "Douglas Groothuis",
+                               "Elizabeth Black", "Joseph Holmes", "Lauren Smyth", "Zed Writer"]
     assert cleanup.fix_meta(meta) == (False, set())
+
+
+def test_page_verified_world_authors_are_kept():
+    """Live WORLD pages (fetched Dec 4 2026) name these writers, not Bernhardt."""
+    expected = [
+        ("2026-05-14", "https://wng.org/articles/faith-fueled-fractures-1778712751", "A.S. Ibrahim"),
+        ("2026-08-21", "https://wng.org/articles/dwelling-in-willful-unknowing-1787258151", "Douglas Groothuis"),
+        ("2026-11-08", "https://wng.org/articles/drummer-boy-1793989737", "Joseph Holmes"),
+        ("2026-04-17", "https://wng.org/articles/is-the-west-breaking-up-1776133640", "Lauren Smyth"),
+    ]
+    for day, url, name in expected:
+        meta = json.loads((DOCS / "archive" / day / "meta.json").read_text(encoding="utf-8"))
+        (row,) = [a for a in meta["articles"] if a["url"] == url]
+        assert row["author"] == name, f"{day}: {row['author']!r}"
+        assert name in (row.get("authors") or [row["author"]])
+        assert name in meta["authors"]
+        assert row["author"] not in ("Bekah McCallum", "Bekah Bernhardt", "Dan Perkins")

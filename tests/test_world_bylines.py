@@ -230,3 +230,27 @@ def test_python_and_worker_allow_the_same_page_paths():
     js = (ROOT / "worker" / "feed-proxy" / "proxy.js").read_text(encoding="utf-8")
     sections = re.search(r"PAGE_PATH_RE = /\^\\/\(\?:([a-z|]+)\)", js).group(1)
     assert f"(?:{sections})" in rss_fetcher._PROXY_PAGE_RE.pattern
+
+
+def test_world_source_maps_russell_to_black():
+    assert WORLD["byline_aliases"]["Elizabeth Russell"] == "Elizabeth Black"
+    assert "Bekah McCallum" not in WORLD["byline_aliases"]
+
+
+def test_elizabeth_russell_is_stored_as_elizabeth_black_from_the_page():
+    articles = [{"url": "https://wng.org/sift/x", "author": ""}]
+    rss_fetcher.apply_page_bylines(
+        articles, {}, fetch=lambda _u: ("Elizabeth Russell", ""),
+        posting_accounts=WORLD["posting_accounts"], aliases=WORLD["byline_aliases"])
+    assert articles[0]["author"] == "Elizabeth Black"
+
+
+def test_elizabeth_russell_is_stored_as_elizabeth_black_from_the_feed():
+    articles = [{"url": "https://wng.org/sift/x", "author": "Elizabeth Russell"}]
+    health = {}
+    rss_fetcher.apply_page_bylines(
+        articles, health, fetch=lambda _u: (None, "HTTP 403"),
+        posting_accounts=WORLD["posting_accounts"], aliases=WORLD["byline_aliases"])
+    assert articles[0]["author"] == "Elizabeth Black"
+    assert health["byline_from_page"]["from_feed"] == 1
+
