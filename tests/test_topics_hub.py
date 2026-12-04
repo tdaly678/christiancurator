@@ -190,6 +190,43 @@ def test_hub_click_tracking():
     assert script.count("(function ()") == 2
 
 
+# ── Video badge ─────────────────────────────────────────────────────────────
+
+def test_video_badge_links_to_the_eschatology_videos():
+    assert build_topics_index.has_video("eschatology")
+    assert not build_topics_index.has_video("baptism")
+    assert not build_topics_index.has_video("no-such-topic")
+    page = _page()
+    main = page.split("<main", 1)[1].split("</main>", 1)[0]
+    badges = re.findall(r'<a class="cc-hub-video"[^>]*>(.*?)</a>', main)
+    with_video = [s for s in live_slugs() if build_topics_index.has_video(s)]
+    assert len(badges) == len(with_video) >= 1
+    row = re.search(r'<li class="cc-hub-topic"[^>]*>(?:(?!</li>).)*data-topic="eschatology"'
+                    r'(?:(?!</li>).)*</li>', main, re.S).group(0)
+    link = re.search(r'<a class="cc-hub-video"[^>]*>', row).group(0)
+    assert 'href="/topics/eschatology/#video"' in link
+    # The anchor exists on the topic page.
+    topic = (REPO / "docs" / "topics" / "eschatology" / "index.html").read_text(encoding="utf-8")
+    assert 'id="video"' in topic
+    # Its own position, so the per-topic link counts stay one per topic.
+    assert 'data-pos="topics-hub-video"' in link
+    assert 'data-pos="topics-hub"' not in link
+    # A plain text link: no player, no thumbnail, no embed on the hub.
+    for banned in ("<iframe", "<video", "<img", "youtube", "ytimg"):
+        assert banned not in main, banned
+
+
+def test_video_badge_copy_rules():
+    main = _page().split("<main", 1)[1].split("</main>", 1)[0]
+    for link, text in re.findall(r'(<a class="cc-hub-video"[^>]*>)(.*?)</a>', main):
+        label = re.search(r'aria-label="([^"]*)"', link).group(1)
+        for copy in (text, label):
+            assert "—" not in copy and "–" not in copy and " - " not in copy
+            assert "#" not in copy
+            assert not re.search(r"\d", copy), "no counts on the badge"
+        assert text == "Video"
+
+
 # ── Nav: plain Topics link ──────────────────────────────────────────────────
 
 def test_nav_block_is_a_plain_topics_link():
