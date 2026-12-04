@@ -52,7 +52,7 @@ def _fetch(monkeypatch, source, entries, bylines=None):
     monkeypatch.setattr(rss_fetcher.feedparser, "parse", lambda _c: _feed(entries))
     monkeypatch.setattr(rss_fetcher, "fetch_page_byline", lambda url: (bylines or {}).get(url, ""))
     monkeypatch.setattr(rss_fetcher, "apply_page_bylines",
-                        lambda arts, health, fetch=None: [a.update(author=(bylines or {}).get(a["url"], ""))
+                        lambda arts, health, fetch=None, **_k: [a.update(author=(bylines or {}).get(a["url"], ""))
                                                           for a in arts])
     items, health = rss_fetcher.fetch_feed(source)
     return items, health

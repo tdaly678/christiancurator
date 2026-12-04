@@ -315,34 +315,117 @@ def page_byline(page: str) -> str:
     return author
 
 
+# Article pages are fetched like a browser would. WORLD (wng.org) refuses the
+# GitHub runner on most mornings (feed_health: every page "failed" on 16 of
+# the 22 runs from Nov 13 to Dec 4 2026) while the same request is served
+# from a home connection, so a failed read is retried once and then, for
+# pages the cc-feed-proxy Worker allows, fetched through the Worker.
+BYLINE_HEADERS = {
+    "User-Agent": USER_AGENT,
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+BYLINE_RETRY_PAUSE = 3   # seconds before the one direct retry
+# Must match PAGE_PATH_RE in worker/feed-proxy/proxy.js.
+_PROXY_PAGE_RE = re.compile(r"^https://wng\.org/(?:sift|roundups|articles|opinions)/[a-z0-9-]+$")
+
+
+def page_uses_proxy(url: str) -> bool:
+    return bool(_PROXY_PAGE_RE.match(url or ""))
+
+
+def _get_page(url: str) -> tuple[str | None, str]:
+    """(page HTML, "") or (None, why the page could not be read)."""
+    reason = ""
+    for attempt in range(2):
+        try:
+            resp = requests.get(url, timeout=BYLINE_TIMEOUT * (attempt + 1), headers=BYLINE_HEADERS)
+        except Exception as e:
+            reason = type(e).__name__
+        else:
+            if resp.status_code < 400:
+                return resp.text, ""
+            reason = f"HTTP {resp.status_code}"
+            if resp.status_code not in RETRY_STATUSES:
+                break   # a refusal (403) will not change in three seconds
+        if attempt == 0:
+            time.sleep(BYLINE_RETRY_PAUSE)
+    proxy = feed_proxy() if page_uses_proxy(url) else None
+    if proxy:
+        try:
+            resp = requests.get(proxy[0], timeout=FETCH_TIMEOUT, params={"url": url},
+                                headers={**BYLINE_HEADERS, FEED_PROXY_HEADER: proxy[1]})
+        except Exception as e:
+            return None, f"{reason}; proxy {type(e).__name__}"
+        # Only an answer from the publisher counts; the Worker's own refusals
+        # (an older Worker that does not know page URLs) carry no such header.
+        if resp.headers.get("X-CC-Upstream-Status") and resp.status_code < 400:
+            return resp.text, ""
+        reason = f"{reason}; proxy HTTP {resp.status_code}"
+    return None, reason
+
+
+def read_page_byline(url: str) -> tuple[str | None, str]:
+    """(byline, "") from the article page, or (None, reason) when it cannot be read."""
+    page, reason = _get_page(url)
+    return (None, reason) if page is None else (page_byline(page), "")
+
+
 def fetch_page_byline(url: str) -> str | None:
     """Byline from the article page, or None when the page cannot be read."""
-    try:
-        resp = requests.get(url, timeout=BYLINE_TIMEOUT, headers={"User-Agent": USER_AGENT})
-    except Exception:
-        return None
-    if resp.status_code >= 400:
-        return None
-    return page_byline(resp.text)
+    return read_page_byline(url)[0]
 
 
-def apply_page_bylines(articles: list[dict], health: dict, fetch=fetch_page_byline) -> None:
+def _name_key(name: str) -> tuple[str, str]:
+    """First and last name, so "Travis K. Kircher" is "Travis Kircher"."""
+    words = re.findall(r"[a-z']+", re.sub(r",.*$", "", name.lower()))
+    return (words[0], words[-1]) if words else ("", "")
+
+
+def is_posting_account(author: str, accounts) -> bool:
+    """True when any name in a feed author string is a listed posting account."""
+    keys = {_name_key(n) for n in accounts}
+    return any(_name_key(n) in keys for n in re.split(r"\s+and\s+|\s*[,&;]\s*", author) if n.strip())
+
+
+def apply_page_bylines(articles: list[dict], health: dict, fetch=read_page_byline,
+                       posting_accounts=None) -> None:
     """For sources whose feed author is a posting account: set each article's
-    author from its page. A page that cannot be read, or names no writer,
-    leaves the author empty; the feed's posting account is never used."""
+    author from its page. A page that names no writer leaves the author empty.
+
+    A page that cannot be read also leaves it empty, unless the source lists
+    its `posting_accounts` (the editors who post other people's pieces): then
+    the feed author is kept when it is not one of them, since on those feeds
+    a reporter's name is the reporter's own piece. A posting account is never
+    credited."""
     urls = [a["url"] for a in articles if a.get("url")]
     with ThreadPoolExecutor(max_workers=BYLINE_WORKERS) as pool:
         found = dict(zip(urls, pool.map(fetch, urls)))
-    resolved = failed = 0
+    resolved = failed = from_feed = 0
+    errors: dict[str, int] = {}
     for a in articles:
-        byline = found.get(a.get("url"))
+        result = found.get(a.get("url"))
+        byline, reason = result if isinstance(result, tuple) else (result, "")
         if byline is None:
             failed += 1
+            if reason:
+                errors[reason] = errors.get(reason, 0) + 1
+            feed_author = a.get("author") or ""
+            if posting_accounts is not None and feed_author and not is_posting_account(
+                    feed_author, posting_accounts):
+                byline = feed_author
+                from_feed += 1
         elif byline:
             resolved += 1
         a["author"] = byline or ""
     health["byline_from_page"] = {"resolved": resolved, "no_byline": len(articles) - resolved - failed,
                                   "failed": failed}
+    if from_feed:
+        health["byline_from_page"]["from_feed"] = from_feed
+    if errors:
+        health["byline_from_page"]["errors"] = errors
+        print(f"  Byline pages unreadable ({health.get('source', '')}): {errors}"
+              f"{f'; {from_feed} credited from the feed' if from_feed else ''}")
 
 
 def _entry_datetime(entry) -> datetime | None:
@@ -545,7 +628,7 @@ def fetch_feed(source: dict) -> tuple[list[dict], dict]:
 
     written = [a for a in articles if a["role"] != "media"]
     if source.get("byline_from_page") and written:
-        apply_page_bylines(written, health)
+        apply_page_bylines(written, health, posting_accounts=source.get("posting_accounts"))
 
     if newest:
         health["newest_date"] = newest.date().isoformat()
