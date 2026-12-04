@@ -4,7 +4,8 @@ page breadcrumbs.
 
 The hub lists every live topic in one of six categories (frontend/topics_hub.py),
 each with a one-line description, a "Four views" tag where the page's debate
-grid has four positions, a row of category jump links (/topics/#doctrine) and a
+grid has four positions, a small "Video" link where the page carries a video
+section (scripts/build_topic_video.py, anchor #video), a row of category jump links (/topics/#doctrine) and a
 type-to-filter box with synonym matching. Every link is plain HTML; the filter
 box is shown only when JavaScript runs, so the page works without it.
 Schema: CollectionPage with an ItemList of every topic, plus BreadcrumbList.
@@ -121,6 +122,25 @@ def build_jsonld(sections: list[dict]) -> str:
     return json.dumps(data, indent=2, ensure_ascii=False)
 
 
+def has_video(slug: str, topics_dir: Path = TOPICS_DIR) -> bool:
+    """True when the topic page carries the video section written by
+    scripts/build_topic_video.py. The badge follows the page, so it never
+    links to an anchor that is not there."""
+    page = topics_dir / slug / "index.html"
+    try:
+        return 'class="cc-video" id="video"' in page.read_text(encoding="utf-8")
+    except OSError:
+        return False
+
+
+def video_badge(slug: str, name: str) -> str:
+    """A small text link to the topic page's videos. No player, no image.
+    Its data-pos is topics-hub-video, so the topic link counts stay clean."""
+    return (f' <a class="cc-hub-video" href="/topics/{slug}/#video" '
+            f'data-pos="topics-hub-video" data-topic="{slug}" '
+            f'aria-label="Watch the videos on {esc(name)}">Video</a>')
+
+
 def build_sections_html(sections: list[dict]) -> str:
     out = []
     for sec in sections:
@@ -129,6 +149,8 @@ def build_sections_html(sections: list[dict]) -> str:
         out.append('      <ul class="cc-hub-list">')
         for t in sec["topics"]:
             tag = ' <span class="cc-hub-tag">Four views</span>' if t["four_views"] else ""
+            if has_video(t["slug"]):
+                tag += video_badge(t["slug"], t["name"])
             out.append(
                 f'        <li class="cc-hub-topic" data-terms="{esc(t["terms"])}">'
                 f'<a href="/topics/{t["slug"]}/" data-pos="topics-hub" data-topic="{t["slug"]}" '
@@ -213,6 +235,9 @@ PAGE = """<!DOCTYPE html>
     .cc-hub-topic a:hover {{ color: #2C4A2E; text-decoration: underline; }}
     .cc-hub-line {{ display: block; font-size: 13.5px; color: #666; line-height: 1.45; margin-top: 2px; }}
     .cc-hub-tag {{ display: inline-block; vertical-align: 2px; margin-left: 6px; font-size: 9.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #8B1A1A; border: 1px solid #d9b8b8; border-radius: 3px; padding: 0 5px; line-height: 1.6; }}
+    .cc-hub-topic a.cc-hub-video {{ display: inline-block; vertical-align: 2px; margin-left: 6px; font-family: "Source Sans 3", sans-serif; font-size: 9.5px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #2C4A2E; border: 1px solid #b9c9ba; border-radius: 3px; padding: 0 5px; line-height: 1.6; text-decoration: none; }}
+    .cc-hub-topic a.cc-hub-video::before {{ content: "\\25B6"; font-size: 7px; margin-right: 4px; vertical-align: 1px; }}
+    .cc-hub-topic a.cc-hub-video:hover {{ background: #2C4A2E; border-color: #2C4A2E; color: #fff; text-decoration: none; }}
     .cc-hub-empty {{ font-size: 15px; color: #555; margin: 0 0 2rem; }}
     .cc-footer {{ margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #e0ddd8; text-align: center; font-size: 12px; color: #6b6b6b; }}
     .cc-footer a {{ color: #2C4A2E; text-decoration: none; font-weight: 600; }}
