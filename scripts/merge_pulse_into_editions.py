@@ -37,6 +37,7 @@ import frontend  # noqa: E402
 from curator.original_titles import byline_title  # noqa: E402
 from frontend import pulse_block as pb  # noqa: E402
 from frontend.archive_sections import PULSE_JUMP  # noqa: E402
+from frontend.edition_head import apply_edition_head  # noqa: E402
 from frontend.site_skin import apply_chrome  # noqa: E402
 
 JUMP_LABEL = '<span class="cc-arch-jump-label">On this page</span>'
@@ -63,7 +64,7 @@ def pulse_only_page(day: str, block: str) -> str:
         prev_date_iso=None, prev_date_display=None,
         pulse_html=block, voices_by_name={}, sections_html="",
         day_nav_html=frontend.archive_day_nav(day, None, None))
-    return apply_chrome(html)
+    return apply_edition_head(apply_chrome(html), day)
 
 
 def add_jump_link(page: str) -> str:
@@ -102,7 +103,7 @@ def main(argv: list[str] | None = None) -> int:
         edition_path = frontend.ARCHIVE_DIR / day / "index.html"
         if edition_path.exists():
             before = edition_path.read_text(encoding="utf-8")
-            after = add_jump_link(pb.insert_pulse_block(before, block))
+            after = apply_edition_head(add_jump_link(pb.insert_pulse_block(before, block)), day)
             is_new = False
         else:
             before = ""
@@ -118,7 +119,8 @@ def main(argv: list[str] | None = None) -> int:
         # Taking the block (and the jump link) back out must give the published page.
         if not is_new and pb.PULSE_START not in before:
             undone = after.replace(f"\n\n    {block}\n", "", 1).replace(JUMP_LABEL + "\n" + PULSE_JUMP, JUMP_LABEL, 1)
-            if undone != before:
+            # The title and description follow the Pulse; the body must be as published.
+            if undone.split("</head>", 1)[-1] != before.split("</head>", 1)[-1]:
                 problems.append(f"{day}: the edition page changed outside the Pulse block; nothing written")
                 continue
 

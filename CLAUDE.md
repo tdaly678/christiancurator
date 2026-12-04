@@ -774,9 +774,27 @@ tape, 17px, the homepage size), headline lists and the footer, in the cream pape
 - Backfill: `scripts/merge_pulse_into_editions.py` (dry run by default, `--apply`, idempotent) moved the 162
   published Pulses: 160 into existing edition pages, 2026-03-21 into a new Pulse-only edition page, and 2026-11-29
   nowhere (see next line). It refuses to write when anything outside the block would change.
-- Dashes: `pulse_without_dashes()` runs `strip_dashes()` on every paragraph `render_pulse_block()` prints (tags are
-  set aside, so link addresses are untouched). Pulses written before the dash ban were cleaned in the backfill
-  (254 paragraphs on 128 edition pages); the words are unchanged.
+- Dashes: `pulse_block.pulse_without_dashes()` runs on every paragraph `render_pulse_block()` prints. It is quotation
+  aware: a dash inside quotation marks (curly or straight) is a writer's own words and stays exactly as written; tags
+  are set aside, so link addresses are untouched. Outside quotes each dash becomes what the sentence needs: a pair
+  around an aside becomes parentheses (two commas for a short aside), a dash before a full clause becomes a period
+  with a capital (never a comma splice), a dash before an explanation or list becomes a colon, a trailing phrase gets
+  a comma, a number range gets a hyphen. Pulses written before the dash ban were rebuilt from the text as first
+  published (`git show b8a505457:docs/daily/<day>/index.html`) by `scripts/fix_edition_pages.py` (246 paragraphs on
+  128 edition pages; none of them had a dash inside quotation marks); the words are unchanged. `OVERRIDES` in that
+  script holds hand corrections by day.
+- Title and description (`frontend/edition_head.py` `apply_edition_head()`, called by `render_archive_page()` and
+  `merge_pulse_into_editions.pulse_only_page()` on the finished page; the template's own head tags are placeholders).
+  Pulse day: `Daily Pulse, <Month D, YYYY>: <topic> | Christian Curator`, description = the Pulse's first complete
+  sentence (`pulse_description()`, about 155 characters, "..." only when cut). The topic is `pulse_topic()`: 2 to 6
+  words, no AI call, read from the question the Pulse opens with ("What Grace Is"), else an opening clause that names
+  the subject, else "On <subject>", else the related-day themes and topic guides on the page that the Pulse mentions
+  most; never a cut-off phrase, and "" (date only) when nothing clean is left. Board only day:
+  `<Month D, YYYY>: <lead headline> | Christian Curator` and a description naming the lead and the next one or two
+  headlines; a roundup or deals post sitting first (`is_roundup()`) is passed over. og and twitter tags repeat both.
+  "Daily Digest" never appears in an edition page's head (it is the email and `/digest/`). No two edition pages share
+  a title or description. Backfill and check: `scripts/fix_edition_pages.py` (dry run by default, `--apply`,
+  `--check`, `--samples N`; idempotent; only the head tags and Pulse paragraphs change).
 - String bug: on Apr 15, May 2 and Nov 29 2026 Claude returned `paragraphs` as one string and the page and email
   printed one letter per paragraph. `daily_summary.as_paragraphs()` now coerces it. The first two were rejoined in
   the backfill; Nov 29 kept only one copy of each letter, so that day is board only.

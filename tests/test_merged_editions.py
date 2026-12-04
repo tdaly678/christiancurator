@@ -18,8 +18,10 @@ from curator import email_sender as es  # noqa: E402
 from curator.original_titles import byline_title  # noqa: E402
 import importlib  # noqa: E402
 sec = importlib.import_module("frontend.archive_sections")  # frontend also exports a function of that name
+from frontend import edition_head as eh  # noqa: E402
 from frontend import pulse_block as pb  # noqa: E402
 from frontend import site_skin as skin  # noqa: E402
+import fix_edition_pages as fx  # noqa: E402
 
 DOCS = ROOT / "docs"
 DASH_RE = re.compile("[" + chr(0x2014) + chr(0x2013) + "]")
@@ -386,7 +388,215 @@ def test_regenerate_sitemap_removes_the_old_daily_sitemap(tmp_path, monkeypatch)
         assert "/daily/" not in xml.read_text(encoding="utf-8"), xml.name
 
 
+# ── quotation aware dashes ─────────────────────────────────────────────────
+
+EM, EN = chr(0x2014), chr(0x2013)
+
+
+def test_a_dash_inside_curly_quotes_is_kept_exactly():
+    para = f"He wrote “grace {EM} not effort {EM} saves” and the room went quiet."
+    assert pb.pulse_without_dashes(para) == para
+    mixed = f"The verdict {EM} “not guilty {EM} yet” {EM} surprised nobody."
+    out = pb.pulse_without_dashes(mixed)
+    assert f"“not guilty {EM} yet”" in out and out.count(EM) == 1
+
+
+def test_a_dash_inside_straight_quotes_is_kept_exactly():
+    para = f'The essay calls it "a slow {EN} very slow {EM} obedience" and means it.'
+    assert pb.pulse_without_dashes(para) == para
+    entity = f"She said &quot;wait {EM} just wait&quot; twice."
+    assert pb.pulse_without_dashes(entity) == entity
+
+
+def test_an_unquoted_pair_becomes_parentheses_or_commas():
+    counts = {}
+    out = pb.pulse_without_dashes(
+        f"Desiring God warns that misplaced faith {EM} treating God like a vending machine {EM} "
+        "might be its own obstacle to prayer.", counts)
+    assert out == ("Desiring God warns that misplaced faith (treating God like a vending machine) "
+                   "might be its own obstacle to prayer.")
+    assert counts == {"parentheses": 1}
+    short = pb.pulse_without_dashes(f"He is asking what it means to love {EM} really love {EM} and why.")
+    assert short == "He is asking what it means to love, really love, and why."
+
+
+def test_a_dash_before_a_full_clause_becomes_a_period_never_a_comma_splice():
+    counts = {}
+    out = pb.pulse_without_dashes(f"The early church didn't just die well {EM} it pushed back.", counts)
+    assert out == "The early church didn't just die well. It pushed back."
+    assert counts == {"period": 1}
+    assert pb.pulse_without_dashes(f"The answer isn't withdrawal {EM} it's better politics.") == \
+        "The answer isn't withdrawal. It's better politics."
+
+
+def test_a_dash_before_an_explanation_becomes_a_colon_and_a_trailing_phrase_a_comma():
+    assert pb.pulse_without_dashes(
+        f"It ends in slow erosion {EM} a thousand small cuts that nobody names.") == \
+        "It ends in slow erosion: a thousand small cuts that nobody names."
+    assert pb.pulse_without_dashes(f"The church is asking what salvation costs {EM} and whether we pay it.") == \
+        "The church is asking what salvation costs, and whether we pay it."
+    assert pb.pulse_without_dashes(f"Read Acts 1{EN}14 this week.") == "Read Acts 1-14 this week."
+
+
+def test_dash_rule_never_touches_a_link_address_and_is_idempotent():
+    para = (f'<a href="https://example.com/a{EM}b?x=1{EN}2" target="_blank">One piece</a> argues the point '
+            f"{EM} it is not close {EM} and “the rest {EM} all of it” follows.")
+    once = pb.pulse_without_dashes(para)
+    assert f'href="https://example.com/a{EM}b?x=1{EN}2"' in once
+    assert f"“the rest {EM} all of it”" in once
+    assert fx.dashes_outside_quotes(once) == 0
+    assert pb.pulse_without_dashes(once) == once
+
+
+def test_published_pulses_have_no_dash_outside_quotation_marks():
+    for page in sorted((DOCS / "archive").glob("*/index.html")):
+        pulse = pb.extract_pulse(page.read_text(encoding="utf-8")) if pb.PULSE_START in page.read_text(
+            encoding="utf-8") else None
+        for p in (pulse or {}).get("paragraphs_html", []):
+            assert fx.dashes_outside_quotes(p) == 0, page.parent.name
+            assert pb.pulse_without_dashes(p) == p, page.parent.name
+
+
+# ── edition page title and description ─────────────────────────────────────
+
+def _head(page):
+    title = re.search(r"<title>(.*?)</title>", page, re.S).group(1)
+    desc = re.search(r'<meta name="description" content="([^"]*)"', page).group(1)
+    return title, desc
+
+
+def _social(page):
+    return {key: re.search(rf'<meta (?:property|name)="{key}" content="([^"]*)"', page).group(1)
+            for key in ("og:title", "og:description", "twitter:title", "twitter:description")}
+
+
+def test_pulse_topic_reads_the_question_the_pulse_opens_with():
+    assert pb.pulse_topic(["Today the church is asking what grace actually is, and whether we replaced it."]) == \
+        "What Grace Is"
+    assert pb.pulse_topic(["Today the church is asking what it owes the world beyond its own walls, and more."]) == \
+        "What the Church Owes the World"
+    assert pb.pulse_topic(["America turns 250 this week, and the church is arguing about what that means."]) == \
+        "America Turns 250 This Week"
+    assert pb.pulse_topic(["The church this week is wrestling with a single uncomfortable word: acedia."]) == \
+        "On Acedia"
+
+
+def test_pulse_topic_falls_back_to_the_page_labels_and_never_dangles():
+    para = ("Today the church is asking whether it still trusts anything it can't measure. Religious liberty came "
+            "up twice, and religious liberty cases are back in court.")
+    assert pb.pulse_topic([para], [{"slug": "religious-liberty", "label": "Religious Liberty"}]) == "Religious Liberty"
+    assert pb.pulse_topic([para]) == ""  # nothing clean: the title carries the date alone
+    assert pb.pulse_topic([]) == "" and pb.pulse_topic(None) == ""
+    for day_page in sorted((DOCS / "archive").glob("*/index.html")):
+        page = day_page.read_text(encoding="utf-8")
+        if not pb.page_has_pulse(page):
+            continue
+        title = _head(page)[0]
+        topic = title.split(": ", 1)[1].rsplit(" | ", 1)[0] if ": " in title else ""
+        assert 2 <= len(topic.split()) <= 6, (day_page.parent.name, title)
+        assert topic.split()[-1].lower() not in ("the", "a", "an", "and", "or", "of", "what", "whether", "that"), title
+        assert "(" not in topic and not topic.endswith((",", ".", ":", "?")), title
+
+
+def test_pulse_day_title_and_description(tmp_path, monkeypatch):
+    monkeypatch.setattr(frontend, "ARCHIVE_DIR", tmp_path / "archive")
+    monkeypatch.setattr(frontend, "load_voices_by_name", lambda: {})
+    today = date.today()
+    first = ("Evangelical writers are pressing this week on what gratitude actually is "
+             f"{EM} a felt experience &amp; a discipline, and the answers differ.")
+    summary = {"paragraphs_html": [first + " A second sentence follows.", "Second paragraph."],
+               "slug": today.isoformat(), "related_days": []}
+    frontend.render_archive_page([_art(i) for i in range(3)], [], _env(), layout=LAYOUT, daily_summary=summary)
+    page = (tmp_path / "archive" / today.isoformat() / "index.html").read_text(encoding="utf-8")
+    title, desc = _head(page)
+    assert title == f"Daily Pulse, {today.strftime('%B %-d, %Y')}: What Gratitude Is | Christian Curator"
+    assert desc == ("Evangelical writers are pressing this week on what gratitude actually is: a felt experience "
+                    "&amp; a discipline, and the answers differ.")
+    assert _social(page) == {"og:title": title, "og:description": desc,
+                             "twitter:title": title, "twitter:description": desc}
+    assert "Daily Digest" not in page.split("</head>")[0]
+    assert eh.apply_edition_head(page, today.isoformat()) == page  # a second pass changes nothing
+
+
+def test_pulse_description_is_the_first_sentence_cut_at_a_word_when_long():
+    long = "Evangelical writers are pressing this week on " + "whether the church remembers " * 8 + "it. Next one."
+    desc = pb.pulse_description([long])
+    assert len(desc) <= 155 and desc.endswith("...") and not desc.endswith(" ...")
+    assert long.startswith(desc[:-3]) and long[len(desc) - 3] == " "  # cut between words
+    assert pb.pulse_description(["Short opener. The second sentence carries the day and gives it weight here."]) == \
+        "Short opener. The second sentence carries the day and gives it weight here."
+
+
+def test_board_only_day_title_and_description(tmp_path, monkeypatch):
+    monkeypatch.setattr(frontend, "ARCHIVE_DIR", tmp_path / "archive")
+    monkeypatch.setattr(frontend, "load_voices_by_name", lambda: {})
+    today = date.today()
+    when = today.strftime("%B %-d, %Y")
+    arts = [_art(0, title="Why the Small Church Still Matters"), _art(1, title="A Second Story"), _art(2)]
+    frontend.render_archive_page(arts, [], _env(), layout=LAYOUT, daily_summary=None)
+    page = (tmp_path / "archive" / today.isoformat() / "index.html").read_text(encoding="utf-8")
+    title, desc = _head(page)
+    assert title == f"{when}: Why the Small Church Still Matters | Christian Curator"
+    assert desc.startswith(f"Why the Small Church Still Matters leads the edition for {when}.")
+    assert "A Second Story" in desc and len(desc) <= 155
+    head = page.split("</head>")[0]
+    assert "Daily Digest" not in head and "best evangelical Christian writing" not in head
+    assert _social(page)["og:title"] == title and _social(page)["twitter:description"] == desc
+    assert eh.apply_edition_head(page, today.isoformat()) == page
+
+
+def test_a_roundup_is_never_the_headline_a_day_is_known_by():
+    heads = ["A La Carte: Fighting Sin, Heaven, Checklists", "Pokemon and the Revenge of Physical World",
+             "When Justice Became Content"]
+    assert eh.story_headlines(heads) == heads[1:]
+    assert eh.story_headlines(heads[:1]) == heads[:1]  # nothing else ran: keep what there is
+    desc = eh.board_description(heads[1:], "September 29, 2026", led=False)
+    assert desc.startswith("In the edition for September 29, 2026: Pokemon") and "leads" not in desc
+    cut = eh.short_headline("How to Guard Your Women's Ministry Against False Teaching in a Digital Age", 40)
+    assert cut.endswith("...") and len(cut) <= 40 and cut[:-3] in "How to Guard Your Women's Ministry Against False"
+
+
+def test_published_edition_heads_are_current_unique_and_never_daily_digest():
+    titles, descriptions = {}, {}
+    pages = sorted((DOCS / "archive").glob("2*/index.html"))
+    assert len(pages) >= 256
+    for path in pages:
+        day = path.parent.name
+        page = path.read_text(encoding="utf-8")
+        assert eh.apply_edition_head(page, day) == page, f"{day}: run scripts/fix_edition_pages.py --apply"
+        title, desc = _head(page)
+        head = page.split("</head>")[0]
+        assert "Daily Digest" not in title + desc and "best evangelical Christian writing" not in head, day
+        assert not DASH_RE.search(title + desc), day
+        assert len(desc) <= 160 and title.endswith(" | Christian Curator"), day
+        assert len(title) - len(" | Christian Curator") <= 76, (day, title)
+        assert title.startswith("Daily Pulse, ") == pb.page_has_pulse(page), day
+        social = _social(page)
+        assert social["og:title"] == social["twitter:title"] == title, day
+        assert social["og:description"] == social["twitter:description"] == desc, day
+        titles.setdefault(title, []).append(day)
+        descriptions.setdefault(desc, []).append(day)
+    assert not {t: d for t, d in titles.items() if len(d) > 1}
+    assert not {t: d for t, d in descriptions.items() if len(d) > 1}
+
+
+def test_the_pulse_only_day_is_a_pulse_day_in_its_title():
+    page = (DOCS / "archive" / "2026-03-21" / "index.html").read_text(encoding="utf-8")
+    title, desc = _head(page)
+    assert title == "Daily Pulse, March 21, 2026: What's Pulling Christians Away | Christian Curator"
+    assert desc.startswith("Three writers this week are asking the same question from different angles")
+    # 2026-11-29 lost its Pulse text: a board only title, no Pulse label.
+    board = (DOCS / "archive" / "2026-11-29" / "index.html").read_text(encoding="utf-8")
+    assert _head(board)[0].startswith("November 29, 2026: ") and "Daily Pulse" not in _head(board)[0]
+
+
+def test_fix_edition_pages_has_nothing_left_to_do(capsys):
+    assert fx.main(["--check"]) == 0
+    assert "on 0 page(s), 0 paragraph(s)" in capsys.readouterr().out
+
+
 @pytest.mark.parametrize("rel", ["frontend/pulse_block.py", "scripts/merge_pulse_into_editions.py",
-                                 "tests/test_merged_editions.py"])
+                                 "frontend/edition_head.py", "scripts/fix_edition_pages.py",
+                                 "frontend/archive_template.html", "tests/test_merged_editions.py"])
 def test_no_dashes_in_the_files_this_change_wrote(rel):
     assert not DASH_RE.search((ROOT / rel).read_text(encoding="utf-8")), rel

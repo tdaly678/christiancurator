@@ -4,16 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- CC-FAVICON:START --><link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><!-- CC-FAVICON:END -->
-  <title>Daily Digest, {{ date_display }} | Christian Curator</title>
-  <meta name="description" content="{% if pulse_html %}The Daily Pulse and every story curated for {{ date_display }}{% else %}The best evangelical Christian writing curated for {{ date_display }}{% endif %}: theology, culture, church life, and more." />
+  {#- Title, description and the social tags below are placeholders: frontend/edition_head.py
+      apply_edition_head() rewrites them from the finished page (Pulse topic or lead headline). -#}
+  <title>Christian Curator, {{ date_display }}</title>
+  <meta name="description" content="The Christian Curator edition for {{ date_display }}: the day's reading on theology, church life and culture." />
   <link rel="canonical" href="https://www.christiancurator.com/archive/{{ date_iso }}/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Christian Curator" />
-  <meta property="og:title" content="Daily Digest, {{ date_display }} | Christian Curator" />
-  <meta property="og:description" content="The best evangelical Christian writing curated for {{ date_display }}." />
+  <meta property="og:title" content="Christian Curator, {{ date_display }}" />
+  <meta property="og:description" content="The Christian Curator edition for {{ date_display }}: the day's reading on theology, church life and culture." />
   <meta property="og:url" content="https://www.christiancurator.com/archive/{{ date_iso }}/" />
   <meta property="og:image" content="https://www.christiancurator.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Christian Curator, {{ date_display }}" />
+  <meta name="twitter:description" content="The Christian Curator edition for {{ date_display }}: the day's reading on theology, church life and culture." />
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-3NJ5DSPFXL"></script>
   <script>

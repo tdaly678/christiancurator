@@ -10,6 +10,7 @@ from curator.author_names import split_authors, voice_slug
 from curator.original_titles import article_original_title, byline_title
 from frontend.a11y_css import A11Y_BLOCK
 from frontend.archive_sections import archive_sections, render_sections
+from frontend.edition_head import apply_edition_head
 from frontend.favicon import FAVICON_LINKS
 from frontend.pulse_block import daily_index_stub, daily_redirect_stub, page_has_pulse, render_pulse_block
 from frontend.site_skin import SUPPORTING_LINE, TAGLINE, apply_chrome
@@ -532,7 +533,9 @@ def render_archive_page(articles: list[dict], pairings: list[dict], env: Environ
     page_dir.mkdir(parents=True, exist_ok=True)
     output_path = page_dir / "index.html"
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(apply_chrome(html))
+        # Title and description come from the finished page: the Pulse's topic
+        # and first sentence, or the lead headline on a board only day.
+        f.write(apply_edition_head(apply_chrome(html), date_iso))
     print(f"  Rendered archive page to {output_path}")
 
     # Write slim metadata for the search/filter index
