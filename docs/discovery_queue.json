@@ -1,75 +1,5 @@
 {
  "entries": {
-  "https://michaeljensen603.substack.com/p/evangelicalism-and-high-culture": {
-   "url": "https://michaeljensen603.substack.com/p/evangelicalism-and-high-culture",
-   "canonical_url": "https://michaeljensen603.substack.com/p/evangelicalism-and-high-culture",
-   "anchor": "Evangelicalism and ‘High’ Culture",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-26-2026/",
-   "found_on": "2026-11-26",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://kraigkeck.com/reflection-on-a-public-memorial-service": {
-   "url": "https://kraigkeck.com/reflection-on-a-public-memorial-service/",
-   "canonical_url": "https://kraigkeck.com/reflection-on-a-public-memorial-service",
-   "anchor": "Reflection on a Public Memorial Service",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-26-2026/",
-   "found_on": "2026-11-26",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-11-26",
-   "title": "Reflection on a Public Memorial Service",
-   "source_name": "kraigkeck.com"
-  },
-  "https://goldenthread.substack.com/p/the-pilgrims-did-not-invent-thanksgiving": {
-   "url": "https://goldenthread.substack.com/p/the-pilgrims-did-not-invent-thanksgiving",
-   "canonical_url": "https://goldenthread.substack.com/p/the-pilgrims-did-not-invent-thanksgiving",
-   "anchor": "The Pilgrims Did Not Invent Thanksgiving",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-26-2026/",
-   "found_on": "2026-11-26",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://befriendfaithfulness.substack.com/p/quarters-and-contentment": {
-   "url": "https://befriendfaithfulness.substack.com/p/quarters-and-contentment",
-   "canonical_url": "https://befriendfaithfulness.substack.com/p/quarters-and-contentment",
-   "anchor": "Quarters and Contentment",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-26-2026/",
-   "found_on": "2026-11-26",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://alifeoverseas.com/are-we-asking-too-much-of-our-kids": {
-   "url": "https://www.alifeoverseas.com/are-we-asking-too-much-of-our-kids/",
-   "canonical_url": "https://alifeoverseas.com/are-we-asking-too-much-of-our-kids",
-   "anchor": "Are We Asking Too Much of Our Kids?",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-26-2026/",
-   "found_on": "2026-11-26",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-11-26",
-   "title": "Are We Asking Too Much of Our Kids?",
-   "source_name": "A Life Overseas  |"
-  },
-  "https://epm.org/resources/2026/Nov/25/spirit-gratitude": {
-   "url": "https://www.epm.org/resources/2026/Nov/25/spirit-gratitude/",
-   "canonical_url": "https://epm.org/resources/2026/Nov/25/spirit-gratitude",
-   "anchor": "Do We Have a Spirit of Entitlement or a Spirit of Gratitude?",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-26-2026/",
-   "found_on": "2026-11-26",
-   "status": "failed",
-   "attempts": 2,
-   "error": "no title"
-  },
   "https://betweentwocultures.com/2026/11/26/is-it-ever-right-to-pay-a-bribe": {
    "url": "https://betweentwocultures.com/2026/11/26/is-it-ever-right-to-pay-a-bribe/",
    "canonical_url": "https://betweentwocultures.com/2026/11/26/is-it-ever-right-to-pay-a-bribe",
@@ -485,8 +415,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-3-2026/",
    "found_on": "2026-12-03",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 405"
   },
   "https://ca.thegospelcoalition.org/article/what-ai-cant-teach-reflections-on-modern-multigenerational-living": {
@@ -501,7 +431,57 @@
    "graduated_on": "2026-12-03",
    "title": "What AI Can’t Teach—Reflections on Modern Multigenerational Living",
    "source_name": "The Gospel Coalition"
+  },
+  "https://redeemingproductivity.com/what-the-bible-says-about-wasting-time": {
+   "url": "https://redeemingproductivity.com/what-the-bible-says-about-wasting-time/",
+   "canonical_url": "https://redeemingproductivity.com/what-the-bible-says-about-wasting-time",
+   "anchor": "On the Sin of Killing Time",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-4-2026/",
+   "found_on": "2026-12-04",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-04",
+   "title": "On the sin of killing time.",
+   "source_name": "Redeeming Productivity"
+  },
+  "https://buildingjerusalem.blog/2026/12/03/two-ways-you-can-start-effectively-reaching-muslim-people-now": {
+   "url": "https://buildingjerusalem.blog/2026/12/03/two-ways-you-can-start-effectively-reaching-muslim-people-now/",
+   "canonical_url": "https://buildingjerusalem.blog/2026/12/03/two-ways-you-can-start-effectively-reaching-muslim-people-now",
+   "anchor": "Two Ways You Can Start Effectively Reaching Muslim People Now",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-4-2026/",
+   "found_on": "2026-12-04",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-04",
+   "title": "Two ways you can start effectively reaching Muslim people now",
+   "source_name": "Building Jerusalem"
+  },
+  "https://ccwtoday.org/2026/12/strategic-hospitality-without-grumbling": {
+   "url": "https://www.ccwtoday.org/2026/12/strategic-hospitality-without-grumbling/",
+   "canonical_url": "https://ccwtoday.org/2026/12/strategic-hospitality-without-grumbling",
+   "anchor": "Strategic Hospitality (Without Grumbling)",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-4-2026/",
+   "found_on": "2026-12-04",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-04",
+   "title": "Strategic Hospitality (Without Grumbling) - CCW - Christian Communicators Worldwide",
+   "source_name": "CCW - Christian Communicators Worldwide"
+  },
+  "https://matthewjustinhall.substack.com/p/midweek-musings-december-2-2026": {
+   "url": "https://matthewjustinhall.substack.com/p/midweek-musings-december-2-2026",
+   "canonical_url": "https://matthewjustinhall.substack.com/p/midweek-musings-december-2-2026",
+   "anchor": "Elections, Culture, and Spain",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-4-2026/",
+   "found_on": "2026-12-04",
+   "status": "pending",
+   "attempts": 1,
+   "error": "HTTP 403"
   }
  },
- "updated": "2026-12-03T10:01:39+00:00"
+ "updated": "2026-12-04T10:01:44+00:00"
 }

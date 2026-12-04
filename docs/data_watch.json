@@ -751,20 +751,45 @@
       }
     ]
   },
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "last_run": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "stories": [
       {
-        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
-        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
-        "source": "Lifeway Research",
+        "title": "We Will Never See a 10 Million Member Denomination Again",
+        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 11.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Study: Young Adults Love Christmas. They Just Don’t Know the Bible Story Behind It.",
+        "url": "https://relevantmagazine.com/current/study-young-adults-love-christmas-they-just-dont-know-the-bible-story-behind-it/",
+        "source": "Relevant Magazine",
         "signals": {
           "publishers": [
             "Lifeway Research"
           ],
-          "figures": [],
-          "words": [],
+          "figures": [
+            "94%",
+            "88%"
+          ],
+          "words": [
+            "survey"
+          ],
           "data_tag": true
         },
         "topics": [],
@@ -773,6 +798,29 @@
         "on_digest": true,
         "actions": [
           "no topic page matched"
+        ]
+      },
+      {
+        "title": "The State of Theology 2026",
+        "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [
+          "evangelicalism"
+        ],
+        "trend": 8.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-02 (0 verified figure(s))"
         ]
       },
       {
@@ -799,29 +847,43 @@
         ]
       },
       {
-        "title": "Live and Let Live: How Americans Really Feel About Abortion",
-        "url": "https://www.graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
-        "source": "Ryan Burge",
+        "title": "How Americans Feel About the Holidays",
+        "url": "https://www.pewresearch.org/religion/2026/12/03/how-americans-feel-about-the-holidays/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Pew Research Center"
           ],
           "figures": [],
-          "words": [
-            "data shows"
-          ],
-          "data_tag": true
+          "words": [],
+          "data_tag": false
         },
-        "topics": [
-          "christian-ethics",
-          "abortion"
-        ],
+        "topics": [],
         "trend": 5.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-01 (0 verified figure(s))"
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
+        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 4.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
         ]
       },
       {
@@ -837,7 +899,7 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 4.0,
+        "trend": 3.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -845,42 +907,23 @@
         ]
       },
       {
-        "title": "Catholics Are Going to Church Less—and Voting Republican More",
-        "url": "https://www.graphsaboutreligion.com/p/catholics-are-going-to-church-lessand",
-        "source": "Ryan Burge",
+        "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Pew Research Center"
           ],
-          "figures": [],
+          "figures": [
+            "81%",
+            "67%",
+            "49%"
+          ],
           "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "politics-and-the-church"
-        ],
-        "trend": 2.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-11-23 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "The State of Theology 2026",
-        "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "survey"
-          ],
-          "data_tag": true
+          "data_tag": false
         },
         "topics": [],
-        "trend": 2.5,
+        "trend": 3.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -951,6 +994,32 @@
         ]
       },
       {
+        "title": "Live and Let Live: How Americans Really Feel About Abortion",
+        "url": "https://www.graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [
+            "data shows"
+          ],
+          "data_tag": true
+        },
+        "topics": [
+          "christian-ethics",
+          "abortion"
+        ],
+        "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-01 (0 verified figure(s))"
+        ]
+      },
+      {
         "title": "Study Bible and Commentary Sale: Save up to 50%",
         "url": "https://feeds.ligonier.org/~/908738786/0/ligonierministriesblog",
         "source": "Ligonier Ministries",
@@ -1005,39 +1074,17 @@
         "topics": [
           "biblical-literacy"
         ],
-        "trend": 1.0,
+        "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
           "page already checked on 2026-12-02 (0 verified figure(s))"
         ]
-      },
-      {
-        "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
-        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "politics-and-the-church"
-        ],
-        "trend": 3.5,
-        "outlets": 1,
-        "on_digest": false,
-        "actions": [
-          "watching only (not on digest, score below 6)"
-        ]
       }
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 13
+    "hits": 15
   }
 }
