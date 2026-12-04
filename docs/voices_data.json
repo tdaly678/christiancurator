@@ -143,7 +143,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Life%27s+Healing+Choices+John+Baker"
       }
     ],
-    "bio_sources": []
+    "bio_sources": [],
+    "deceased": true,
+    "died": "2021-02-23"
   },
   {
     "name": "Nick Batzig",
@@ -162,7 +164,7 @@
     "initials": "VB",
     "role": "Pastor, Author & Dean",
     "affiliation": "African Christian University",
-    "bio": "Voddie Baucham is a Reformed theologian, pastor, author, and educator who served as founding dean of the School of Divinity at African Christian University in Lusaka, Zambia (2015-2024). His work emphasizes family discipleship and multi-generational faithfulness through family-integrated ministry, articulated in his influential book Family Driven Faith: Doing What It Takes to Raise Sons and Daughters Who Walk with God (2007).\n\nBaucham's advocacy for family-integrated churches (where families worship and receive formation together rather than separated by age) has shaped evangelical approaches to family ministry and discipleship. He served as board member of the National Center for Family-Integrated Churches and moved his family to Zambia to demonstrate his commitment to gospel-centered family formation and global Christian education. His ministry demonstrates the integration of biblical theology, cultural engagement, and family as the primary vehicle for Christian discipleship.",
+    "bio": "Voddie Baucham (died September 25, 2025) was a Reformed theologian, pastor, author, and educator who served as founding dean of the School of Divinity at African Christian University in Lusaka, Zambia (2015-2024). His work emphasized family discipleship and multi-generational faithfulness through family-integrated ministry, articulated in his influential book Family Driven Faith: Doing What It Takes to Raise Sons and Daughters Who Walk with God (2007).\n\nBaucham's advocacy for family-integrated churches (where families worship and receive formation together rather than separated by age) has shaped evangelical approaches to family ministry and discipleship. He served as board member of the National Center for Family-Integrated Churches and moved his family to Zambia to demonstrate his commitment to gospel-centered family formation and global Christian education. His ministry demonstrated the integration of biblical theology, cultural engagement, and family as the primary vehicle for Christian discipleship.",
     "education": "Houston Baptist University (BA); Southwestern Baptist Theological Seminary (MDiv); Southeastern Baptist Theological Seminary (DMin)",
     "website": "https://www.voddiebaucham.org",
     "books": [
@@ -178,6 +180,12 @@
         "title": "The Ever-Loving Truth",
         "amazon_url": "https://www.amazon.com/s?k=Ever-Loving+Truth+Voddie+Baucham"
       }
+    ],
+    "deceased": true,
+    "died": "2025-09-25",
+    "bio_sources": [
+      "https://www.christianitytoday.com/2025/09/died-voddie-baucham-reformed-preacher-author-fault-lines/",
+      "https://en.wikipedia.org/wiki/Voddie_Baucham"
     ]
   },
   {
@@ -2992,7 +3000,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Speaking+Truth+in+Love+Powlison"
       }
     ],
-    "bio_sources": []
+    "bio_sources": [],
+    "deceased": true,
+    "died": "2019-06-07"
   },
   {
     "name": "Justin N. Poythress",
@@ -3559,7 +3569,9 @@
         "title": "Basic Christianity",
         "amazon_url": "https://www.amazon.com/s?k=Basic+Christianity+John+Stott"
       }
-    ]
+    ],
+    "deceased": true,
+    "died": "2011-07-27"
   },
   {
     "slug": "walter-strickland",
@@ -3976,7 +3988,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Renovation+of+the+Heart+Dallas+Willard"
       }
     ],
-    "bio_sources": []
+    "bio_sources": [],
+    "deceased": true,
+    "died": "2013-05-08"
   },
   {
     "name": "Daniel K. Williams",
@@ -4330,7 +4344,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Can+I+Trust+the+Bible+Sproul"
       }
     ],
-    "initials": "RCS"
+    "initials": "RCS",
+    "deceased": true,
+    "died": "2017-12-14"
   },
   {
     "name": "Joshua Heavin",
@@ -4986,7 +5002,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Psalms+Critical+Expository+Commentary+Plummer"
       }
     ],
-    "initials": "WSP"
+    "initials": "WSP",
+    "deceased": true,
+    "died": "1880-10-22"
   },
   {
     "name": "Elizabeth Russell",
@@ -5696,7 +5714,9 @@
     "affiliation": "Christian Counseling and Educational Foundation (CCEF)",
     "role": "Biblical Counseling Pioneer",
     "education": "Johns Hopkins University (BA); Reformed Episcopal Seminary (BD); Temple University (STM); University of Missouri (PhD)",
-    "website": "https://www.nouthetic.org"
+    "website": "https://www.nouthetic.org",
+    "deceased": true,
+    "died": "2020-11-14"
   },
   {
     "name": "Sam Allberry",
@@ -5886,7 +5906,9 @@
     "affiliation": "Competent to Counsel International",
     "role": "Biblical Counselor (1954-2023)",
     "education": "Calvary Bible College (BA); Liberty University (MA); Calvary University (DD)",
-    "website": "https://competenttocounsel.org"
+    "website": "https://competenttocounsel.org",
+    "deceased": true,
+    "died": "2023-11-28"
   },
   {
     "name": "Robert Webber",
@@ -5895,7 +5917,9 @@
     "affiliation": "Northern Seminary / Institute for Worship Studies",
     "role": "Theologian of Worship (1933-2007)",
     "education": "Bob Jones University (BA); Reformed Episcopal Seminary (BD); Covenant Theological Seminary (ThM); Concordia Theological Seminary (ThD)",
-    "website": ""
+    "website": "",
+    "deceased": true,
+    "died": "2007-04-27"
   },
   {
     "name": "Alan Hirsch",
@@ -5913,7 +5937,9 @@
     "affiliation": "Regent College (Emeritus)",
     "role": "Pastor, Author & Translator (1932-2018)",
     "education": "Seattle Pacific University (BA); New York Theological Seminary (STB); Johns Hopkins University (MA)",
-    "website": ""
+    "website": "",
+    "deceased": true,
+    "died": "2018-10-22"
   },
   {
     "name": "Richard Foster",
@@ -6686,7 +6712,7 @@
   {
     "name": "Paul Helm",
     "slug": "paul-helm",
-    "bio": "Paul Helm is a British philosopher of religion and one of the most sophisticated Reformed Calvin interpreters writing in English. He served for many years as J. I. Packer Professor of Theology and Philosophy at Regent College in Vancouver and previously taught philosophy at the University of Liverpool and King's College London. His writing on divine providence, eternity, and the philosophical theology of John Calvin has shaped contemporary Reformed engagement with analytic philosophy.",
+    "bio": "Paul Helm (died December 29, 2025) was a British philosopher of religion and one of the most sophisticated Reformed Calvin interpreters writing in English. He served for many years as J. I. Packer Professor of Theology and Philosophy at Regent College in Vancouver and previously taught philosophy at the University of Liverpool and King's College London. His writing on divine providence, eternity, and the philosophical theology of John Calvin has shaped contemporary Reformed engagement with analytic philosophy.",
     "affiliation": "Regent College (Vancouver, retired)",
     "role": "Reformed Philosopher & Theologian",
     "education": "MA, University of Oxford",
@@ -6717,7 +6743,13 @@
         "amazon_url": "https://www.amazon.com/s?k=The+Last+Things+Paul+Helm"
       }
     ],
-    "initials": "PH"
+    "initials": "PH",
+    "deceased": true,
+    "died": "2025-12-29",
+    "bio_sources": [
+      "https://www.kcl.ac.uk/news/paul-helm-1940-202",
+      "https://banneroftruth.org/us/reports/obituaries/2026/paul-helm-1940-2025/"
+    ]
   },
   {
     "name": "Tony Reinke",
@@ -7055,7 +7087,7 @@
   {
     "name": "Walter Brueggemann",
     "slug": "walter-brueggemann",
-    "bio": "Walter Brueggemann is William Marcellus McPheeters Professor of Old Testament Emeritus at Columbia Theological Seminary and one of the most prolific and widely read Hebrew Bible scholars of the past half century. Though he writes from a mainline Protestant location, his Theology of the Old Testament, The Prophetic Imagination, and his work on the Psalms are widely used and engaged in evangelical seminaries, especially on lament, prophetic critique, and the practice of sabbath.",
+    "bio": "Walter Brueggemann (died June 5, 2025) was William Marcellus McPheeters Professor of Old Testament Emeritus at Columbia Theological Seminary and one of the most prolific and widely read Hebrew Bible scholars of the past half century. Though he wrote from a mainline Protestant location, his Theology of the Old Testament, The Prophetic Imagination, and his work on the Psalms are widely used and engaged in evangelical seminaries, especially on lament, prophetic critique, and the practice of sabbath.",
     "affiliation": "Columbia Theological Seminary (Emeritus)",
     "role": "Old Testament Scholar",
     "education": "ThD, Union Theological Seminary (NY)",
@@ -7086,7 +7118,12 @@
         "amazon_url": "https://www.amazon.com/s?k=Genesis+%28Interpretation%29+Walter+Brueggemann"
       }
     ],
-    "initials": "WB"
+    "initials": "WB",
+    "deceased": true,
+    "died": "2025-06-05",
+    "bio_sources": [
+      "https://www.christianitytoday.com/2025/06/died-walter-brueggemann-prophetic-imagination-old-testament/"
+    ]
   },
   {
     "name": "Robin Parry",
@@ -10803,13 +10840,19 @@
   {
     "name": "Rosemary Jensen",
     "slug": "rosemary-jensen",
-    "bio": "Rosemary Jensen is a Bible teacher and author known for her accessible approach to Scripture study and Christian living. Her work emphasizes practical faith application and spiritual growth for modern believers.",
+    "bio": "Rosemary Jensen (died May 31, 2026) was a Bible teacher and author known for her accessible approach to Scripture study and Christian living. Her work emphasized practical faith application and spiritual growth for modern believers.",
     "affiliation": "",
     "role": "Bible Teacher & Author",
     "education": "",
     "website": "",
     "books": [],
-    "initials": "RJ"
+    "initials": "RJ",
+    "deceased": true,
+    "died": "2026-05-31",
+    "bio_sources": [
+      "https://rafikifoundation.org/project-detail/rosemary-jensen-memorial-fund",
+      "https://www.ligonier.org/posts/remembering-life-rosemary-jensen"
+    ]
   },
   {
     "name": "Miranda Carls",
@@ -14604,7 +14647,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Images+Shadows+Divine+Things+Jonathan+Edwards"
       }
     ],
-    "initials": "JE"
+    "initials": "JE",
+    "deceased": true,
+    "died": "1758"
   },
   {
     "name": "Allyn Bock",
