@@ -143,18 +143,24 @@
         "amazon_url": "https://www.amazon.com/s?k=Life%27s+Healing+Choices+John+Baker"
       }
     ],
-    "bio_sources": []
+    "bio_sources": [],
+    "deceased": true,
+    "died": "2021-02-23"
   },
   {
     "name": "Nick Batzig",
     "slug": "nick-batzig",
-    "bio": "Nick Batzig is a contributing editor at Ligonier Ministries and serves as pastor of New Covenant Presbyterian Church (PCA) in Richmond Hill, Georgia. A thoughtful expositor and Reformed theologian, he writes on covenant theology, biblical typology, and the doctrines of grace.",
-    "affiliation": "Ligonier Ministries",
-    "role": "Pastor & Contributing Editor",
-    "education": "",
-    "website": "",
+    "bio": "Nick Batzig is senior pastor of Church Creek PCA in Charleston, South Carolina. He was an associate editor for Ligonier Ministries from 2019 to 2024, and he planted and pastored a PCA church in the Savannah, Georgia, area from 2009 to 2018, according to his website, Feeding on Christ.",
+    "affiliation": "Church Creek PCA",
+    "role": "Pastor",
+    "website": "https://www.feedingonchrist.com",
     "books": [],
-    "initials": "NB"
+    "initials": "NB",
+    "deceased": false,
+    "bio_sources": [
+      "https://www.feedingonchrist.com/about/"
+    ],
+    "education": ""
   },
   {
     "slug": "voddie-baucham",
@@ -162,7 +168,7 @@
     "initials": "VB",
     "role": "Pastor, Author & Dean",
     "affiliation": "African Christian University",
-    "bio": "Voddie Baucham is a Reformed theologian, pastor, author, and educator who served as founding dean of the School of Divinity at African Christian University in Lusaka, Zambia (2015-2024). His work emphasizes family discipleship and multi-generational faithfulness through family-integrated ministry, articulated in his influential book Family Driven Faith: Doing What It Takes to Raise Sons and Daughters Who Walk with God (2007).\n\nBaucham's advocacy for family-integrated churches (where families worship and receive formation together rather than separated by age) has shaped evangelical approaches to family ministry and discipleship. He served as board member of the National Center for Family-Integrated Churches and moved his family to Zambia to demonstrate his commitment to gospel-centered family formation and global Christian education. His ministry demonstrates the integration of biblical theology, cultural engagement, and family as the primary vehicle for Christian discipleship.",
+    "bio": "Voddie Baucham (died September 25, 2025) was a Reformed theologian, pastor, author, and educator who served as founding dean of the School of Divinity at African Christian University in Lusaka, Zambia (2015-2024). His work emphasized family discipleship and multi-generational faithfulness through family-integrated ministry, articulated in his influential book Family Driven Faith: Doing What It Takes to Raise Sons and Daughters Who Walk with God (2007).\n\nBaucham's advocacy for family-integrated churches (where families worship and receive formation together rather than separated by age) has shaped evangelical approaches to family ministry and discipleship. He served as board member of the National Center for Family-Integrated Churches and moved his family to Zambia to demonstrate his commitment to gospel-centered family formation and global Christian education. His ministry demonstrated the integration of biblical theology, cultural engagement, and family as the primary vehicle for Christian discipleship.",
     "education": "Houston Baptist University (BA); Southwestern Baptist Theological Seminary (MDiv); Southeastern Baptist Theological Seminary (DMin)",
     "website": "https://www.voddiebaucham.org",
     "books": [
@@ -178,6 +184,12 @@
         "title": "The Ever-Loving Truth",
         "amazon_url": "https://www.amazon.com/s?k=Ever-Loving+Truth+Voddie+Baucham"
       }
+    ],
+    "deceased": true,
+    "died": "2025-09-25",
+    "bio_sources": [
+      "https://www.christianitytoday.com/2025/09/died-voddie-baucham-reformed-preacher-author-fault-lines/",
+      "https://en.wikipedia.org/wiki/Voddie_Baucham"
     ]
   },
   {
@@ -242,7 +254,7 @@
     "affiliation": "Faith Presbyterian Church",
     "bio": "Paige Brady is a pastor specializing in ministry to older adults and end-of-life care. Her evangelical perspective integrates traditional Christian practices (prayer, Scripture, confession) with modern palliative care approaches. Brady helps congregations develop thoughtful, biblically-grounded practices around death preparation and dying well.",
     "education": "University of Kentucky (BA); Princeton Seminary (MDiv)",
-    "website": "https://www.faithpresc.org",
+    "website": "",
     "books": [
       {
         "title": "Practicing Resurrection",
@@ -400,7 +412,7 @@
     "affiliation": "FIRE School of Ministry",
     "bio": "Michael L. Brown is an American apologist, radio host, author, and proponent of Messianic Judaism and the Charismatic movement. Holding a Ph.D. in Near Eastern Languages and Literatures from New York University, Brown has served as visiting or adjunct professor at numerous institutions including Southern Evangelical Seminary, Gordon-Conwell, Trinity Evangelical Divinity School, and Fuller Seminary. His nationally syndicated radio show The Line of Fire reaches audiences throughout the United States addressing apologetics, cultural issues, and biblical faith.\n\nWidely recognized as the world's foremost Messianic Jewish apologist, Brown has debated Jewish rabbis, secular professors, and activists on radio, television, and college campuses. In the mid-1990s, he became a leader in the Brownsville Revival charismatic outpouring in Florida. His prolific writing and speaking engage contemporary culture with biblical wisdom while addressing controversy and defending Christian truth claims.",
     "education": "Cedarville University (BA); Trinity Evangelical Divinity School (MDiv)",
-    "website": "https://www.drmichaelbrown.com",
+    "website": "",
     "books": [
       {
         "title": "Has God Really Said?",
@@ -581,7 +593,7 @@
     "affiliation": "Living Word Fellowship",
     "bio": "Francis Chan is an American pastor, author, and speaker who founded the nondenominational Cornerstone Community Church in Simi Valley, California (1994) and served as its teaching pastor for sixteen years before stepping away from the megachurch model in 2010. His New York Times bestselling book Crazy Love: Overwhelmed by a Relentless God (2008) challenged evangelicals to move beyond \"lukewarm Christianity\" and sparked a generational conversation about radical discipleship and countercultural faith, selling millions of copies globally.\n\nBeyond Cornerstone, Chan founded Eternity Bible College (2004) and has authored multiple books including Letters to the Church and Until Unity. Though he stepped back from the megachurch spotlight in recent years, his prophetic voice calling believers to deeper commitment to Jesus continues to influence evangelical thought and practice, particularly among younger Christians seeking authentic spiritual transformation.",
     "education": "Valley Christian Schools (credential); Biola University (honorary Doctor)",
-    "website": "https://www.francischanchannel.com",
+    "website": "",
     "books": [
       {
         "title": "Forgotten God",
@@ -601,7 +613,7 @@
     "affiliation": "Recovering Reformed",
     "bio": "R. Scott Clark is a Reformed theologian, pastor, and Professor of Church History and Historical Theology at Westminster Seminary California, where he has taught since 1997. After serving as academic dean (1997-2001), Clark distinguished himself as a careful historian of Reformed doctrine and practice. Holding degrees from the University of Nebraska (BA), Westminster Seminary California (MDiv), and St. Anne's College, Oxford University (DPhil), he brings both pastoral and scholarly expertise.\n\nClark is series co-editor for Classic Reformed Theology (Reformation Heritage Books) and founder of the Heidelberg Reformation Association, the Heidelcast podcast, and the widely-read Heidelblog. His publications include The Heidelberg Catechism: A Historical, Theological, and Pastoral Commentary, Recovering the Reformed Confession, and studies on covenant theology and Reformed orthodoxy, making him a significant voice in contemporary Reformed evangelical theology and church history.",
     "education": "Wheaton College (BA); Fordham University (MA); University of Wales (PhD)",
-    "website": "https://www.recoveredreformed.org",
+    "website": "",
     "books": [
       {
         "title": "Recovering the Reformed Confession",
@@ -620,7 +632,7 @@
     "affiliation": "Plough Quarterly, King's College London",
     "role": "Author & Podcaster",
     "education": "PhD, University of St Andrews",
-    "website": "https://joyclarkson.com/",
+    "website": "https://joyclarkson.substack.com",
     "books": [
       {
         "title": "Aggressively Happy",
@@ -843,7 +855,7 @@
     "affiliation": "City Life Church (Austin); Gospel-Centered Discipleship",
     "bio": "Jonathan K. Dodson (MDiv, ThM) is the founding pastor of City Life Church in Austin, Texas, and founder of Gospel-Centered Discipleship, an online platform producing resources to help churches make, mature, and multiply disciples of Jesus. Partnering with his wife Robie, Dodson also co-founded The Fair Deed Project, demonstrating his commitment to integration of gospel proclamation and justice work.\n\nDodson's signature book Gospel-Centered Discipleship (now in its second revised and expanded edition) provides a practical, reproducible model for small gospel-centered discipleship groups that combine theological depth with missional focus. His work emphasizes how the gospel redefines discipleship while addressing sin, maintaining Christ-centrality, and creating sustainable kingdom community, making him an important voice for a generation of evangelicals seeking to revitalize discipleship beyond traditional models.",
     "education": "Trinity Evangelical Divinity School (MDiv)",
-    "website": "https://jonathandodson.org",
+    "website": "",
     "books": [
       {
         "title": "Gospel-Centered Discipleship",
@@ -891,7 +903,7 @@
     "affiliation": "Biola University",
     "bio": "Kent Dunnington is an Associate Professor of Philosophy at Biola University where he teaches ethics, logic, and the philosophy of addiction. Holding a PhD from Texas A&M and an MTS in theology from Duke University, Dunnington brings rigorous philosophical training to questions of human virtue and vice, particularly addiction and moral psychology.\n\nHis first book Addiction and Virtue: Beyond the Models of Disease and Choice (2011) offers an interdisciplinary philosophical-theological analysis drawing on Aristotle and Thomas Aquinas to develop an alternative to reductionistic models of addiction. His second work Humility, Pride, and Christian Virtue Theory (Oxford UP, 2019) continues his exploration of virtue ethics and theological anthropology. Dunnington's work is particularly informed by his experiences teaching in prisons, bringing lived perspective to abstract philosophical questions about human freedom, vice, and redemption.",
     "education": "Baylor University (PhD, Philosophy)",
-    "website": "https://www.biola.edu/directory/people/kent-dunnington",
+    "website": "",
     "books": [
       {
         "title": "Addiction and Virtue",
@@ -980,7 +992,7 @@
     "affiliation": "McGill University",
     "bio": "Douglas Farrow is Professor of Theology and Ethics at McGill University in Montreal, where he has taught since 1998 and serves as holder of the Kennedy Smith Chair in Catholic Studies. After completing his doctorate under Colin Gunton at King's College London and teaching there, Farrow brings a distinctly Catholic theological perspective to discussions of ecclesiology, political theology, and soteriology that evangelical readers increasingly find valuable.\n\nFarrow's scholarly work draws inspiration from patristic and medieval sources (Augustine, Anselm, Aquinas, and John Paul II) while engaging contemporary church and state issues. His major works include Ascension Theology (T&T Clark 2011) and Desiring a Better Country: Forays in Political Theology (McGill-Queens 2015). He is a regular interlocutor with evangelical and ecumenical groups through organizations like the Institute on Religion and Public Life and Evangelicals and Catholics Together, making him a bridge-builder between Catholic and evangelical thought.",
     "education": "Harvard University (BA); McMaster Divinity College (MPhil, PhD)",
-    "website": "https://www.mcgill.ca/religious-studies/faculty/farrow",
+    "website": "",
     "books": [
       {
         "title": "Ascent to Love",
@@ -1186,7 +1198,7 @@
     "affiliation": "St. Mary's Seminary and University",
     "bio": "Michael J. Gorman (born 1955) is the Raymond E. Brown Professor of Biblical Studies and Theology at St. Mary's Seminary and University in Baltimore, where he has taught since 1991. A New Testament scholar specializing in Pauline theology, Gorman is known for advancing the \"participationist perspective\" on Paul's theology (understanding salvation as participation in Christ) and brings ecumenical depth to evangelical biblical scholarship.\n\nWith a BA summa cum laude from Gordon College and a PhD from Princeton Theological Seminary, Gorman has authored twenty books and numerous articles on Paul, Revelation, the Gospel of John, and theological interpretation of Scripture. His election to the international Society for New Testament Studies, his role as editor of The Journal of Theological Interpretation, and his 2020 Festschrift recognition affirm his stature as a leading voice in contemporary biblical theology bridging evangelical and academic communities.",
     "education": "Wheaton College (BA); Duke University (MA); Durham University (PhD)",
-    "website": "https://www.smu.edu/Theology/Faculty/M-Gorman",
+    "website": "",
     "books": [
       {
         "title": "Apostle of the Crucified Lord",
@@ -1634,7 +1646,7 @@
     "affiliation": "Orange",
     "bio": "Reggie Joiner is the founder and former CEO of Orange (reThink Group, Inc.), a nonprofit organization dedicated to helping churches maximize their influence on the next generation's spiritual growth. After eleven years as executive director of family ministry at Andy Stanley's North Point Community Church in Georgia, Joiner developed innovative family ministry models including KidStuf (bringing parents and children together to learn about God) and the Grow Up conference.\n\nThrough Orange, Joiner articulated the \"Think Orange\" philosophy, combining the strongest elements of church and family to create a revolutionary strategy affecting children's spiritual formation. His book Think Orange: Imagine the Impact When Church and Family Collide has shaped evangelical family ministry approaches. However, in April 2024, Joiner resigned following allegations of long-term sexual misconduct, significantly impacting his legacy and raising important conversations about accountability in evangelical leadership.",
     "education": "North Greenville University (BA); Southeastern Seminary (MDiv)",
-    "website": "https://www.orangeyouth.org",
+    "website": "",
     "books": [
       {
         "title": "Think Orange",
@@ -1744,7 +1756,7 @@
     "affiliation": "Covenant College / The Gospel Coalition",
     "role": "Professor & Author",
     "education": "PhD in Theology, King's College London",
-    "website": "kellykapic.com",
+    "website": "https://kellykapic.com/",
     "books": [
       {
         "title": "You're Only Human",
@@ -2056,7 +2068,7 @@
     "affiliation": "First Baptist Church of Jacksonville; ACBC",
     "bio": "Heath Lambert, M.Div., Ph.D., is an influential leader in biblical counseling who served as Executive Director of the Association of Certified Biblical Counselors (ACBC) before transitioning to focus full-time on pastoral ministry. A faculty member at The Southern Baptist Theological Seminary since 2006, Lambert holds a doctoral degree in biblical counseling and systematic theology and has authored numerous works on biblical counseling, including The Biblical Counseling Movement After Adams, Counseling the Hard Cases, and A Theology of Biblical Counseling.\n\nNow serving as Senior Pastor at First Baptist Church of Jacksonville, Florida, Lambert continues to shape evangelical approaches to counseling through teaching, writing, and leadership in the biblical counseling movement, particularly on issues related to biblical sexuality, addiction, and the doctrinal foundations of pastoral care. His work represents contemporary biblical counseling's commitment to rigorous theology and compassionate practice.",
     "education": "The Southern Baptist Theological Seminary (PhD)",
-    "website": "https://heathlambert.com",
+    "website": "",
     "books": [
       {
         "title": "Finally Free",
@@ -2204,7 +2216,7 @@
     "affiliation": "The New York Times",
     "role": "Health & Science Reporter",
     "education": "",
-    "website": "http://apoorvamandavilli.com/bio/",
+    "website": "",
     "books": [],
     "initials": "AM"
   },
@@ -2670,7 +2682,7 @@
     "affiliation": "The Gospel Coalition",
     "bio": "Trillia Newbell is an author, speaker, and advocate for racial reconciliation in the church whose work challenges evangelicals toward multi-ethnic community and justice. After serving seven years as Director of Community Outreach at the Ethics & Religious Liberty Commission (ERLC) of the Southern Baptist Convention, Newbell transitioned to her current role as Acquisitions Director at Moody Publishers, where she evaluates and acquires manuscripts reflecting evangelical values and priorities.\n\nHer books, including United: Captured by God's Vision for Diversity, A Great Cloud of Witnesses, Sacred Endurance, If God Is For Us, and the children's books Creative God and Colorful Us, address racial justice, identity in Christ, and faithful Christian living. Through her writing for Christianity Today, The Gospel Coalition, and Desiring God, Newbell continues to be an important voice calling evangelicals toward reconciliation, biblical community across racial lines, and justice rooted in the gospel.",
     "education": "Tennessee Tech University (BA)",
-    "website": "https://www.trilliannewbell.com",
+    "website": "https://www.trillianewbell.com/",
     "books": [
       {
         "title": "Fear and Faith",
@@ -2768,7 +2780,7 @@
     "affiliation": "Regent College",
     "bio": "James Innell Packer (22 July 1926 to 17 July 2020) was an English-born Canadian evangelical theologian and one of the most influential voices in twentieth-century Christianity. Trained in the low-church Anglican and Calvinist traditions, Packer spent the first half of his life in England and the second in Canada, joining the faculty of Regent College in Vancouver in 1979 where he remained through his academic career.\n\nPacker is best known for his spiritual classic Knowing God (1973), which has sold over one million copies in North America alone and remains foundational reading for evangelicals seeking to understand God's character and our relationship with Him. His prolific theological output, ecumenical engagement, and role as a key architect of evangelical identity made him a towering figure recognized by Time magazine in 2005 as one of the 25 most influential evangelicals, though macular degeneration concluded his public ministry in 2016.",
     "education": "Oxford University (DPhil); Wycliffe Hall",
-    "website": "https://www.regent-college.edu/academics/faculty/james-innell-packer",
+    "website": "",
     "books": [
       {
         "title": "Knowing God",
@@ -2936,7 +2948,7 @@
     "affiliation": "Southern Baptist Theological Seminary",
     "role": "Professor & Author",
     "education": "Ph.D. in New Testament, Southern Baptist Theological Seminary",
-    "website": "https://www.robplummer.com",
+    "website": "https://dailydoseofscripture.com/languages/greek/",
     "books": [
       {
         "title": "40 Questions About Interpreting the Bible",
@@ -2992,7 +3004,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Speaking+Truth+in+Love+Powlison"
       }
     ],
-    "bio_sources": []
+    "bio_sources": [],
+    "deceased": true,
+    "died": "2019-06-07"
   },
   {
     "name": "Justin N. Poythress",
@@ -3099,7 +3113,7 @@
     "affiliation": "Bethlehem College & Seminary",
     "role": "Author & Pastor",
     "education": "M.Div., Bethlehem College & Seminary",
-    "website": "https://www.josephrigney.com",
+    "website": "",
     "books": [
       {
         "title": "The Things of Earth: Treasuring God by Enjoying His Gifts",
@@ -3162,7 +3176,7 @@
     "affiliation": "Wheaton College",
     "role": "Professor Emeritus of English",
     "education": "",
-    "website": "https://www.lelandryken.com/",
+    "website": "",
     "books": [
       {
         "title": "The Word of God in English: Criteria for Excellence in Bible Translation",
@@ -3549,7 +3563,7 @@
     "affiliation": "All Souls Church",
     "bio": "John Robert Walmsley Stott (1921-2011) was a towering figure in world evangelicalism and one of the twentieth century's most significant Christian leaders. The longtime rector of All Souls Church, Langham Place in London (1950-1975), Stott became a global evangelical statesman, pioneering the Lausanne Movement and founding Langham Partnership International to train pastors and writers in the developing world.\n\nNamed by Time magazine in 2005 as one of the 100 most influential people in the world, Stott authored more than 50 books and became known for his winsome, biblically grounded approach to faith that bridged evangelical and mainline sensibilities. His commitment to Scripture, social engagement, and careful theological reasoning made him a model of evangelical intellectual seriousness. He died on July 27, 2011, at age 90, leaving a legacy that continues to shape evangelical witness and scholarship globally.",
     "education": "Cambridge University (MA)",
-    "website": "https://www.thegospelcoalition.org/profile/john-stott/",
+    "website": "",
     "books": [
       {
         "title": "The Cross of Christ",
@@ -3559,7 +3573,9 @@
         "title": "Basic Christianity",
         "amazon_url": "https://www.amazon.com/s?k=Basic+Christianity+John+Stott"
       }
-    ]
+    ],
+    "deceased": true,
+    "died": "2011-07-27"
   },
   {
     "slug": "walter-strickland",
@@ -3569,7 +3585,7 @@
     "affiliation": "The Gospel Coalition",
     "bio": "Walter R. Strickland II is Professor of Systematic and Contextual Theology at Southeastern Baptist Theological Seminary and an important voice in African American evangelical theology. Elected first vice president of the Southern Baptist Convention in 2017, Strickland brings scholarly rigor and prophetic concern to conversations about race, theology, and justice within evangelicalism.\n\nHis groundbreaking two-volume work Swing Low: A History of Black Christianity in the United States provides a theological-intellectual history highlighting how theology has formed and motivated Black Christianity across centuries. Framing his analysis around five theological anchors (\"a big God,\" Jesus as essential, conversion, sanctification, and walking in the Spirit), Strickland recovers the deep theological traditions of Black churches while addressing systemic injustices. His scholarship and leadership challenge evangelicals to acknowledge and learn from Black theological traditions.",
     "education": "Covenant College (BA); Reformed Theological Seminary (MDiv)",
-    "website": "https://www.thegospelcoalition.org/profile/walter-strickland/",
+    "website": "",
     "books": [
       {
         "title": "A God of Justice",
@@ -3874,7 +3890,7 @@
     "affiliation": "Christian Counseling & Educational Foundation (CCEF)",
     "bio": "Ed Welch is a faculty member and counselor at the Christian Counseling and Educational Foundation (CCEF) where he has served since 1981, bringing three decades of counseling experience to his teaching and writing. With a doctor of philosophy in counseling (neuropsychology) from the University of Utah and a master of divinity from Biblical Theological Seminary, Welch holds licensure as a psychologist and maintains deep roots in local church ministry.\n\nAs a council member of the Biblical Counseling Coalition, Welch has authored numerous influential books addressing addiction, depression, anxiety, shame, and anger from a biblical perspective, including When People Are Big and God Is Small, Addictions: A Banquet in the Grave, and Shame Interrupted. His approach represents biblical counseling's evolution toward greater pastoral sensitivity and psychological sophistication, helping evangelicals see how Scripture speaks to complex human struggles with both truth and compassion.",
     "education": "University of Utah (PhD, Counseling Psychology); Biblical Theological Seminary (MDiv)",
-    "website": "https://www.ccef.org/author/edward-welch/",
+    "website": "https://www.ccef.org/people/ed-welch/",
     "books": [
       {
         "title": "Addictions: A Banquet in the Grave",
@@ -3904,16 +3920,18 @@
   {
     "name": "Laura Wifler",
     "slug": "laura-wifler",
-    "bio": "Laura Wifler is cofounder and executive director of Risen Motherhood. She cohosts the Risen Motherhood podcast and is coauthor of the book of the same name.",
-    "affiliation": "Risen Motherhood",
-    "role": "Executive Director",
+    "bio": "Laura Wifler is an author and poet. She cofounded Risen Motherhood, a ministry for mothers that has now closed, cohosted its podcast and is coauthor of the book of the same name. Her first poetry book is This Side of the Sky.",
+    "affiliation": "",
+    "role": "Author and Poet",
     "website": "https://laurawifler.com",
     "books": [],
     "initials": "LW",
     "deceased": false,
     "bio_sources": [
       "https://www.thegospelcoalition.org/podcasts/tgc-podcast/impact-influencers-church/",
-      "https://laurawifler.com"
+      "https://laurawifler.com",
+      "https://laurawifler.com/about",
+      "https://www.risenmotherhood.com/"
     ],
     "education": ""
   },
@@ -3974,7 +3992,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Renovation+of+the+Heart+Dallas+Willard"
       }
     ],
-    "bio_sources": []
+    "bio_sources": [],
+    "deceased": true,
+    "died": "2013-05-08"
   },
   {
     "name": "Daniel K. Williams",
@@ -4152,7 +4172,7 @@
     "bio": "Collin Hansen is vice president for content and editor in chief of The Gospel Coalition and executive director of The Keller Center for Cultural Apologetics, according to his TGC profile. He hosts the Gospelbound podcast and writes the weekly Unseen Things newsletter. His books include Timothy Keller: His Spiritual and Intellectual Formation and Rediscover Church: Why the Body of Christ Is Essential. He is an adjunct professor at Beeson Divinity School.",
     "affiliation": "The Gospel Coalition",
     "role": "Editor in Chief",
-    "website": "https://collin-hansen.com/",
+    "website": "",
     "books": [
       {
         "title": "Timothy Keller: His Spiritual and Intellectual Formation",
@@ -4328,7 +4348,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Can+I+Trust+the+Bible+Sproul"
       }
     ],
-    "initials": "RCS"
+    "initials": "RCS",
+    "deceased": true,
+    "died": "2017-12-14"
   },
   {
     "name": "Joshua Heavin",
@@ -4556,7 +4578,7 @@
     "affiliation": "Girton College, Cambridge; The Christian Institute",
     "role": "Chaplain, Poet & Theologian",
     "education": "University of Cambridge",
-    "website": "https://www.malcolmguite.wordpress.com",
+    "website": "https://malcolmguite.wordpress.com",
     "books": [
       {
         "title": "The Singing Life of Birds",
@@ -4822,7 +4844,7 @@
     "affiliation": "Pepperell Christian Fellowship, The Gospel Coalition",
     "role": "Pastor & Author",
     "education": "MDiv, Gordon-Conwell Theological Seminary",
-    "website": "https://www.stephenwitmerwrites.com",
+    "website": "",
     "books": [
       {
         "title": "Eternity Changes Everything: How to Live Now in Light of Forever",
@@ -4984,7 +5006,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Psalms+Critical+Expository+Commentary+Plummer"
       }
     ],
-    "initials": "WSP"
+    "initials": "WSP",
+    "deceased": true,
+    "died": "1880-10-22"
   },
   {
     "name": "Elizabeth Russell",
@@ -5022,7 +5046,7 @@
     "affiliation": "Speaker and author; associated with various Christian organizations and events",
     "role": "Author & Speaker",
     "education": "",
-    "website": "https://glenscrivener.com",
+    "website": "",
     "books": [
       {
         "title": "The Against Everything Review",
@@ -5431,7 +5455,7 @@
     "affiliation": "Trinity Evangelical Divinity School",
     "role": "New Testament Scholar & Author",
     "education": "McGill University (BSc); Central Baptist Seminary (MDiv); University of Cambridge (PhD)",
-    "website": "https://www.thegospelcoalition.org/profile/d-a-carson/"
+    "website": "https://www.thegospelcoalition.org/profile/don-carson/"
   },
   {
     "name": "Sinclair Ferguson",
@@ -5636,7 +5660,7 @@
     "affiliation": "The Southern Baptist Theological Seminary",
     "role": "New Testament Scholar",
     "education": "Western Oregon State College (BS); Western Conservative Baptist Seminary (MDiv, ThM); Fuller Theological Seminary (PhD)",
-    "website": "https://www.sbts.edu/profiles/thomas-r-schreiner/"
+    "website": "https://www.sbts.edu/faculty/thomas-r-schreiner/"
   },
   {
     "name": "Diane Langberg",
@@ -5694,7 +5718,9 @@
     "affiliation": "Christian Counseling and Educational Foundation (CCEF)",
     "role": "Biblical Counseling Pioneer",
     "education": "Johns Hopkins University (BA); Reformed Episcopal Seminary (BD); Temple University (STM); University of Missouri (PhD)",
-    "website": "https://www.nouthetic.org"
+    "website": "https://www.nouthetic.org",
+    "deceased": true,
+    "died": "2020-11-14"
   },
   {
     "name": "Sam Allberry",
@@ -5884,7 +5910,9 @@
     "affiliation": "Competent to Counsel International",
     "role": "Biblical Counselor (1954-2023)",
     "education": "Calvary Bible College (BA); Liberty University (MA); Calvary University (DD)",
-    "website": "https://competenttocounsel.org"
+    "website": "https://competenttocounsel.org",
+    "deceased": true,
+    "died": "2023"
   },
   {
     "name": "Robert Webber",
@@ -5893,7 +5921,9 @@
     "affiliation": "Northern Seminary / Institute for Worship Studies",
     "role": "Theologian of Worship (1933-2007)",
     "education": "Bob Jones University (BA); Reformed Episcopal Seminary (BD); Covenant Theological Seminary (ThM); Concordia Theological Seminary (ThD)",
-    "website": "https://webbercenter.tsm.edu"
+    "website": "",
+    "deceased": true,
+    "died": "2007-04-27"
   },
   {
     "name": "Alan Hirsch",
@@ -5911,7 +5941,9 @@
     "affiliation": "Regent College (Emeritus)",
     "role": "Pastor, Author & Translator (1932-2018)",
     "education": "Seattle Pacific University (BA); New York Theological Seminary (STB); Johns Hopkins University (MA)",
-    "website": ""
+    "website": "",
+    "deceased": true,
+    "died": "2018-10-22"
   },
   {
     "name": "Richard Foster",
@@ -6062,7 +6094,7 @@
     "affiliation": "The Trinity Forum (emeritus fellow)",
     "role": "Author & Social Critic",
     "education": "University of London (BD); Oriel College, Oxford (DPhil)",
-    "website": "https://www.osguinness.com",
+    "website": "",
     "tradition": "Evangelical; shaped by Francis Schaeffer's L'Abri Fellowship",
     "known_for": "Writing The Call and dozens of books on vocation, freedom, and the crisis of the American republic, and articulating a Christian vision for public life in late modernity.",
     "current_role": "Author and social critic; co-founder and emeritus fellow, The Trinity Forum",
@@ -6102,7 +6134,7 @@
     "affiliation": "Trinity Evangelical Divinity School",
     "role": "Theologian",
     "education": "Westmont College (BA); Westminster Theological Seminary (MDiv); University of Cambridge (PhD)",
-    "website": "https://www.tiu.edu/divinity/academics/faculty/vanhoozer/"
+    "website": ""
   },
   {
     "name": "Soong-Chan Rah",
@@ -6238,7 +6270,7 @@
     "affiliation": "Servant of Jesus Christ Ministries",
     "role": "Bible Teacher & Author",
     "education": "",
-    "website": "https://www.wendyalsup.com",
+    "website": "",
     "books": [
       {
         "title": "Pray Big: Inviting God Into Your Greatest Dreams and Deepest Concerns",
@@ -6471,7 +6503,7 @@
     "affiliation": "Consummation Ministries",
     "role": "Old Testament Scholar & Theologian",
     "education": "ThD, Union Theological Seminary (VA)",
-    "website": "https://www.prpbooks.com/contributors/o-palmer-robertson",
+    "website": "",
     "books": [
       {
         "title": "The Christ of the Covenants",
@@ -6684,7 +6716,7 @@
   {
     "name": "Paul Helm",
     "slug": "paul-helm",
-    "bio": "Paul Helm is a British philosopher of religion and one of the most sophisticated Reformed Calvin interpreters writing in English. He served for many years as J. I. Packer Professor of Theology and Philosophy at Regent College in Vancouver and previously taught philosophy at the University of Liverpool and King's College London. His writing on divine providence, eternity, and the philosophical theology of John Calvin has shaped contemporary Reformed engagement with analytic philosophy.",
+    "bio": "Paul Helm (died December 29, 2025) was a British philosopher of religion and one of the most sophisticated Reformed Calvin interpreters writing in English. He served for many years as J. I. Packer Professor of Theology and Philosophy at Regent College in Vancouver and previously taught philosophy at the University of Liverpool and King's College London. His writing on divine providence, eternity, and the philosophical theology of John Calvin has shaped contemporary Reformed engagement with analytic philosophy.",
     "affiliation": "Regent College (Vancouver, retired)",
     "role": "Reformed Philosopher & Theologian",
     "education": "MA, University of Oxford",
@@ -6715,7 +6747,13 @@
         "amazon_url": "https://www.amazon.com/s?k=The+Last+Things+Paul+Helm"
       }
     ],
-    "initials": "PH"
+    "initials": "PH",
+    "deceased": true,
+    "died": "2025-12-29",
+    "bio_sources": [
+      "https://www.kcl.ac.uk/news/paul-helm-1940-202",
+      "https://banneroftruth.org/us/reports/obituaries/2026/paul-helm-1940-2025/"
+    ]
   },
   {
     "name": "Tony Reinke",
@@ -6915,7 +6953,7 @@
     "affiliation": "Tenth Church (Vancouver)",
     "role": "Pastor & Author",
     "education": "MDiv, Regent College",
-    "website": "https://kenshigematsu.com",
+    "website": "",
     "books": [
       {
         "title": "God in My Everything",
@@ -7053,7 +7091,7 @@
   {
     "name": "Walter Brueggemann",
     "slug": "walter-brueggemann",
-    "bio": "Walter Brueggemann is William Marcellus McPheeters Professor of Old Testament Emeritus at Columbia Theological Seminary and one of the most prolific and widely read Hebrew Bible scholars of the past half century. Though he writes from a mainline Protestant location, his Theology of the Old Testament, The Prophetic Imagination, and his work on the Psalms are widely used and engaged in evangelical seminaries, especially on lament, prophetic critique, and the practice of sabbath.",
+    "bio": "Walter Brueggemann (died June 5, 2025) was William Marcellus McPheeters Professor of Old Testament Emeritus at Columbia Theological Seminary and one of the most prolific and widely read Hebrew Bible scholars of the past half century. Though he wrote from a mainline Protestant location, his Theology of the Old Testament, The Prophetic Imagination, and his work on the Psalms are widely used and engaged in evangelical seminaries, especially on lament, prophetic critique, and the practice of sabbath.",
     "affiliation": "Columbia Theological Seminary (Emeritus)",
     "role": "Old Testament Scholar",
     "education": "ThD, Union Theological Seminary (NY)",
@@ -7084,7 +7122,12 @@
         "amazon_url": "https://www.amazon.com/s?k=Genesis+%28Interpretation%29+Walter+Brueggemann"
       }
     ],
-    "initials": "WB"
+    "initials": "WB",
+    "deceased": true,
+    "died": "2025-06-05",
+    "bio_sources": [
+      "https://www.christianitytoday.com/2025/06/died-walter-brueggemann-prophetic-imagination-old-testament/"
+    ]
   },
   {
     "name": "Robin Parry",
@@ -7224,7 +7267,7 @@
     "affiliation": "City Church Atlanta (PCA) / Coalition for Christian Outreach",
     "role": "Pastor & Theologian",
     "education": "PhD in Systematic Theology, Calvin Theological Seminary",
-    "website": "https://www.mikaedmondson.com",
+    "website": "",
     "books": [
       {
         "title": "The Power of Unearned Suffering",
@@ -7704,7 +7747,7 @@
     "affiliation": "Sola Network; Various churches and ministry organizations",
     "role": "Bible Teacher & Author",
     "education": "",
-    "website": "https://www.petermeadministries.com",
+    "website": "",
     "books": [
       {
         "title": "Pleased to Dwell: Old Testament Meditations for New Testament Christians",
@@ -8160,7 +8203,7 @@
   {
     "name": "Scott Yenor",
     "slug": "scott-yenor",
-    "bio": "Scott Yenor is chairman of the American Citizenship Initiative at the Heritage Foundation, and has taught political science at Boise State University. He is the author of Family Politics: The Idea of Marriage in Modern Political Thought, Hume's Humanity, and The Recovery of Family Life: Exposing the Limits of Modern Ideologies. He writes for American Reformer and other conservative publications.",
+    "bio": "Scott Yenor is chairman of the American Citizenship Initiative at the Heritage Foundation, and has taught political science at Boise State University. He is the author of Family Politics: The Idea of Marriage in Modern Political Thought, David Hume's Humanity: The Philosophy of Common Life and Its Limits, and The Recovery of Family Life: Exposing the Limits of Modern Ideologies. He writes for American Reformer and other conservative publications.",
     "affiliation": "The Heritage Foundation",
     "role": "Political Scientist",
     "website": "https://americanreformer.org/2026/06/against-caesars-cost-of-glory/",
@@ -8170,8 +8213,8 @@
         "amazon_url": "https://www.amazon.com/s?k=Family+Politics%3A+The+Idea+of+Marriage+in+Modern+Political+Thought+Scott+Yenor"
       },
       {
-        "title": "Hume's Humanity",
-        "amazon_url": "https://www.amazon.com/s?k=Hume%27s+Humanity+Scott+Yenor"
+        "title": "David Hume's Humanity: The Philosophy of Common Life and Its Limits",
+        "amazon_url": "https://www.amazon.com/s?k=David+Hume%27s+Humanity%3A+The+Philosophy+of+Common+Life+and+Its+Limits+Scott+Yenor"
       },
       {
         "title": "The Recovery of Family Life: Exposing the Limits of Modern Ideologies",
@@ -8184,7 +8227,8 @@
       "https://americanreformer.org/2026/06/against-caesars-cost-of-glory/",
       "https://americanreformer.org/2026/05/fixing-the-failures-of-the-pro-life-movement/",
       "https://jamesgmartin.center/author/syenor/",
-      "https://www.accsedu.org/dr-scott-yenor/"
+      "https://www.accsedu.org/dr-scott-yenor/",
+      "https://scholarworks.boisestate.edu/fac_books/450/"
     ],
     "education": ""
   },
@@ -8454,7 +8498,7 @@
     "affiliation": "Grace Church of the Valleys (Santa Clarita, CA)",
     "role": "Pastor & Biblical Counselor",
     "education": "Westminster Seminary California",
-    "website": "https://www.gracechurchtv.com/",
+    "website": "",
     "books": [
       {
         "title": "Putting On Christ: Genuine Transformation in Everyday Life",
@@ -8539,22 +8583,22 @@
   {
     "name": "Scott Klusendorf",
     "slug": "scott-klusendorf",
-    "bio": "Scott Klusendorf is a leading pro-life apologist and founder of The Case for Life, dedicated to equipping Christians with thoughtful arguments for the sanctity of human life. He has spent decades training students, church leaders, and everyday believers to engage respectfully in conversations about abortion, drawing on both philosophical reasoning and biblical conviction.",
-    "affiliation": "The Case for Life",
+    "bio": "Scott Klusendorf is the president of Life Training Institute, where he trains pro-life advocates to persuasively defend their views, according to his Crossway author page. He is the author of The Case for Life.",
+    "affiliation": "Life Training Institute",
     "role": "Pro-Life Apologist & Author",
-    "education": "M.A. in Christian Apologetics, Biola University",
     "website": "https://www.caseforlife.com",
     "books": [
       {
-        "title": "The Case for Life: Equipping Christians to Engage the Culture",
+        "title": "The Case for Life",
         "amazon_url": "https://www.amazon.com/s?k=The+Case+for+Life+Scott+Klusendorf"
-      },
-      {
-        "title": "How to Use the Tools of Pro-Life Apologetics",
-        "amazon_url": "https://www.amazon.com/s?k=How+to+Use+the+Tools+of+Pro-Life+Apologetics+Scott+Klusendorf"
       }
     ],
-    "initials": "SK"
+    "initials": "SK",
+    "deceased": false,
+    "bio_sources": [
+      "https://www.crossway.org/authors/scott-klusendorf/"
+    ],
+    "education": ""
   },
   {
     "name": "Chris Buckley",
@@ -9257,7 +9301,7 @@
     "affiliation": "Logos Bible Software, Christian publishing and speaking",
     "role": "Author & Cultural Theologian",
     "education": "M.A. in Theological Studies",
-    "website": "https://www.thaddeuswilliams.com",
+    "website": "",
     "books": [
       {
         "title": "Confronting Injustice Without Compromising Truth",
@@ -9457,13 +9501,17 @@
   {
     "name": "Erik Coonce",
     "slug": "erik-coonce",
-    "bio": "Erik Coonce is a Christian communicator and content creator dedicated to helping believers engage their faith in meaningful ways. His work focuses on discipleship, biblical teaching, and practical Christian living for contemporary audiences.",
-    "affiliation": "",
-    "role": "Christian Content Creator & Communicator",
-    "education": "",
+    "bio": "Erik Coonce is an assistant pastor at Ascension Church of Phoenix, according to his Mere Orthodoxy contributor page.",
+    "affiliation": "Ascension Church of Phoenix",
+    "role": "Assistant Pastor",
     "website": "",
     "books": [],
-    "initials": "EC"
+    "initials": "EC",
+    "deceased": false,
+    "bio_sources": [
+      "https://mereorthodoxy.com/tag/author-erik-coonce/"
+    ],
+    "education": ""
   },
   {
     "name": "Brad Wetherell",
@@ -9524,7 +9572,7 @@
     "affiliation": "Newsweek, The Gospel Coalition, Intercollegiate Studies Institute",
     "role": "Historian, Author & Scholar",
     "education": "Ph.D. in American History, University of Pennsylvania",
-    "website": "https://www.allenguelzo.com",
+    "website": "",
     "books": [
       {
         "title": "Lincoln's Emancipation Proclamation: The End of Slavery in America",
@@ -10078,7 +10126,7 @@
     "affiliation": "Transformation Church",
     "role": "Pastor, Author & Speaker",
     "education": "Master of Divinity, Southern Baptist Theological Seminary",
-    "website": "https://www.derwingray.com",
+    "website": "",
     "books": [
       {
         "title": "The High Definition Leader",
@@ -10587,7 +10635,7 @@
     "affiliation": "Messenger International; Various evangelical churches and conferences",
     "role": "Pastor, Counselor & Author",
     "education": "Westminster Theological Seminary",
-    "website": "https://www.teddtripp.com",
+    "website": "",
     "books": [
       {
         "title": "Shepherding a Child's Heart",
@@ -10800,13 +10848,19 @@
   {
     "name": "Rosemary Jensen",
     "slug": "rosemary-jensen",
-    "bio": "Rosemary Jensen is a Bible teacher and author known for her accessible approach to Scripture study and Christian living. Her work emphasizes practical faith application and spiritual growth for modern believers.",
+    "bio": "Rosemary Jensen (died May 31, 2026) was a Bible teacher and author known for her accessible approach to Scripture study and Christian living. Her work emphasized practical faith application and spiritual growth for modern believers.",
     "affiliation": "",
     "role": "Bible Teacher & Author",
     "education": "",
     "website": "",
     "books": [],
-    "initials": "RJ"
+    "initials": "RJ",
+    "deceased": true,
+    "died": "2026-05-31",
+    "bio_sources": [
+      "https://rafikifoundation.org/project-detail/rosemary-jensen-memorial-fund",
+      "https://www.ligonier.org/posts/remembering-life-rosemary-jensen"
+    ]
   },
   {
     "name": "Miranda Carls",
@@ -10904,7 +10958,7 @@
   {
     "name": "Dorothy Greco",
     "slug": "dorothy-greco",
-    "bio": "Dorothy Littell Greco is a writer and professional photographer who lives near Boston, according to her InterVarsity Press author page. She is the author of Making Marriage Beautiful (David C Cook, 2017), Marriage in the Middle (InterVarsity Press, 2020) and For the Love of Women: Uprooting and Healing Misogyny in America (HarperCollins, 2025). Her writing has appeared in Christianity Today, Sojourners and Relevant Magazine, according to her website.",
+    "bio": "Dorothy Littell Greco is a writer and professional photographer who lives near Boston, according to her InterVarsity Press author page. She is the author of Making Marriage Beautiful (David C Cook, 2017), Marriage in the Middle (InterVarsity Press, 2020) and For the Love of Women: Uprooting and Healing Misogyny in America (Zondervan, 2025). Her writing has appeared in Christianity Today, Sojourners and Relevant Magazine, according to her website.",
     "affiliation": "",
     "role": "Author",
     "website": "https://www.dorothygreco.com/",
@@ -10926,7 +10980,8 @@
     "deceased": false,
     "bio_sources": [
       "https://ivpress.com/dorothy-littell-greco",
-      "https://www.dorothygreco.com/author-writer-and-photographer/"
+      "https://www.dorothygreco.com/author-writer-and-photographer/",
+      "https://zondervanacademic.com/products/for-the-love-of-women"
     ],
     "education": ""
   },
@@ -11035,7 +11090,7 @@
     "affiliation": "Talbot School of Theology at Biola University",
     "role": "Professor of Christian Ethics & Apologetics",
     "education": "Ph.D., University of Southern California",
-    "website": "https://www.scottrae.net/",
+    "website": "",
     "books": [
       {
         "title": "Moral Choices: An Introduction to Ethics",
@@ -12610,7 +12665,7 @@
   {
     "name": "Jon Coombs",
     "slug": "jon-coombs",
-    "bio": "Jon Coombs is lead pastor of Mooroolbark Baptist Church in Melbourne, Australia, a role he took up in April 2022. He has worked in ministry for more than 15 years across churches, schools, mission agencies and nonprofits, and holds a Master of Divinity from Melbourne School of Theology. He writes about life and faith on his blog.",
+    "bio": "Jon Coombs is lead pastor of Mooroolbark Baptist Church in Melbourne, Australia, a role he took up in April 2022. He has worked in ministry for more than 20 years across churches, schools, mission agencies and nonprofits, and holds a Master of Divinity from Melbourne School of Theology. He writes about life and faith on his blog.",
     "affiliation": "Mooroolbark Baptist Church",
     "role": "Pastor",
     "website": "https://joncoombs.com",
@@ -12769,7 +12824,7 @@
     "affiliation": "Relevant Magazine, The Christian Post",
     "role": "Writer & Journalist",
     "education": "",
-    "website": "https://stephenmattson.com",
+    "website": "",
     "books": [
       {
         "title": "The Millennial Mosaic: Restoring Hope and Purpose to a Generation",
@@ -12982,7 +13037,7 @@
     "affiliation": "King's Meadow Study Center",
     "role": "Author, Educator & Cultural Commentator",
     "education": "Studied at Hillsdale College and Reformed Theological Seminary",
-    "website": "https://www.kingmeadow.com",
+    "website": "",
     "books": [
       {
         "title": "The Micah Mandate: Balancing the Christian Life",
@@ -13366,7 +13421,7 @@
     "affiliation": "The Gospel Coalition, Christianity Today",
     "role": "Author & Speaker",
     "education": "",
-    "website": "https://www.sarahagerty.com",
+    "website": "https://sarahagerty.net",
     "books": [
       {
         "title": "Every Common Bush: A Book of Readings",
@@ -13462,7 +13517,7 @@
     "affiliation": "Relevant Magazine, Christianity Today",
     "role": "Author & Speaker",
     "education": "",
-    "website": "https://www.bonniegrays.com",
+    "website": "",
     "books": [
       {
         "title": "Holding Onto Hope",
@@ -13940,9 +13995,9 @@
   {
     "name": "Scott Aniol",
     "slug": "scott-aniol",
-    "bio": "Scott Aniol became president of G3 Ministries in July 2025, after serving there since 2021 as executive vice president and editor in chief. He is an elder at Pray's Mill Baptist Church in Douglasville, Georgia, and professor of pastoral theology at Grace Bible Theological Seminary, and he holds a PhD in worship ministry from Southwestern Baptist Theological Seminary. He contributed to the Religious Affections Ministries website from 2004 to 2021 and is the author of Worship in Song: A Biblical Approach to Music and Worship.",
-    "affiliation": "G3 Ministries",
-    "role": "President, G3 Ministries",
+    "bio": "Scott Aniol served as president of G3 Ministries from July 2025 until the ministry concluded its operations in August 2026, after serving there since 2021 as executive vice president and editor in chief. He resigned as an elder at Pray's Mill Baptist Church in Douglasville, Georgia, in August 2026, and Grace Bible Theological Seminary, where he was professor of pastoral theology, said in September 2026 that he was no longer serving on its faculty. He holds a PhD in worship ministry from Southwestern Baptist Theological Seminary, contributed to the Religious Affections Ministries website from 2004 to 2021, and is the author of Worship in Song: A Biblical Approach to Music and Worship.",
+    "affiliation": "",
+    "role": "Former President, G3 Ministries",
     "website": "https://religiousaffections.org",
     "books": [
       {
@@ -13954,7 +14009,10 @@
     "deceased": false,
     "bio_sources": [
       "https://churchleaders.com/news/514876-scott-aniol-president-g3-ministries-exit-josh-buice.html",
-      "https://religiousaffections.org"
+      "https://religiousaffections.org",
+      "https://churchleaders.com/news/2221879-g3-president-scott-aniol-prays-mill-baptist-church-resign-tom-buck.html",
+      "https://ministrywatch.com/g3-ministries-closes-amid-anonymous-smear-campaign/",
+      "https://churchleaders.com/news/2222441-scott-aniol-grace-bible-theological-seminary-professor.html"
     ],
     "education": ""
   },
@@ -13972,7 +14030,7 @@
   {
     "name": "Randy Booth",
     "slug": "randy-booth",
-    "bio": "Randy Booth is pastor of Grace Covenant Presbyterian Church in Nacogdoches, Texas, a congregation of the Communion of Reformed Evangelical Churches (CREC), and has served in pastoral ministry for more than four decades. He previously served as presiding minister of the CREC council. He wrote Children of the Promise and coauthored The Church Friendly Family and A Justice Primer, and he writes the Substack newsletter The Feast of Booths.",
+    "bio": "Randy Booth is pastor of Grace Covenant Presbyterian Church in Nacogdoches, Texas, a congregation of the Communion of Reformed Evangelical Churches (CREC), and has served in pastoral ministry for more than four decades. He previously served as presiding minister of the CREC council and now serves as presiding minister pro tem of the CREC. He wrote Children of the Promise and coauthored The Church Friendly Family and A Justice Primer, and he writes the Substack newsletter The Feast of Booths.",
     "affiliation": "Grace Covenant Presbyterian Church, Nacogdoches, Texas",
     "role": "Pastor",
     "website": "https://randybooth.substack.com/",
@@ -14313,7 +14371,7 @@
     "affiliation": "The Pulse Church",
     "role": "Pastor & Author",
     "education": "",
-    "website": "https://www.roryshiner.com",
+    "website": "",
     "books": [
       {
         "title": "How to Read the Bible Without Losing Your Mind",
@@ -14598,7 +14656,9 @@
         "amazon_url": "https://www.amazon.com/s?k=Images+Shadows+Divine+Things+Jonathan+Edwards"
       }
     ],
-    "initials": "JE"
+    "initials": "JE",
+    "deceased": true,
+    "died": "1758"
   },
   {
     "name": "Allyn Bock",
@@ -14629,7 +14689,7 @@
     "affiliation": "City Church",
     "role": "Pastor, Author & Church Planter",
     "education": "",
-    "website": "https://www.deaninserra.com",
+    "website": "",
     "books": [
       {
         "title": "The Unsaved Christian: Reaching Cultural Christianity with the Gospel",
@@ -14968,13 +15028,17 @@
   {
     "name": "Chris Carneal",
     "slug": "chris-carneal",
-    "bio": "Chris Carneal is a Christian communicator and content creator focused on helping believers deepen their faith and understanding of Scripture. Through various platforms and projects, he works to make biblical truth accessible and engaging for modern audiences seeking spiritual growth.",
-    "affiliation": "",
-    "role": "Content Creator & Christian Communicator",
-    "education": "",
+    "bio": "Chris Carneal is the founder and CEO of Booster, a school fundraising company, according to his Gospel Coalition profile.",
+    "affiliation": "Booster",
+    "role": "Founder and CEO, Booster",
     "website": "",
     "books": [],
-    "initials": "CC"
+    "initials": "CC",
+    "deceased": false,
+    "bio_sources": [
+      "https://www.thegospelcoalition.org/profile/chris-carneal/"
+    ],
+    "education": ""
   },
   {
     "name": "Jessica Cicali",
@@ -15299,15 +15363,16 @@
     "slug": "keith-evans",
     "bio": "Keith A. Evans is associate professor of Christian counseling at Reformed Theological Seminary in Charlotte, North Carolina, where he joined the faculty in January 2024 and teaches in the Master of Arts in Christian Counseling program. Before RTS he served at Reformed Presbyterian Theological Seminary as professor of biblical counseling, director of the Biblical Counseling Institute, and academic dean. He writes for Ligonier Ministries.",
     "affiliation": "Reformed Theological Seminary, Charlotte",
-    "role": "Professor of Christian Counseling",
-    "website": "https://rts.edu/people/the-rev-keith-a-evans",
+    "role": "Associate Professor of Christian Counseling",
+    "website": "https://rts.edu/people/dr-keith-a-evans/",
     "books": [],
     "initials": "KE",
     "deceased": false,
     "bio_sources": [
       "https://feeds.ligonier.org/~/967921745/0/ligonierministriesblog",
       "https://rts.edu/news/news-charlotte/dr-keith-evans-promoted-to-associate-professor-of-christian-counseling/",
-      "https://rts.edu/news/news-charlotte/rev-keith-evans-appointed-as-assistant-professor-of-christian-counseling/"
+      "https://rts.edu/news/news-charlotte/rev-keith-evans-appointed-as-assistant-professor-of-christian-counseling/",
+      "https://rts.edu/people/dr-keith-a-evans/"
     ],
     "education": ""
   },
@@ -15537,7 +15602,7 @@
     "affiliation": "The Bible Recap",
     "role": "Bible Teacher & Author",
     "education": "",
-    "website": "https://www.thebiblrecap.com/",
+    "website": "https://www.thebiblerecap.com/",
     "books": [
       {
         "title": "The Bible Recap: An Inductive Guide to Taking Back Your Time in Scripture",
@@ -15611,7 +15676,7 @@
     "affiliation": "The Statsraad Church",
     "role": "Pastor & Author",
     "education": "",
-    "website": "https://samemadi.com",
+    "website": "",
     "books": [
       {
         "title": "Scandal of Obedience",
@@ -15697,7 +15762,7 @@
     "affiliation": "St Mellitus College; Anglican Church",
     "role": "Theologian, Author & Church Leader",
     "education": "DPhil, University of Oxford",
-    "website": "https://www.grahamtomlin.com",
+    "website": "",
     "books": [
       {
         "title": "The Provocative Church",
@@ -15926,7 +15991,7 @@
     "affiliation": "Servant Ministry, Biblical Counseling Coalition",
     "role": "Counselor & Author",
     "education": "",
-    "website": "https://www.servant-ministry.org/",
+    "website": "",
     "books": [
       {
         "title": "Grieving, Hope, and Solace: The Unexpected Gifts of Suffering",
@@ -16063,7 +16128,7 @@
     "affiliation": "Image Journal, Mere Orthodoxy",
     "role": "Writer & Editor",
     "education": "Ph.D. in English, University of Notre Dame",
-    "website": "https://www.jeffreybilbro.com",
+    "website": "",
     "books": [
       {
         "title": "Virtues of the Homestead: Hospitality, Generosity, and Community in Jefferson and the Early American Republic",
@@ -17361,7 +17426,7 @@
     "slug": "n-gray-sutanto",
     "bio": "N. Gray Sutanto is associate professor of systematic theology at Reformed Theological Seminary in Washington, DC. He holds a BA from Biola University, an MAR from Westminster Theological Seminary and a PhD from the University of Edinburgh, and he is an ordained minister in the International Presbyterian Church. His books include God and Knowledge: Herman Bavinck's Theological Epistemology and A Sense of the Divine, and he coauthored Neo-Calvinism: A Theological Introduction.",
     "affiliation": "Reformed Theological Seminary",
-    "role": "Professor of Systematic Theology",
+    "role": "Associate Professor of Systematic Theology",
     "website": "https://rts.edu/people/dr-n-gray-sutanto/",
     "books": [
       {
@@ -17858,7 +17923,7 @@
     "affiliation": "Northern Seminary; Christianity Today",
     "role": "Professor & Author",
     "education": "Ph.D. in New Testament Studies, Durham University",
-    "website": "https://www.nijaygupta.com",
+    "website": "",
     "books": [
       {
         "title": "Eucharist and the Risen Lord",
@@ -17941,7 +18006,7 @@
     "affiliation": "Baylor University; Christianity Today",
     "role": "Historian & Author",
     "education": "Ph.D., University of Notre Dame",
-    "website": "https://www.thomaskidd.com",
+    "website": "",
     "books": [
       {
         "title": "Who is an Evangelical?: The History of a Movement in Crisis",
@@ -17977,7 +18042,7 @@
     "affiliation": "Union School of Theology",
     "role": "Theologian, Author & Educator",
     "education": "PhD in Theology",
-    "website": "https://michaelreeves.org",
+    "website": "",
     "books": [
       {
         "title": "Rejoice and Tremble: The Surprising Goodness of the God You Fear",
@@ -18888,7 +18953,7 @@
     "affiliation": "Messiah University",
     "role": "Professor of History & Author",
     "education": "Ph.D. in American History, State University of New York at Stony Brook",
-    "website": "https://www.johnfeahistory.com",
+    "website": "",
     "books": [
       {
         "title": "The Bible Cause: A History of the American Bible Society",
@@ -19001,7 +19066,7 @@
     "affiliation": "Emory University",
     "role": "Professor & Cultural Critic",
     "education": "PhD in Comparative Literature, University of Virginia",
-    "website": "https://www.markbauerlein.com",
+    "website": "",
     "books": [
       {
         "title": "The Dumbest Generation: How the Digital Age Stupefies Young Americans and Jeopardizes Our Future",

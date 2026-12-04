@@ -94,6 +94,9 @@ SOURCES = [
         "name": "ERLC",
         "url": "https://erlc.com/feed/",
         "category": "culture",
+        # The feed creator is the staff member who posted the piece; the writer
+        # is in the page's post_authors block (erlc_visible_byline).
+        "byline_from_page": True,
     },
     # TODO(baptist-press): https://www.baptistpress.com/feed/ returns 200 with an
     # empty channel, and every other feed path (/feed/atom/, /feed/rss2/,

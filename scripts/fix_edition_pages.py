@@ -44,7 +44,11 @@ DASH_RE = re.compile("[\u2014\u2013]")
 
 # day -> [(text the rule produced, text to publish)]: sentences read by hand
 # where the general rule was not the best choice.
-OVERRIDES: dict[str, list[tuple[str, str]]] = {}
+OVERRIDES: dict[str, list[tuple[str, str]]] = {
+    # Dec 3 2026 accuracy pass: the Pulse named the ERLC staff member who posted
+    # the piece; the article page credits Greg Kame.
+    "2026-11-12": [("Amanda Hays", "Greg Kame")],
+}
 
 
 def original_paragraphs(day: str, rev: str) -> list[str] | None:
