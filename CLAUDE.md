@@ -804,6 +804,17 @@ tape, 17px, the homepage size), headline lists and the footer, in the cream pape
 - Tape labels on older pages are mapped by class in `site.css` (`.cc-day-label`, `.cc-vp-label`,
   `.cc-debate-label`, ...). New markup should use `class="cc-tape"` (`alt` tilts it the other way).
 
+### Header style: one block, three files (Dec 5 2026)
+The header design (green band across the top of the page, larger wordmark, tagline between two short green rules,
+nav strip under a thin and a heavy rule with uppercase links, separators and a 3px bar for hover and the current
+page, small caps dateline and top-bar labels) is one CSS block between `/* CC-HEADER-STYLE:START */` and `END */`.
+It lives in `docs/assets/site.css` and is copied into `frontend/template.html` and `docs/index.html` (the homepage
+does not load site.css) right before the `CC-A11Y` block. Every selector starts at `.cc-header`, so it beats each
+page's own header rules and the A11Y block without changing either. Header markup did not change. To edit: change
+the block in `site.css`, then run `python scripts/sync_header_style.py --apply` and
+`python scripts/apply_site_skin.py --apply`. Inner pages request Lora only up to 600, so the wordmark stays at 600.
+Tests: `tests/test_header_style.py`.
+
 ### One page per day: the Pulse lives on the edition page (Dec 3 2026)
 `/archive/YYYY-MM-DD/` is the day's single edition page. `/daily/YYYY-MM-DD/`, the old Pulse permalink, only redirects.
 - `frontend/pulse_block.py` `render_pulse_block()` builds the block between `<!-- CC-DAILY-PULSE:START/END -->`:
