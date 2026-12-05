@@ -1,57 +1,5 @@
 {
  "entries": {
-  "https://betweentwocultures.com/2026/11/26/is-it-ever-right-to-pay-a-bribe": {
-   "url": "https://betweentwocultures.com/2026/11/26/is-it-ever-right-to-pay-a-bribe/",
-   "canonical_url": "https://betweentwocultures.com/2026/11/26/is-it-ever-right-to-pay-a-bribe",
-   "anchor": "Is It Ever Right to Pay a Bribe?",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-27-2026/",
-   "found_on": "2026-11-27",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-11-27",
-   "title": "Is it Ever Right to Pay a Bribe?",
-   "source_name": "Between Two Cultures"
-  },
-  "https://algooderham.wordpress.com/2026/11/22/pastoral-care-the-problem-of-the-person-who-shouts-loudest": {
-   "url": "https://algooderham.wordpress.com/2026/11/22/pastoral-care-the-problem-of-the-person-who-shouts-loudest/",
-   "canonical_url": "https://algooderham.wordpress.com/2026/11/22/pastoral-care-the-problem-of-the-person-who-shouts-loudest",
-   "anchor": "Pastoral Care: The Problem of the Person Who Shouts Loudest",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-27-2026/",
-   "found_on": "2026-11-27",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-11-27",
-   "title": "Pastoral care: the problem of the person who shouts loudest",
-   "source_name": "Al Gooderham"
-  },
-  "https://thecripplegate.com/six-reasons-christians-can-give-thanks-in-every-circumstance": {
-   "url": "https://thecripplegate.com/six-reasons-christians-can-give-thanks-in-every-circumstance/",
-   "canonical_url": "https://thecripplegate.com/six-reasons-christians-can-give-thanks-in-every-circumstance",
-   "anchor": "Six Reasons Christians Can Give Thanks in Every Circumstance",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-27-2026/",
-   "found_on": "2026-11-27",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-11-27",
-   "title": "Six Reasons Christians Can Give Thanks in Every Circumstance",
-   "source_name": "The Cripplegate"
-  },
-  "https://buildingjerusalem.blog/2026/11/25/christmas-is-not-in-the-bible-so-your-celebration-doesnt-measure-your-spirituality": {
-   "url": "https://buildingjerusalem.blog/2026/11/25/christmas-is-not-in-the-bible-so-your-celebration-doesnt-measure-your-spirituality/",
-   "canonical_url": "https://buildingjerusalem.blog/2026/11/25/christmas-is-not-in-the-bible-so-your-celebration-doesnt-measure-your-spirituality",
-   "anchor": "Christmas Is Not in the Bible So Your Celebration Doesn’t Measure Your Spirituality",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-november-27-2026/",
-   "found_on": "2026-11-27",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-11-27",
-   "title": "Christmas is not in the Bible so your celebration doesn’t measure your spirituality",
-   "source_name": "Building Jerusalem"
-  },
   "https://christianitytoday.com/2025/11/how-to-practice-gratitude-even-when-you-dont-feel-it": {
    "url": "https://www.christianitytoday.com/2025/11/how-to-practice-gratitude-even-when-you-dont-feel-it/",
    "canonical_url": "https://christianitytoday.com/2025/11/how-to-practice-gratitude-even-when-you-dont-feel-it",
@@ -478,10 +426,101 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-4-2026/",
    "found_on": "2026-12-04",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
+  },
+  "https://mereorthodoxy.com/how-to-think-about-generosity-and-charitable-giving-as-a-christian": {
+   "url": "https://mereorthodoxy.com/how-to-think-about-generosity-and-charitable-giving-as-a-christian/",
+   "canonical_url": "https://mereorthodoxy.com/how-to-think-about-generosity-and-charitable-giving-as-a-christian",
+   "anchor": "How to Think About Generosity and Charitable Giving as a Christian",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-5-2026/",
+   "found_on": "2026-12-05",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-05",
+   "title": "How to Think About Generosity and Charitable Giving as a Christian",
+   "source_name": "Mere Orthodoxy"
+  },
+  "https://worksinprogress.co/issue/why-is-pop-culture-dying": {
+   "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+   "canonical_url": "https://worksinprogress.co/issue/why-is-pop-culture-dying",
+   "anchor": "Why Is Pop Culture Dying?",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-5-2026/",
+   "found_on": "2026-12-05",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-05",
+   "title": "Why is pop culture dying? - Works in Progress Magazine",
+   "source_name": "worksinprogress.co"
+  },
+  "https://ca.thegospelcoalition.org/article/the-dark-side-of-advent": {
+   "url": "https://ca.thegospelcoalition.org/article/the-dark-side-of-advent/",
+   "canonical_url": "https://ca.thegospelcoalition.org/article/the-dark-side-of-advent",
+   "anchor": "The Dark Side of Advent",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-5-2026/",
+   "found_on": "2026-12-05",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-05",
+   "title": "The Dark Side of Advent",
+   "source_name": "The Gospel Coalition"
+  },
+  "https://desiringgod.org/articles/can-women-be-deacons": {
+   "url": "https://www.desiringgod.org/articles/can-women-be-deacons",
+   "canonical_url": "https://desiringgod.org/articles/can-women-be-deacons",
+   "anchor": "Can Women Be Deacons?",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-5-2026/",
+   "found_on": "2026-12-05",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-05",
+   "title": "Can Women Be Deacons?",
+   "source_name": "Desiring God"
+  },
+  "https://music.apple.com/us/album/the-birth-of-a-king/1532132823": {
+   "url": "https://music.apple.com/us/album/the-birth-of-a-king/1532132823",
+   "canonical_url": "https://music.apple.com/us/album/the-birth-of-a-king/1532132823",
+   "anchor": "The Birth of a King",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-5-2026/",
+   "found_on": "2026-12-05",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-05",
+   "title": "The Birth of a King by Tommee Profitt on Apple Music",
+   "source_name": "AppleÂ Music - Web Player"
+  },
+  "https://music.apple.com/us/album/noel-he-is-born/1532132823?i=1532133110": {
+   "url": "https://music.apple.com/us/album/noel-he-is-born/1532132823?i=1532133110",
+   "canonical_url": "https://music.apple.com/us/album/noel-he-is-born/1532132823?i=1532133110",
+   "anchor": "Noel (He Is Born)",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-5-2026/",
+   "found_on": "2026-12-05",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-05",
+   "title": "Noel (He Is Born) by Tommee Profitt & Stanaj on AppleÂ Music",
+   "source_name": "AppleÂ Music - Web Player"
+  },
+  "https://music.apple.com/us/album/in-the-waiting/6823265921": {
+   "url": "https://music.apple.com/us/album/in-the-waiting/6823265921",
+   "canonical_url": "https://music.apple.com/us/album/in-the-waiting/6823265921",
+   "anchor": "In the Waiting",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-5-2026/",
+   "found_on": "2026-12-05",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-05",
+   "title": "In the Waiting by Kevin Schlereth on Apple Music",
+   "source_name": "AppleÂ Music - Web Player"
   }
  },
- "updated": "2026-12-04T10:01:44+00:00"
+ "updated": "2026-12-05T10:01:44+00:00"
 }

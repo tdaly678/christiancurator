@@ -233,6 +233,18 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests": {
+      "date": "2026-12-05",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
+    },
+    "https://pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably": {
+      "date": "2026-12-05",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
     }
   },
   "fresh": {
@@ -290,6 +302,12 @@
         "title": "Carousel: Americans’ views of economic policy in 2026",
         "url": "https://www.pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026/",
         "source": "Pew Research"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
+        "source": "Pew Research"
       }
     ],
     "technology": [
@@ -304,6 +322,12 @@
         "title": "Young Adults Say Church, Home, and Smartphones Have Shaped Their Faith",
         "url": "https://research.lifeway.com/2026/11/17/young-adults-say-church-home-and-smartphones-have-shaped-their-faith/",
         "source": "Lifeway Research"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
+        "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
+        "source": "Pew Research"
       }
     ],
     "christian-nationalism": [
@@ -751,49 +775,26 @@
       }
     ]
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "last_run": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "stories": [
       {
-        "title": "We Will Never See a 10 Million Member Denomination Again",
-        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
-        "source": "Ryan Burge",
+        "title": "Hope for Gen-Z’s Dating Crisis",
+        "url": "https://www.thegospelcoalition.org/article/hope-gen-z-dating-crisis/",
+        "source": "The Gospel Coalition",
         "signals": {
-          "publishers": [
-            "Ryan Burge"
+          "publishers": [],
+          "figures": [
+            "one in three"
           ],
-          "figures": [],
-          "words": [],
+          "words": [
+            "statistics"
+          ],
           "data_tag": false
         },
         "topics": [],
-        "trend": 11.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Study: Young Adults Love Christmas. They Just Don’t Know the Bible Story Behind It.",
-        "url": "https://relevantmagazine.com/current/study-young-adults-love-christmas-they-just-dont-know-the-bible-story-behind-it/",
-        "source": "Relevant Magazine",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [
-            "94%",
-            "88%"
-          ],
-          "words": [
-            "survey"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 9.5,
+        "trend": 8.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -824,6 +825,46 @@
         ]
       },
       {
+        "title": "Huge number of Christian conservatives didn’t vote, survey finds",
+        "url": "https://wng.org/sift/post-election-poll-huge-number-of-christian-conservatives-didnt-vote-1796411373",
+        "source": "World Magazine",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 7.12,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "We Will Never See a 10 Million Member Denomination Again",
+        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 6.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "9 Things Every Pastor Can Do to Move Ministry Forward",
         "url": "https://research.lifeway.com/2026/12/02/9-things-every-pastor-can-do-to-move-ministry-forward/",
         "source": "Lifeway Research",
@@ -847,6 +888,53 @@
         ]
       },
       {
+        "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
+        "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "33%"
+          ],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [
+          "technology"
+        ],
+        "trend": 5.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
+        ]
+      },
+      {
+        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
+        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 5.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "How Americans Feel About the Holidays",
         "url": "https://www.pewresearch.org/religion/2026/12/03/how-americans-feel-about-the-holidays/",
         "source": "Pew Research",
@@ -867,46 +955,6 @@
         ]
       },
       {
-        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
-        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 4.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Americans Celebrate Christmas, but Few Know the Biblical Story",
-        "url": "https://research.lifeway.com/2026/12/01/americans-celebrate-christmas-but-few-know-the-biblical-story/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 3.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
         "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
         "source": "Pew Research",
@@ -914,11 +962,7 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "81%",
-            "67%",
-            "49%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": false
         },
@@ -931,8 +975,33 @@
         ]
       },
       {
-        "title": "Acknowledgments",
-        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/post-election-attitudes-acknowledgments/",
+        "title": "Study: Young Adults Love Christmas. They Just Don’t Know the Bible Story Behind It.",
+        "url": "https://relevantmagazine.com/current/study-young-adults-love-christmas-they-just-dont-know-the-bible-story-behind-it/",
+        "source": "Relevant Magazine",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [
+            "94%",
+            "88%"
+          ],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 3.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
         "source": "Pew Research",
         "signals": {
           "publishers": [
@@ -942,21 +1011,24 @@
           "words": [],
           "data_tag": false
         },
-        "topics": [],
-        "trend": 2.25,
+        "topics": [
+          "politics-and-the-church"
+        ],
+        "trend": 2.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "no topic page matched"
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
         ]
       },
       {
-        "title": "Why Busyness Backfires: 3 Kinds of Energy That Drain Forward Focus",
-        "url": "https://research.lifeway.com/2026/11/30/why-busyness-backfires-3-kinds-of-energy-that-drain-forward-focus/",
-        "source": "Lifeway Research",
+        "title": "Acknowledgments",
+        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/post-election-attitudes-acknowledgments/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Pew Research Center"
           ],
           "figures": [],
           "words": [],
@@ -1020,19 +1092,19 @@
         ]
       },
       {
-        "title": "Study Bible and Commentary Sale: Save up to 50%",
-        "url": "https://feeds.ligonier.org/~/908738786/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
+        "title": "Americans Celebrate Christmas, but Few Know the Biblical Story",
+        "url": "https://research.lifeway.com/2026/12/01/americans-celebrate-christmas-but-few-know-the-biblical-story/",
+        "source": "Lifeway Research",
         "signals": {
-          "publishers": [],
-          "figures": [
-            "50%"
+          "publishers": [
+            "Lifeway Research"
           ],
+          "figures": [],
           "words": [],
-          "data_tag": false
+          "data_tag": true
         },
         "topics": [],
-        "trend": 2.0,
+        "trend": 1.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1084,7 +1156,7 @@
       }
     ],
     "pages": [],
-    "fetched": 0,
-    "hits": 15
+    "fetched": 2,
+    "hits": 17
   }
 }

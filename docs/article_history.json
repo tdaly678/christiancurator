@@ -118675,5 +118675,1831 @@
     },
     "scored_by": "claude",
     "clicks": 0
+  },
+  {
+    "url": "https://matthewleeanderson.substack.com/p/800-the-hazards-of-moral-wakefulness",
+    "title": "Moral Alertness Creates Hazards in Christian Judgment",
+    "original_title": "800. The Hazards of Moral Wakefulness",
+    "source_name": "Matthew Lee Anderson",
+    "date_shown": "2026-12-05",
+    "final_score": 7.0,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "moral_discernment",
+    "base_score": 5.0,
+    "importance": 7.0,
+    "depth": 6.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://matthewleeanderson.substack.com/p/800-the-hazards-of-moral-wakefulness",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.crossway.org/articles/how-christians-can-navigate-an-increasingly-polarized-culture/",
+    "title": "How Christians Can Navigate an Increasingly Polarized Culture",
+    "original_title": "How Christians Can Navigate an Increasingly Polarized Culture",
+    "source_name": "Crossway",
+    "date_shown": "2026-12-05",
+    "final_score": 7.0,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "polarization_christian_response",
+    "base_score": 5.0,
+    "importance": 7.0,
+    "depth": 6.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://crossway.org/articles/how-christians-can-navigate-an-increasingly-polarized-culture",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "voice": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mereorthodoxy.com/how-to-think-about-generosity-and-charitable-giving-as-a-christian/",
+    "title": "How to Think About Generosity and Charitable Giving as a Christian",
+    "original_title": "How to Think About Generosity and Charitable Giving as a Christian",
+    "source_name": "Mere Orthodoxy",
+    "date_shown": "2026-12-05",
+    "final_score": 7.0,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 7.0,
+    "depth": 7.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://mereorthodoxy.com/how-to-think-about-generosity-and-charitable-giving-as-a-christian",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "voice": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://feed.desiringgod.org/link/22977/17556193/read-well-to-live-well",
+    "title": "Good Stories Shape Moral Character, Writer Argues",
+    "original_title": "Read Well to Live Well",
+    "source_name": "Desiring God",
+    "date_shown": "2026-12-05",
+    "final_score": 5.0,
+    "tags": [
+      "devotional",
+      "theology"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 5.0,
+    "depth": 6.0,
+    "base_importance": 3.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://feed.desiringgod.org/link/22977/17556193/read-well-to-live-well",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.thegospelcoalition.org/article/hope-gen-z-dating-crisis/",
+    "title": "Gen-Z Faces Historic Singlehood Rates, But Hope Remains",
+    "original_title": "Hope for Gen-Z’s Dating Crisis",
+    "source_name": "The Gospel Coalition",
+    "date_shown": "2026-12-05",
+    "final_score": 7.5,
+    "tags": [
+      "culture",
+      "family"
+    ],
+    "topic_cluster": "gen_z_dating_culture",
+    "base_score": 6.0,
+    "importance": 7.5,
+    "depth": 5.0,
+    "base_importance": 6.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://thegospelcoalition.org/article/hope-gen-z-dating-crisis",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.crossway.org/articles/what-is-the-purpose-of-heaven/",
+    "title": "What Is the Purpose of Heaven?",
+    "original_title": "What Is the Purpose of Heaven?",
+    "source_name": "Crossway",
+    "date_shown": "2026-12-05",
+    "final_score": 5.25,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "eschatology_heaven",
+    "base_score": 4.0,
+    "importance": 5.25,
+    "depth": 7.0,
+    "base_importance": 4.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://crossway.org/articles/what-is-the-purpose-of-heaven",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "voice": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mereorthodoxy.com/dracula-is-an-advent-novel/",
+    "title": "'Dracula' is an Advent Novel",
+    "original_title": "'Dracula' is an Advent Novel",
+    "source_name": "Mere Orthodoxy",
+    "date_shown": "2026-12-05",
+    "final_score": 5.25,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 5.25,
+    "depth": 7.0,
+    "base_importance": 4.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://mereorthodoxy.com/dracula-is-an-advent-novel",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://jemartisby.substack.com/p/can-you-be-pro-black-and-christian",
+    "title": "Can You Be Pro-Black and Christian?",
+    "original_title": "Can You Be Pro-Black and Christian?",
+    "source_name": "Jemar Tisby",
+    "date_shown": "2026-12-05",
+    "final_score": 5.0,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "race_faith_evangelicalism",
+    "base_score": 6.0,
+    "importance": 5.0,
+    "depth": 6.0,
+    "base_importance": 6.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://jemartisby.substack.com/p/can-you-be-pro-black-and-christian",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5,
+      "duplicate_topic": -3.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
+    "title": "Muslims Projected to Outnumber Christians Globally by 2035",
+    "original_title": "Muslims Projected to Outnumber Christians Globally by 2035",
+    "source_name": "Lifeway Research",
+    "date_shown": "2026-12-05",
+    "final_score": 4.25,
+    "tags": [
+      "data",
+      "missions"
+    ],
+    "topic_cluster": "global_christianity_trends",
+    "base_score": 8.0,
+    "importance": 4.25,
+    "depth": 1.0,
+    "base_importance": 8.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://michaelfbird.substack.com/p/can-the-dead-pray-for-us",
+    "title": "Can the Dead Pray for Us?",
+    "original_title": "Can the Dead Pray for Us?",
+    "source_name": "Michael Bird",
+    "date_shown": "2026-12-05",
+    "final_score": 3.0,
+    "tags": [
+      "theology",
+      "apologetics"
+    ],
+    "topic_cluster": "saints_prayer_intercession",
+    "base_score": 5.0,
+    "importance": 3.0,
+    "depth": 2.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://michaelfbird.substack.com/p/can-the-dead-pray-for-us",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 1.0,
+      "voice": 0.25,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://jemartisby.substack.com/p/what-is-an-evangelical-anyway",
+    "title": "What Is an Evangelical, Anyway?",
+    "original_title": "What Is an Evangelical, Anyway?",
+    "source_name": "Jemar Tisby",
+    "date_shown": "2026-12-05",
+    "final_score": 2.25,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "race_faith_evangelicalism",
+    "base_score": 7.0,
+    "importance": 2.25,
+    "depth": 2.0,
+    "base_importance": 7.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://jemartisby.substack.com/p/what-is-an-evangelical-anyway",
+    "perspective": "critical",
+    "opposing_pair": true,
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "voice": 0.5,
+      "previously_shown": -4.0,
+      "opposing_views": 0.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://ajswoboda.substack.com/p/commands-for-an-anxious-king",
+    "title": "Isaiah 7 Commands Anxious Kings to Be Careful",
+    "original_title": "Commands for an Anxious King",
+    "source_name": "A.J. Swoboda",
+    "date_shown": "2026-12-05",
+    "final_score": 2.25,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "isaiah_7_series",
+    "base_score": 5.0,
+    "importance": 2.25,
+    "depth": 3.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://ajswoboda.substack.com/p/commands-for-an-anxious-king",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://scotmcknight.substack.com/p/the-depressing-reality-of-religions",
+    "title": "Christian Smith Argues Traditional American Faith Is in Demise",
+    "original_title": "The Depressing Reality of Religion’s Obsolescence",
+    "source_name": "Scot McKnight",
+    "date_shown": "2026-12-05",
+    "final_score": 2.0,
+    "tags": [
+      "data",
+      "culture"
+    ],
+    "topic_cluster": "american_religion_decline",
+    "base_score": 7.0,
+    "importance": 2.0,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://scotmcknight.substack.com/p/the-depressing-reality-of-religions",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 1.0,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.9marks.org/article/how-church-administration-serves-the-churchs-spiritual-health/?utm_source=rss&utm_medium=rss&utm_campaign=how-church-administration-serves-the-churchs-spiritual-health",
+    "title": "How Church Administration Serves the Church’s Spiritual Health",
+    "original_title": "How Church Administration Serves the Church’s Spiritual Health",
+    "source_name": "9Marks",
+    "date_shown": "2026-12-05",
+    "final_score": 1.75,
+    "tags": [
+      "church life"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 1.75,
+    "depth": 2.0,
+    "base_importance": 4.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://9marks.org/article/how-church-administration-serves-the-churchs-spiritual-health",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "voice": 0.5,
+      "previously_shown": -4.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://garythomas.com/2026/12/02/what-if-i-really-mess-up/",
+    "title": "What if I Really Mess Up?",
+    "original_title": "What if I Really Mess Up?",
+    "source_name": "Gary Thomas",
+    "date_shown": "2026-12-05",
+    "final_score": 1.5,
+    "tags": [
+      "family",
+      "theology"
+    ],
+    "topic_cluster": "christian_parenting",
+    "base_score": 4.0,
+    "importance": 1.5,
+    "depth": 2.0,
+    "base_importance": 4.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://garythomas.com/2026/12/02/what-if-i-really-mess-up",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.75,
+      "voice": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.spiritualtheology.net/p/spurgeon-saturday-bcd",
+    "title": "Spurgeon Saturday",
+    "original_title": "Spurgeon Saturday",
+    "source_name": "J.A. Medders",
+    "date_shown": "2026-12-05",
+    "final_score": 1.5,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "spurgeon_devotional_content",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 3.0,
+    "base_importance": 2.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://spiritualtheology.net/p/spurgeon-saturday-bcd",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5,
+      "voice": -2.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://erlc.com/research/baptists-and-religious-liberty-george-w-truetts-1920-address/",
+    "title": "George W. Truett Argues Baptists Must Champion Religious Liberty",
+    "original_title": "Baptists and Religious Liberty: George W. Truett’s 1920 Address",
+    "source_name": "ERLC",
+    "date_shown": "2026-12-05",
+    "final_score": 1.25,
+    "tags": [
+      "theology",
+      "church life"
+    ],
+    "topic_cluster": "george_truett_religious_liberty",
+    "base_score": 5.0,
+    "importance": 1.25,
+    "depth": 3.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://erlc.com/research/baptists-and-religious-liberty-george-w-truetts-1920-address",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/the-enduring-power-of-guilt",
+    "title": "The Enduring Power of Guilt",
+    "original_title": "The Enduring Power of Guilt",
+    "source_name": "American Reformer",
+    "date_shown": "2026-12-05",
+    "final_score": 1.25,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 1.25,
+    "depth": 1.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://americanreformer.org/p/the-enduring-power-of-guilt",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "previously_shown": -4.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://michaelfbird.substack.com/p/did-paul-think-jesus-was-god",
+    "title": "Did Paul Think Jesus Was God?",
+    "original_title": "Did Paul Think Jesus Was God?",
+    "source_name": "Michael Bird",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "theology"
+    ],
+    "topic_cluster": "christology_pauline_theology",
+    "base_score": 4.0,
+    "importance": 1.0,
+    "depth": 1.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://michaelfbird.substack.com/p/did-paul-think-jesus-was-god",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 1.0,
+      "voice": 0.5,
+      "previously_shown": -4.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://reformation21.org/westminster-is-not-enough/",
+    "title": "Westminster is Not Enough!",
+    "original_title": "Westminster is Not Enough!",
+    "source_name": "Reformation21",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "theology"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.0,
+    "depth": 1.0,
+    "base_importance": 3.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://reformation21.org/westminster-is-not-enough",
+    "perspective": "neutral",
+    "boosts": {
+      "tier": 0.06,
+      "recency": -2.0,
+      "voice": -1.06,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://sacredslang.substack.com/p/the-best-cs-lewis-essay-youve-never",
+    "title": "C.S. Lewis Introduces Athanasius on the Incarnation",
+    "original_title": "The Best C.S. Lewis Essay You’ve *Never* Read.",
+    "source_name": "Kyle Worley",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://sacredslang.substack.com/p/the-best-cs-lewis-essay-youve-never",
+    "perspective": "neutral",
+    "boosts": {
+      "tier": 0.04,
+      "recency": -2.0,
+      "frequency": 0.25,
+      "previously_shown": -0.29,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.russellmoore.com/2026/12/02/beth-moore-on-the-last-five-years-plus-an-announcement/",
+    "title": "Beth Moore Reflects on Her Past Five Years of Hardship",
+    "original_title": "Beth Moore on The Last Five Years",
+    "source_name": "Russell Moore",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://russellmoore.com/2026/12/02/beth-moore-on-the-last-five-years-plus-an-announcement",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.5,
+      "previously_shown": -3.75,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://nadyawilliams.substack.com/p/thanksgiving-with-harold-and-his",
+    "title": "Thanksgiving with Harold and his Purple Crayon",
+    "original_title": "Thanksgiving with Harold and his Purple Crayon",
+    "source_name": "Nadya Williams",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "culture",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://nadyawilliams.substack.com/p/thanksgiving-with-harold-and-his",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "previously_shown": 2.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mitchchase.substack.com/p/the-good-exercise-of-thanksgiving",
+    "title": "Gratitude Strengthens Spiritual Life, Writer Argues",
+    "original_title": "The Good Exercise of Thanksgiving",
+    "source_name": "Mitchell Chase",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "devotional",
+      "prayer"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://mitchchase.substack.com/p/the-good-exercise-of-thanksgiving",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.75,
+      "previously_shown": 0.25,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://thomaskidd.substack.com/p/best-books-of-the-year",
+    "title": "Best Books of the Year",
+    "original_title": "Best Books of the Year",
+    "source_name": "Thomas Kidd",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://thomaskidd.substack.com/p/best-books-of-the-year",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "previously_shown": -2.25,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://emilypfreeman.substack.com/p/from-my-kitchen-table-to-yours",
+    "title": "From My Kitchen Table to Yours",
+    "original_title": "From My Kitchen Table to Yours",
+    "source_name": "Emily P. Freeman",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://emilypfreeman.substack.com/p/from-my-kitchen-table-to-yours",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": 1.5,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://newsletter.oalannoble.com/p/why-pursue-college-in-an-ai-age",
+    "title": "Why Pursue College in an AI Age",
+    "original_title": "Why Pursue College in an AI Age",
+    "source_name": "O. Alan Noble",
+    "date_shown": "2026-12-05",
+    "final_score": 6.0,
+    "tags": [
+      "culture",
+      "work"
+    ],
+    "topic_cluster": "christian_education_ai",
+    "base_score": 4.0,
+    "importance": 6.0,
+    "depth": 5.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://newsletter.oalannoble.com/p/why-pursue-college-in-an-ai-age",
+    "perspective": "supportive",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://thecommon.place/p/ep206",
+    "title": "An Outdoor Childhood & Interdependent People",
+    "original_title": "An Outdoor Childhood & Interdependent People",
+    "source_name": "Tsh Oxenreider",
+    "date_shown": "2026-12-05",
+    "final_score": 2.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 2.25,
+    "depth": 1.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://thecommon.place/p/ep206",
+    "perspective": "news",
+    "boosts": {
+      "recency": 0.75,
+      "voice": -1.5,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/12/new-christmas-music-2026-john-rutter-johnnyswim-vince-guaraldi/",
+    "title": "Christian Artists Release Christmas Albums Earlier Each Year",
+    "original_title": "It’s The Most Wonderful Time of the Year—for New Music",
+    "source_name": "Christianity Today",
+    "date_shown": "2026-12-05",
+    "final_score": 1.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "christmas_music_culture",
+    "base_score": 2.0,
+    "importance": 1.25,
+    "depth": 2.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://christianitytoday.com/2026/12/new-christmas-music-2026-john-rutter-johnnyswim-vince-guaraldi",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "diversity_penalty": -2.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
+    "title": "Live and Let Live: How Americans Really Feel About Abortion",
+    "original_title": "Live and Let Live: How Americans Really Feel About Abortion",
+    "source_name": "Ryan Burge",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "politics",
+      "data",
+      "culture"
+    ],
+    "topic_cluster": "abortion_american_views",
+    "base_score": 7.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "previously_shown": -4.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://bonniekristian.substack.com/p/fiddler-on-the-roof-is-a-thanksgiving",
+    "title": "Fiddler on the Roof is a Thanksgiving movie",
+    "original_title": "Fiddler on the Roof is a Thanksgiving movie",
+    "source_name": "Bonnie Kristian",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://bonniekristian.substack.com/p/fiddler-on-the-roof-is-a-thanksgiving",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": 2.5,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://faithfullymagazine.com/amber-shana-williams-the-chosen-representation/",
+    "title": "Amber Shana Williams on Faith, Grief, and Career Boundaries",
+    "original_title": "Amber Shana Williams Talks ‘The Chosen,’ Representation, and Knowing Her Worth",
+    "source_name": "Faithfully Magazine",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://faithfullymagazine.com/amber-shana-williams-the-chosen-representation",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 4.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://research.lifeway.com/2026/12/01/americans-celebrate-christmas-but-few-know-the-biblical-story/",
+    "title": "Americans Celebrate Christmas But Fewer Know Biblical Story",
+    "original_title": "Americans Celebrate Christmas, but Few Know the Biblical Story",
+    "source_name": "Lifeway Research",
+    "date_shown": "2026-12-05",
+    "final_score": 0.25,
+    "tags": [
+      "data",
+      "culture"
+    ],
+    "topic_cluster": "christian_literacy_america",
+    "base_score": 7.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://research.lifeway.com/2026/12/01/americans-celebrate-christmas-but-few-know-the-biblical-story",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": -4.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://stephenmcalpine.substack.com/p/the-sexular-age-is-no-longer-shouty",
+    "title": "Trans Activism in Australia Shifts Strategy Away From Confrontation",
+    "original_title": "The Sexular Age is no longer shouty because it no longer needs to be.",
+    "source_name": "Stephen McAlpine",
+    "date_shown": "2026-12-05",
+    "final_score": 0.25,
+    "tags": [
+      "culture",
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://stephenmcalpine.substack.com/p/the-sexular-age-is-no-longer-shouty",
+    "perspective": "critical",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.5,
+      "previously_shown": 2.5,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.digitalliturgies.net/p/dont-let-influencers-make-a-fool",
+    "title": "Teens Should Limit Social Media Influencer Consumption, Author Argues",
+    "original_title": "Don’t Let Influencers Make a Fool Out of You",
+    "source_name": "Samuel James",
+    "date_shown": "2026-12-05",
+    "final_score": 0.0,
+    "tags": [
+      "culture",
+      "family"
+    ],
+    "topic_cluster": "tech_and_teens",
+    "base_score": 4.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://digitalliturgies.net/p/dont-let-influencers-make-a-fool",
+    "perspective": "critical",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 2.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://danielkwilliams.substack.com/p/why-the-democratic-party-lost-its",
+    "title": "Why the Democratic Party Lost Its Distinctive Religious Left in the 1990s",
+    "original_title": "Why the Democratic Party Lost Its Distinctive Religious Left in the 1990s",
+    "source_name": "Daniel K. Williams",
+    "date_shown": "2026-12-05",
+    "final_score": 0.0,
+    "tags": [
+      "politics",
+      "data"
+    ],
+    "topic_cluster": "religious_left_democratic_party",
+    "base_score": 5.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 5.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://danielkwilliams.substack.com/p/why-the-democratic-party-lost-its",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.25,
+      "voice": 0.5,
+      "previously_shown": -1.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://danielkwilliams.substack.com/p/what-this-weeks-midterm-elections",
+    "title": "What This Week’s Midterm Elections Revealed about American Christianity and Politics",
+    "original_title": "What This Week’s Midterm Elections Revealed about American Christianity and Politics",
+    "source_name": "Daniel K. Williams",
+    "date_shown": "2026-12-05",
+    "final_score": -0.75,
+    "tags": [
+      "politics",
+      "data"
+    ],
+    "topic_cluster": "christianity_midterm_elections",
+    "base_score": 7.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://danielkwilliams.substack.com/p/what-this-weeks-midterm-elections",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "voice": 0.5,
+      "previously_shown": -1.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://firstthings.com/ben-shapiros-confession-is-a-flawed-step-forward/",
+    "title": "Ben Shapiro's Confession Falls Short as Conservative Art, Writer Argues",
+    "original_title": "Ben Shapiro’s Confession Is a Flawed Step Forward",
+    "source_name": "First Things",
+    "date_shown": "2026-12-05",
+    "final_score": -2.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": -2.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://firstthings.com/ben-shapiros-confession-is-a-flawed-step-forward",
+    "perspective": "critical",
+    "boosts": {
+      "recency": 0.75,
+      "previously_shown": -2.75,
+      "trending": 1.0,
+      "diversity_penalty": -3.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
+    "title": "Latino, Black and Asian Adults Back Democrats' Policy Agenda",
+    "original_title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
+    "source_name": "Pew Research",
+    "date_shown": "2026-12-05",
+    "final_score": 1.5,
+    "tags": [
+      "politics"
+    ],
+    "topic_cluster": "midterm_demographic_politics",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 1.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.25,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement/",
+    "title": "Ethiopian Christians Face Attacks and Displacement in Oromia Region",
+    "original_title": "Ethiopian Christians Grapple with Persistent Attacks and Displacement",
+    "source_name": "Christianity Today",
+    "date_shown": "2026-12-05",
+    "final_score": 10.0,
+    "tags": [
+      "news",
+      "suffering"
+    ],
+    "topic_cluster": "ethiopia_christian_persecution",
+    "base_score": 8.0,
+    "importance": 10.0,
+    "depth": 5.0,
+    "base_importance": 8.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://christianitytoday.com/2026/12/ethiopian-christians-grapple-with-persistent-attacks-and-displacement",
+    "perspective": "news",
+    "boosts": {
+      "recency": 1.5,
+      "voice": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://wng.org/sift/former-seminary-chairman-facing-sex-charges-involving-14-year-old-victim-1796421052",
+    "title": "Former seminary chairman facing sex charges involving 14-year-old victim",
+    "original_title": "Former seminary chairman facing sex charges involving 14-year-old victim",
+    "source_name": "World Magazine",
+    "date_shown": "2026-12-05",
+    "final_score": 8.64,
+    "tags": [
+      "news",
+      "church life"
+    ],
+    "topic_cluster": "seminary_sexual_abuse_allegations",
+    "base_score": 7.0,
+    "importance": 8.64,
+    "depth": 1.0,
+    "base_importance": 7.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://wng.org/sift/former-seminary-chairman-facing-sex-charges-involving-14-year-old-victim-1796421052",
+    "perspective": "news",
+    "boosts": {
+      "tier": 0.14,
+      "recency": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianpost.com/news/willy-rice-defends-speaking-at-conference-featuring-doug-wilson.html",
+    "title": "SBC President Rice Defends Speaking Alongside Doug Wilson",
+    "original_title": "SBC Pres. Willy Rice defends speaking at conference featuring Doug Wilson: 'Doesn't imply endorsement'",
+    "source_name": "The Christian Post",
+    "date_shown": "2026-12-05",
+    "final_score": 8.3,
+    "tags": [
+      "church life",
+      "apologetics"
+    ],
+    "topic_cluster": "christian_nationalism_debate",
+    "base_score": 7.0,
+    "importance": 8.3,
+    "depth": 4.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://christianpost.com/news/willy-rice-defends-speaking-at-conference-featuring-doug-wilson.html",
+    "perspective": "neutral",
+    "boosts": {
+      "tier": -0.7,
+      "recency": 1.5,
+      "voice": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/12/acna-archbishop-steve-wood-guilty-not-guilty-trial-sexual-immorality/",
+    "title": "ACNA Archbishop Found Guilty of Breaking Ordination Vows",
+    "original_title": "ACNA Archbishop Guilty of Violating Vows, Not Guilty of Sexual Misconduct",
+    "source_name": "Christianity Today",
+    "date_shown": "2026-12-05",
+    "final_score": 8.0,
+    "tags": [
+      "news",
+      "church life"
+    ],
+    "topic_cluster": "acna_archbishop_trial",
+    "base_score": 7.0,
+    "importance": 8.0,
+    "depth": 4.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://christianitytoday.com/2026/12/acna-archbishop-steve-wood-guilty-not-guilty-trial-sexual-immorality",
+    "perspective": "news",
+    "boosts": {
+      "recency": 0.75,
+      "voice": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianpost.com/news/senators-reject-push-to-extend-worship-protections-to-abortion.html",
+    "title": "Senate Judiciary Committee Rejects Abortion Clinic Worship Protections",
+    "original_title": "Senators reject Democrat's late push to extend worship protections to abortion clinics",
+    "source_name": "The Christian Post",
+    "date_shown": "2026-12-05",
+    "final_score": 7.55,
+    "tags": [
+      "politics",
+      "news"
+    ],
+    "topic_cluster": "right_to_worship_act_abortion",
+    "base_score": 7.0,
+    "importance": 7.55,
+    "depth": 2.0,
+    "base_importance": 7.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://christianpost.com/news/senators-reject-push-to-extend-worship-protections-to-abortion.html",
+    "perspective": "news",
+    "boosts": {
+      "tier": -0.7,
+      "recency": 1.5,
+      "voice": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://wng.org/sift/supreme-court-rejects-fort-hood-shooters-execution-appeal-1796422802",
+    "title": "Supreme Court rejects Fort Hood shooter’s execution appeal",
+    "original_title": "Supreme Court rejects Fort Hood shooter’s execution appeal",
+    "source_name": "World Magazine",
+    "date_shown": "2026-12-05",
+    "final_score": 7.25,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "fort_hood_shooter_execution",
+    "base_score": 6.0,
+    "importance": 7.25,
+    "depth": 1.0,
+    "base_importance": 6.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://wng.org/sift/supreme-court-rejects-fort-hood-shooters-execution-appeal-1796422802",
+    "perspective": "news",
+    "boosts": {
+      "tier": 0.12,
+      "recency": 1.5,
+      "voice": 0.38,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://religionnews.com/2026/12/04/sarah-jakes-roberts-says-shes-lost-millions-after-injury-canceled-conference/",
+    "title": "Sarah Jakes Roberts says she’s lost millions after injury, canceled conference",
+    "original_title": "Sarah Jakes Roberts says she’s lost millions after injury, canceled conference",
+    "source_name": "Religion News Service",
+    "date_shown": "2026-12-05",
+    "final_score": 6.5,
+    "tags": [
+      "news",
+      "church life"
+    ],
+    "topic_cluster": "sarah_jakes_roberts_injury",
+    "base_score": 5.0,
+    "importance": 6.5,
+    "depth": 3.0,
+    "base_importance": 5.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://religionnews.com/2026/12/04/sarah-jakes-roberts-says-shes-lost-millions-after-injury-canceled-conference",
+    "perspective": "news",
+    "boosts": {
+      "recency": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://religionnews.com/2026/12/04/anti-mosque-incidents-more-than-doubled-this-year-muslim-rights-group-says/",
+    "title": "Council on American-Islamic Relations Documents Doubled Mosque Incidents This Year",
+    "original_title": "Anti-mosque incidents more than doubled this year, Muslim rights group says",
+    "source_name": "Religion News Service",
+    "date_shown": "2026-12-05",
+    "final_score": 5.75,
+    "tags": [
+      "news",
+      "culture"
+    ],
+    "topic_cluster": "religious_liberty_america",
+    "base_score": 5.0,
+    "importance": 5.75,
+    "depth": 2.0,
+    "base_importance": 5.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://religionnews.com/2026/12/04/anti-mosque-incidents-more-than-doubled-this-year-muslim-rights-group-says",
+    "perspective": "news",
+    "boosts": {
+      "recency": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/current/world/extremist-israeli-settlers-have-declared-a-religious-war-on-palestinian-christians/",
+    "title": "Israeli Settlers Set Fires at West Bank Churches in Religious War Campaign",
+    "original_title": "Extremist Israeli Settlers Have Declared a ‘Religious War’ on Palestinian Christians",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2026-12-05",
+    "final_score": 4.25,
+    "tags": [
+      "news",
+      "suffering"
+    ],
+    "topic_cluster": "persecution_palestinian_christians",
+    "base_score": 8.0,
+    "importance": 4.25,
+    "depth": 1.0,
+    "base_importance": 8.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://relevantmagazine.com/current/world/extremist-israeli-settlers-have-declared-a-religious-war-on-palestinian-christians",
+    "perspective": "critical",
+    "boosts": {
+      "recency": 0.25,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://firstthings.com/the-death-of-the-authors/",
+    "title": "Buffett's Legacy, Pope Francis's Diary, and AI's Impact on Writing Discussed",
+    "original_title": "The Death of the Author(s)",
+    "source_name": "First Things",
+    "date_shown": "2026-12-05",
+    "final_score": 4.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 4.0,
+    "depth": 2.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://firstthings.com/the-death-of-the-authors",
+    "perspective": "news",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying/",
+    "title": "Why is pop culture dying? - Works in Progress Magazine",
+    "original_title": "Why is pop culture dying? - Works in Progress Magazine",
+    "source_name": "worksinprogress.co",
+    "date_shown": "2026-12-05",
+    "final_score": 4.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 4.0,
+    "depth": 2.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://worksinprogress.co/issue/why-is-pop-culture-dying",
+    "perspective": "news",
+    "boosts": {
+      "voice": 0.5,
+      "trending": 1.0,
+      "stale_source": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+    "title": "Israeli Militants Burn Nativity Scene at West Bank Churches",
+    "original_title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+    "source_name": "The Guardian",
+    "date_shown": "2026-12-05",
+    "final_score": 3.6,
+    "tags": [
+      "news",
+      "suffering"
+    ],
+    "topic_cluster": "west_bank_church_attacks",
+    "base_score": 7.0,
+    "importance": 3.6,
+    "depth": 1.0,
+    "base_importance": 7.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+    "perspective": "critical",
+    "boosts": {
+      "tier": -1.4,
+      "recency": -2.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/culture/tv/druski-matched-his-netflix-megachurch-pastor-to-real-viral-church-clips-scene-for-scene/",
+    "title": "Druski's Netflix Megachurch Pastor Mirrors Real Viral Church Clips",
+    "original_title": "Druski Matched His Netflix Megachurch Pastor to Real Viral Church Clips, Scene for Scene",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2026-12-05",
+    "final_score": 3.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 3.25,
+    "depth": 1.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://relevantmagazine.com/culture/tv/druski-matched-his-netflix-megachurch-pastor-to-real-viral-church-clips-scene-for-scene",
+    "perspective": "news",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://feeds.ligonier.org/~/975932597/0/ligonierministriesblog",
+    "title": "What Do People Believe in the U.S., Canada, and the U.K.?",
+    "original_title": "What Do People Believe in the U.S., Canada, and the U.K.?",
+    "source_name": "Ligonier Ministries",
+    "date_shown": "2026-12-05",
+    "final_score": 3.25,
+    "tags": [
+      "data",
+      "theology"
+    ],
+    "topic_cluster": "belief_research_us_canada_uk",
+    "base_score": 6.0,
+    "importance": 3.25,
+    "depth": 0.0,
+    "base_importance": 6.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://feeds.ligonier.org/~/975932597/0/ligonierministriesblog",
+    "perspective": "news",
+    "boosts": {
+      "recency": 0.75,
+      "voice": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://karenswallowprior.substack.com/p/readings-for-the-soul",
+    "title": "Readings for the Soul",
+    "original_title": "Readings for the Soul",
+    "source_name": "Karen Swallow Prior",
+    "date_shown": "2026-12-05",
+    "final_score": 3.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 3.0,
+    "depth": 1.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://karenswallowprior.substack.com/p/readings-for-the-soul",
+    "perspective": "news",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/current/study-young-adults-love-christmas-they-just-dont-know-the-bible-story-behind-it/",
+    "title": "Study: Young Adults Love Christmas. They Just Don’t Know the Bible Story Behind It.",
+    "original_title": "Study: Young Adults Love Christmas. They Just Don’t Know the Bible Story Behind It.",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2026-12-05",
+    "final_score": 2.25,
+    "tags": [
+      "data",
+      "culture"
+    ],
+    "topic_cluster": "biblical_literacy_gen_z",
+    "base_score": 7.0,
+    "importance": 2.25,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://relevantmagazine.com/current/study-young-adults-love-christmas-they-just-dont-know-the-bible-story-behind-it",
+    "perspective": "news",
+    "boosts": {
+      "recency": 0.75,
+      "previously_shown": -4.0,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://music.apple.com/us/album/the-birth-of-a-king/1532132823",
+    "title": "The Birth of a King by Tommee Profitt on Apple Music",
+    "original_title": "The Birth of a King by Tommee Profitt on Apple Music",
+    "source_name": "AppleÂ Music - Web Player",
+    "date_shown": "2026-12-05",
+    "final_score": 2.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 2.0,
+    "depth": 1.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://music.apple.com/us/album/the-birth-of-a-king/1532132823",
+    "perspective": "news",
+    "boosts": {
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://feeds.ligonier.org/~/975902657/0/ligonierministriesblog",
+    "title": "Christian Teens Need Solid Biblical Foundation, Not Influencer Opinion",
+    "original_title": "Always Ready: Join Us in Seattle",
+    "source_name": "Ligonier Ministries",
+    "date_shown": "2026-12-05",
+    "final_score": 1.5,
+    "tags": [
+      "apologetics"
+    ],
+    "topic_cluster": "always_ready_youth_conference",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 2.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://feeds.ligonier.org/~/975902657/0/ligonierministriesblog",
+    "perspective": "news",
+    "boosts": {
+      "recency": 0.25,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://music.apple.com/us/album/noel-he-is-born/1532132823?i=1532133110",
+    "title": "Noel (He Is Born) by Tommee Profitt & Stanaj on AppleÂ Music",
+    "original_title": "Noel (He Is Born) by Tommee Profitt & Stanaj on AppleÂ Music",
+    "source_name": "AppleÂ Music - Web Player",
+    "date_shown": "2026-12-05",
+    "final_score": 1.25,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.25,
+    "depth": 1.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://music.apple.com/us/album/noel-he-is-born/1532132823?i=1532133110",
+    "perspective": "news",
+    "boosts": {
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://chrisgehrz.substack.com/p/that-was-the-week-that-was-c26",
+    "title": "That Was The Week That Was",
+    "original_title": "That Was The Week That Was",
+    "source_name": "Chris Gehrz",
+    "date_shown": "2026-12-05",
+    "final_score": 1.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://chrisgehrz.substack.com/p/that-was-the-week-that-was-c26",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "previously_shown": 0.25,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://nijaykgupta.substack.com/p/2026-engaging-scripture-book-awards-d73",
+    "title": "2026 Engaging Scripture Book Awards (TEXTBOOK)",
+    "original_title": "2026 Engaging Scripture Book Awards (TEXTBOOK)",
+    "source_name": "Nijay Gupta",
+    "date_shown": "2026-12-05",
+    "final_score": 0.5,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.5,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://nijaykgupta.substack.com/p/2026-engaging-scripture-book-awards-d73",
+    "perspective": "news",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.75,
+      "voice": -2.5,
+      "trending": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/giving-tuesday-our-mission",
+    "title": "Giving Tuesday - Our Mission",
+    "original_title": "Giving Tuesday - Our Mission",
+    "source_name": "American Reformer",
+    "date_shown": "2026-12-05",
+    "final_score": 0.25,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://americanreformer.org/p/giving-tuesday-our-mission",
+    "perspective": "news",
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": 1.0,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://ca.thegospelcoalition.org/article/the-dark-side-of-advent/",
+    "title": "Advent Deepens Loneliness and Sorrow for Many, Writer Argues",
+    "original_title": "The Dark Side of Advent",
+    "source_name": "The Gospel Coalition",
+    "date_shown": "2026-12-05",
+    "final_score": 3.75,
+    "tags": [
+      "devotional",
+      "suffering"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 3.75,
+    "depth": 7.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://ca.thegospelcoalition.org/article/the-dark-side-of-advent",
+    "perspective": "neutral",
+    "boosts": {
+      "voice": -1.5,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.desiringgod.org/articles/can-women-be-deacons",
+    "title": "Can Women Be Deacons?",
+    "original_title": "Can Women Be Deacons?",
+    "source_name": "Desiring God",
+    "date_shown": "2026-12-05",
+    "final_score": 2.75,
+    "tags": [
+      "theology",
+      "church life"
+    ],
+    "topic_cluster": "women_deacons_debate",
+    "base_score": 7.0,
+    "importance": 2.75,
+    "depth": 5.0,
+    "base_importance": 7.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://desiringgod.org/articles/can-women-be-deacons",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": -4.0,
+      "voice": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/12/10-questions-to-deepen-your-quiet-time/",
+    "title": "Quiet Time Questions Help Believers Deepen Prayer Practice, Writer Argues",
+    "original_title": "10 Questions to Deepen Your Quiet Time",
+    "source_name": "Christianity Today",
+    "date_shown": "2026-12-05",
+    "final_score": 3.0,
+    "tags": [
+      "devotional",
+      "prayer"
+    ],
+    "topic_cluster": "quiet_time_practices",
+    "base_score": 3.0,
+    "importance": 3.0,
+    "depth": 5.0,
+    "base_importance": 3.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://christianitytoday.com/2026/12/10-questions-to-deepen-your-quiet-time",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=Q9DNFjBj5ok",
+    "title": "Christians Use \"Gospel Words,\" but Can Mean Very Different Things (Don Carson)",
+    "original_title": "Christians Use \"Gospel Words,\" but Can Mean Very Different Things (Don Carson)",
+    "source_name": "The Gospel Coalition (Video)",
+    "date_shown": "2026-12-05",
+    "final_score": 0,
+    "tags": [],
+    "topic_cluster": "",
+    "base_score": null,
+    "importance": null,
+    "depth": null,
+    "base_importance": null,
+    "base_depth": null,
+    "canonical_url": "https://youtube.com/watch?v=Q9DNFjBj5ok",
+    "perspective": null,
+    "boosts": {},
+    "scored_by": "media",
+    "clicks": 0
+  },
+  {
+    "url": "https://wng.org/podcasts/stories-with-protein-1796427154",
+    "title": "Stories with protein",
+    "original_title": "Stories with protein",
+    "source_name": "World Magazine",
+    "date_shown": "2026-12-05",
+    "final_score": 0,
+    "tags": [],
+    "topic_cluster": "",
+    "base_score": null,
+    "importance": null,
+    "depth": null,
+    "base_importance": null,
+    "base_depth": null,
+    "canonical_url": "https://wng.org/podcasts/stories-with-protein-1796427154",
+    "perspective": null,
+    "boosts": {},
+    "scored_by": "media",
+    "clicks": 0
+  },
+  {
+    "url": "https://wng.org/sift/post-election-poll-huge-number-of-christian-conservatives-didnt-vote-1796411373",
+    "title": "Huge number of Christian conservatives didn’t vote, survey finds",
+    "original_title": "Huge number of Christian conservatives didn’t vote, survey finds",
+    "source_name": "World Magazine",
+    "date_shown": "2026-12-05",
+    "final_score": 6.12,
+    "tags": [
+      "data",
+      "politics"
+    ],
+    "topic_cluster": "christian_voter_turnout",
+    "base_score": 6.0,
+    "importance": 6.12,
+    "depth": 4.0,
+    "base_importance": 6.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://wng.org/sift/post-election-poll-huge-number-of-christian-conservatives-didnt-vote-1796411373",
+    "perspective": "neutral",
+    "boosts": {
+      "tier": 0.12,
+      "recency": 1.5,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+    "title": "We Will Never See a 10 Million Member Denomination Again",
+    "original_title": "We Will Never See a 10 Million Member Denomination Again",
+    "source_name": "Ryan Burge",
+    "date_shown": "2026-12-05",
+    "final_score": 5.5,
+    "tags": [
+      "church life",
+      "news",
+      "data"
+    ],
+    "topic_cluster": "sbc_institutional_trends",
+    "base_score": 8.0,
+    "importance": 5.5,
+    "depth": 1.0,
+    "base_importance": 8.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.75,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
+    "title": "Americans Lack Confidence in Tech Company Leaders, Pew Survey Finds",
+    "original_title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
+    "source_name": "Pew Research",
+    "date_shown": "2026-12-05",
+    "final_score": 4.5,
+    "tags": [
+      "data"
+    ],
+    "topic_cluster": "tech_trust_survey",
+    "base_score": 4.0,
+    "importance": 4.5,
+    "depth": 1.0,
+    "base_importance": 4.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests",
+    "perspective": "neutral",
+    "boosts": {
+      "recency": 1.5,
+      "voice": -1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
   }
 ]

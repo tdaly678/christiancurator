@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T10:01:44+00:00",
+  "run_at": "2026-12-05T10:01:43+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-04",
+      "newest_date": "2026-12-05",
       "bozo": false,
       "stale": false
     },
@@ -17,7 +17,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "byline_from_page": {
         "resolved": 10,
@@ -31,8 +31,8 @@
       "url": "https://feed.desiringgod.org/articles-by-desiring-god.rss",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 646,
-      "newest_date": "2026-12-02",
+      "n_entries": 647,
+      "newest_date": "2026-12-04",
       "bozo": false,
       "stale": false
     },
@@ -42,12 +42,16 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-04",
+      "newest_date": "2026-12-05",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
         "no_byline": 0,
-        "failed": 5
+        "failed": 9,
+        "from_feed": 6,
+        "errors": {
+          "HTTP 405; proxy HTTP 400": 9
+        }
       },
       "stale": false
     },
@@ -57,7 +61,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 50,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-05",
       "bozo": false,
       "stale": false
     },
@@ -138,7 +142,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "stale": false
     },
@@ -158,7 +162,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-04",
+      "newest_date": "2026-12-05",
       "bozo": false,
       "byline_from_page": {
         "resolved": 15,
@@ -173,7 +177,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "byline_from_page": {
         "resolved": 15,
@@ -197,8 +201,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 38,
-      "newest_date": "2026-12-04",
+      "n_entries": 28,
+      "newest_date": "2026-12-05",
       "bozo": false,
       "stale": false
     },
@@ -207,8 +211,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 57,
-      "newest_date": "2026-12-04",
+      "n_entries": 58,
+      "newest_date": "2026-12-05",
       "bozo": false,
       "stale": false
     },
@@ -217,8 +221,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 73,
-      "newest_date": "2026-12-04",
+      "n_entries": 72,
+      "newest_date": "2026-12-05",
       "bozo": false,
       "stale": false
     },
@@ -237,13 +241,13 @@
       "source": "Kyle Worley",
       "url": "https://sacredslang.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-11-29",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "retries": 1,
+      "stale": false
     },
     {
       "source": "Phylicia Masonheimer",
@@ -254,18 +258,20 @@
       "newest_date": "2026-11-16",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
       "source": "Laura Wifler",
       "url": "https://laurawifler.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-11-24",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Karen Swallow Prior",
@@ -273,7 +279,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-01",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -317,7 +323,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-04",
+      "newest_date": "2026-12-05",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -328,7 +334,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-30",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -339,7 +345,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-30",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "stale": false
     },
@@ -359,7 +365,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "url_dropped": [
         "How Americans followed the 2026 midterm results",
@@ -459,7 +465,6 @@
       "newest_date": "2026-11-27",
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
       "stale": false
     },
     {
@@ -468,7 +473,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "stale": false
     },
@@ -478,7 +483,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-02",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "stale": false
     },
@@ -488,7 +493,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-21",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -520,7 +525,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-04",
+      "newest_date": "2026-12-05",
       "bozo": false,
       "stale": false
     },
@@ -530,7 +535,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-01",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -573,7 +578,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-02",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "stale": false
     },
@@ -626,7 +631,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-04",
+      "newest_date": "2026-12-05",
       "bozo": false,
       "stale": false
     },
@@ -657,7 +662,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-01",
+      "newest_date": "2026-12-05",
       "bozo": false,
       "stale": false
     },
@@ -665,13 +670,12 @@
       "source": "Mitchell Chase",
       "url": "https://mitchchase.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-01",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Michael Bird",
@@ -699,12 +703,13 @@
       "source": "Carmen Joy Imes",
       "url": "https://carmenjoyimes.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-11-23",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Beth Felker Jones",
@@ -767,7 +772,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-01",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -778,7 +783,7 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "stale": false
     },
@@ -788,7 +793,7 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-04",
       "bozo": false,
       "stale": false
     },
@@ -858,14 +863,14 @@
     }
   ],
   "zero_streaks": {
-    "Kyle Worley": {
-      "since": "2026-12-04",
-      "last_date": "2026-12-04",
+    "Laura Wifler": {
+      "since": "2026-12-05",
+      "last_date": "2026-12-05",
       "days": 1
     },
-    "Mitchell Chase": {
-      "since": "2026-12-04",
-      "last_date": "2026-12-04",
+    "Carmen Joy Imes": {
+      "since": "2026-12-05",
+      "last_date": "2026-12-05",
       "days": 1
     }
   }
