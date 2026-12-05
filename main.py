@@ -32,7 +32,8 @@ from datetime import date
 from fetcher.rss_fetcher import fetch_all
 from curator.headline_voice import apply_display_title
 from curator.scorer import score_articles
-from curator.title_rewriter import rewrite_titles, REWRITE_TITLES_ENABLED
+from curator.title_rewriter import (
+    rewrite_titles, REWRITE_TITLES_ENABLED, HEALTH_PATH as REWRITE_HEALTH_PATH)
 from curator.point_counterpoint import build_point_counterpoint, write_debate_summary
 from curator.daily_summary import generate_daily_summary, save_theme_history
 from curator.email_sender import (send_email, prepare_email, save_pending_email,
@@ -121,7 +122,7 @@ def main():
     #     (on in .github/workflows/daily_run.yml); otherwise cleaned publisher titles. ---
     if REWRITE_TITLES_ENABLED:
         print("[3/4] Rewriting titles (CC_REWRITE_TITLES=1)...")
-        articles = rewrite_titles(articles, enabled=True)
+        articles = rewrite_titles(articles, enabled=True, health_path=REWRITE_HEALTH_PATH)
         print("      Title rewriting complete.\n")
     else:
         print("[3/4] Keeping original publisher headlines (title rewriting off).\n")

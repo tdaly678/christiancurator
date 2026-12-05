@@ -32,15 +32,35 @@ Fact guards (Nov 22 2026, S1 3.4): a rewrite may not say more than the piece.
                                   initials, or a capitalized word outside
                                   common vocabulary) absent from the original
                                   title, summary, byline and outlet
+
+Dec 5 2026: the guards were rejecting about half of all rewrites (accepted
+share of sent fell from about 78% to about 43% after Nov 22), most of them
+wrongly. Three changes, none of which loosens a guard rule:
+  - Common vocabulary now includes the shipped word list
+    (curator/common_vocab.py, curator/data/common_words.txt.gz), so an
+    ordinary Title Case word (Felonies, Revenue, Surpass) is not taken for a
+    name. Names, acronyms and initials the source never uses are still
+    rejected.
+  - A rewrite rejected for one of RETRY_REASONS gets ONE more Claude call
+    that states the reason in plain words (retry_feedback()). The second
+    headline passes the same gates or the cleaned publisher title is shown.
+  - Every rejection is logged with its reason (a META_REPLY used to be
+    silent), the run's counts go to docs/title_rewrite_health.json, and an
+    accepted share under WARN_ACCEPTED_RATE raises a ::warning annotation.
 """
 
+import json
 import os
 import re
 import time
+from datetime import datetime, timezone
+from pathlib import Path
+
 import anthropic
 from dotenv import load_dotenv
 
 from curator.ai_health import record_failure
+from curator.common_vocab import is_common_word
 from curator.headline_voice import (
     NEWS_VERBS, display_title, hard_reject, hard_reject_description, rewrite_rejection,
     strip_dashes,
@@ -113,6 +133,23 @@ Article summary: {summary}
 
 MAX_RETRIES = 4
 RETRY_DELAYS = [5, 15, 30, 60]
+REWRITE_MODEL = "claude-haiku-4-5-20251001"
+
+# A first rewrite rejected for one of these gets one more Claude call with the
+# reason spelled out. Hard rejects, a META_REPLY and the DEMOTE_* voice rules
+# go straight to the cleaned publisher title.
+RETRY_REASONS = frozenset((
+    "REWRITE_CHANGES_MODALITY", "REWRITE_UNCREDITED_OPINION",
+    "REWRITE_INVENTED_NOUN", "REWRITE_UNKNOWN_ENTITY",
+))
+
+# Run health. The file is committed by the daily workflow, like
+# docs/feed_health.json. Below WARN_ACCEPTED_RATE (accepted / sent) the run
+# prints a ::warning annotation; it never fails the job.
+HEALTH_PATH = Path(__file__).parent.parent / "docs" / "title_rewrite_health.json"
+WARN_ACCEPTED_RATE = 0.60
+WARN_MIN_SENT = 10
+STAT_KEYS = ("sent", "skipped", "accepted", "rejected", "errors", "retried", "retry_accepted")
 
 
 def _looks_like_headline(text: str) -> bool:
@@ -128,6 +165,26 @@ def _looks_like_headline(text: str) -> bool:
         "i cannot", "i'm unable", "i don't have", "you've included",
     ]
     return not any(p in lower for p in refusal_phrases)
+
+
+_LABEL_RE = re.compile(r"^(?:realclear|headline|rewritten(?:\s+title|\s+headline)?|title)\s*:\s*",
+                       re.IGNORECASE)
+
+
+def _headline_line(reply: str) -> str:
+    """The headline in a reply that carries more than the headline.
+
+    Claude sometimes adds a note under the headline, or a lead-in line above
+    it. Until Dec 5 2026 the whole reply was measured, so "Headline" plus a
+    two line note was over 120 characters and counted as a META_REPLY with
+    nothing logged. The first line that is not a lead-in ("Here is the
+    headline:") is the headline; it still passes every gate below.
+    """
+    for line in (reply or "").splitlines():
+        line = _LABEL_RE.sub("", line.strip().strip("*#").strip())
+        if line and not line.endswith(":"):
+            return line
+    return ""
 
 
 _QUOTES = "\"“”"
@@ -206,8 +263,11 @@ _TOKEN_RE = re.compile(r"[A-Za-z][A-Za-z.'\-]*[A-Za-z]|[A-Z]")
 _WORDS_RE = re.compile(r"[A-Za-z][A-Za-z'\-]*")
 
 
+_APOS = str.maketrans({"’": "'", "‘": "'"})
+
+
 def _stem(word: str) -> str:
-    w = word.lower().strip(".'")
+    w = word.translate(_APOS).lower().strip(".'")
     w = re.sub(r"'s$", "", w)
     for suf in ("ies", "es", "s", "ed", "ing", "ly"):
         if w.endswith(suf) and len(w) - len(suf) >= 3:
@@ -220,7 +280,7 @@ def _source_text(article: dict) -> str:
     parts = [article.get("original_title") or "", article.get("title") or "",
              article.get("summary") or "", article.get("description") or "",
              article.get("author") or "", article.get("source_name") or ""]
-    return " ".join(re.sub(r"<[^>]+>", " ", p) for p in parts)
+    return " ".join(re.sub(r"<[^>]+>", " ", p) for p in parts).translate(_APOS)
 
 
 def build_vocab(articles: list[dict]) -> set[str]:
@@ -269,43 +329,92 @@ def keep_publisher_title(article: dict) -> str | None:
 
 def _entity_tokens(candidate: str, vocab: set[str]) -> list[str]:
     """Words in the rewrite that look like names: acronyms, initials, internal
-    capitals, or capitalized words outside common vocabulary."""
+    capitals, or capitalized words outside common vocabulary.
+
+    Common vocabulary is the base list, the day's lowercase words (`vocab`)
+    and the shipped word list (curator.common_vocab). A possessive is read as
+    its noun ("Lewis's" is "Lewis").
+    """
     out = []
-    for tok in _TOKEN_RE.findall(candidate):
+    for tok in _TOKEN_RE.findall(candidate.translate(_APOS)):
         for part in tok.split("-"):
-            part = part.strip(".'")
+            part = re.sub(r"'s$", "", part.strip(".'"))
             if not part or not part[0].isupper():
                 continue
             letters = re.sub(r"[^A-Za-z]", "", part)
-            if len(letters) >= 2 and letters.isupper():          # ERLC, SBC
+            if len(letters) >= 2 and letters.isupper():          # ERLC, SBC, C.S
                 out.append(part)
-            elif "." in part or re.search(r"[a-z][A-Z]", part):  # C.S, McDonald
+            elif "." in part or re.search(r"[a-z][A-Z]", part):  # McDonald
                 out.append(part)
             else:
-                low = re.sub(r"'s$", "", part.lower())
+                low = part.lower()
                 stem = _stem(part)
                 if (low not in _BASE_VOCAB and stem not in _BASE_VOCAB and stem not in vocab
-                        and low not in NEWS_VERBS):
+                        and low not in NEWS_VERBS and not is_common_word(part)):
                     out.append(part)
     return out
 
 
+_INITIALS_RE = re.compile(r"\b(?:[A-Z]\.\s?){1,3}[A-Z]?\b\.?|\b[A-Z]{2,3}\b")
+_LEADING_INITIALS_RE = re.compile(r"\b((?:[A-Z]\.\s?){1,3})(?=([A-Z][A-Za-z]+))")
+
+
+def _squeeze(text: str) -> str:
+    return re.sub(r"[^a-z]", "", text.lower())
+
+
 def unknown_entities(candidate: str, article: dict, vocab: set[str] | None = None) -> list[str]:
-    """Name-like words in the rewrite that the source never uses."""
-    source_low = _source_text(article).lower()
-    words = _WORDS_RE.findall(_source_text(article))
-    source_stems = {_stem(w) for w in words} | {_stem(p) for w in words for p in w.split("-") if p}
-    vocab = (vocab or set()) | build_vocab([article])
-    return [tok for tok in _entity_tokens(candidate, vocab)
-            if tok.lower() not in source_low and _stem(tok) not in source_stems]
+    """Name-like words in the rewrite that the source never uses.
 
-
-def fact_rejection(candidate: str, article: dict, vocab: set[str] | None = None) -> str | None:
-    """Why a rewrite says more than the piece does, or None (see module doc)."""
+    Initials are matched by their letters, so "C.S. Lewis" in the rewrite is
+    known when the source writes "C. S. Lewis" or "CS Lewis". Initials set
+    before a surname the source does use ("C.S. Lewis's" for a piece that says
+    "Lewis") go with that surname and are not a new name.
+    """
     source = _source_text(article)
     source_low = source.lower()
     words = _WORDS_RE.findall(source)
     source_stems = {_stem(w) for w in words} | {_stem(p) for w in words for p in w.split("-") if p}
+    source_initials = {_squeeze(m) for m in _INITIALS_RE.findall(source)}
+    vocab = (vocab or set()) | build_vocab([article])
+
+    def known(word: str) -> bool:
+        return word.lower() in source_low or _stem(word) in source_stems
+
+    def drop_initials(m: re.Match) -> str:
+        # Only before a surname: "U.S. Churches" keeps its "U.S." for the check.
+        surname = m.group(2)
+        is_name = surname.lower() not in _BASE_VOCAB and not is_common_word(surname)
+        return "" if is_name and known(surname) else m.group(1)
+
+    text = _LEADING_INITIALS_RE.sub(drop_initials, candidate.translate(_APOS))
+    out = []
+    for tok in _entity_tokens(text, vocab):
+        if known(tok):
+            continue
+        if "." in tok and _squeeze(tok) in source_initials:
+            continue
+        out.append(tok)
+    return out
+
+
+def invented_nouns(candidate: str, article: dict) -> list[str]:
+    """INVENTED_NOUNS in the rewrite that the title and summary never use."""
+    source = _source_text(article)
+    source_low = source.lower()
+    words = _WORDS_RE.findall(source)
+    source_stems = {_stem(w) for w in words} | {_stem(p) for w in words for p in w.split("-") if p}
+    out = []
+    for m in _INVENTED_RE.finditer(candidate):
+        noun = m.group(1).lower()
+        if (not re.search(r"\b" + re.escape(noun) + r"\b", source_low)
+                and not all(_stem(w) in source_stems for w in noun.split())):
+            out.append(noun)
+    return out
+
+
+def fact_rejection(candidate: str, article: dict, vocab: set[str] | None = None) -> str | None:
+    """Why a rewrite says more than the piece does, or None (see module doc)."""
     original = article.get("original_title") or article.get("title") or ""
 
     if _is_question(display_title(original)) and not _is_question(candidate):
@@ -315,38 +424,80 @@ def fact_rejection(candidate: str, article: dict, vocab: set[str] | None = None)
             and not _CREDIT_RE.search(candidate)):
         return "REWRITE_UNCREDITED_OPINION"
 
-    for m in _INVENTED_RE.finditer(candidate):
-        noun = m.group(1).lower()
-        if (not re.search(r"\b" + re.escape(noun) + r"\b", source_low)
-                and not all(_stem(w) in source_stems for w in noun.split())):
-            return "REWRITE_INVENTED_NOUN"
+    if invented_nouns(candidate, article):
+        return "REWRITE_INVENTED_NOUN"
 
     if unknown_entities(candidate, article, vocab):
         return "REWRITE_UNKNOWN_ENTITY"
     return None
 
 
+def check_rewrite(article: dict, candidate: str,
+                  vocab: set[str] | None = None) -> tuple[str, str | None, list[str]]:
+    """(cleaned headline, rejection reason or None, the words at fault).
+
+    The reply is cut to its headline line and cleaned (quotes, dashes, emoji,
+    service tails), then checked with headline_voice.rewrite_rejection() and
+    fact_rejection(). The words at fault are the unknown entities or invented
+    nouns; other reasons have none.
+    """
+    cleaned = strip_dashes(display_title(_unwrap_quotes(_headline_line(candidate)),
+                                         article.get("source_name")))
+    if not _looks_like_headline(cleaned):
+        return cleaned, "META_REPLY", []
+    reason = rewrite_rejection(cleaned, article["title"]) or fact_rejection(cleaned, article, vocab)
+    words: list[str] = []
+    if reason == "REWRITE_UNKNOWN_ENTITY":
+        words = unknown_entities(cleaned, article, vocab)
+    elif reason == "REWRITE_INVENTED_NOUN":
+        words = invented_nouns(cleaned, article)
+    return cleaned, reason, words
+
+
+def _log_rejection(article: dict, candidate: str, cleaned: str, reason: str,
+                   words: list[str], attempt: str = "") -> None:
+    """One log line per rejected reply, whatever the reason."""
+    detail = reason + (": " + ", ".join(words) if words else "")
+    shown = cleaned
+    if reason == "META_REPLY":
+        shown = " ".join((candidate or "").split())[:160] or "(empty reply)"
+    print(f"  Rewrite rejected{attempt} ({detail}): '{shown}' for '{article['title']}'")
+
+
 def accept_rewrite(article: dict, candidate: str, vocab: set[str] | None = None) -> str:
     """Return the headline to show: the rewrite if it passes the voice gate, else the fallback.
 
-    The candidate is cleaned first (quotes, dashes, emoji, service tails), then
-    checked with headline_voice.rewrite_rejection() and fact_rejection(). A
-    rejection is logged and recorded on the article as rewrite_rejected.
+    See check_rewrite(). A rejection is logged, whatever its reason, and
+    recorded on the article as rewrite_rejected.
     """
-    cleaned = strip_dashes(display_title(_unwrap_quotes(candidate),
-                                         article.get("source_name")))
-    if not _looks_like_headline(cleaned):
-        article["rewrite_rejected"] = "META_REPLY"
-        return _fallback_title(article)
-    reason = rewrite_rejection(cleaned, article["title"]) or fact_rejection(cleaned, article, vocab)
+    cleaned, reason, words = check_rewrite(article, candidate, vocab)
     if reason:
-        detail = reason
-        if reason == "REWRITE_UNKNOWN_ENTITY":
-            detail += ": " + ", ".join(unknown_entities(cleaned, article, vocab))
-        print(f"  Rewrite rejected ({detail}): '{cleaned}' for '{article['title']}'")
+        _log_rejection(article, candidate, cleaned, reason, words)
         article["rewrite_rejected"] = reason
         return _fallback_title(article)
     return cleaned
+
+
+def retry_feedback(reason: str, cleaned: str, words: list[str]) -> str:
+    """What was wrong with the first headline, in plain words, for the retry."""
+    opening = f'Your last headline was "{cleaned}". '
+    if reason == "REWRITE_CHANGES_MODALITY":
+        why = ("It turned a question into a statement. Keep it as a question or a Why/How "
+               "headline: begin with the same Why, How or What as the original title, or end "
+               "with a question mark.")
+    elif reason == "REWRITE_UNCREDITED_OPINION":
+        why = ("It states an opinion (should, must, need to) as fact. Credit the opinion to the "
+               'writer ("..., Writer Argues") or leave the should / must out.')
+    elif reason == "REWRITE_INVENTED_NOUN":
+        named = " or ".join(f"'{w}'" for w in words) or "that noun"
+        why = (f"Do not use the word {named}. The original title and summary never use it, so "
+               "the headline may not either.")
+    else:  # REWRITE_UNKNOWN_ENTITY
+        named = ", ".join(words) or "that name"
+        why = (f"Do not name {named}; the piece does not. Use only people, places, works and "
+               "organizations that appear in the original title or summary.")
+    return ("\n" + opening + why + " Follow every rule above and write the headline again. "
+            "Return ONLY the corrected headline.\n")
 
 
 def _count(stats: dict | None, key: str) -> None:
@@ -354,12 +505,41 @@ def _count(stats: dict | None, key: str) -> None:
         stats[key] = stats.get(key, 0) + 1
 
 
+def _count_reason(stats: dict | None, reason: str) -> None:
+    if stats is not None:
+        by = stats.setdefault("rejected_by_reason", {})
+        by[reason] = by.get(reason, 0) + 1
+
+
+def _ask(prompt: str, title: str) -> str:
+    """One Claude call, retried on a 529 overload. Raises on any other error."""
+    for attempt, delay in enumerate(RETRY_DELAYS, start=1):
+        try:
+            message = client.messages.create(
+                model=REWRITE_MODEL,
+                max_tokens=60,
+                messages=[{"role": "user", "content": prompt}],
+            )
+            return message.content[0].text
+        except anthropic.APIStatusError as e:
+            if e.status_code == 529 and attempt < MAX_RETRIES:
+                print(f"  Title rewrite overloaded (attempt {attempt}/{MAX_RETRIES}), "
+                      f"retrying in {delay}s...")
+                time.sleep(delay)
+            else:
+                raise
+    raise RuntimeError(f"title rewrite gave up after {MAX_RETRIES} overloaded attempts: {title}")
+
+
 def rewrite_title(article: dict, vocab: set[str] | None = None,
                   stats: dict | None = None) -> dict:
     """Rewrite a single article title using Claude, with retry on 529 overload.
 
     `stats`, when given, counts the outcome: skipped (kept or nothing to
-    ground on), sent (a Claude call made), then accepted, rejected or errors.
+    ground on), sent (a first Claude call made), then exactly one of accepted,
+    rejected or errors. retried counts second calls made after a fixable
+    rejection (RETRY_REASONS) and retry_accepted the ones that passed;
+    rejected_by_reason counts each final rejection by its reason.
     """
     keep = keep_publisher_title(article)
     if keep:
@@ -378,57 +558,125 @@ def rewrite_title(article: dict, vocab: set[str] | None = None,
         return article
 
     _count(stats, "sent")
+    prompt = REWRITE_PROMPT.format(title=article["title"], summary=summary_text)
+    article.pop("rewrite_rejected", None)
 
-    for attempt, delay in enumerate(RETRY_DELAYS, start=1):
+    try:
+        reply = _ask(prompt, article["title"])
+    except Exception as e:
+        print(f"  Title rewrite error for '{article['title']}': {e}")
+        record_failure("title_rewriter", e)
+        article["rewritten_title"] = _fallback_title(article)
+        _count(stats, "errors")
+        return article
+
+    cleaned, reason, words = check_rewrite(article, reply, vocab)
+    if reason in RETRY_REASONS:
+        _log_rejection(article, reply, cleaned, reason, words, attempt=", retrying")
+        _count(stats, "retried")
+        article["rewrite_retried"] = reason
         try:
-            message = client.messages.create(
-                model="claude-haiku-4-5-20251001",
-                max_tokens=60,
-                messages=[{"role": "user", "content": REWRITE_PROMPT.format(title=article["title"], summary=summary_text)}],
-            )
-            article["rewritten_title"] = accept_rewrite(article, message.content[0].text, vocab)
-            _count(stats, "rejected" if article.get("rewrite_rejected") else "accepted")
-            return article
-        except anthropic.APIStatusError as e:
-            if e.status_code == 529 and attempt <= MAX_RETRIES:
-                print(f"  Title rewrite overloaded (attempt {attempt}/{MAX_RETRIES}), retrying in {delay}s...")
-                time.sleep(delay)
-            else:
-                print(f"  Title rewrite error for '{article['title']}': {e}")
-                record_failure("title_rewriter", e)
-                article["rewritten_title"] = _fallback_title(article)
-                _count(stats, "errors")
-                return article
+            reply = _ask(prompt + retry_feedback(reason, cleaned, words), article["title"])
+            cleaned, reason, words = check_rewrite(article, reply, vocab)
+            if not reason:
+                _count(stats, "retry_accepted")
         except Exception as e:
-            print(f"  Title rewrite error for '{article['title']}': {e}")
+            # The first headline stands rejected; the failed call is still
+            # reported to AI health.
+            print(f"  Title rewrite retry error for '{article['title']}': {e}")
             record_failure("title_rewriter", e)
-            article["rewritten_title"] = _fallback_title(article)
-            _count(stats, "errors")
-            return article
-    article["rewritten_title"] = _fallback_title(article)
-    _count(stats, "errors")
+
+    if reason:
+        _log_rejection(article, reply, cleaned, reason, words)
+        article["rewrite_rejected"] = reason
+        article["rewritten_title"] = _fallback_title(article)
+        _count(stats, "rejected")
+        _count_reason(stats, reason)
+    else:
+        article["rewritten_title"] = cleaned
+        _count(stats, "accepted")
     return article
 
 
-def rewrite_titles(articles: list[dict], enabled: bool | None = None) -> list[dict]:
+def new_stats() -> dict:
+    stats = {k: 0 for k in STAT_KEYS}
+    stats["rejected_by_reason"] = {}
+    return stats
+
+
+def rewrite_titles(articles: list[dict], enabled: bool | None = None,
+                   health_path: Path | None = None) -> list[dict]:
     """Rewrite titles for all articles, only when enabled.
 
     The daily workflow enables it with CC_REWRITE_TITLES=1. When disabled,
     articles are returned untouched and keep the cleaned publisher headline.
+    The run's counts are printed, checked against WARN_ACCEPTED_RATE and, when
+    `health_path` is given (main.py passes HEALTH_PATH), written there.
     """
     if enabled is None:
         enabled = REWRITE_TITLES_ENABLED
     if not enabled:
         return articles
     vocab = build_vocab(articles)
-    stats = {"sent": 0, "skipped": 0, "accepted": 0, "rejected": 0, "errors": 0}
+    stats = new_stats()
     out = [rewrite_title(a, vocab, stats) for a in articles]
     print(summary_line(stats))
+    report = health_report(stats)
+    warning = health_warning(report)
+    if warning:
+        print(warning)
+    if health_path is not None:
+        write_health(report, health_path)
     return out
 
 
 def summary_line(stats: dict) -> str:
     """One line per run, so the rejection log is read against the totals."""
-    return ("  Title rewrites: {sent} sent, {skipped} skipped, {accepted} accepted, "
-            "{rejected} rejected, {errors} errors".format(**{
-                k: stats.get(k, 0) for k in ("sent", "skipped", "accepted", "rejected", "errors")}))
+    n = {k: stats.get(k, 0) for k in STAT_KEYS}
+    line = ("  Title rewrites: {sent} sent, {skipped} skipped, {accepted} accepted, "
+            "{rejected} rejected, {errors} errors, {retried} retried "
+            "({retry_accepted} accepted on retry)".format(**n))
+    by = stats.get("rejected_by_reason") or {}
+    if by:
+        line += "; rejected by reason: " + ", ".join(
+            f"{k} {v}" for k, v in sorted(by.items(), key=lambda kv: (-kv[1], kv[0])))
+    return line
+
+
+def health_report(stats: dict, now: datetime | None = None) -> dict:
+    """The run's counts as stored in docs/title_rewrite_health.json."""
+    now = now or datetime.now(timezone.utc)
+    report = {"run_at": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+    report.update({k: int(stats.get(k, 0)) for k in STAT_KEYS})
+    report["rejected_by_reason"] = dict(sorted((stats.get("rejected_by_reason") or {}).items()))
+    sent = report["sent"]
+    report["accepted_rate"] = round(report["accepted"] / sent, 3) if sent else None
+    report["warn_below"] = WARN_ACCEPTED_RATE
+    return report
+
+
+def health_warning(report: dict) -> str | None:
+    """A GitHub Actions ::warning line when too few rewrites survive, else None.
+
+    A warning only: the site still publishes with cleaned publisher titles.
+    """
+    rate = report.get("accepted_rate")
+    if rate is None or report.get("sent", 0) < WARN_MIN_SENT or rate >= WARN_ACCEPTED_RATE:
+        return None
+    by = report.get("rejected_by_reason") or {}
+    top = ", ".join(f"{k} {v}" for k, v in sorted(by.items(), key=lambda kv: (-kv[1], kv[0]))[:4])
+    return ("::warning title=Title rewrites::Only {accepted} of {sent} title rewrites were accepted "
+            "({pct:.0f}%, warning below {floor:.0f}%). {rejected} rejected, {errors} errors. "
+            "Most headlines are showing the publisher's title.{top}".format(
+                accepted=report["accepted"], sent=report["sent"], pct=rate * 100,
+                floor=WARN_ACCEPTED_RATE * 100, rejected=report["rejected"],
+                errors=report["errors"], top=(" Top reasons: " + top + ".") if top else ""))
+
+
+def write_health(report: dict, path: Path = HEALTH_PATH) -> None:
+    """Write the run's counts. Never raises: health is not worth a failed run."""
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    except OSError as e:
+        print(f"  (title rewrite health not written: {e})")

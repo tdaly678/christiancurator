@@ -122,10 +122,14 @@ def test_faithful_rewrites_pass(candidate, article):
 
 def test_common_vocabulary_from_todays_summaries_is_not_a_name():
     art = _art("Teach your children well", "Parents shape what children love.")
-    # "Habits" is not in the article but is everyday vocabulary on the day.
-    assert tr.fact_rejection("Parents Shape Children's Habits of Love", art) == "REWRITE_UNKNOWN_ENTITY"
-    vocab = tr.build_vocab([{"summary": "small habits form us"}])
-    assert tr.fact_rejection("Parents Shape Children's Habits of Love", art, vocab) is None
+    # "Habits" is not in the article but is ordinary English: since Dec 5 2026
+    # the shipped word list (curator/common_vocab.py) covers it on any day.
+    assert tr.fact_rejection("Parents Shape Children's Habits of Love", art) is None
+    # "Harvest" is also a church name (NAME_WORDS), so the shipped list does
+    # not vouch for it. Only the day's own lowercase use does.
+    assert tr.fact_rejection("Parents Shape Children's Harvest of Love", art) == "REWRITE_UNKNOWN_ENTITY"
+    vocab = tr.build_vocab([{"summary": "a small harvest forms us"}])
+    assert tr.fact_rejection("Parents Shape Children's Harvest of Love", art, vocab) is None
 
 
 def test_rejected_rewrite_falls_back_to_publisher_title(monkeypatch):
