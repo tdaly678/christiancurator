@@ -309,6 +309,25 @@ lanes, research) is logged to history with url + canonical_url, one row per arti
   trims a site tail, whitespace and dashes. Rows saved before Nov 12 2026 use headlines recovered from the article
   pages into `data/original_titles.json` by `scripts/backfill_original_titles.py`; an item with no known publisher
   headline is left off voice and topic Recent Articles. Tests: `tests/test_original_titles.py`.
+- Rewrite health (Dec 5 2026): rewriting never stopped, but after the Nov 22 fact guards the share of sent titles
+  that came back as an accepted rewrite fell from about 78% to about 43% (Dec 5: 113 sent, 57 accepted, 56
+  rejected), and nothing reported it. Three fixes in `curator/title_rewriter.py`, with every guard rule kept:
+  (1) The entity guard's common vocabulary now includes a shipped word list, `curator/data/common_words.txt.gz`
+  (loader, `EXTRA_WORDS` for demonyms and contractions, and `NAME_WORDS` for words that are also names, in
+  `curator/common_vocab.py`), so an ordinary Title Case word (Felonies, Revenue, Surpass) is not read as a name.
+  Regenerate it with `python3 scripts/build_common_vocab.py --write` on a machine with `/usr/share/dict/words`
+  (the runner only reads the committed file): lowercase dictionary words plus words the repo's prose writes in
+  lowercase, minus words the site nearly always capitalizes (Piper, Moody, Pew). Initials are matched by letter
+  ("C.S." equals "C. S." and "CS") and a possessive is read as its noun. (2) A first rewrite rejected for
+  `RETRY_REASONS` (modality, uncredited opinion, invented noun, unknown entity) gets one more Haiku call with
+  the reason in plain words (`retry_feedback()`); a second rejection shows the cleaned publisher title. (3) Every
+  rejection is logged with its reason (a `META_REPLY` used to be silent, and a reply with a note under the
+  headline is now read by its first line), the summary line adds retries and reasons, `main.py` writes
+  `docs/title_rewrite_health.json` (`sent`, `skipped`, `accepted`, `rejected`, `errors`, `retried`,
+  `retry_accepted`, `rejected_by_reason`, `accepted_rate`; committed by the daily run), and an `accepted_rate`
+  under `WARN_ACCEPTED_RATE` (0.60 of sent) prints a `::warning` annotation without failing the job. History rows
+  carry `rewrite_rejected` when the publisher title was shown for that reason. Tests:
+  `tests/test_title_rewrite_health.py`.
 - `article_history.json` rows now also carry `importance`, `depth`, `base_importance`, `base_depth`, `canonical_url`.
   Rows before 2026-10-31 are single-axis; do not mix them with two-axis rows when tuning.
 

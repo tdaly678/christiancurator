@@ -120,6 +120,9 @@ def history_row(a: dict, day: str) -> dict:
         # Stance fields (Nov 22 2026) so The Debate can be tuned from history.
         "perspective": a.get("perspective"),
         **({"opposing_pair": True} if a.get("opposing_pair") else {}),
+        # Why the front page shows the publisher's title and not a rewrite
+        # (Dec 5 2026): a fact or voice guard reason from title_rewriter.
+        **({"rewrite_rejected": a["rewrite_rejected"]} if a.get("rewrite_rejected") else {}),
         "boosts": a.get("boosts", {}),
         "scored_by": a.get("scored_by", "unknown"),
         "clicks": 0,  # filled from GA4 by scripts/fetch_click_counts.py
