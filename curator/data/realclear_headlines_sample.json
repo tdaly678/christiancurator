@@ -1,0 +1,4215 @@
+{
+ "study": "RealClear headline voice",
+ "accessed": "2026-12-06",
+ "note": "Headlines as published by RealClear sites, collected from each site's public index.xml feed and from the realclearpolitics.com and realcleardefense.com front pages. Duplicates across feeds are listed once. Feeds mix the day's AM and PM updates with standing sections that hold older items. Non-ASCII punctuation is stored as JSON escapes.",
+ "count": 599,
+ "count_by_site": {
+  "RealClearBooks": 12,
+  "RealClearDefense": 50,
+  "RealClearEducation": 36,
+  "RealClearHealth": 43,
+  "RealClearHistory": 28,
+  "RealClearInvestigations": 72,
+  "RealClearMarkets": 118,
+  "RealClearPolicy": 37,
+  "RealClearPolitics": 54,
+  "RealClearReligion": 27,
+  "RealClearScience": 56,
+  "RealClearWorld": 66
+ },
+ "headlines": [
+  {
+   "site": "RealClearBooks",
+   "title": "Axel Kaiser's Uplifting Book of Grim Truths",
+   "byline": "Roger L. Simon, RealClearBooks",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "The Strange Intimacy of Grand Theft Auto VI",
+   "byline": "Julian Lucas, The New Yorker",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "The NFL's Modern MVP Archetypes",
+   "byline": "Lindsay Jones, The Ringer",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "Beware 'Slopaganda'",
+   "byline": "Spencer Klavan, WSJ Free Expression",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "Freddie deBoer's All in Your Head",
+   "byline": "Alexander Kaplan, The Republic of Letters",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "The Vanishing of Irwin Shaw",
+   "byline": "Charles McElwee, Air Mail",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "Why Young Men Are a Black Box",
+   "byline": "Ethan Strauss, House of Strauss",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "The Mysterious Mr. Pattinson and His Very Big Year",
+   "byline": "Lou Stoppard, Esquire",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "Eastern Source of Cormac McCarthy's Western Vision",
+   "byline": "Nat Brown, Public Discourse",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "On Loving a Country",
+   "byline": "Peter Biles, Front Porch Republic",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "In the Pipeline",
+   "byline": "James Piereson, The New Criterion",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearBooks",
+   "title": "When Robert De Niro Met Martin Scorsese",
+   "byline": "Mark Binelli, LitHub",
+   "section": "AM Update",
+   "source_url": "https://www.realclearbooks.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
+   "byline": "Shelby Holliday, WSJ",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Army Set to Execute Nidal Hasan by Firing Squad",
+   "byline": "John Ismay, The New York Times",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "America Is Hosting Both Sides of a Caucasus War",
+   "byline": "Emzari Gelashvili, RCDefense",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "China Military Studies Review",
+   "byline": "Timothy R. Heath, Marine Corps University Press",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "More Than a Week of Outages Puts America\u2019s Cyber Readiness in Focus",
+   "byline": "GI",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Is NATO Ready To 'Fight Tonight' With Tomorrow\u2019s Tech?",
+   "byline": "D. Alexandra, Resilience",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "The 130-Man Solution to the Red Sea Blockade",
+   "byline": "Lise Korson, RealClearDefense",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "The Real Third Offset",
+   "byline": "Donald Gansberger, nextgenwar.info",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Seven Ways Modern Warfare Is Changing",
+   "byline": "A. Levite & A. Platias, The National Interest",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "The Disease in the Domain of Digital, Dual-Use, and Acquisition Warfare",
+   "byline": "DV",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Congress Will Decide Which American Defense Tech Survives",
+   "byline": "John Conafay, RCD",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "China Isn't the Only Maritime Revisionist",
+   "byline": "Sinan Ciddi, Craig Singleton, RCDefense",
+   "section": "AM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Iran\u2019s Dirty Bomb Plot in DC: Alarm in Washington",
+   "byline": "Erfan Fard, RealClearDefense",
+   "section": "Commentary & Analysis",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "How Trump Made Buying American Weapons a Bad Deal",
+   "byline": "Michael Weiss, Atlantic",
+   "section": "Commentary & Analysis",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Grand Strategy From Eisenhower to Nixon to Reagan to Trump",
+   "byline": "Sempa, Spectator",
+   "section": "Commentary & Analysis",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Winning the Long War Against Iran\u2019s Revolutionary Regime",
+   "byline": "Lance Gordon, RCD",
+   "section": "Commentary & Analysis",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Old TOW Launchers Get New Teeth With Spike Missile Adapter",
+   "byline": "Staff, TWZ",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Why the Navy's X-47B Drone Was Never Fielded",
+   "byline": "Logan Pierce, DefenseFeeds",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "U.S. Defense Startups Flock to Taiwan to Build China-Free Drones",
+   "byline": "J. Wang, WSJ",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Navy Completes First F-35C Landing on Ford-Class Carrier",
+   "byline": "F. Bahtic, Navaltoday",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "U.S. Army, Navy Research Labs Team Up to Combat Arctic Cold",
+   "byline": "Staff, DefNews",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Russia Puts MANPADS Crews on Cherry Pickers to Defend Moscow",
+   "byline": "Staff, U24",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Building an Arsenal That Survives the Tenth Salvo",
+   "byline": "Kevin Czinger, War on the Rocks",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Ukraine Trains With Underwater Drones for Black Sea Mine-Clearing",
+   "byline": "Staff, U24",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "PAC-3 Edge Will Be Most Capable Patriot Interceptor Ever",
+   "byline": "Thomas Newdick, TWZ",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Drone Carrying M250 Machine Gun Completes Firing Test",
+   "byline": "H. Seck, Defense News",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "How Taiwan Activates Beijing's Chosen Fear",
+   "byline": "Charles Edward Gehrke, War on the Rocks",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "F-16s, Mirages Now Outnumber Soviet Jets in Ukraine's Fleet",
+   "byline": "V. Litnarovych, U24",
+   "section": "PM Update",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Military Humanitarianism: Aid Operations and Armed Forces",
+   "byline": "Strategy Page",
+   "section": "Books and Culture",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Chinese Culture and the Chinese Military",
+   "byline": "Ching Wah Chin, Strategy Page",
+   "section": "Books and Culture",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Hear Michael Caine Describe Fighting the Chinese During the Korean War",
+   "byline": "WATM",
+   "section": "Books and Culture",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Shots Heard Round the World",
+   "byline": "William_P_Leeman",
+   "section": "Books and Culture",
+   "source_url": "https://www.realcleardefense.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Academia Needs to Draw a Clearer Line on AI",
+   "byline": "Joe Nalven, Minding the Campus",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Stanford Offers $10 Million to Rework Courses for AI",
+   "byline": "Miley Elle Weiner, Stanford Daily",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Your Child's School Has Cameras. Can You See the Footage?",
+   "byline": "Andre Greco, The 74",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Professors' Union Is Emboldened to Become More Political",
+   "byline": "Paul Runko et al., The Hill",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Democratic Poli Sci Professors Outnumber GOP 10 to 1",
+   "byline": "Sean Groeber, The College Fix",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Colleges Urged to 'Face the Facts' on Excess Capacity",
+   "byline": "Kathryn Palmer, Inside Higher Ed",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "The Cost of Sitting Out Federal Tax Credit Scholarships",
+   "byline": "Keri D. Ingraham, Epoch Times",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Justice for Faculty Member Detained by ICE",
+   "byline": "Angela Belden & James McKeever, Academe",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "A Silicon Valley School Leader Rethinks the Basics",
+   "byline": "Rick Hess, Education Week",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Want Better Kids? Put Up Your Feet.",
+   "byline": "Priyanka Mattoo, The New York Times",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "America's Top State Education Chiefs Surf the Blue Wave",
+   "byline": "Runko & Stoops, RCEd",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "School Civil Rights Complaints Drop 18% Under Trump",
+   "byline": "Todd Wallack, Washington Post",
+   "section": "AM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Pres. Trump's Remarks on Exec. Order to Expand Apprenticeships",
+   "byline": "White House",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Apprenticeships Will Boost Wages and Fill Jobs",
+   "byline": "Alex Acosta, Des Moines Register",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "With Pence's Vote, Senate Confirms DeVos",
+   "byline": "Christopher Beach, RCP",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "DeVos Confirmed As Ed Sec",
+   "byline": "T. LoBianco, T. Barrett & E. Scott, CNN",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Pence Casts Deciding Vote to Confirm DeVos",
+   "byline": "E. O'Keefe & E. Viebeck, WaPo",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "DeVos Confirmed in Historic Vote",
+   "byline": "Todd Spangler, Detroit FP",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "DeVos Foes Claim Her Policies Could \"Kill Children\"",
+   "byline": "FOX News",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Online Charter Schools Prepare For A Trump-Era Boom",
+   "byline": "Molly Hensley-Clancy, BF",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "One Solution to Failing K-12 Schools? Let Universities Help",
+   "byline": "Phillips & Kohli, LAT",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "For Ed-Tech CEO, Trump Era Presents Many-Sided Threat",
+   "byline": "Benjamin Herold, DE",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Beyond Vouchers: How Trump Could Boost Private School Choice",
+   "byline": "A. Ujifusa, PK12",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "LinkedIn's Ed Service Lynda.com Latest Data Breach Victim",
+   "byline": "A. Kieler, Consumerist",
+   "section": "PM Update",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Price-to-Earnings Premium for Four-Year Colleges",
+   "byline": "Emily Rounds, Thirdway",
+   "section": "Research",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "How Intensification of Parenting Impacts Childhood Play",
+   "byline": "John Day, Wiley",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Three Studies Find Tiny Gains From Phone Bans",
+   "byline": "Jill Barshay, Hechinger Report",
+   "section": "Research and Reports",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Study: School Cellphone Bans Help Plug the Leak",
+   "byline": "Staff, Las Vegas Review-Journal",
+   "section": "Research and Reports",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Schools Rarely Stick With Direct Instruction",
+   "byline": "Carmela Guaglianone, APM Reports",
+   "section": "Research and Reports",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "The Ivy League's Missing Conservatives",
+   "byline": "Ari Schaffer, Buckley Institute",
+   "section": "Research and Reports",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Teachers Using AI Say It Frees Up Time",
+   "byline": "Megan Brenan, Gallup",
+   "section": "Research and Reports",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Faculty Criticize USC's OpenAI Partnership",
+   "byline": "Adam Young, Daily Trojan",
+   "section": "Student Journalism",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "My Phone-Free Week",
+   "byline": "Eliza Siebers, The Stanford Daily",
+   "section": "Student Journalism",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Ohio State Likely Violated Free Speech, Judge Rules",
+   "byline": "Davis Beatty, The Lantern",
+   "section": "Student Journalism",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "Minnesota 'Ghost Students' Stole $12.5 Million in Loans",
+   "byline": "Colin Cyzon, The College Fix",
+   "section": "Student Journalism",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearEducation",
+   "title": "What I Saw in Israel",
+   "byline": "Moira Gleason, Hillsdale Collegian",
+   "section": "Student Journalism",
+   "source_url": "https://www.realcleareducation.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Target Threats, Not Treatments",
+   "byline": "Jack Kalavritinos, RealClearHealth",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Senator Speaks About Social Security's 'Ponzi Scheme'",
+   "byline": "J.D. Tuccille, Reason",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "The Cost of Welfare Use by Immigrant and Native Households",
+   "byline": "Richwine & Cao , CIS",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Trump Administration Defines Ultraprocessed Foods",
+   "byline": "Amelia Lucas, CNBC",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "MAHA Says 70% of U.S. Food Is Ultraprocessed",
+   "byline": "Breccan F. Thies, Federalist",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Are Seed Oils Really a Health Threat?",
+   "byline": "Mauro Proen\u00e7a, GLP",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Advocates Urge Congress to Pass Bipartisan Biosimilar Bill",
+   "byline": "Lisa McDonald, NCL",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Does Measles Immunity Have an Expiration Date?",
+   "byline": "Chuck Dinerstein, ACSH",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "CDC Director Schwartz Lays Out 5-point Plan for Measles",
+   "byline": "Weixel & Choi, The Hill",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Trump's Roadmap to Paying for Medical AI",
+   "byline": "Adriel Bettelheim, Axios",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "GLP-1s May Help Breast Cancer from Coming Back",
+   "byline": "Alice Park, Time",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "It's Time to Make Texas Children Healthy Again",
+   "byline": "Cameron Abrams, RealClearHealth",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Who Actually Wants to Reform WHO?",
+   "byline": "Roger Bate, RealClearHealth",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "The Unlucky Millions Paying More for Medicare",
+   "byline": "New York Times",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Free Health Care Is A Spectacularly Bad Idea",
+   "byline": "Chris Conover, Apothecary",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "What's the Big Deal About Drug Prices?",
+   "byline": "David Blumenthal, Comm. Fund",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Medicare Does a Bad Job Setting Fees",
+   "byline": "Feldman, Coulam & Dowd, Mercatus",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Valeant: Revenge of the Fools",
+   "byline": "Derek Lowe, Science",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Yet Another Illegal ACA Tax Regulation",
+   "byline": "Andy Grewal, Yale Journal on Reg.",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "The Effort To Undermine the ACA",
+   "byline": "John McDonough, Health Affairs Blog",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Brownback Comments About Poor Are Revealing",
+   "byline": "Jonathan Cohn, HuffPo",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Why Proposed Dietary Guidelines Provoke Ire",
+   "byline": "Dan Mitchell, Time",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "How Vapers Can Help Smokers Quit",
+   "byline": "Sally Satel, Forbes",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Officials Take Down Nevada Medical Marijuana Portal After Data Breach",
+   "byline": "AP",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "HHS Taps Eight States for Behavioral Health Demonstration Project",
+   "byline": "H. Landi, HI",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Alere Files Appeal W/ CMS Judge Over Medicare Billing Decision",
+   "byline": "Beckerman, WSJ",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Common Weight Loss Surgery Tied to Lasting Digestive Issues",
+   "byline": "Rapaport, Reuters",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Health Data of Thousands of Clients Posted on Social Media",
+   "byline": "Schinella, Patch.com",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "What Are Heart Failure, Heart Attack and Cardiac Arrest?",
+   "byline": "Susan Scutti, CNN",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "New Study Shows Effects of Trauma on the Brain",
+   "byline": "Amy Wallace, UPI",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Dutch IVF Centre Probes Suspected Sperm Mix-Up",
+   "byline": "BBC",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Heart Failure Drug Shows Promise in First Human Trial",
+   "byline": "Steven Reinberg, HealthDay",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "A Year of Lives Lost to Diseases Science Has Yet to Tame",
+   "byline": "Bob Tedeschi, Stat",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Why Heroin Is Such a Hard Drug to Fight",
+   "byline": "Robert Higgs, Cleveland.com",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Surprise Drug Approval Is Holiday Gift for Biogen",
+   "byline": "Charley Grant, Wall Street Journal",
+   "section": "PM Update",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "The Real Costs of Socialism in America",
+   "byline": "The Council of Economic Advisers, Whitehouse",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Fixing the No Surprises Act",
+   "byline": "Hammond & Hall, Paragon Health Institute",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Science, Uncertainty, and Risk Communication",
+   "byline": "Entine, et al., GLP",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Commercial MS-DRG Payments Track Medicare's",
+   "byline": "Ketcham, et al., Brown Univ.",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "COVID-19: They've Learned Nothing",
+   "byline": "Roger Bate, Brownstone Institute",
+   "section": "Follow the Science",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Good Lifestyle Habits Affects Higher Work Engagement",
+   "byline": "Juri Matsuoka, et al., NIH",
+   "section": "Follow the Science",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Why Every GLP-1 Prescription Needs an Exit",
+   "byline": "Matthew Holt, The Health Care Blog",
+   "section": "Follow the Science",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHealth",
+   "title": "Deregulation Can Make Medications Cheaper",
+   "byline": "Charles Hooper, Incidental Insights",
+   "section": "Follow the Science",
+   "source_url": "https://www.realclearhealth.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The Quiet President Who Started 2 Christmas Traditions",
+   "byline": "Editors, Coolidge Review",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "John Brown: The Man Who Haunts America",
+   "byline": "Bennett Parten, History Today",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Few Days, Full of Trouble: Savannah's Bloody October",
+   "byline": "Jim Sanderlin, RealClearHistory",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "King Henry VIII and the Siege of Boulogne: His Last War",
+   "byline": "Bob Swain, WHN",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The Secretary of War Who Was Impeached After He Resigned",
+   "byline": "Dave Roos, HISTORY",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "How the 8-Hour Workday Became the Standard",
+   "byline": "Jacob Jones, WHE",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "States' Rights and the Battle to Change the Electoral College",
+   "byline": "Tim Heaton, RCH",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Donald Trump and the Kennedy Patriarch",
+   "byline": "Lawrence Siskind, To Put It Bluntly",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The Bayeux Tapestry Unlocks the Secret Tactics of 1066",
+   "byline": "Amy Irvine, History Hit",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Britain's 15 Greatest Ancient Roman Sites",
+   "byline": "Chris Leadbeater, Telegraph",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The Horrible Spectacle of Medieval Executions",
+   "byline": "Gordon McKelvie, Conversation",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "When Agatha Christie Went Missing",
+   "byline": "Joel Sams, Smithsonian",
+   "section": "AM Update",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Odysseus at Home",
+   "byline": "Michael Scanlon, SSRN",
+   "section": "Book Reviews",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Deconstructing U.S. Mistakes in Afghanistan",
+   "byline": "Andrew J. Bacevich, New York Times",
+   "section": "Book Reviews",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The Bomb That Changed Everything",
+   "byline": "Sean Durns, Washington Examiner",
+   "section": "Book Reviews",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Did Nazis Love Yoga?",
+   "byline": "Jonathan Jarry, McGill University",
+   "section": "Book Reviews",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Square Where Caesar Was Killed Opening in Rome",
+   "byline": "Reuters",
+   "section": "History Live",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "What Tore Off Head of Massive Ancient Sea Monster?",
+   "byline": "Hannah Osborne, Live Science",
+   "section": "History Live",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Submersible Exploring Titanic Wreck Disappears",
+   "byline": "Christine Chung, New York Times",
+   "section": "History Live",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Uruguay to Melt Down, Recast Nazi Bronze Eagle",
+   "byline": "Agence France-Presse",
+   "section": "History Live",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The Forgotten Mother of Thanksgiving",
+   "byline": "Throughline, NPR",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The Strange History of Underwear",
+   "byline": "You're Dead To Me, BBC News",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Remembering the Berlin Airlift",
+   "byline": "History Hit, ACast",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The Father of the American Navy",
+   "byline": "Staff, History Daily",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Books of the Years: A 75th Anniversary Review",
+   "byline": "Staff, History Today",
+   "section": "History in the Media",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "Killing the Pope: The Attempted Murder of John Paul II",
+   "byline": "Staff, Guardian",
+   "section": "History in the Media",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "This Murder Spawned Detectives in 1800s London",
+   "byline": "Robert Shoemaker, Conversation",
+   "section": "History in the Media",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearHistory",
+   "title": "The True Story of Mexico's Last Emperor and Empress",
+   "byline": "Rachel King, Town & Country",
+   "section": "History in the Media",
+   "source_url": "https://www.realclearhistory.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "RealClearInvestigations' Picks of the Week",
+   "byline": "The Editors, RCI",
+   "section": "Latest Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "RCI Podcast: USAID and Rise of Global Censorship",
+   "byline": "Zane, Varney & Weingarten, RCI",
+   "section": "Latest Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "USAID Whistleblower: 'A Lot Still To Come'",
+   "byline": "M.D. Kittle, Federalist",
+   "section": "Latest Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "China Is Said to Have Hacked Several U.S. Agencies",
+   "byline": "Volz et al., New York Times",
+   "section": "Latest Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How Foreign Adversaries Use Tucker Carlson to Push Agendas",
+   "byline": "Eli Lake, Free Press",
+   "section": "Latest Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Video Contradicts Gov's Claims in Border Patrol Shooting",
+   "byline": "Kartik Goyal, CNN",
+   "section": "Latest Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How Heat Storms Fuel Super Fires",
+   "byline": "Pete McKenzie, Reuters",
+   "section": "Latest Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Latest Plague: California Battles Invasive Frogs",
+   "byline": "Fedor Zarkhin, Los Angeles Times",
+   "section": "Latest Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Illegal Alien Households Got $48B in Handouts in 2023",
+   "byline": "Brianna Lyman, Federalist",
+   "section": "Fraud, Waste, Abuse & Cronyism",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How Amazon Won Customers and Then Ensnared Them",
+   "byline": "George Joseph, Guardian",
+   "section": "Fraud, Waste, Abuse & Cronyism",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Anti-Musk Protest Groups Got Millions From Taxpayers",
+   "byline": "Mark Stricherz, Daily Signal",
+   "section": "Fraud, Waste, Abuse & Cronyism",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Trump Admin Reboots USAID Website with Unredacted Files",
+   "byline": "Joshua Keating, WP",
+   "section": "Fraud, Waste, Abuse & Cronyism",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "DEA Allowed 1.4M Fentanyl Pills to Go Unseized",
+   "byline": "Mustian & Goodman, AP",
+   "section": "Fraud, Waste, Abuse & Cronyism",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Thousands of Noncitizens Registered in Battlegrounds",
+   "byline": "Lucas, Daily Signal",
+   "section": "Fraud, Waste, Abuse & Cronyism",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Podcast: The Army's $500M Artillery Factory Fiasco",
+   "byline": "Coburn & Lussenhop, ProPublica",
+   "section": "Fraud, Waste, Abuse & Cronyism",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How PG&E Bought Gavin Newsom",
+   "byline": "Rufo et al., City Journal",
+   "section": "Fraud, Waste, Abuse & Cronyism",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Missouri City Seizes Cars for Expired Registration",
+   "byline": "Lawrence Person, Blog",
+   "section": "State Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Georgia's New Ag Commission Hid Nonfarming Past",
+   "byline": "Drew Berkemeyer, Daily Wire",
+   "section": "State Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How Maryland County's Alcohol Monopoly Squeezes Retailers",
+   "byline": "Josh Pauz\u00e9, Reason",
+   "section": "State Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Miles-Long Trains Are Upending US Lives",
+   "byline": "Stephen Starr, Guardian",
+   "section": "State Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Eight US Cities Dying Before Our Eyes",
+   "byline": "Mary K. Jacob, New York Post",
+   "section": "State Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Commie-Backed Campaign Robs County of $5B Project",
+   "byline": "Chloe Trapanotto, Daily Wire",
+   "section": "State Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "New York's Problem: Too Little Capitalism, Not Too Much",
+   "byline": "Adam Lehodey, City Journal",
+   "section": "State Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "They Went to a Memphis Bar. Then ICE Descended",
+   "byline": "Adria R. Walker, Guardian",
+   "section": "State Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Docs Show Biden Ed Dept's Cozy Ties to Unions, LGBT Groups",
+   "byline": "Pete Peterson, DC",
+   "section": "Race, Sex and the &#039;Woke&#039; Era",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "DSA Activist in LA Wants Elon Musk to \"Hang\"",
+   "byline": "Rufo & Schrupp, City Journal",
+   "section": "Race, Sex and the &#039;Woke&#039; Era",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "D.C. Metro Snoop Eyes Smithsonian Overhaul Plan",
+   "byline": "Alec MacGillis and Andy Kroll, PP",
+   "section": "Race, Sex and the &#039;Woke&#039; Era",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Searching for the Fugitive Football Coach in Appalachia",
+   "byline": "Daniel Matthews, Daily Mail",
+   "section": "Race, Sex and the &#039;Woke&#039; Era",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "\"Rape Club' Prison Saga Continues",
+   "byline": "Keri Blakinger & Beth Schwartzapfel, MP",
+   "section": "Race, Sex and the &#039;Woke&#039; Era",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How Jeffrey Epstein Grew His Sex Trafficking Ring",
+   "byline": "Jen Percy, New York Times",
+   "section": "Race, Sex and the &#039;Woke&#039; Era",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Read the Text Messages at the Center of the Cornell Rape Inquiry",
+   "byline": "Hong et al., NYT",
+   "section": "Race, Sex and the &#039;Woke&#039; Era",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Network Helps Families Evade Pediatric Gender Bans",
+   "byline": "Christina Buttons, City Journal",
+   "section": "Race, Sex and the &#039;Woke&#039; Era",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How ICE Seized Thousands of People in Minnesota",
+   "byline": "Magan et al., Marshall Project",
+   "section": "Trump 2.0 and the Beltway",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "MAGA Figures Back Group Recruiting for 'Cold Civil War'",
+   "byline": "Jason Wilson, Guardian",
+   "section": "Trump 2.0 and the Beltway",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Has the AR-15 Become Too Big to Ban?",
+   "byline": "McWhirter et al., WSJ",
+   "section": "Trump 2.0 and the Beltway",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Trump Admin Takes Page from Jack Smith",
+   "byline": "Josh Gerstein & Kyle Cheney, Politico",
+   "section": "Trump 2.0 and the Beltway",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Expert: Epstein's Death May Not Have Been Suicide",
+   "byline": "Ruetenik et al., CBS News",
+   "section": "Trump 2.0 and the Beltway",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How 'Real Food' Nearly Broke the White House",
+   "byline": "Scherer & Bartlett, Atlantic",
+   "section": "Trump 2.0 and the Beltway",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "They Just Passed the Bar. Now They're Prosecutors.",
+   "byline": "McSwane & Rebala, ProPublica",
+   "section": "Trump 2.0 and the Beltway",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How Trump Became a Toxic Client for Deutsche Bank",
+   "byline": "Kollenbroich et al., Spiegel",
+   "section": "Trump 2.0 and the Beltway",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Texas Border: Dem Victories Inspire Migrant Caravans",
+   "byline": "Chuck DeVore, Federalist",
+   "section": "International Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Protests Erupt Across Puerto Rico",
+   "byline": "Danica Coto & Alejandro Granadillo, AP",
+   "section": "International Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "They Lured Brazilians to Fight Russia's War, Then Robbed Them",
+   "byline": "Ionova et al., NYT",
+   "section": "International Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Russia's War Dead: The Hidden Toll of the Ukraine Conflict",
+   "byline": "Sauer et al., Guardian",
+   "section": "International Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Chinese Agents Dupe Americans with Fake Job Listing",
+   "byline": "Lyngaas et al., CNN",
+   "section": "International Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "How Anti-Israel Campaign Rewrote the Law of Genocide",
+   "byline": "Roy K. Altman, Free Press",
+   "section": "International Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Why Jeffrey Epstein Loved Russia",
+   "byline": "David Gauthier-Villars & Mike Spector, Reuters",
+   "section": "International Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Uncontacted Amazon Tribe Reaches Out for Help",
+   "byline": "Andrew Paul, Popular Science",
+   "section": "International Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "MIT Professor: Anthropic Staff Talk of Overthrowing US",
+   "byline": "Lucas Nolan, Breitbart",
+   "section": "Technology, Privacy and Censorship",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "USAID Pushed Facebook to Boost Climate Censorship",
+   "byline": "Michael Shellenberger, Public",
+   "section": "Technology, Privacy and Censorship",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Files Show How Biden Admin Weaponized USAID",
+   "byline": "Thomas English, New York Post",
+   "section": "Technology, Privacy and Censorship",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "The 90-Second Shows Addicting America",
+   "byline": "Kat Rosenfield, The Free Press",
+   "section": "Technology, Privacy and Censorship",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "America's Nuclear Renaissance",
+   "byline": "Shawn Regan, City Journal",
+   "section": "Technology, Privacy and Censorship",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Is America's Infrastructure Under Attack?",
+   "byline": "The Editors, Free Press",
+   "section": "Technology, Privacy and Censorship",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "The Sky-High Battle Over Amazon's Drone Delivery",
+   "byline": "Kris Maher, Wall Street Journal",
+   "section": "Technology, Privacy and Censorship",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "The Death Knell of Digital Search",
+   "byline": "Kyle Chayka, New Yorker",
+   "section": "Technology, Privacy and Censorship",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "RCI Series: The Housing Affordability Crisis",
+   "byline": "Joel Kotkin & Wendell Cox, RCI",
+   "section": "Investigative Series",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "RCI Series: The Normalization of Scientific Fraud",
+   "byline": "Vince Bielski, RCI",
+   "section": "Investigative Series",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Water Grab in a New Era of Drought (6 Parts)",
+   "byline": "Waldman et al., Bloomberg",
+   "section": "Investigative Series",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "The AI Race: Multi-Part Series",
+   "byline": "Staff, New York Times",
+   "section": "Investigative Series",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Ukraine: Its Failed Counteroffensive (2 Parts)",
+   "byline": "Washington Post Staff",
+   "section": "Investigative Series",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Deadly Fake: Fentanyl's Grip on North Texas",
+   "byline": "Maggie Prosser et al., Dallas Morning News",
+   "section": "Investigative Series",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Drugs, Graft, and Death in Georgia Prisons",
+   "byline": "Staff, Atlanta Journal-Constitution",
+   "section": "Investigative Series",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Findings From a Year+ Reporting on the AR-15 Rifle (14 Parts)",
+   "byline": "Washington Post",
+   "section": "Investigative Series",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Bigfoot Left a Paper Trail That Everyone Can See Now",
+   "byline": "Madison Malone Kircher, NYT",
+   "section": "Other Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "The Rise of Super-Luxury Senior Communities",
+   "byline": "Peter Grant & Will Parker, WSJ",
+   "section": "Other Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Wild Turkeys Have Taken Over American Cities",
+   "byline": "Tove Danovich, Atlantic",
+   "section": "Other Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Has the Longevity Obsession Gone Too Far?",
+   "byline": "Dana G. Smith, New York Times",
+   "section": "Other Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Why So Many Social Science Claims Are False",
+   "byline": "Christopher J. Ferguson, RCI",
+   "section": "Other Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Why Won't Boomers Grandparent?",
+   "byline": "Arthur Brooks, Free Press",
+   "section": "Other Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Students Scarce, Admissions Offices Get Friendlier",
+   "byline": "Jon Marcus & Emily Russell, NPR",
+   "section": "Other Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearInvestigations",
+   "title": "Medicare for All Is Popular\u2014Until People Learn How It Would Work",
+   "byline": "Chris Pope, CJ",
+   "section": "Other Investigations",
+   "source_url": "https://www.realclearinvestigations.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Real Way A.I. Is Going to Ruin Our Lives",
+   "byline": "Ben Tarnoff, The New York Times",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Production Places Christmas Presents Under the Poorest Trees",
+   "byline": "John Tamny, RCM",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Hidden Costs of America's Transactional Capitalism",
+   "byline": "Carl Benedikt Frey, WSJ",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Pleasing Washington Shouldn't Be Part of the Business Plan",
+   "byline": "Richard Kennedy, RCM",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Housing Costs Aren't Just a Gen Z Problem",
+   "byline": "Geoffrey T. Sanzenbacher, CRR",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Technology Gets Smarter As Humans Get Dumber",
+   "byline": "Derek Thompson, Derek Thompson",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "AI Development Is Slower & More Expensive",
+   "byline": "Manny Rincon-Cruz, Palladium Magazine",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "A Narrow Window for States to Protect You From Taxes",
+   "byline": "Julio Gonzalez, RealClear",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Jensen Huang and Nvidia Are Not State Assets",
+   "byline": "Tosin Akintola, Reason",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Investment Recommendations From 1912",
+   "byline": "Denis Balaguer, The Innovation Routine",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "How Chinese Technology Is Changing The World",
+   "byline": "Jacob Dreyer, NOEMA",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Cost of Joy Rises Alongside the Cost of Survival",
+   "byline": "Eric Wargotz, RealClearMarkets",
+   "section": "AM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "An Ugly Fall for Stocks?",
+   "byline": "Roben Farzad, BusinessWeek",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "How Romney Can Save the Economy",
+   "byline": "Donald Lambro, Washington Times",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "A Safer Way to Invest in Foreign Bonds",
+   "byline": "Carla Fried, CNNMoney",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Remembering the Republicans' Stimulus",
+   "byline": "Ezra Klein, WonkBlog",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Social Security's Woes Are  Worse Than Imagined",
+   "byline": "R. Ponnuru, Bloomberg",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Could the Economy Win Obama the Election?",
+   "byline": "Rick Newman, US News",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Obama and Romney Need to Get Real On Jobs Policy",
+   "byline": "Doug Schoen, Forbes",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Fiscal Cliff Fears Chill Corporate Hiring & Investment",
+   "byline": "Jason Ma, IBD",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Restoring Trust in the Futures Market",
+   "byline": "James Oliff and Neal Wolkoff, NYT",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "New Evidence Shows Real Capitalism Beats Crony Capitalism",
+   "byline": "Investors",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Will Robots Cause Mass Unemployment in China?",
+   "byline": "Martin Ford, Reuters",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Navigating the Romney-Ryan-Obama Medicare Bedlam",
+   "byline": "Bloomberg",
+   "section": "Early Morning Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Individual Investors Are Getting Bullish",
+   "byline": "Bespoke, Bespoke Investment Group",
+   "section": "Research Reports",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Industril Revolution Wasn't Quick Either",
+   "byline": "Will Rinehart, AEIdeas",
+   "section": "Research Reports",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Labor Market Is Stronger Than It Looks",
+   "byline": "James Picerno, The Capital Spectator",
+   "section": "Research Reports",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Majority Doesn't Rule This Year",
+   "byline": "Bespoke, Bespoke Investment Group",
+   "section": "Research Reports",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Economic Wisdom of Warren Buffett",
+   "byline": "Neil Irwin & Warren Buffett, Axios",
+   "section": "Research Reports",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Euro Area 2027: Resilience Put to the Test",
+   "byline": "Sven Jari Stehn, Goldman Sachs",
+   "section": "Research Reports",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "ISM Manufacturing: Growth Firm, Sentiment Not So Much",
+   "byline": "Richard Moody, Regions",
+   "section": "Research Reports",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Right Measure of Money Supply",
+   "byline": "Peter Ireland, E21.com",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The $10,000 College Degree",
+   "byline": "Dylan Matthews, Washington Post.com",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Obamacare Premiums By State",
+   "byline": "Avik Roy, Forbes",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "World Bank Robbers",
+   "byline": "The Economist",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Middle Class Pinch?",
+   "byline": "Mark Perry, Carpe Diem",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Obamacare and Trader Joe's",
+   "byline": "Ironman, Political Calculations",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "4 Numbers About Renewable Energy",
+   "byline": "Robert Bryce, Bloomberg",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Payroll Taxes and Entitlement Reform",
+   "byline": "Andrew Lundeen, Tax Foundation",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Aging Populations and the Economy",
+   "byline": "Tejvan Pettinger, Economics Help",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Luckiest Generation?",
+   "byline": "Mark Perry, Carpe Diem",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Debt Unchanged",
+   "byline": "John Taylor, Economics One Blog",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Marriage and Economic Stability",
+   "byline": "W. Bradford Wilcox, The Atlantic",
+   "section": "Facts Fallacies By The Numbers",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "A Bipartisan Proposal: End Corporate Welfare",
+   "byline": "Veronique de Rugy, Reason",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Are Tech Stocks a Bargain Or Heading for Trouble?",
+   "byline": "Jeff Sommer, New York Times",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Do Retirees Have Too Much In Stocks?",
+   "byline": "Ben Carlson, A Wealth of Common Sense",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Americans Won't Get More Jobs When Immigrants Leave",
+   "byline": "Irina D. Manta, Cato",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "No Contest: Warren Buffett vs Hedge Funds",
+   "byline": "Toby Nangle & Costas Mourselas, FTAV",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "A $3 Trillion Needle Could Pop The AI Bubble",
+   "byline": "Ellen DiMauro, Semafor",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Rocky's Lesson For Entrepreneurs",
+   "byline": "Kimberlee Josephson, The Daily Economy",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Why Jensen Huang Shouldn't Be Running Nvidia",
+   "byline": "Oren Cass, The New York Times",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "How to Slow the AI Race",
+   "byline": "Robert F. Trager, Foreign Affairs",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "In Praise of Average",
+   "byline": "Mark Crothers, Humble Dollar",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Inflation Is Stuck in Place",
+   "byline": "Claudia Sahm, Stay-At-Home Macro (SAHM)",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Big Winner In Permitting Reform",
+   "byline": "Amy Harder, Axios",
+   "section": "PM Update",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Chile's Retirement Model",
+   "byline": "Investors Business Daily",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Chicago's Mounting Pension Woes",
+   "byline": "Danielle Kurtzleben, US News",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Russia's Trade War",
+   "byline": "Judith Miller, City Journal",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "How NFL Fleeces Taxpayers",
+   "byline": "Gregg Easterbrook, The Atlantic",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Not Affordable Care",
+   "byline": "Avik Roy, USA Today",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "A Real War On Poverty",
+   "byline": "Nelson Davis, Huffington Post",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Disaster Aid As Bailout",
+   "byline": "Nicole Gelinas, Washington Examiner",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Shipbuilding In Overdrive",
+   "byline": "Perry Chiaramonte, Fox News",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Fed Race:Not Good News For Economy",
+   "byline": "Diana Furchgott-Roth, Washington Examiner",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Eye on New Union Centers",
+   "byline": "Kevin Bogardus, The Hill",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Tax Les Riche",
+   "byline": "Jared Meyer, E21.com",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Philanthropy By the Numbers",
+   "byline": "Guy Sorman, City Journal",
+   "section": "Facts Fallacies Commentary",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Is Alan Greenspan's Prescription Correct?",
+   "byline": "Greenspan vs. The Economists",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Should We Bailout Detroit?",
+   "byline": "Rick Wagoner--Yes vs. Mitt Romney--No",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Should the U.K. Adopt the Euro?",
+   "byline": "Wolfgang M\u00fcnchau vs. Martin Wolf",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Eliot Spitzer, Victim?",
+   "byline": "Eliot Spitzer, Wash Post vs. Editorial, Wall St. Journal",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Should Banks Be Lending Treasury's Funds?",
+   "byline": "P. Kedrosky vs. F. Salmon",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Should Lehman Have Been Saved?",
+   "byline": "Nocera/Andrews/Salmon vs. Carney",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Is Credit Crisis a Myth?",
+   "byline": "Minneapolis Fed/Tabarrok vs. Salmon/Economist",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Are Things Really As Bad As They Seem?",
+   "byline": "Gene Epstein vs. Barry Ritholtz",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Is It a Liquidity or Solvency Crisis?",
+   "byline": "Robert Aliber vs. Felix Salmon",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Are We Witnessing Capitalism's Death?",
+   "byline": "Harold Meyerson vs. David Boaz",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Was Deregulation The Problem?",
+   "byline": "Barry Ritholtz vs. John Stossel",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Charlie Gasparino on Barack Obama",
+   "byline": "Charlie Gasparino vs. Felix Salmon",
+   "section": "Facts Fallacies Unconventional Wisdom",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Fisher Investments on Election-Year Uncertainty: This, Too, Shall Pass",
+   "byline": "Fisher Investments Editorial Staff, Fisher Investments",
+   "section": "Fisher Investments",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Ken Fisher on Nixing the VIX",
+   "byline": "Fisher Investments Editorial Staff, Fisher Investments",
+   "section": "Fisher Investments",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Will Uncle Sam Force Big Tech to Break Up?",
+   "byline": "Fisher Investments Editorial Staff, Fisher Investments",
+   "section": "Fisher Investments",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Shattering the Debt Ceiling Myth",
+   "byline": "Fisher Investments Editorial Staff, Fisher Investments",
+   "section": "Fisher Investments",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Entrepreneurship is on the Rise but Long-Term Startup Decline Leaves Millions of Americans Behind",
+   "byline": "Kauffman Foundation",
+   "section": "Kauffman",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Is Entrepreneurship the Most Productive Part of our Economy?",
+   "byline": "Dane Stangler, Kauffman Foundation",
+   "section": "Kauffman",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The 2016 Mayors Conference in 14 Tweets",
+   "byline": "Emily Fetsch, Kauffman Foundation",
+   "section": "Kauffman",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Including People of Color in the Promise of Entrepreneurship",
+   "byline": "Emily Fetsch, Kauffman Foundation",
+   "section": "Kauffman",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Obama Visits India, and Both Sides Hope to Expand Ties",
+   "byline": "New York Times",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Treasury Yields Tumble to Records on Fed's New Plan",
+   "byline": "Bloomberg",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Clean-Tech Industry Loses Several Voices in Congress",
+   "byline": "Los Angeles Times",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Congress Has a Few Active Investors of Its Own",
+   "byline": "Wall Street Journal",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Chairman Bernanke Weighs the Risks of New Action",
+   "byline": "New York Times",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "30-Year Yields Rise Most in 14 Months on Inflation Prospects",
+   "byline": "Bloomberg",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Speed Equaled Money for Foreclosure Processors",
+   "byline": "Washington Post",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "U.S. Gives Small Businesses More Access to Microloans",
+   "byline": "Los Angeles Times",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "From a Maine House, a National Foreclosure Freeze",
+   "byline": "New York Times",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Washington Resists Calls for Big Fix on Foreclosures",
+   "byline": "Bloomberg",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Mortgage/Foreclosure Mess May Cost Big Banks Billions",
+   "byline": "New York Times",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Florida Foreclosures: Speed vs. Skepticism for Judges",
+   "byline": "Washington Post",
+   "section": "Markets News & Analysis",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Why Haven't We Had a Global Trade War?",
+   "byline": "Paul Krugman, Paul Krugman",
+   "section": "Off The Street",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Why US Healthcare Is Insanely Expensive",
+   "byline": "Aaron E. Carroll, New York Times",
+   "section": "Off The Street",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "The Analog Dialectic",
+   "byline": "Stephen Kinsella, Stephen Kinsella's Newsletter",
+   "section": "Off The Street",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "No One Is Cooking The GDP Numbers",
+   "byline": "Justin Wolfers, Platypus Economics",
+   "section": "Off The Street",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Trump's Hostile Takeover of Corporate America",
+   "byline": "Anne O. Krueger, Project Syndicate",
+   "section": "Off The Street",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "What Does Berkshire See In This Cheap Stock?",
+   "byline": "Suryansh Sharma, Morningstar",
+   "section": "Off The Street",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Why Central Banks Are Moving Their Gold",
+   "byline": "Jp Cortez, The Daily Economy",
+   "section": "Off The Street",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Scenes from the 'Nouriel Roubini' Recovery",
+   "byline": "Steve Forbes, Forbes",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "BofA CEO Ken Lewis on Q1 Earnings, Outlook",
+   "byline": "CNBC",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Ely Says Bank of America Credit Quality Is 'Black Cloud'",
+   "byline": "Bloomberg",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Banks Can Pay Back TARP Loans...If Obama & Co. Allow It",
+   "byline": "CNBC",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Kohn Says Fed's Lending Is Not Creating Taxpayer Risk",
+   "byline": "Bloomberg",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Finger: The Case Against Bank of America's Ken Lewis",
+   "byline": "TheStreet.com",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Is the US Finally Turning the Corner, with Kass, Luskin & Schiff",
+   "byline": "CNBC",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Barron's Top 100 Financial Advisers Rethink Their Strategies",
+   "byline": "Barron's",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Lehman Should Have Been Saved",
+   "byline": "CNN Money",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Ken Heebner: Worst Is Over",
+   "byline": "The Kudlow Report, CNBC",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Bernanke Says Crisis Damage Likely To Be Long Lasting",
+   "byline": "Bloomberg",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearMarkets",
+   "title": "Citi's Troubles Far From Over?",
+   "byline": "Fox Business Network",
+   "section": "Transcripts & Videos",
+   "source_url": "https://www.realclearmarkets.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "The Media's Eternal 'Far-Right' Trope",
+   "byline": "Daniel J. Mahoney, The American Mind",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Don't Idealize 'Homogenous' Societies",
+   "byline": "Francis Fukuyama, Persuasion",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "The Era of Rationalization Is Over",
+   "byline": "Vice President JD Vance, Commonplace",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Harvard/Harris Post-Midterm Poll Spells Trouble for GOP",
+   "byline": "Andrew R. Arthur, CIS",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "The Republican Party Is Waiting Out Trump",
+   "byline": "Liz Sheld, American Greatness",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Five Swing States Could Undermine the Electoral College",
+   "byline": "John Yoo, Fox News",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "China Investment Ban Could Hinder Cancer Research",
+   "byline": "Andrew Spiegel, RCPo",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Medicaid Work Requirements Are Good for Recovering Addicts",
+   "byline": "Sally Satel, WSJ",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Who Will Build America's AI Future?",
+   "byline": "Vance Ginn, Let People Prosper",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Antitrust Must Go",
+   "byline": "Neal McCluskey, Law & Liberty",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Spain's Conservatives Lead the Way",
+   "byline": "Daniel Di Martino, City Journal",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "50 Years of Rocky and a Lesson for Entrepreneurs",
+   "byline": "Kimberlee Josephson, Daily Econ",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "On Technology: This Time It's Not Different",
+   "byline": "Mark P. Mills, RealClearBooks",
+   "section": "More From Real Clear",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "A New Economic Agenda for America",
+   "byline": "Glenn Hubbard, Financial Times",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Contenders or Crazy?",
+   "byline": "Tevi Troy, Tablet Magazine",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "U.S. Can't Lead Tomorrow Without Funding Science Today",
+   "byline": "Kristopher Brown, RCPo",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "The Next Big Fiscal Deal Is Closer Than It Looks",
+   "byline": "David Stewart, RealClearPolicy",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Criticism of Corporate Medicine Is a Red Herring",
+   "byline": "Alexandra Stinson, Wash Examiner",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Trafficking Victims Protection Act: An Unfinished Fight",
+   "byline": "Pavoncello & Capuano, AFPI",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "The Rich Have Always Found Wealth-tax Loopholes",
+   "byline": "Adam N. Michel, Cato",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Building a Reliable Grid Supply Chain",
+   "byline": "Friedman, et al., CAP",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "What's Next for Pro-Lifers",
+   "byline": "Nathanael Blake, EPPC",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "How Derek Chauvin Became America's Scapegoat",
+   "byline": "T.J. Harker, The Spectator",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "The Congressional Race in Colorado's Power County",
+   "byline": "Amy Oliver Cooke, RCEn",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Preparing Pennsylvania's Next-Generation Workforce",
+   "byline": "Carl A. Marrara, RCEn",
+   "section": "PM Update",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Axel Kaiser Raises the Alarm on 'Nazi-Communism'",
+   "byline": "David DesRosiers, Get Real",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "What This Means for Democrats",
+   "byline": "Cannon, Bevan, & Walworth, RCP on SiriusXM",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Bernie Sanders Is Setting the Agenda for the Left",
+   "byline": "Editors, Reason",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Nvidia, National Security, Second Amendment Showdown",
+   "byline": "John Yoo, Law Talk",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "2026 State Session Recap Report",
+   "byline": "Anna van Erven, Roll Call",
+   "section": "Research",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Freedom in the 50 States",
+   "byline": "Staff, Cato",
+   "section": "Research",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "America's Schools: Trends and Global Comparisons",
+   "byline": "Valant, et al., Brookings",
+   "section": "Research",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "High School Varsity Sports and Student Discipline",
+   "byline": "Malkus & Hollon, AEI",
+   "section": "Research",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "FL Latest Hot Spot for Anti-Protest Legislation",
+   "byline": "Amelia Pollard, American Prospect",
+   "section": "State and Local",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Las Vegas Mayor Right to Call for End to Shutdown",
+   "byline": "Robert Fellner, NPRI",
+   "section": "State and Local",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "Auditor Probing NM Gov's Use of Slush Fund",
+   "byline": "Bethany Blankley, The Center Square",
+   "section": "State and Local",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolicy",
+   "title": "CA City Becomes First in US to Ban New Gas Stations",
+   "byline": "Dharna Noor, Gizmodo",
+   "section": "State and Local",
+   "source_url": "https://www.realclearpolicy.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "The Spanish Right Wins, & Francisco Franco Is Still Dead",
+   "byline": "Tunku Varadarajan, WSJ",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Vance Fires 2028's 'Opening Shot'",
+   "byline": "Bevan, Cannon, & Porter, RCP on SiriusXM",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Pritzker\u2019s Play for Teachers Union Support Comes at a Cost",
+   "byline": "Matt Paprocki, RCP",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "The Risks of 'Medicare for All'",
+   "byline": "Sally Pipes, The Hill",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Nvidia Spy Scandal Revealed the AI Arms Race of Our Time",
+   "byline": "Sanger, et al, NY Times",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "A Firsthand Account of USAID's Massive Human Trafficking Op",
+   "byline": "Larry Taunton, X",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "States Are Shaping the Value of College Degree",
+   "byline": "Bruno Manno, Washington Monthly",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Is Nvidia Too Big To Fail?",
+   "byline": "Gerrit De Vynck, Washington Post",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Aaron Rodgers Violated the Code",
+   "byline": "Peter Wehner, The Atlantic",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "GOP Fight To Succeed Trump Off To a Messy Start",
+   "byline": "Ed Kilgore, New York Magazine",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "The Hidden Cost of Getting Everything Right",
+   "byline": "Derek Thompson, Substack",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Emmanuel Macron Defends His Legacy",
+   "byline": "Vivienne Walt, Time",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Liberal Justices Don\u2019t Understand Guns They Want To Ban",
+   "byline": "David Harsanyi, DC Ex",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "A Way-Too-Early Look at '28 Dem Presidential Primary",
+   "byline": "Perry Bacon, New Republic",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "The President's Chance for Positive Legacy on Health Care",
+   "byline": "Tom Wharton, MS Now",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Trump Warns Iran: 'Nice Doesn't Usually Work'",
+   "byline": "Susan Crabtree, RealClearPolitics",
+   "section": "AM Update",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Last Chance for a Military Rebuild",
+   "byline": "Wall Street Journal",
+   "section": "Editorials",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "New Iranian Threats Prove the Blockade Is Working",
+   "byline": "New York Post",
+   "section": "Editorials",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "DC\u2019s Wise Rejection of Online Casinos",
+   "byline": "Washington Examiner",
+   "section": "Editorials",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "She Was Convicted of \u2018Public Insult.\u2019 Then Real Threats Began",
+   "byline": "Washington Post",
+   "section": "Editorials",
+   "source_url": "https://www.realclearpolitics.com/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Vatican Finds 'Exploding' Caseload of Nuns, Friars Abused By Superiors",
+   "byline": "AP",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "How Americans Feel About the Holidays",
+   "byline": "Becka A. Alper, Pew Research Center",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Quebec's Shameful Crackdown on Religious Expression",
+   "byline": "Michael Higgins, America",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Islam and the West",
+   "byline": "James Kierstead, Civitas Outlook",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Why Bodhi Tree is Considered Living Symbol of Buddha",
+   "byline": "N. Heller, Conversation",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "The Rural Indian Town With Houses Like Nowhere Else",
+   "byline": "Kurt Soller et al, NYTimes",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "SCOTUS Struck Down Classroom Ten Commandments. It Should Again",
+   "byline": "RNS",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "The Poverty of a Productive Life",
+   "byline": "Sarah Cain, Crisis",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "The Dream That Joseph Had to Outgrow",
+   "byline": "Konrad Schmid, TheTorah",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Feasting Without Fasting Makes You Sick",
+   "byline": "Matthew Loftus, Christianity Today",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Patriarch Kirill's Theology of War",
+   "byline": "Nicolas Imbert, Providence",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Anglican Archbishop Steve Wood Guilty on One Count",
+   "byline": "J. Walton, Juicy Ecumenism",
+   "section": "AM Update",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Saudi Arabia Says This Year's Hajj Pilgrimage Will Return to Pre-COVID Levels",
+   "byline": "Jon Gambrell, Associated Press",
+   "section": "RCR By the Numbers",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Iran Faces Global Criticism, Protests Over Death of Woman Held by Morality Police",
+   "byline": "Associated Press",
+   "section": "RCR By the Numbers",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Anti-Catholic Comments by Connecticut Principal Under Scrutiny",
+   "byline": "Susan Haigh, Associated Press",
+   "section": "RCR By the Numbers",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "If the U.S. had 100 people there would be 21 Catholics, 2 Mormons, 2 Jews, and 1 Muslim",
+   "byline": "Aleksandra Sandstrom, Pew Research Center",
+   "section": "RCR By the Numbers",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "National Cathedral Replaces Windows Honoring Confederacy With Stained-Glass Homage to Racial Justice",
+   "byline": "Peter Smith, Associated Press",
+   "section": "Religion In The Headlines",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Donald Trump Tests the Iowa Evangelical Faithful",
+   "byline": "Andrew Egger & David Drucker & Michael Warren, The Dispatch",
+   "section": "Religion In The Headlines",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Trudeau Claims India Was Involved in Killing of Sikh Leader in Canada",
+   "byline": "Mashal, Kumar & Raj, New York Times",
+   "section": "Religion In The Headlines",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Lab-Grown Meat Can Be Halal and Kosher",
+   "byline": "Jennifer Kingson, Axios",
+   "section": "Religion In The Headlines",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Why Does God Let Bad Things Happen?",
+   "byline": "Josh Hayes",
+   "section": "Sermons and Self-Help",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "The Stones, Not the Cathedrals",
+   "byline": "Rick Marschall",
+   "section": "Sermons and Self-Help",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Your Brain on Prayer",
+   "byline": "Jim McDermott",
+   "section": "Sermons and Self-Help",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "How Do You Know They Are Christian?",
+   "byline": "Michael Williams",
+   "section": "Sermons and Self-Help",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Cross-dressing Book for Pre-K Students Crossed the Line",
+   "byline": "Michael Ryan, RC Ed",
+   "section": "More From Real Clear",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Pennsylvania, the Abortion-Rights Barometer",
+   "byline": "Kyle Sammin, RealClearPennsylvania",
+   "section": "More From Real Clear",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearReligion",
+   "title": "Two Missionaries Who Were Kidnapped in Haiti Have Been Released",
+   "byline": "Doha Madani, NBC News",
+   "section": "More From Real Clear",
+   "source_url": "https://www.realclearreligion.org/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "The Most Important Scientific Question of Our Age",
+   "byline": "Adam Frank, Everyman's Universe",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "AI's Riemann Proof Is an Empty Triumph",
+   "byline": "Silvia De Toffoli & Eamon Duede, iai",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Is There a Walking Sweet Spot for Longevity?",
+   "byline": "Gretchen Reynolds, Washington Post",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Tragic Death Was Disaster for Gene Therapy for Brain Diseases",
+   "byline": "Gina Kolata, NYT",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "The Real Promise of Developing Cancer Drugs in Space",
+   "byline": "Professor David Adler, RCSci",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Did the Universe Begin With Inflation or the Big Bang?",
+   "byline": "Ethan Siegel, Big Think",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "CERN Physicists Glimpse First Evidence of 'Instantons'",
+   "byline": "Andrey Feldman, Live Science",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Misleading Studies Fuel Headlines on Europe's Heat Deaths",
+   "byline": "Ronald Bailey, Reason",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Your Christmas Tree May Be Home to 25,000 Animals",
+   "byline": "Adam Hart, The Conversation",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "How Snow Insects Survive Life in Frozen Places",
+   "byline": "Rohini Subrahmanyam, Quanta",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Physicists Observed Light Reflecting Backward in Time",
+   "byline": "Michelle Starr, Science Alert",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "The Real Reason Men Still Don't Have a Contraceptive Pill",
+   "byline": "Hatty Willmoth, Sci Focus",
+   "section": "AM Update",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "U.S. Military Testing 'Anti-Aging' Pill",
+   "byline": "Caroline Delbert, Popular Mechanics",
+   "section": "Richard Lounsbery Foundation",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Psilocybin Sparks Lasting Growth to Neural Connections",
+   "byline": "Tim McMillan, Debrief",
+   "section": "Richard Lounsbery Foundation",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Iceland Tried a 4-Day Work Week. It Was a Big Success",
+   "byline": "Fermin Koop, ZME Sci",
+   "section": "Richard Lounsbery Foundation",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "How Deep Brain Stimulation Boosts Confidence",
+   "byline": "Kiverstein, Rietveld, Denys, Aeon",
+   "section": "Richard Lounsbery Foundation",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Is Unprovable Physics Philosophy?",
+   "byline": "Michael Byrne, Motherboard",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "The Neuroscience of Nostalgia",
+   "byline": "Amanda Baker, Scientific American",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Diamonds and the Origin of Life",
+   "byline": "Lois Parshley, Popular Science",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Archaeological Find Supports King David",
+   "byline": "Nancy Szokan, WaPo",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "It May Be Possible to Restore Lost Memories",
+   "byline": "UCLA",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Is String Theory About to Unravel?",
+   "byline": "Brian Greene, Smithsonian",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Quantum Immortality",
+   "byline": "Ethan Siegel, Starts with a Bang!",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Active, Organic Chemistry on Mars a Sign of Life?",
+   "byline": "NASA",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Did We Just Find Dark Matter?",
+   "byline": "Ethan Siegel, Starts with a Bang!",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Key Quantum Mechanics Problem Solved",
+   "byline": "K. Sjogren, SciNordic",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Are Habitable Binary Planets Possible?",
+   "byline": "Ian O'Neill, D-News",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Jumping Genes Shaking the Tree of Life",
+   "byline": "Ferris Jabr, Aeon",
+   "section": "Science and The Big Questions",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Exercise Trains the Vagus Nerve, Boosting Health",
+   "byline": "University College London",
+   "section": "The Latest Research",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Waste Product From Strawberries May Fight Parkinson's",
+   "byline": "Osaka Metro University",
+   "section": "The Latest Research",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "One Childhood Concussion Can Result in Lasting Brain Changes",
+   "byline": "UC-Riverside",
+   "section": "The Latest Research",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "How Mitochondrial DNA Is Eliminated From Sperm",
+   "byline": "University of Toronto",
+   "section": "The Latest Research",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "The Myth of Energy Transition",
+   "byline": "Marina Julienne, CNRS News",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "What's the Most Sustainable Drinking Straw?",
+   "byline": "Sarah DeWeerdt, Anthropocene",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "XGS Energy Says Its Ready to Scale Advanced Geothermal",
+   "byline": "Maria Gallucci, Canary",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Palladium Filters Could Enable Cheaper Hydrogen Fuel",
+   "byline": "Mass Institute of Technology",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Carrier Wants to Pair Batteries With Air Conditioners",
+   "byline": "Julian Spector, Canary Media",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "MAHA: Make Agriculture Harder for All",
+   "byline": "Dan Blaustein-Rejto, The Ecomodernist",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Biotechnology Is a Powerful Tool for Conservation",
+   "byline": "Emma Kovak, The Ecomodernist",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Achievable Roadmap for a Carbon-Free California by 2045",
+   "byline": "Mark Golden, Stanford",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "The Big Benefit of Bringing Clean Cooking to Rwanda",
+   "byline": "Yabei Zhang, World Bank Blogs",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Can Electric Furnaces Provide the Heat for Glassmaking?",
+   "byline": "Maria Gallucci, Canary",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Making Precision Agriculture More Affordable",
+   "byline": "Mugo & Elmorsy, The Conversation",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Companies Keep Buying Fusion Power That Doesn't Exist",
+   "byline": "Dave Levitan, Gravity Gone",
+   "section": "Eco-Modernism and the New Environmentalism",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Whither Rapamycin?",
+   "byline": "Eleanor Garth, Longevity.Technology",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Dogs and People Age in Similar Ways",
+   "byline": "Josh Conway, Lifespan Research Institute",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "More Adults Are Aging Solo. Here's How They Do It",
+   "byline": "Laura House, The Guardian",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "A Little Extra Weight May Benefit Older People",
+   "byline": "Paula Span, KFF Health News",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "80-Year-Olds Describe the Highs and Lows of Aging",
+   "byline": "Veronica Dagher, WSJ",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "How to Turn Aging Into Opportunity for Societies",
+   "byline": "Mamta Murthi, World Bank Blogs",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Reframing Aging With Age-Friendly Pharmacy Care",
+   "byline": "May & Brandt, The Elm",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "3 Memory Changes You Shouldn't Ignore as You Age",
+   "byline": "Christy Bieber, Washington Post",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "10 Things That Matter More for Healthy Aging Than Bloodwork",
+   "byline": "Allie Yang, NY Post",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "How People Aging Alone Make It Less Daunting",
+   "byline": "Clare Ansberry, Wall Street Journal",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Heavy Lifting for Older Women Builds Bone",
+   "byline": "Shane Robert, Healthy Aging",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearScience",
+   "title": "Chronic Loneliness Increases Dementia Risk",
+   "byline": "Anna Drangowska-Way, Lifespan Res Inst.",
+   "section": "Aging: A 21st Century Scientific Challenge",
+   "source_url": "https://www.realclearscience.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "What Henry Kissinger Taught Me",
+   "byline": "Dave McCormick, Washington Post",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Democrats Embrace Defeatism at Their Own Peril",
+   "byline": "Mike Watson, WFB",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Washington & Tehran Both Think Time Is on Their Side",
+   "byline": "Charlie Gammell, Spectator",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Likud's New Plan To Block Eisenkot's Swearing-in",
+   "byline": "Anna Barsky, Jerusalem Post",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "How Maritime Warfare Exports Economic Risk",
+   "byline": "Kanan Heydarov, RealClearWorld",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "A Fight Over Money Is Pitting Europe's Past Against Its Future",
+   "byline": "Kim Mackrael, WSJ",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "What Does a Righward Shift Mean for Europe?",
+   "byline": "Lottie Tellyn, GZero Media",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Why Europe's Progressive Left Is Dying Out",
+   "byline": "Peter Franklin, UnHerd",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Moscow's Kaliningrad Farce Is a Warning",
+   "byline": "The Telegraph",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Is Germany Gearing up for a Space War?",
+   "byline": "Matt Pearson, DW",
+   "section": "AM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Brexit Is, at Bottom, About Self-Rule",
+   "byline": "Washington Examiner",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "To Deliver Brexit, May Must Resign",
+   "byline": "The Sun",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "A Pointless Provocation on the Golan",
+   "byline": "New York Times",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Cutting OPEC Down to Size",
+   "byline": "Washington Times",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Justin Trudeau Is in Peril",
+   "byline": "Globe and Mail",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Reasons For Relief in South Asia",
+   "byline": "Japan Times",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Oh, Trudeau",
+   "byline": ", New York Times",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "The Dutch Move to Cut Off Iran Is Long Overdue",
+   "byline": "The National",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Algeria's Furious Youth Movement",
+   "byline": "New York Times",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Has Trump Lost His USMCA Trump Cards?",
+   "byline": "Globe and Mail",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "The United States is Out of Sync With the Rest of the World",
+   "byline": "SCMP",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Protecting Democracy",
+   "byline": "Jerusalem Post",
+   "section": "Editorials",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "The U.S. Is Preparing To Walk Down a Socialist Road",
+   "byline": "Gary Abernathy, Substack",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Can David Lisnard Save France?",
+   "byline": "Theo Zenou, UnHerd",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Ukraine Must Defend Its Fourth Front",
+   "byline": "Jonathan Sweet and Mark Toth, The Hill",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Putin's Rehabilitation of Stalin Means for America",
+   "byline": "Doug Bandow, TAC",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "UAE Complicates U.S. Peace Efforts in Sudan",
+   "byline": "Brady Knox, Washington Examiner",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "How Europeans Can Help Syria's Transition Hold",
+   "byline": "Julien Barnes-Dacey, ECFR",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "No Patron, No Kabul: The Taliban Model in Africa",
+   "byline": "Muhammad Amir, Geo. Monitor",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "The Political Odd Couple in Spain",
+   "byline": "Marcos Garc\u00eda Rey & Margherita Stancati, WSJ",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "France's Entitlement Spending Crisis Could Be America's",
+   "byline": "Alexis Carr\u00e9, Civitas",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "China Is Positioning Itself as World's Mediator",
+   "byline": "Amy Hawkins, The Guardian",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Moscow Increasingly Flying Blind",
+   "byline": "Paul Goble, Eurasia Daily Monitor",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Ukraine's Libya Attack Exposes Dangers of War Expansion",
+   "byline": "Jennifer Kavanagh, TAC",
+   "section": "PM Update",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Axel Kaiser Raises the Alarm on \"Nazi-Communism\"",
+   "byline": "Get Real",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Mosul Eye, ISIS, and the Jews Iraq Forgot",
+   "byline": "Habits of a Free Mind",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Putin, Zelenskyy, Drones and the Future of Warfare",
+   "byline": "Lex Fridman Podcast",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Can Latin America Become a Global Power Player?",
+   "byline": "GZero Media",
+   "section": "Podcasts",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Kenin Spivak on FAA Ground Stop, Jensen Huang and China",
+   "byline": "RealClearPolitics",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Peace Disease: Is the PLA Battle Ready?",
+   "byline": "Center for Strategic and International Studies",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "China in Sub-Saharan Africa",
+   "byline": "American Enterprise Institute",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Mapping the Choke Points Behind Chip Manufacturing",
+   "byline": "American Enterprise Institute",
+   "section": "Research & Analysis",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Tom Watson's Exit Is a Double Victory for Jeremy Corbyn",
+   "byline": "S. Bush, New Statesman",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Palestinian Elections Look Increasingly Feasible",
+   "byline": "Daoud Kuttab, Al Monitor",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "League Wins Landslide Victory in Italian Regional Election",
+   "byline": "S. Sciorilli Borrelli, Pol. EU",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Another Election, Another Debacle in Afghanistan",
+   "byline": "Candace Rondeaux, WP Review",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Peronists Return to Power in Argentina",
+   "byline": "Benedict Mander, Financial Times",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "America's Darwinian Nationalism",
+   "byline": "Robert D. Kaplan, National Interest",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "As German Spat Deepens, Turkey Draw Tourists From Elsewhere",
+   "byline": "Diego Cupolo, DW",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Japan Inks Defense Deal With Germany Amid China Threat",
+   "byline": "Julian Ryall, DW",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Europe Dims Expectations For Western Balkan Integration",
+   "byline": "Valerie Hopkins, Pol. EU",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "UK to Depart EU Court and Euratom",
+   "byline": "Eszter Zalan, EU Observer",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Russia Is Cracking Down on the Social Sciences",
+   "byline": "Irina Olimpieva, Kennan Institute",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Understanding #Moggmentum",
+   "byline": "Anoosh Chakelian, New Statesman",
+   "section": "Hidden",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Global Challenges and U.S. Strategy",
+   "byline": "H Kissinger, Armed Services Committee",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "The Risk of Great-Power Conflict",
+   "byline": "Walter Russell Mead, American Interest",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "On U.S.-China Relations",
+   "byline": "Vice President Joseph Biden",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Britain Will Stand With Free Libya",
+   "byline": "Prime Minister David Cameron",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Time for Assad to Go",
+   "byline": "President Barack Obama",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Securing Israel",
+   "byline": "Prime Minister Benjamin Netanyahu",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "A Vision of Prosperity in Asia-Pacific",
+   "byline": "Secretary Hillary Clinton",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Norway's National Tragedy",
+   "byline": "Prime Minister Jens Stoltenberg",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "A Deep Rift Between Ireland and the Vatican",
+   "byline": "Taoiseach Enda Kenny",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "A Vision for the U.S. and India",
+   "byline": "Secretary Hillary Clinton",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "U.S.-China Relations Will Define the World",
+   "byline": "Admiral Michael Mullen",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearWorld",
+   "title": "Australia Will Tackle the Carbon Challenge",
+   "byline": "Prime Minister Julia Gillard",
+   "section": "Statement & Speeches",
+   "source_url": "https://www.realclearworld.com/index.xml"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Catherine Herridge \u2013 Second 2027 Samizdat Honoree Announced",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Permitting Reform Crosses the Finish Line",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "National Popular Vote Movement Is a Trojan Horse Undermining Our Republic",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "The Greatness of Competence and Character",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Why Texas Turned Blue",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "USAID's Shadow Mission",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "No, USAID Wasn't Planning a \u2018Global Speech Police\u2019 Force",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Saturday Night Live Nails Jensen Huang Hearing: Tim Scott, Liz Warren, John Kennedy",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "The Day Huang\u2019s Master of the the Universe Image Crumbled",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Huang Came To Quell a Scandal. He Sent It Into Orbit",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Vance Fires 1st Shot in War for 2028 Nomination",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "The Slow Death of MAHA",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Parents STILL Injuring Healthy Kids w/Useless Covid Jabs",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Congress Must Ensure USAID Censorship Playbook Dies",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "If They Hope To Govern, Senate Dems Must Kill Filibuster",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "The Democrats\u2019 Secret Weapon: Nick Fuentes",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "National Popular Vote a Trojan Horse Undermining Our Republic",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Europe\u2019s Right-Wing Wave Finally Washes Over Spain",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Meloni and Le Pen Mull Truce To Reshape Europe",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "It\u2019s Time To Recognize Palestine",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "A Strategy for Rebuilding Gaza",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Should John Bolton Go To Jail?",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Ro Khanna\u2019s Counterfeit Populism",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Another Progressive Prosecutor Is Out",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "How We Can Afford Affordability",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Did You Think Trump Was Done? It's Just a New Chapter",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Jensen Huang Deserves the Hook",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "It's a Joke To Think U.S. Will Stop China Developing AI",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Why Spain's Voters Turned Against the Left",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Catherine Herridge: 2nd '27 Samizdat Honoree Announced",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "JFK and the CIA, Back in the Spotlight",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Why a Cap on Credit Card Interest Rates Could Backfire",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "Could Pope Leo Headline Next World Economic Forum?",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearPolitics",
+   "title": "What Happened to the Pope's Hometown?",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realclearpolitics.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Pope of FEMA Podcast - Dirty Bomb Threat From Iran?",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "U.S. General Outlines Gaza Peacekeeping Deployment of 500 Troops",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "U.S. Military Leaders Press Congress To Pass NDAA",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "GAO Warns Pentagon Acquisition Reforms Moving Too Slow",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "American \u2018Super Frigate\u2019 Concept",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "WWII B-29 Base on Tinian Being Revived for Pacific Operations",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Army\u2019s Permissive Test Range Initiative Off to \u2018Terrific Start\u2019",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Marine Corps Issues Edict on Data Domains",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Munitions and Money: A High-Stakes Bet on the US Missile Magazine",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Multi-Role C2ISR, AEA, AEW, BAMS, SAR, GMTI?",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "How Drones and Hypersonic Missiles Are Shaping Naval Radar Design",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "How the Army-Navy Game Inspired the \u2018Black Friday\u2019 Nickname",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Operational Art, Cultural Foundations, and the Lessons of Ukraine",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "One Router Grounded America. What Could an Adversary Do?",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "Congress Must Pass the Fix Our Forests Act",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "US Military Says Base in Poland to Cost More, Take Longer",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  },
+  {
+   "site": "RealClearDefense",
+   "title": "See the Drone \u2018Hellscape\u2019 That Taiwan Hopes Will Stop China",
+   "byline": "",
+   "section": "front page",
+   "source_url": "https://www.realcleardefense.com/"
+  }
+ ]
+}

@@ -267,7 +267,7 @@ def test_second_rejection_falls_back_to_cleaned_original(monkeypatch, capsys):
 
 
 @pytest.mark.parametrize("first,reason,needle", [
-    ("Christians Must Tithe Ten Percent", "REWRITE_UNCREDITED_OPINION", "Writer Argues"),
+    ("Christians Must Tithe Ten Percent", "REWRITE_UNCREDITED_OPINION", "Leave the word out"),
     ("New Report Details Tithing and Generosity", "REWRITE_INVENTED_NOUN",
      "Do not use the word 'report'"),
     ("Tim Keller Reflects on Tithing and Generosity", "REWRITE_UNKNOWN_ENTITY",
@@ -363,20 +363,28 @@ def test_lead_in_line_is_skipped_and_gates_still_apply(monkeypatch):
 
 # ── Run health: a silent fallback is visible ────────────────────────────────
 
-FIXTURE = [(c, a) for c, a in DEC5_FALSE_POSITIVES] + [
+def _realclear(candidate):
+    """A Dec 5 log headline without its credit. The Dec 5 list keeps the
+    replies as logged (they test the entity guard); since Dec 6 2026 a
+    ", Writer Argues" tag or "Name Argues" is itself rejected, so the run
+    fixture uses the same claims in RealClear form."""
+    return re.sub(r", (?:Writer|Pastor) Argues$", "", candidate).replace(" Argues ", " Says ")
+
+
+FIXTURE = [(_realclear(c), a) for c, a in DEC5_FALSE_POSITIVES] + [
     ("Pastors Weigh Sabbath Rest Against Burnout",
      _art("Pastor, Take Your Sabbath Rest", "Pastors weigh sabbath rest and burnout.")),
     ("Supreme Court Weighs Faith-Based Charter School Case",
      _art("The court and the charter school",
           "The Supreme Court heard arguments on a faith-based charter school.")),
-    ("Churches Are Losing Their Civic Role, Pastor Argues",
+    ("Churches Are Losing Their Civic Role",
      _art("Reflections on the Role of the Church in Modern Society",
           "A pastor argues that churches are losing their civic role.")),
     ("Seminary Enrollment Falls for a Third Year",
      _art("Seminary enrollment keeps falling",
           "Enrollment at seminaries fell for a third year, new figures show.")),
-    ("Elders Should Share the Pulpit, Pastor Argues",
-     _art("Sharing the pulpit", "A pastor argues that elders should share the pulpit.")),
+    ("Why Elders Share the Pulpit",
+     _art("Sharing the pulpit", "A pastor explains why the elders of his church share the pulpit.")),
     ("How Small Churches Keep Their Pastors",
      _art("How small churches keep their pastors",
           "Small churches keep pastors by sharing the load.")),
