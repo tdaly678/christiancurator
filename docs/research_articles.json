@@ -1,46 +1,52 @@
 [
   {
-    "source_name": "World Magazine",
+    "source_name": "The Christian Post",
     "source_category": "news",
     "source_type": "christian",
     "independent": false,
-    "creates_voices": true,
+    "creates_voices": false,
     "role": "primary",
-    "author": "Elizabeth Black",
-    "title": "Huge number of Christian conservatives didn’t vote, survey finds",
-    "original_title": "Huge number of Christian conservatives didn’t vote, survey finds",
-    "url": "https://wng.org/sift/post-election-poll-huge-number-of-christian-conservatives-didnt-vote-1796411373",
-    "summary": "",
+    "author": "Micah Fiechter",
+    "title": "Why do we know 'Jingle Bells' better than the Christmas story?",
+    "original_title": "Why do we know 'Jingle Bells' better than the Christmas story?",
+    "url": "https://www.christianpost.com/voices/why-do-we-know-jingle-bells-better-than-the-christmas-story.html",
+    "summary": "If someone sang &quot;Jingle bells, jingle bells…&quot; you could finish the line without thinking. Yet new Lifeway research finds only 16% of American Christians believe they could accurately retell the story of Jesus&#039; birth.",
     "full_content": "",
-    "published": "Fri, 04 Dec 2026 20:11:00 +0000",
-    "fetched_at": "2026-12-05T10:01:05.651542",
-    "score": 6,
+    "published": "Sat, 05 Dec 2026 12:32:19 +0000",
+    "fetched_at": "2026-12-06T10:01:05.260325",
+    "score": 7,
     "tags": [
       "data",
-      "politics"
+      "culture"
     ],
-    "rewritten_title": "Huge number of Christian conservatives didn’t vote, survey finds",
-    "canonical_url": "https://wng.org/sift/post-election-poll-huge-number-of-christian-conservatives-didnt-vote-1796411373",
-    "importance": 6.12,
+    "rewritten_title": "Why do we know 'Jingle Bells' better than the Christmas story?",
+    "canonical_url": "https://christianpost.com/voices/why-do-we-know-jingle-bells-better-than-the-christmas-story.html",
+    "importance": 7.55,
     "depth": 4.0,
     "personas": [
-      "professional",
-      "pastor"
+      "pastor",
+      "professional"
     ],
-    "topic_cluster": "christian_voter_turnout",
+    "topic_cluster": "bible_literacy_christmas",
     "perspective": "neutral",
     "scored_by": "claude",
-    "base_score": 6.0,
-    "base_importance": 6.0,
+    "base_score": 7.0,
+    "base_importance": 7.0,
     "base_depth": 4.0,
-    "final_score": 6.12,
+    "final_score": 7.55,
     "boosts": {
-      "tier": 0.12,
+      "tier": -0.7,
       "recency": 1.5,
-      "diversity_penalty": -1.5
+      "voice": 0.5,
+      "diversity_penalty": -0.75
     },
-    "boost_total": 1.62,
-    "recency_boost": 1.5
+    "boost_total": 2.0,
+    "voice_score": 5,
+    "voice_rules": [
+      "BOOST_ISSUE_QUESTION"
+    ],
+    "recency_boost": 1.5,
+    "rewrite_skipped": "KEEP_QUESTION"
   },
   {
     "source_name": "Ryan Burge",
@@ -57,83 +63,89 @@
     "summary": "Why the Southern Baptist Convention is the last of its kind",
     "full_content": "<p><em>I am offering a 20% discount for an annual subscription. You can take advantage by clicking <a href=\"https://www.graphsaboutreligion.com/subscribe?coupon=290a94c5\">this link</a>. This offer expires on December 31.</em> </p><div><hr /></div><p><span>A couple of months ago, I posted a graph on the Southern Baptist Convention&#8217;s membership over the last 80 years on my </span><a href=\"https://www.facebook.com/photo?fbid=1070089685600955&amp;set=a.154524980490768\"><span>social media</span></a><span> accounts. If you&#8217;ve hung around here for a while, you&#8217;ve seen it before. I trace the total members reported by the Convention starting in 1945 through the most recent data from 2025. <br /><br />I love this graph (from </span><a href=\"https://www.graphsaboutreligion.com/p/the-southern-baptist-conventions\"><span>this post</span></a><span>) because I really spent a long time trying to make it as informative and visually attractive as possible. </span><strong><span>But it does help that the data is so compelling</span></strong><span>. You have that very slow and steady rise from the 1940s all the way through the 2000s. It&#8217;s like clockwork. Each year the denomination reported 200-300K new members. </span><strong><span>Then it slowed. Then it stopped. Then it reversed.</span></strong></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!hEjx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed028405-9f68-4fee-bffc-3c85d73cfc4f_2048x1229.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"874\" src=\"https://substackcdn.com/image/fetch/$s_!hEjx!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed028405-9f68-4fee-bffc-3c85d73cfc4f_2048x1229.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><span>The last twenty years have seen unbelievable decline in terms of raw numbers. This is something that I just can&#8217;t stress enough: </span><strong><span>just the recent SBC dips in membership are hard to compare to anything else</span></strong><span>. They lost 1.8M members between 2020 and 2024. The loss alone is larger than almost every Protestant denomination. <br /><br />But remember that post on social media that I referenced above? I ended it with this simple declaration, &#8220;</span><strong><span>And put me on record - we will never see a Protestant denomination with 10M members again.</span></strong><span>&#8221;<br /><br />I got some pushback. &#8220;How could I be so sure?&#8221; This is where I want to say in the nicest way possible, &#8220;I know more about the size and trajectory of every major denomination than almost anyone in the United States.&#8221; But instead of just a dismissive social media comment, I am going to do what I want my students to do: </span><strong><span>simply show the work</span></strong><span>.</span></p><p><span>But before I get there, let me take you on a brief aside to answer the question: when, exactly, will the Southern Baptist Convention dip below 10 million members?</span></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!3-HZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3478e20b-f045-4c61-95b7-e0ec3f531d29_2048x1229.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"874\" src=\"https://substackcdn.com/image/fetch/$s_!3-HZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3478e20b-f045-4c61-95b7-e0ec3f531d29_2048x1229.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><strong><span>The answer, as you can probably ascertain, depends largely on the starting point for my projection model</span></strong><span>. Now, remember - the SBC had a continued increase in membership all the way through 2006. So any model that includes data before that moment is going to calculate a rate of decline that includes a couple of years of just the opposite. Models with a later starting point are going to indicate a steeper drop because the dip in membership has really accelerated in the last decade or so.</span></p><p><span>The most aggressive model is the one that is just based on the last five years of data. It concludes that the SBC will dip below 10M by 2032. That&#8217;s only six years from now. If I pull the timeline out to include the last decade of data, the drop is a bit slower and the threshold is crossed over in 2033.<br /><br />If I used the last 15 years of data as the benchmark then we have a solid decade before the SBC&#8217;s membership goes below 10M and it&#8217;s even further out (2048) if I used the membership data from 2000-2025 to build the projection model. <br /><br />Which one do I believe? </span><strong><span>I think I would be more inclined to trust the orange line, which predicts another decade before the SBC drops to less than 10M.</span></strong><span> But the only reason I believe that is that I just don&#8217;t think that the SBC will record drops in membership of 200,000 or 300,000 every single year for the next decade. I feel it&#8217;s got to let up at some point. But that&#8217;s more of a hunch than a hard and fast data model. <br /><br />So, now that we&#8217;ve established that the last &#8220;mega&#8221; denomination will cease to be one in the next ten years or so, let&#8217;s pivot to the question of what other denomination has even a chance of getting to the 8 figure threshold at any point in our lifetimes. <br /><br />Let me start by just showing you the current size of a dozen of them in the graph below.</span></p>\n      <p>\n          <a href=\"https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member\">\n              Read more\n          </a>\n      </p>",
     "published": "Thu, 03 Dec 2026 12:30:40 +0000",
-    "fetched_at": "2026-12-05T10:01:07.440549",
+    "fetched_at": "2026-12-06T10:01:09.394155",
     "score": 8,
     "tags": [
       "church life",
-      "news",
-      "data"
+      "news"
     ],
     "rewritten_title": "We Will Never See a 10 Million Member Denomination Again",
     "canonical_url": "https://graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
-    "importance": 5.5,
+    "importance": 5.0,
     "depth": 1.0,
     "personas": [
       "pastor",
       "professional"
     ],
-    "topic_cluster": "sbc_institutional_trends",
+    "topic_cluster": "sbc_decline_trend",
     "perspective": "neutral",
     "scored_by": "claude",
     "base_score": 8.0,
     "base_importance": 8.0,
     "base_depth": 5.0,
-    "final_score": 5.5,
+    "final_score": 5.0,
     "boosts": {
-      "recency": 0.75,
+      "recency": 0.25,
       "frequency": 0.75,
       "previously_shown": -4.0
     },
-    "boost_total": 1.5,
+    "boost_total": 1.0,
     "frequency_boost": 0.75,
-    "source_posts_30d": 10,
+    "source_posts_30d": 9,
     "shown_yesterday": true,
     "previously_shown": true,
-    "recency_boost": 0.75,
+    "recency_boost": 0.25,
     "rewrite_skipped": "KEEP_HIGHLIGHT"
   },
   {
-    "source_name": "Pew Research",
-    "source_category": "culture",
+    "source_name": "Ligonier Ministries",
+    "source_category": "theology",
     "source_type": "christian",
     "independent": false,
-    "creates_voices": false,
+    "creates_voices": true,
     "role": "primary",
-    "author": "Jess Ludwig",
-    "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
-    "original_title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
-    "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
-    "summary": "Pew Research Center tracks Americans&#8217; trust in different groups and institutions. In a November 2026 survey, 33% of U.S. adults said they had confidence in tech leaders, lower than for other groups we asked about. Related resources",
-    "full_content": "",
-    "published": "Fri, 04 Dec 2026 16:03:11 +0000",
-    "fetched_at": "2026-12-05T10:01:07.149323",
-    "score": 4,
+    "author": "Humphrey Dobson",
+    "title": "What Do People Believe in the U.S., Canada, and the U.K.?",
+    "original_title": "What Do People Believe in the U.S., Canada, and the U.K.?",
+    "url": "https://feeds.ligonier.org/~/975932597/0/ligonierministriesblog",
+    "summary": "<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><tr><td bgcolor=\"#FFFFFF\" width=\"100%\"><font color=\"#000000\">Do you believe that Jesus was merely a great teacher or that He is God incarnate? Do you think that your own works can justify you before God or that you must rely only on the finished work of Jesus Christ? What you believe about these theological questions is crucial for your eternal destiny.\nLigonier Ministries exists to teach people about the character of God and the way of salvation in Jesus Christ as revealed in the Bible. Our founder, Dr. R.C. Sproul, recognized that widespread theological confusion and error in churches is an urgent issue that must be addressed.\nTo diagnose the extent of the problem, over the past twelve months, Ligonier Ministries has conducted State of Theology surveys in three different countries: the U.S., Canada, and the U.K.\nA State of Theology survey asks a representative sample of each country’s population what they believe about important matters of theology and biblical truth. We pay particular attention to what evangelical Christians say they believe.\nAdult Populations\nDespite their common Christian heritage, we found considerable differences in the outlooks of American, Canadian, and British adults. Compare, for example, beliefs about the bodily resurrection of Jesus—65% of Americans agreed that Jesus actually rose from the dead, 48% of Canadians expressed agreement, and 23% of U.K. adults agreed.\nThe percentage of respondents who replied “not sure” was 11% in the U.S., 24% in Canada, and 39% in the U.K. The latter figure has increased from 34% in 2018. This illustrates the ongoing need for evangelism to the many people in Britain who don’t know much, if anything, about the biblical gospel.\nThe responses from each country vary question to question and provide a vast trove of data, all of which can be easily searched using the data explorers available at thestateoftheology.com. You can also take group surveys online with fellow church members or friends.\nData from the survey in Canada—the first to be conducted there—showed that younger age groups are more likely than older age groups to affirm the authority of the Bible and the importance of joining a local church. Generational differences also surfaced about specific doctrines such as the reality of hell:\nThe U.K. survey found that 28% of evangelicals had started attending church for the first time as an adult within the past two years. This evidence of many newcomers to church confirms what churches in Britain have been seeing on the ground, and it is a source of great encouragement.\nEvangelicals\nThe surveys uncovered that evangelicals in the U.S., Canada, and the U.K. have strikingly similar beliefs, biblical and (sometimes) unbiblical. Whereas the responses from each country’s general population vary a lot, there is remarkable consistency among evangelicals on both sides of the Atlantic.\nState of Theology surveys define evangelicals as people who strongly agree with the following four statements:\nThe Bible is the highest authority for what I believe.\nIt is very important for me personally to encourage non-Christians to trust Jesus Christ as their Savior.\nJesus Christ’s death on the cross is the only sacrifice that could remove the penalty of my sin.\nOnly those who trust in Jesus Christ alone as their Savior receive God’s free gift of eternal salvation.\nIn what areas did evangelicals express similar views on biblical teachings? At least 95% across all three countries agreed that God is unchanging. There was a similar level of agreement that the Bible has the authority to tell us what we must do. Likewise, almost all evangelicals in each country agreed that God created marriage to be between one man and one woman. Opposition to abortion was slightly lower, with responses in the mid-to-high 80% range.\nEvangelical Errors\nThe holiness of God and the fallenness of man are two core doctrines emphatically proclaimed in Scripture (for example, see Isa. 6:3; Ps. 51:5; Rom. 3:23). Yet many evangelicals across the U.S., Canada, and the U.K. have adopted the popular view that people are basically good. \nOver half of evangelicals agree that everyone sins a little, but most people are good by nature. Even more, around two-thirds in every country believe that everyone is born innocent in the eyes of God.\nMany evangelicals express very vague views about the identity of Jesus Christ. An alarming proportion affirm that Jesus is a great teacher but is not, in fact, God—28% in the U.S., 45% in Canada, and 34% in the U.K. This outright rejection of a core Christian doctrine may reflect erroneous teaching in certain evangelical circles or may simply show an ignorance of the Bible. Either way, it is a profoundly serious error. \nIn the U.K., the responses of the “new evangelicals” were less biblically accurate in several areas than evangelicals overall, especially regarding doctrines that are more contested by the wider culture, such as the uniqueness of Christianity and the nature of sin. The results underline the pressing need for biblical discipleship to build up young Christians in the faith.\nLigonier’s goal is to extend the State of Theology surveys to other countries in the future. Our prayer is that these ongoing surveys will actively serve local churches and encourage gospel witness around the world.\n</font></td></tr></table>",
+    "full_content": "<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\"><tr><td bgcolor=\"#FFFFFF\" width=\"100%\"><font color=\"#000000\"><div><img src=\"https://images.ctfassets.net/ukqj0ybhazqg/2VuQXxoQpTSyxFqj09TJoJ/cec87a53de886a319c175a30328740e7/1080x1080_WEB_HEADER_26_SoT_Article_Graphic.jpg\" /></div><p>Do you believe that Jesus was merely a great teacher or that He is God incarnate? Do you think that your own works can justify you before God or that you must rely only on the finished work of Jesus Christ? What you believe about these theological questions is crucial for your eternal destiny.</p>\n<p>Ligonier Ministries exists to teach people about the character of God and the way of salvation in Jesus Christ as revealed in the Bible. Our founder, Dr. R.C. Sproul, recognized that widespread theological confusion and error in churches is an urgent issue that must be addressed.</p>\n<p>To diagnose the extent of the problem, over the past twelve months, Ligonier Ministries has conducted State of Theology surveys in three different countries: the U.S., Canada, and the U.K.</p>\n<p>A State of Theology survey asks a representative sample of each country’s population what they believe about important matters of theology and biblical truth. We pay particular attention to what evangelical Christians say they believe.</p>\n<h4>Adult Populations</h4>\n<p>Despite their common Christian heritage, we found considerable differences in the outlooks of American, Canadian, and British adults. Compare, for example, beliefs about the bodily resurrection of Jesus—65% of Americans agreed that Jesus actually rose from the dead, 48% of Canadians expressed agreement, and 23% of U.K. adults agreed.</p>\n<p>The percentage of respondents who replied “not sure” was 11% in the U.S., 24% in Canada, and 39% in the U.K. The latter figure has increased from 34% in 2018. This illustrates the ongoing need for evangelism to the many people in Britain who don’t know much, if anything, about the biblical gospel.</p>\n<p><img alt=\"1920x1080 WEB 26 SoT Article Graphic a\" src=\"http://images.ctfassets.net/ukqj0ybhazqg/28689qXH94eRhb1ppFyuF9/80c01e564ee76adc2d98bc67a49fd2c3/1920x1080_WEB_26_SoT_Article_Graphic_a.jpg\" /></p>\n<p>The responses from each country vary question to question and provide a vast trove of data, all of which can be easily searched using the data explorers available at thestateoftheology.com. You can also take group surveys online with fellow church members or friends.</p>\n<p>Data from the survey in Canada—the first to be conducted there—showed that younger age groups are more likely than older age groups to affirm the authority of the Bible and the importance of joining a local church. Generational differences also surfaced about specific doctrines such as the reality of hell:</p>\n<p><img alt=\"1920x1080 WEB 26 SoT Article Graphic b\" src=\"http://images.ctfassets.net/ukqj0ybhazqg/2SLRwITtvpiiNexMpURct0/60ad9b78fce70233969f4c9b51608380/1920x1080_WEB_26_SoT_Article_Graphic_b.jpg\" /></p>\n<p>The U.K. survey found that 28% of evangelicals had started attending church for the first time as an adult within the past two years. This evidence of many newcomers to church confirms what churches in Britain have been seeing on the ground, and it is a source of great encouragement.</p>\n<h4>Evangelicals</h4>\n<p>The surveys uncovered that evangelicals in the U.S., Canada, and the U.K. have strikingly similar beliefs, biblical and (sometimes) unbiblical. Whereas the responses from each country’s general population vary a lot, there is remarkable consistency among evangelicals on both sides of the Atlantic.</p>\n<p>State of Theology surveys define evangelicals as people who strongly agree with the following four statements:</p>\n<ul>\n<li>The Bible is the highest authority for what I believe.</li>\n<li>It is very important for me personally to encourage non-Christians to trust Jesus Christ as their Savior.</li>\n<li>Jesus Christ’s death on the cross is the only sacrifice that could remove the penalty of my sin.</li>\n<li>Only those who trust in Jesus Christ alone as their Savior receive God’s free gift of eternal salvation.</li>\n</ul>\n<p>In what areas did evangelicals express similar views on biblical teachings? At least 95% across all three countries agreed that God is unchanging. There was a similar level of agreement that the Bible has the authority to tell us what we must do. Likewise, almost all evangelicals in each country agreed that God created marriage to be between one man and one woman. Opposition to abortion was slightly lower, with responses in the mid-to-high 80% range.</p>\n<p><img alt=\"1920x1080 WEB 26 SoT Article Graphic c\" src=\"http://images.ctfassets.net/ukqj0ybhazqg/39VdHchzEvECSDorjWdhBj/0095e7df32f33225b4b80622cc41d38b/1920x1080_WEB_26_SoT_Article_Graphic_c.jpg\" /></p>\n<h4>Evangelical Errors</h4>\n<p>The holiness of God and the fallenness of man are two core doctrines emphatically proclaimed in Scripture (for example, see Isa. 6:3; Ps. 51:5; Rom. 3:23). Yet many evangelicals across the U.S., Canada, and the U.K. have adopted the popular view that people are basically good. </p>\n<p>Over half of evangelicals agree that everyone sins a little, but most people are good by nature. Even more, around two-thirds in every country believe that everyone is born innocent in the eyes of God.</p>\n<p><img alt=\"1920x1080 WEB 26 SoT Article Graphic d\" src=\"http://images.ctfassets.net/ukqj0ybhazqg/U0yqrGMlaWcUjOHoVJGqd/396d4c841cbe6821de61384b0b8999dc/1920x1080_WEB_26_SoT_Article_Graphic_d.jpg\" /></p>\n<p>Many evangelicals express very vague views about the identity of Jesus Christ. An alarming proportion affirm that Jesus is a great teacher but is not, in fact, God—28% in the U.S., 45% in Canada, and 34% in the U.K. This outright rejection of a core Christian doctrine may reflect erroneous teaching in certain evangelical circles or may simply show an ignorance of the Bible. Either way, it is a profoundly serious error. </p>\n<p>In the U.K., the responses of the “new evangelicals” were less biblically accurate in several areas than evangelicals overall, especially regarding doctrines that are more contested by the wider culture, such as the uniqueness of Christianity and the nature of sin. The results underline the pressing need for biblical discipleship to build up young Christians in the faith.</p>\n<p>Ligonier’s goal is to extend the State of Theology surveys to other countries in the future. Our prayer is that these ongoing surveys will actively serve local churches and encourage gospel witness around the world.</p>\n<img align=\"left\" alt=\"\" border=\"0\" height=\"1\" hspace=\"0\" src=\"https://feeds.ligonier.org/~/i/975932597/0/ligonierministriesblog\" style=\"border: 0; float: left; margin: 0; padding: 0; width: 1px!important; height: 1px!important;\" width=\"1\" />\n</font></td></tr></table>",
+    "published": "Fri, 04 Dec 2026 05:00:00 +0000",
+    "fetched_at": "2026-12-06T10:01:08.963738",
+    "score": 7,
     "tags": [
-      "data"
+      "data",
+      "theology",
+      "culture"
     ],
-    "rewritten_title": "Americans Lack Confidence in Tech Company Leaders, Pew Survey Finds",
-    "canonical_url": "https://pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests",
-    "importance": 4.5,
+    "rewritten_title": "What Do People Believe in the U.S., Canada, and the U.K.?",
+    "canonical_url": "https://feeds.ligonier.org/~/975932597/0/ligonierministriesblog",
+    "importance": 3.75,
     "depth": 1.0,
     "personas": [
-      "professional"
+      "professional",
+      "pastor"
     ],
-    "topic_cluster": "tech_trust_survey",
+    "topic_cluster": "belief_survey_us_canada_uk",
     "perspective": "neutral",
     "scored_by": "claude",
-    "base_score": 4.0,
-    "base_importance": 4.0,
-    "base_depth": 1.0,
-    "final_score": 4.5,
+    "base_score": 7.0,
+    "base_importance": 7.0,
+    "base_depth": 5.0,
+    "final_score": 3.75,
     "boosts": {
-      "recency": 1.5,
-      "voice": -1.0
+      "recency": 0.25,
+      "voice": 0.5,
+      "previously_shown": -4.0
     },
-    "boost_total": 1.5,
-    "voice_score": -10,
+    "boost_total": 0.75,
+    "voice_score": 5,
     "voice_rules": [
-      "DEMOTE_LENGTH"
+      "BOOST_ISSUE_QUESTION"
     ],
-    "recency_boost": 1.5
+    "shown_yesterday": true,
+    "previously_shown": true,
+    "recency_boost": 0.25,
+    "rewrite_skipped": "KEEP_QUESTION"
   }
 ]

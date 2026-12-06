@@ -1,0 +1,18 @@
+{
+  "run_at": "2026-12-06T10:07:05Z",
+  "sent": 115,
+  "skipped": 26,
+  "accepted": 86,
+  "rejected": 29,
+  "errors": 0,
+  "retried": 19,
+  "retry_accepted": 18,
+  "rejected_by_reason": {
+    "DEMOTE_ALL_CAPS": 1,
+    "DEMOTE_CLAIMLESS_SHORT": 1,
+    "META_REPLY": 26,
+    "REWRITE_UNCREDITED_OPINION": 1
+  },
+  "accepted_rate": 0.748,
+  "warn_below": 0.6
+}
