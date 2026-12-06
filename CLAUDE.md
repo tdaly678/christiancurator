@@ -328,6 +328,19 @@ lanes, research) is logged to history with url + canonical_url, one row per arti
   under `WARN_ACCEPTED_RATE` (0.60 of sent) prints a `::warning` annotation without failing the job. History rows
   carry `rewrite_rejected` when the publisher title was shown for that reason. Tests:
   `tests/test_title_rewrite_health.py`.
+- No "Writer Argues" (Tom, Dec 6 2026): 12 of that day's 41 rewrites ended in "Writer Argues", "Author Argues" or
+  "Pastor Argues", because the prompt told Claude to credit an opinion to the writer. RealClear never does: a study
+  of 599 headlines from 12 RealClear sites that day found none, and no use of argues, contends or insists; opinion
+  is stated as a claim, a Why / How headline, a noun phrase or a colon title, and the byline names the writer. The
+  style guide is `curator/data/realclear_voice.md` (sample: `curator/data/realclear_headlines_sample.json`). The
+  rewriter prompt is driven by it: `build_prompt()` loads the guide's `PROMPT-RULES` and `PROMPT-EXAMPLES` blocks,
+  so edit voice rules and examples there, not in the Python. `attribution_scaffold_rejection()` returns
+  `REWRITE_ATTRIBUTION_SCAFFOLD` for a generic figure plus a saying verb ("Author Says", "Pastor Warns", "Critics
+  Say"), any trailing ", Name Argues" tag, and argues / contends / insists / opines unless the publisher's title uses
+  the verb. News attribution passes ("Mohler Says ...", "Court Rules ...", "Mohler: ..."). The reason is in
+  `RETRY_REASONS` (one retry, then the cleaned publisher title) and in `rejected_by_reason`. The fact guards are
+  unchanged and run first; a rewrite that adds should or must is still rejected, and the retry now says to drop
+  the word, never to add a credit. Tests: `tests/test_title_rewriter_attribution.py`.
 - `article_history.json` rows now also carry `importance`, `depth`, `base_importance`, `base_depth`, `canonical_url`.
   Rows before 2026-10-31 are single-axis; do not mix them with two-axis rows when tuning.
 

@@ -102,8 +102,12 @@ def test_fact_rejections(candidate, article, reason):
     ("What Will Believers Remember in the Afterlife?",
      _art("What will we remember in the afterlife?",
           "A theologian answers a question about memory in heaven.")),
-    ("Pastors Should Guard Their Sabbath Rest, Writer Argues",
-     _art("Pastor, Take Your Day Off", "Pastors who skip their sabbath burn out.")),
+    # A should the title lacks passes the fact guard only when a named person
+    # is reported saying it. (", Writer Argues" was the credit until Dec 6
+    # 2026; attribution_scaffold_rejection() now rejects that form.)
+    ("Mohler Says Pastors Should Guard Their Sabbath Rest",
+     _art("Pastor, Take Your Day Off",
+          "Albert Mohler says pastors who skip their sabbath burn out.")),
     ("Kevin Flatt Challenges the Secularization Thesis",
      _art("Kevin Flatt", "Albert Mohler talks with historian Kevin Flatt about secularization.")),
     ("SBC Messengers Vote to Expel Church Over Women Pastors",
@@ -145,7 +149,8 @@ def test_rejected_rewrite_falls_back_to_publisher_title(monkeypatch):
 def test_prompt_states_the_fact_rules():
     prompt = " ".join(tr.REWRITE_PROMPT.split())
     assert "stays a question" in prompt
-    assert "credit it to the writer" in prompt
+    assert "credit it to the writer" not in prompt     # retired Dec 6 2026
+    assert "Do not add should, must, ought or need to" in prompt
     assert '"white paper"' in prompt
     assert "Never add a person, church, outlet or organization" in prompt
     for dash in ("—", "–"):

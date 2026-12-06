@@ -23,8 +23,11 @@ Fact guards (Nov 22 2026, S1 3.4): a rewrite may not say more than the piece.
                                   the afterlife?", "Why paper books endure")
                                   into a statement (a question ends in "?"
                                   or opens with Why, How or What)
-      REWRITE_UNCREDITED_OPINION  adds should / must / ought to a piece without
-                                  crediting it ("..., Writer Argues", "X Says")
+      REWRITE_UNCREDITED_OPINION  adds should / must / ought that the original
+                                  title does not have, unless a named person
+                                  is reported saying it ("Mohler Says ...").
+                                  The fix is to drop the word, never to
+                                  append a credit (see Dec 6 2026 below)
       REWRITE_INVENTED_NOUN       adds a noun such as "white paper", "report",
                                   "study" or "groups" that the original title
                                   and summary never use
@@ -47,6 +50,15 @@ wrongly. Three changes, none of which loosens a guard rule:
   - Every rejection is logged with its reason (a META_REPLY used to be
     silent), the run's counts go to docs/title_rewrite_health.json, and an
     accepted share under WARN_ACCEPTED_RATE raises a ::warning annotation.
+
+Dec 6 2026: 12 of the day's 41 rewrites ended in "Writer Argues", "Author
+Argues" or "Pastor Argues", because the prompt asked for that credit. RealClear
+never writes it (0 of 599 headlines sampled that day; the byline names the
+writer). The voice rules and examples in the prompt now come from the style
+guide, curator/data/realclear_voice.md (the PROMPT-RULES and PROMPT-EXAMPLES
+blocks), and attribution_scaffold_rejection() rejects the scaffolding with
+REWRITE_ATTRIBUTION_SCAFFOLD, which gets the one retry like the fact guards.
+No fact guard changed.
 """
 
 import json
@@ -74,31 +86,40 @@ client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
 
 REWRITE_TITLES_ENABLED = os.environ.get("CC_REWRITE_TITLES", "").strip() == "1"
 
-REWRITE_PROMPT = """\
+# The voice rules and the examples in the prompt are read from the style guide,
+# so the guide is the one place to edit them. The fact rules stay here, next to
+# the guards that enforce them.
+VOICE_GUIDE_PATH = Path(__file__).parent / "data" / "realclear_voice.md"
+
+
+def load_voice_block(name: str, path: Path = VOICE_GUIDE_PATH) -> str:
+    """The text between <!-- NAME:START --> and <!-- NAME:END --> in the guide.
+
+    Raises when the guide or the block is missing: a prompt with no voice
+    rules must never be sent.
+    """
+    text = path.read_text(encoding="utf-8")
+    m = re.search(rf"<!-- {re.escape(name)}:START -->\n(.*?)\n<!-- {re.escape(name)}:END -->",
+                  text, re.DOTALL)
+    if not m or not m.group(1).strip():
+        raise RuntimeError(f"{path.name} has no {name} block")
+    return m.group(1).rstrip()
+
+
+_PROMPT_HEAD = """\
 You are a headline editor for Christian Curator, a news curation front page for \
 evangelical readers written in RealClear Media house voice (RealClearPolitics, \
 RealClearReligion). RealClear headlines are understated and plain. They state what \
-happened or what the writer argues, in the words of a wire editor, and let the \
-claim carry the weight.
+happened, or state the piece's claim directly, in the words of a wire editor, and \
+let the claim carry the weight. The writer's name is printed under the headline, so \
+the headline itself never says who is arguing.
 
 Rewrite the article title using these rules:
-- Make a claim: a subject and a verb that say what happened, what changed, or what \
-the writer argues. A question is fine only when it names a real dispute.
-- Understated, not punchy: no hype, no teasers, no cliffhangers, no "here's why"
-- Use specific nouns and verbs from the article (not "discusses," "explores," or "looks at")
-- Name the person, church, court or body when the summary does
-- Between 5 and 12 words
-- Title Case, no ALL CAPS words except acronyms such as SBC or PCA
-- No exclamation points, emoji, em dashes or en dashes
-- No issue, episode or volume numbers, and no dates
-- No promo or launch copy (out now, now available, pre-order, giveaway, subscribe)
-- No newsletter or first person voice (my week, what I'm reading, a note to readers)
-- No listicles ("5 Ways", "7 Reasons", "10 Things")
-- No review labels ("Review:", "A Review of")
+"""
+
+_PROMPT_FACT_RULES = """\
 - Keep the original's form: if the original is a question or a "Why" / "How" \
 title, the headline stays a question or a "Why" / "How" headline
-- When the piece argues an opinion, credit it to the writer ("..., Writer Argues", \
-"Pastor Says ..."); never state the writer's opinion as fact
 - Never add a document or group the summary does not name: no "white paper", \
 "report", "study", "survey", "statement", "groups", "leaders" or "coalition" \
 unless the original title or summary uses that word
@@ -114,22 +135,26 @@ single most important news item in the summary.
 - Return ONLY the headline, nothing else
 
 Examples of the voice to aim for:
-  Original: "Reflections on the Role of the Church in Modern Society"
-  RealClear: "Churches Are Losing Their Civic Role, Pastor Argues"
+"""
 
-  Original: "The World and Everything in It: November 3, 2026"
-  (summary leads with a Supreme Court hearing on a religious charter school)
-  RealClear: "Supreme Court Weighs Faith-Based Charter School Case"
-
-  Original: "5 Things Every Pastor Should Know About AI"
-  RealClear: "Pastors Should Treat AI Sermon Tools With Caution, Writer Argues"
-
-  Original: "What will we remember in the afterlife?"
-  RealClear: "What Will Believers Remember in the Afterlife?"
+_PROMPT_TAIL = """
 
 Original title: {title}
 Article summary: {summary}
 """
+
+
+def build_prompt(path: Path = VOICE_GUIDE_PATH) -> str:
+    """The rewrite prompt: head, the guide's rules, the fact rules, the guide's
+    examples, then the {title} and {summary} slots."""
+    def literal(text: str) -> str:   # guide text is not a format string
+        return text.replace("{", "{{").replace("}", "}}")
+    return (_PROMPT_HEAD + literal(load_voice_block("PROMPT-RULES", path)) + "\n"
+            + _PROMPT_FACT_RULES + literal(load_voice_block("PROMPT-EXAMPLES", path))
+            + _PROMPT_TAIL)
+
+
+REWRITE_PROMPT = build_prompt()
 
 MAX_RETRIES = 4
 RETRY_DELAYS = [5, 15, 30, 60]
@@ -141,6 +166,7 @@ REWRITE_MODEL = "claude-haiku-4-5-20251001"
 RETRY_REASONS = frozenset((
     "REWRITE_CHANGES_MODALITY", "REWRITE_UNCREDITED_OPINION",
     "REWRITE_INVENTED_NOUN", "REWRITE_UNKNOWN_ENTITY",
+    "REWRITE_ATTRIBUTION_SCAFFOLD",
 ))
 
 # Run health. The file is committed by the daily workflow, like
@@ -432,20 +458,76 @@ def fact_rejection(candidate: str, article: dict, vocab: set[str] | None = None)
     return None
 
 
+# ── Attribution scaffolding (Dec 6 2026) ─────────────────────────────────────
+#
+# RealClear states the claim and lets the byline name the writer. The study in
+# curator/data/realclear_voice.md (599 headlines, Dec 6 2026) found no headline
+# that credits a claim to a generic figure, no trailing ", Name Argues" tag,
+# and no use at all of argues, contends, insists, writes or suggests.
+#
+# Rejected:
+#   1. a generic figure + a saying verb, anywhere: "Writer Argues", "Author
+#      Says", "Pastor Warns", "Essay Argues", "Critics Say"
+#   2. a trailing tag with a saying verb, whoever is named: "..., Docter Argues"
+#   3. argues / contends / insists / opines in any position ("Christian Smith
+#      Argues ..."), unless the publisher's own title uses the verb
+#
+# Allowed, because RealClear does write them for news: a named person or body
+# first, then a news verb ("Bernanke Says ...", "GAO Warns ...", "Trudeau
+# Claims ..."), the colon form ("Mohler: ..."), and act verbs that are not
+# saying verbs ("..., Judge Rules", "Pastor Fired After ..."). "Pastors Say"
+# (plural) is a survey story's subject and passes; "Pastor Says" does not.
+SCAFFOLD_SUBJECTS = (
+    "writer", "author", "columnist", "essayist", "essay", "op-ed", "oped", "op ed",
+    "editorial", "article", "column", "blogger", "editor", "reviewer", "theologian",
+    "commentator", "analyst", "scholar", "critic", "observer", "contributor",
+)
+_SAYING_VERBS = (r"(?:argu(?:es?|ed|ing)|sa(?:ys?|id)|contends?|claims?|warns?|insists?|"
+                 r"suggests?|writes?|wrote|urges?|maintains?|asserts?|believes?|thinks?|"
+                 r"opines?|explains?|observes?|notes?|concludes?)")
+_SCAFFOLD_GENERIC_RE = re.compile(
+    r"\b(?:(?:" + "|".join(s.replace(" ", r"\s") for s in SCAFFOLD_SUBJECTS) + r")s?|pastor|preacher)"
+    r"\s+" + _SAYING_VERBS + r"\b", re.IGNORECASE)
+_SCAFFOLD_TAIL_RE = re.compile(r",\s+[^,]{1,48}?\s+" + _SAYING_VERBS + r"\s*[.]?$", re.IGNORECASE)
+_OPINION_VERB_RE = re.compile(r"\b(argues?|contends?|insists?|opines?)\b", re.IGNORECASE)
+
+
+def attribution_scaffold_rejection(candidate: str, original: str = "") -> str | None:
+    """REWRITE_ATTRIBUTION_SCAFFOLD when the headline credits its claim the way
+    RealClear never does ("..., Writer Argues"), else None. See the note above.
+
+    `original` is the publisher's title: an opinion verb it already uses
+    ("Why Wright Argues for a Later Date") may stay.
+    """
+    text = (candidate or "").translate(_APOS).strip()
+    if _SCAFFOLD_GENERIC_RE.search(text) or _SCAFFOLD_TAIL_RE.search(text):
+        return "REWRITE_ATTRIBUTION_SCAFFOLD"
+    original_low = (original or "").lower()
+    for m in _OPINION_VERB_RE.finditer(text):
+        if not re.search(r"\b" + m.group(1).lower().rstrip("s") + r"s?\b", original_low):
+            return "REWRITE_ATTRIBUTION_SCAFFOLD"
+    return None
+
+
 def check_rewrite(article: dict, candidate: str,
                   vocab: set[str] | None = None) -> tuple[str, str | None, list[str]]:
     """(cleaned headline, rejection reason or None, the words at fault).
 
     The reply is cut to its headline line and cleaned (quotes, dashes, emoji,
-    service tails), then checked with headline_voice.rewrite_rejection() and
-    fact_rejection(). The words at fault are the unknown entities or invented
+    service tails), then checked with headline_voice.rewrite_rejection(),
+    attribution_scaffold_rejection() and fact_rejection(). The words at fault are the unknown entities or invented
     nouns; other reasons have none.
     """
     cleaned = strip_dashes(display_title(_unwrap_quotes(_headline_line(candidate)),
                                          article.get("source_name")))
     if not _looks_like_headline(cleaned):
         return cleaned, "META_REPLY", []
-    reason = rewrite_rejection(cleaned, article["title"]) or fact_rejection(cleaned, article, vocab)
+    # Fact guards first: a headline that both invents something and carries a
+    # credit tag is reported for the invention.
+    reason = (rewrite_rejection(cleaned, article["title"])
+              or fact_rejection(cleaned, article, vocab)
+              or attribution_scaffold_rejection(
+                  cleaned, article.get("original_title") or article["title"]))
     words: list[str] = []
     if reason == "REWRITE_UNKNOWN_ENTITY":
         words = unknown_entities(cleaned, article, vocab)
@@ -486,8 +568,15 @@ def retry_feedback(reason: str, cleaned: str, words: list[str]) -> str:
                "headline: begin with the same Why, How or What as the original title, or end "
                "with a question mark.")
     elif reason == "REWRITE_UNCREDITED_OPINION":
-        why = ("It states an opinion (should, must, need to) as fact. Credit the opinion to the "
-               'writer ("..., Writer Argues") or leave the should / must out.')
+        why = ("It adds should, must or need to, which the original title does not use. Leave "
+               "the word out: state what the piece claims, or use a Why or How headline. Do not "
+               "credit the claim to a writer, author or pastor.")
+    elif reason == "REWRITE_ATTRIBUTION_SCAFFOLD":
+        why = ('It credits the claim to someone ("Writer Argues", "Author Says", "Pastor Warns" '
+               "or a tag such as that after a comma). RealClear never does this, because the "
+               "byline already names the writer. State the claim or the news directly, or use a "
+               "Why or How headline, a colon title or a noun phrase. Do not use argues, contends "
+               "or insists, and do not add should or must.")
     elif reason == "REWRITE_INVENTED_NOUN":
         named = " or ".join(f"'{w}'" for w in words) or "that noun"
         why = (f"Do not use the word {named}. The original title and summary never use it, so "
