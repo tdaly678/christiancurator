@@ -252,6 +252,107 @@ class Links(unittest.TestCase):
         self.assertNotIn("/daily/", out)
 
 
+class BottomChrome(unittest.TestCase):
+    """Everything under the board (footer cleanup, Dec 6 2026)."""
+
+    TOPIC = {"slug": "complementarianism-egalitarianism", "name": "Men, Women & the Church",
+             "category": "Church Life", "hook": "Who may preach?",
+             "summary": "How evangelicals read the texts on men and women in ministry."}
+
+    def render(self, topic=None, day=ORDINARY_DAY, **kw):
+        with mock.patch.object(es, "_get_spotlight_topic", return_value=topic), at_et(*day):
+            return es.build_email_html([], layout=layout(**kw))
+
+    def bottom(self, out):
+        """From the front-page line to the end of the email."""
+        return out[out.index("utm_content=cta"):]
+
+    def test_order_under_the_board(self):
+        out = self.render(self.TOPIC)
+        marks = ["church 2", "utm_content=cta", "Worth Your Time", "Watch and Listen",
+                 ">Go Deeper</div>", "utm_content=footer", es.FOOTER_LINE, "</body>"]
+        # The supporting line is also under the masthead; the footer's copy is the last.
+        places = [out.rindex(m) for m in marks]
+        self.assertEqual(places, sorted(places))
+
+    def test_front_page_line_is_one_plain_link(self):
+        cta = es._render_cta()
+        self.assertEqual(cta.count("<a "), 1)
+        self.assertIn("utm_content=cta", cta)
+        self.assertIn("The rest of today&rsquo;s headlines are on the front page", cta)
+        for gone in ("The email has the top few", "Church Life", "World News",
+                     "border-radius", "background:"):
+            self.assertNotIn(gone, cta)
+        self.assertNotIn("The email has the top few", self.render(self.TOPIC))
+
+    def test_go_deeper_is_a_label_a_name_and_one_line(self):
+        block = es._render_go_deeper(self.TOPIC)
+        self.assertIn(f'<div style="{es._LABEL_STYLE}">Go Deeper</div>', block)
+        self.assertIn("Men, Women &amp; the Church", block)
+        self.assertIn(self.TOPIC["summary"], block)
+        self.assertEqual(block.count("utm_content=go_deeper"), 1)
+        for gone in ("Topic Spotlight", "Who may preach?", "Explore this topic",
+                     "Church Life", "background:", "border-radius"):
+            self.assertNotIn(gone, block)
+        self.assertEqual(es._render_go_deeper(None), "")
+
+    def test_go_deeper_falls_back_to_the_hook(self):
+        block = es._render_go_deeper({**self.TOPIC, "summary": ""})
+        self.assertIn("Who may preach?", block)
+
+    def test_footer_link_row(self):
+        foot = es._render_footer()
+        labels = re.findall(r"<a [^>]*>([^<]+)</a>", foot)
+        self.assertEqual(labels, ["Front page", "Topics", "About", "Forward"])
+        hrefs = re.findall(r'<a href="([^"]+)"', foot)
+        self.assertTrue(hrefs[0].startswith("https://www.christiancurator.com/?utm_source"))
+        self.assertTrue(hrefs[1].startswith("https://www.christiancurator.com/topics/?utm_source"))
+        self.assertTrue(hrefs[2].startswith("https://www.christiancurator.com/about/?utm_source"))
+        self.assertTrue(all(h.endswith("utm_content=footer") for h in hrefs[:3]))
+        self.assertTrue(hrefs[3].startswith("mailto:?subject=Christian%20Curator%20Daily%20Digest"))
+        self.assertEqual(foot.count("&middot;"), 3)
+        self.assertIn("text-transform:uppercase", foot)
+
+    def test_forward_lives_only_in_the_link_row(self):
+        out = self.render(self.TOPIC)
+        self.assertEqual(out.count("mailto:"), 1)
+        self.assertNotIn("Know a curious Christian", out)
+        self.assertNotIn("Forward this email", out)
+        self.assertNotIn("Visit Site", out)
+        # The top bar still offers the subscription to a forwarded reader.
+        self.assertIn("Forwarded to you?", out)
+        self.assertIn("utm_content=subscribe", out)
+
+    def test_tagline_stays_in_the_masthead_only(self):
+        out = self.render(self.TOPIC)
+        self.assertEqual(out.count("Christian debates from every side"), 1)
+        self.assertNotIn("Christian debates from every side", self.bottom(out))
+        self.assertEqual(self.bottom(out).count(es.FOOTER_LINE), 1)
+        self.assertNotIn("in one place", out)
+
+    def test_no_long_dashes_or_legal_inventions(self):
+        out = self.render(self.TOPIC)
+        bottom = self.bottom(out)
+        for bad in ("\u2014", "\u2013", "%E2%80%94", "%E2%80%93", "&mdash;", "&ndash;", "--", "#"):
+            self.assertNotIn(bad, re.sub(r'style="[^"]*"|href="[^"]*#[^"]*"', "", bottom)
+                             if bad == "#" else bottom)
+        # Brevo adds unsubscribe and the address at send time; the draft names neither.
+        for bad in ("unsubscribe", "{{", "{%", "[UNSUBSCRIBE]", "P.O.", "Suite"):
+            self.assertNotIn(bad.lower(), out.lower())
+
+    def test_footer_ends_in_plain_type_with_room_below(self):
+        out = self.render(self.TOPIC)
+        tail = out[out.rindex(es.FOOTER_LINE):]
+        self.assertNotIn("background:", tail)
+        self.assertNotIn("border", tail)
+        self.assertIn("padding:0 0 40px;", out)
+
+    def test_watch_listen_omitted_when_empty(self):
+        out = self.render(self.TOPIC, watch_listen=[])
+        self.assertNotIn("Watch and Listen", out)
+        self.assertLess(out.index("Worth Your Time"), out.index(">Go Deeper</div>"))
+
+
 class EditorNote(unittest.TestCase):
     """One-day note for the biblical literacy page, Nov 11, 2026 (New York) only."""
 

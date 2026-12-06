@@ -12,10 +12,12 @@ for the inbox:
   Daily Pulse   (plain lead + subleads fallback when the Claude summary failed)
   The Debate    (Claude point/counterpoint pairs only, omitted when none)
   Board         (News / Commentary & Debate / Church & Theology, 3 each)
-  CTA box       (see all of today's headlines on the site)
+  Front page line (one text link to the rest of today's headlines)
   Worth Your Time (depth lane, 3 picks)
   Watch and Listen (2 picks: a video and a podcast when both exist)
-  Go Deeper (rotating topic spotlight), forward nudge, footer
+  Go Deeper     (rotating topic guide: name and one line, under a section label)
+  Footer        (rule, wordmark, one link row: Front page, Topics, About,
+                 Forward; the site footer line; then room for Brevo's legal line)
 
 Every headline links straight to the article URL. Links to christiancurator.com
 carry UTM parameters (utm_content = section); publisher links stay clean.
@@ -547,25 +549,14 @@ def _render_pulse(daily_summary: dict | None) -> str:
 
 
 def _render_cta() -> str:
-    """Primary CTA, right below the board: the email shows a few headlines per
+    """One text link under the board: the email shows three headlines per
     section, the front page has the rest."""
     return f"""
-    <div style="padding:24px 28px 0;">
-      <div style="background:#f3f1ed;border:1px solid #e0ddd8;border-radius:6px;
-                  padding:22px 20px;text-align:center;">
-        <div style="font-size:12px;color:#888;margin-bottom:6px;letter-spacing:0.04em;
-                    text-transform:uppercase;font-weight:600;">
-          The email has the top few
-        </div>
-        <div style="font-family:Georgia,'Times New Roman',serif;font-size:18px;
-                    font-weight:600;color:#1a1a1a;line-height:1.3;margin-bottom:18px;">
-          Theology &nbsp;·&nbsp; Church Life &nbsp;·&nbsp; Culture &nbsp;·&nbsp; World News
-        </div>
+    <div style="padding:14px 28px 0;">
+      <div style="border-top:1px solid #d8d4cd;padding-top:12px;">
         <a href="{_site_link(f"{SITE_URL}/", "cta")}"
-           style="display:inline-block;background:#2C4A2E;color:#fff;
-                  font-size:14px;font-weight:700;padding:13px 32px;
-                  border-radius:4px;text-decoration:none;letter-spacing:0.03em;">
-          See all of today&rsquo;s headlines on the front page &rarr;
+           style="font-size:12px;color:#2C4A2E;font-weight:700;text-decoration:none;">
+          The rest of today&rsquo;s headlines are on the front page &rarr;
         </a>
       </div>
     </div>"""
@@ -631,53 +622,69 @@ def _render_editor_note(today: date) -> str:
 
 
 def _render_go_deeper(topic: dict) -> str:
-    """Rotating topic spotlight card."""
+    """Rotating topic guide: the topic name and one line, set like any other section."""
     if not topic:
         return ""
 
-    name     = topic.get("name", "")
-    slug     = topic.get("slug", "")
-    category = topic.get("category", "")
-    question = topic.get("hook", "")
-    summary  = topic.get("summary") or topic.get("hook", "")
-    url      = _site_link(f"{SITE_URL}/topics/{slug}/", "go_deeper")
+    name = html.escape(topic.get("name", ""), quote=False)
+    # The summary describes the guide; the hook is a debate question that today's
+    # headlines may not answer (see "Topic Cards" in CLAUDE.md).
+    line = html.escape(topic.get("summary") or topic.get("hook", ""), quote=False)
+    url  = _site_link(f"{SITE_URL}/topics/{topic.get('slug', '')}/", "go_deeper")
+    line_html = f"""
+        <div style="font-size:13px;color:#555;line-height:1.55;">{line}</div>""" if line else ""
 
     return f"""
-    <div style="padding:28px 28px 0;">
-      <div style="border:1px solid #e0ddd8;border-radius:6px;overflow:hidden;">
+    <div style="padding:24px 28px 0;">
+      <div style="{_LABEL_STYLE}">Go Deeper</div>
+      <div style="padding:12px 0 0;">
+        <a href="{url}" target="_blank"
+           style="font-family:Georgia,'Times New Roman',serif;font-size:18px;
+                  font-weight:600;line-height:1.3;color:#1a1a1a;text-decoration:none;
+                  display:block;margin-bottom:4px;">
+          {name}
+        </a>{line_html}
+      </div>
+    </div>"""
 
-        <div style="background:#2C4A2E;padding:10px 18px;">
-          <div style="font-size:9px;font-weight:700;text-transform:uppercase;
-                      letter-spacing:0.2em;color:#b5ccb8;">
-            Go Deeper &nbsp;·&nbsp; Topic Spotlight
-          </div>
-        </div>
 
-        <div style="padding:18px 18px 20px;background:#faf9f7;">
-          <div style="font-size:9.5px;font-weight:700;text-transform:uppercase;
-                      letter-spacing:0.14em;color:#2C4A2E;margin-bottom:7px;">
-            {category}
-          </div>
-          <div style="font-family:Georgia,'Times New Roman',serif;font-size:21px;
-                      font-weight:600;line-height:1.2;color:#1a1a1a;margin-bottom:10px;">
-            {name}
-          </div>
-          <div style="font-size:13.5px;color:#555;font-style:italic;line-height:1.65;
-                      border-left:2px solid #b5ccb8;padding-left:12px;margin-bottom:16px;">
-            {question}
-          </div>
-          <div style="font-size:13px;color:#444;line-height:1.65;margin-bottom:18px;">
-            {summary}
-          </div>
-          <a href="{url}"
-             style="display:inline-block;background:#faf9f7;color:#2C4A2E;
-                    font-size:12.5px;font-weight:700;padding:9px 20px;
-                    border-radius:4px;text-decoration:none;letter-spacing:0.02em;
-                    border:1.5px solid #2C4A2E;">
-            Explore this topic &rarr;
-          </a>
-        </div>
+FOOTER_LINE = "The range of views, fairly told. Curated every day."
+FORWARD_MAILTO = ("mailto:?subject=Christian%20Curator%20Daily%20Digest"
+                  "&amp;body=Thought%20you%27d%20enjoy%20this%3A%20"
+                  "https%3A%2F%2Fwww.christiancurator.com%2F")
 
+
+def _render_footer() -> str:
+    """Closing chrome: rule, wordmark, one link row, the site footer line.
+
+    Unsubscribe and the postal address are not in this HTML. They are expected
+    to come from Brevo at send time (send_campaign() posts htmlContent with no
+    footer of its own), so nothing here names an address or uses a Brevo tag
+    that could print a second copy. The footer ends in plain type and the
+    wrapper keeps 40px of bottom padding, so an appended legal line sits under
+    quiet text and never against a box.
+    """
+    link = ("font-size:10.5px;font-weight:700;color:#2C4A2E;text-decoration:none;"
+            "text-transform:uppercase;letter-spacing:0.14em;white-space:nowrap;")
+    dot = '<span style="color:#b9a77c;font-size:13px;">&nbsp;&nbsp;&middot;&nbsp;&nbsp;</span>'
+    links = dot.join([
+        f'<a href="{_site_link(f"{SITE_URL}/", "footer")}" style="{link}">Front page</a>',
+        f'<a href="{_site_link(f"{SITE_URL}/topics/", "footer")}" style="{link}">Topics</a>',
+        f'<a href="{_site_link(f"{SITE_URL}/about/", "footer")}" style="{link}">About</a>',
+        f'<a href="{FORWARD_MAILTO}" style="{link}">Forward</a>',
+    ])
+    return f"""
+    <div style="margin:32px 28px 0;padding-top:18px;border-top:2.5px solid #1a1a1a;text-align:center;">
+      <div style="font-family:Georgia,'Times New Roman',serif;font-size:17px;
+                  font-weight:600;color:#1a1a1a;line-height:1.2;">
+        Christian Curator
+      </div>
+      <div style="margin-top:10px;line-height:1.9;">
+        {links}
+      </div>
+      <div style="font-family:Georgia,'Times New Roman',serif;font-size:12px;font-style:italic;
+                  color:#999;margin-top:10px;line-height:1.5;">
+        {FOOTER_LINE}
       </div>
     </div>"""
 
@@ -719,6 +726,7 @@ def build_email_html(articles: list[dict], yesterday_articles: list[dict] = None
     watch_listen_html   = _render_watch_listen(layout)
     cta_html            = _render_cta()
     go_deeper_html      = _render_go_deeper(spotlight_topic)
+    footer_html         = _render_footer()
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -776,37 +784,7 @@ def build_email_html(articles: list[dict], yesterday_articles: list[dict] = None
     {wyt_html}
     {watch_listen_html}
     {go_deeper_html}
-
-    <div style="padding:20px 28px 0;text-align:center;">
-      <div style="font-size:12px;color:#bbb;line-height:1.7;">
-        Know a curious Christian who&rsquo;d enjoy this?&nbsp;
-        <a href="mailto:?subject=Christian%20Curator%20%E2%80%94%20Daily%20Digest&body=Thought%20you%27d%20enjoy%20this%3A%20https%3A%2F%2Fwww.christiancurator.com%2F"
-           style="color:#2C4A2E;font-weight:700;text-decoration:none;">
-          Forward this email.
-        </a>
-      </div>
-    </div>
-
-    <div style="margin:24px 28px 0;padding-top:14px;border-top:2.5px solid #1a1a1a;">
-      <table width="100%" cellpadding="0" cellspacing="0" border="0">
-        <tr>
-          <td style="font-family:Georgia,'Times New Roman',serif;font-size:14px;
-                     font-weight:600;color:#1a1a1a;vertical-align:middle;">
-            Christian Curator
-          </td>
-          <td style="text-align:right;vertical-align:middle;">
-            <a href="{_site_link(f"{SITE_URL}/", "footer")}"
-               style="font-size:11px;color:#aaa;text-decoration:none;font-weight:600;
-                      letter-spacing:0.04em;text-transform:uppercase;">
-              Visit Site
-            </a>
-          </td>
-        </tr>
-      </table>
-      <div style="font-size:11px;color:#ccc;margin-top:8px;line-height:1.6;">
-        Christian debates from every side.
-      </div>
-    </div>
+    {footer_html}
 
   </div>
 </body>
