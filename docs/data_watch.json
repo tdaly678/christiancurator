@@ -245,6 +245,12 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church": {
+      "date": "2026-12-07",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
     }
   },
   "fresh": {
@@ -410,6 +416,12 @@
         "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
         "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
         "source": "J.A. Medders"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
+        "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
+        "source": "Lifeway Research"
       }
     ],
     "predestination-free-will": [
@@ -775,77 +787,31 @@
       }
     ]
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "last_run": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "stories": [
       {
-        "title": "Why do we know 'Jingle Bells' better than the Christmas story?",
-        "url": "https://www.christianpost.com/voices/why-do-we-know-jingle-bells-better-than-the-christmas-story.html",
-        "source": "The Christian Post",
+        "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
+        "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
             "Lifeway Research"
-          ],
-          "figures": [
-            "16%"
-          ],
-          "words": [
-            "research"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 8.55,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "We Will Never See a 10 Million Member Denomination Again",
-        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
           ],
           "figures": [],
           "words": [],
           "data_tag": false
         },
-        "topics": [],
-        "trend": 6.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
-        "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [
-            "survey"
-          ],
-          "data_tag": true
-        },
         "topics": [
-          "technology"
+          "biblical-literacy"
         ],
-        "trend": 5.5,
+        "trend": 7.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "page already checked on 2026-12-05 (0 verified figure(s))"
+          "no verifiable figure on the page: link only"
         ]
       },
       {
@@ -889,24 +855,19 @@
         ]
       },
       {
-        "title": "Study: Young Adults Love Christmas. They Just Don’t Know the Bible Story Behind It.",
-        "url": "https://relevantmagazine.com/current/study-young-adults-love-christmas-they-just-dont-know-the-bible-story-behind-it/",
-        "source": "Relevant Magazine",
+        "title": "We Will Never See a 10 Million Member Denomination Again",
+        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+        "source": "Ryan Burge",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Ryan Burge"
           ],
-          "figures": [
-            "94%",
-            "88%"
-          ],
-          "words": [
-            "survey"
-          ],
+          "figures": [],
+          "words": [],
           "data_tag": true
         },
         "topics": [],
-        "trend": 3.5,
+        "trend": 3.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -914,19 +875,21 @@
         ]
       },
       {
-        "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
-        "source": "Pew Research",
+        "title": "Study: Young Adults Love Christmas. They Just Don’t Know the Bible Story Behind It.",
+        "url": "https://relevantmagazine.com/current/study-young-adults-love-christmas-they-just-dont-know-the-bible-story-behind-it/",
+        "source": "Relevant Magazine",
         "signals": {
           "publishers": [
-            "Pew Research Center"
+            "Lifeway Research"
           ],
           "figures": [],
-          "words": [],
-          "data_tag": false
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
         },
         "topics": [],
-        "trend": 3.25,
+        "trend": 3.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -957,48 +920,6 @@
         ]
       },
       {
-        "title": "Acknowledgments",
-        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/post-election-attitudes-acknowledgments/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 2.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Hope for Gen-Z’s Dating Crisis",
-        "url": "https://www.thegospelcoalition.org/article/hope-gen-z-dating-crisis/",
-        "source": "The Gospel Coalition",
-        "signals": {
-          "publishers": [],
-          "figures": [
-            "one in three"
-          ],
-          "words": [
-            "statistics"
-          ],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 2.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "Methodology",
         "url": "https://www.pewresearch.org/religion/2026/12/03/holidays-methodology/",
         "source": "Pew Research",
@@ -1007,9 +928,7 @@
             "Pew Research Center"
           ],
           "figures": [],
-          "words": [
-            "survey"
-          ],
+          "words": [],
           "data_tag": true
         },
         "topics": [],
@@ -1018,6 +937,33 @@
         "on_digest": true,
         "actions": [
           "no topic page matched"
+        ]
+      },
+      {
+        "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
+        "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "33%"
+          ],
+          "words": [
+            "survey"
+          ],
+          "data_tag": true
+        },
+        "topics": [
+          "technology"
+        ],
+        "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-05 (0 verified figure(s))"
         ]
       },
       {
@@ -1044,28 +990,6 @@
         "actions": [
           "linked in Fresh From the Digest",
           "page already checked on 2026-12-01 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
-        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [
-            "research"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
         ]
       },
       {
@@ -1109,14 +1033,18 @@
         ]
       },
       {
-        "title": "You Know What You Need for Christmas? Graphs about Religion",
-        "url": "https://www.graphsaboutreligion.com/p/you-know-what-you-need-for-christmas",
-        "source": "Ryan Burge",
+        "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Pew Research Center"
           ],
-          "figures": [],
+          "figures": [
+            "81%",
+            "67%",
+            "49%"
+          ],
           "words": [],
           "data_tag": false
         },
@@ -1129,28 +1057,28 @@
         ]
       },
       {
-        "title": "The State of Theology 2026",
-        "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
+        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
+        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
+        "source": "Lifeway Research",
         "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "survey"
+          "publishers": [
+            "Lifeway Research"
           ],
+          "figures": [],
+          "words": [],
           "data_tag": true
         },
         "topics": [],
-        "trend": -0.25,
+        "trend": 1.25,
         "outlets": 1,
-        "on_digest": false,
+        "on_digest": true,
         "actions": [
           "no topic page matched"
         ]
       }
     ],
     "pages": [],
-    "fetched": 0,
-    "hits": 17
+    "fetched": 1,
+    "hits": 13
   }
 }
