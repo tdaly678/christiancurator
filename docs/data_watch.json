@@ -251,16 +251,22 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://graphsaboutreligion.com/p/how-evangelical-are-you": {
+      "date": "2026-12-08",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "2 verified figure(s)"
+    },
+    "https://pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results": {
+      "date": "2026-12-08",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
     }
   },
   "fresh": {
     "politics-and-the-church": [
-      {
-        "date": "2026-11-07",
-        "title": "Majority of Americans Say Social Media Companies, News Outlets Have Too Much Power in Politics",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/06/majority-of-americans-say-social-media-companies-news-outlets-have-too-much-power-in-politics/",
-        "source": "Pew Research"
-      },
       {
         "date": "2026-11-08",
         "title": "A First Look at Polling Performance in 2026",
@@ -318,12 +324,6 @@
     ],
     "technology": [
       {
-        "date": "2026-11-07",
-        "title": "Majority of Americans Say Social Media Companies, News Outlets Have Too Much Power in Politics",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/06/majority-of-americans-say-social-media-companies-news-outlets-have-too-much-power-in-politics/",
-        "source": "Pew Research"
-      },
-      {
         "date": "2026-11-18",
         "title": "Young Adults Say Church, Home, and Smartphones Have Shaped Their Faith",
         "url": "https://research.lifeway.com/2026/11/17/young-adults-say-church-home-and-smartphones-have-shaped-their-faith/",
@@ -333,14 +333,6 @@
         "date": "2026-12-05",
         "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
         "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
-        "source": "Pew Research"
-      }
-    ],
-    "christian-nationalism": [
-      {
-        "date": "2026-11-07",
-        "title": "Majority of Americans Say Social Media Companies, News Outlets Have Too Much Power in Politics",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/06/majority-of-americans-say-social-media-companies-news-outlets-have-too-much-power-in-politics/",
         "source": "Pew Research"
       }
     ],
@@ -368,6 +360,12 @@
         "title": "The State of Theology 2026",
         "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
         "source": "Ligonier Ministries"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "How Evangelical Are You?",
+        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
+        "source": "Ryan Burge"
       }
     ],
     "vocation-and-work": [
@@ -544,6 +542,12 @@
         "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
         "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
         "source": "Pew Research"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Americans Increasingly Say They See AI Summaries in Search Results",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+        "source": "Pew Research"
       }
     ],
     "ai-and-the-church": [
@@ -612,6 +616,12 @@
         "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
         "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
         "source": "Pew Research"
+      },
+      {
+        "date": "2026-12-08",
+        "title": "Americans Increasingly Say They See AI Summaries in Search Results",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+        "source": "Pew Research"
       }
     ],
     "sanctification": [
@@ -628,6 +638,12 @@
         "title": "YouVersion’s Biggest Problem Is Claude, ChatGPT Misquoting the Bible",
         "url": "https://www.christianitytoday.com/2026/11/youversion-bible-app-ai-claude-chatgpt-bobby-gruenewald/",
         "source": "Christianity Today"
+      },
+      {
+        "date": "2026-12-07",
+        "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
+        "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
+        "source": "Lifeway Research"
       }
     ],
     "marriage-and-family": [
@@ -716,6 +732,28 @@
   "figures": {
     "evangelicalism": [
       {
+        "quote": "Among white Christians, the percentage identifying as evangelical remains fairly stable across birth cohorts, almost always hovering between 45% and 50%.",
+        "figure": "45%",
+        "publisher": "Ryan Burge",
+        "license_status": "ask-first",
+        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
+        "title": "How Evangelical Are You?",
+        "reported_by": "Ryan Burge",
+        "found_on": "2026-12-08",
+        "id": "watch-65f4c4954e96"
+      },
+      {
+        "quote": "The predictions aligned well with self-reported identities: among Christians scoring between 8 and 9, about 86% identified as evangelical or born-again.",
+        "figure": "86%",
+        "publisher": "Ryan Burge",
+        "license_status": "ask-first",
+        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
+        "title": "How Evangelical Are You?",
+        "reported_by": "Ryan Burge",
+        "found_on": "2026-12-08",
+        "id": "watch-8ed9c94c0102"
+      },
+      {
         "quote": "Just as many point to people and programs at church (21%), personal spiritual disciplines (21%) and people and practices at home (20%).",
         "figure": "21%",
         "publisher": "Lifeway Research",
@@ -747,17 +785,6 @@
         "reported_by": "Lifeway Research",
         "found_on": "2026-11-11",
         "id": "watch-8a3bafc30276"
-      },
-      {
-        "quote": "One in 50 Southern Baptist congregations (2%) are not sure they’ll survive much longer .",
-        "figure": "One in 50",
-        "publisher": "Lifeway Research",
-        "license_status": "reuse",
-        "url": "https://research.lifeway.com/2026/11/10/most-sbc-churches-confident-about-future-but-issues-loom/",
-        "title": "SBC Churches Express Confidence Despite Emerging Warning Signs",
-        "reported_by": "Lifeway Research",
-        "found_on": "2026-11-11",
-        "id": "watch-d28e1e4c0d32"
       }
     ],
     "marriage-and-family": [
@@ -787,47 +814,50 @@
       }
     ]
   },
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "last_run": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "stories": [
       {
-        "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
-        "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
-        "source": "Lifeway Research",
+        "title": "How Evangelical Are You?",
+        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
+        "source": "Ryan Burge",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Ryan Burge"
           ],
           "figures": [],
           "words": [],
-          "data_tag": false
+          "data_tag": true
         },
         "topics": [
-          "biblical-literacy"
+          "evangelicalism"
         ],
-        "trend": 7.5,
+        "trend": 8.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
+          "verified 45% (Ryan Burge, ask-first) for evangelicalism",
+          "verified 86% (Ryan Burge, ask-first) for evangelicalism"
         ]
       },
       {
-        "title": "How Americans Feel About the Holidays",
-        "url": "https://www.pewresearch.org/religion/2026/12/03/how-americans-feel-about-the-holidays/",
+        "title": "How Americans Use Search Engines to Get News",
+        "url": "https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/",
         "source": "Pew Research",
         "signals": {
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [],
+          "figures": [
+            "Seven-in-ten"
+          ],
           "words": [],
-          "data_tag": false
+          "data_tag": true
         },
         "topics": [],
-        "trend": 5.0,
+        "trend": 7.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -855,23 +885,29 @@
         ]
       },
       {
-        "title": "We Will Never See a 10 Million Member Denomination Again",
-        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
-        "source": "Ryan Burge",
+        "title": "Americans Increasingly Say They See AI Summaries in Search Results",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Pew Research Center"
           ],
-          "figures": [],
+          "figures": [
+            "77%"
+          ],
           "words": [],
-          "data_tag": true
+          "data_tag": false
         },
-        "topics": [],
+        "topics": [
+          "technology-and-discipleship",
+          "artificial-intelligence"
+        ],
         "trend": 3.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "no topic page matched"
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
         ]
       },
       {
@@ -890,6 +926,26 @@
         },
         "topics": [],
         "trend": 3.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "We Will Never See a 10 Million Member Denomination Again",
+        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 3.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -940,6 +996,30 @@
         ]
       },
       {
+        "title": "Live and Let Live: How Americans Really Feel About Abortion",
+        "url": "https://www.graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [
+          "christian-ethics",
+          "abortion"
+        ],
+        "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-01 (0 verified figure(s))"
+        ]
+      },
+      {
         "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
         "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
         "source": "Pew Research",
@@ -947,12 +1027,8 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "33%"
-          ],
-          "words": [
-            "survey"
-          ],
+          "figures": [],
+          "words": [],
           "data_tag": true
         },
         "topics": [
@@ -967,29 +1043,23 @@
         ]
       },
       {
-        "title": "Live and Let Live: How Americans Really Feel About Abortion",
-        "url": "https://www.graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
-        "source": "Ryan Burge",
+        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
+        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Lifeway Research"
           ],
           "figures": [],
-          "words": [
-            "data shows"
-          ],
+          "words": [],
           "data_tag": true
         },
-        "topics": [
-          "christian-ethics",
-          "abortion"
-        ],
+        "topics": [],
         "trend": 2.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-01 (0 verified figure(s))"
+          "no topic page matched"
         ]
       },
       {
@@ -1040,11 +1110,7 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "81%",
-            "67%",
-            "49%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": false
         },
@@ -1057,8 +1123,8 @@
         ]
       },
       {
-        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
-        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
+        "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
+        "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
         "source": "Lifeway Research",
         "signals": {
           "publishers": [
@@ -1066,19 +1132,29 @@
           ],
           "figures": [],
           "words": [],
-          "data_tag": true
+          "data_tag": false
         },
-        "topics": [],
-        "trend": 1.25,
+        "topics": [
+          "biblical-literacy",
+          "biblical-inerrancy"
+        ],
+        "trend": 1.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "no topic page matched"
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-07 (0 verified figure(s))"
         ]
       }
     ],
-    "pages": [],
-    "fetched": 1,
-    "hits": 13
+    "pages": [
+      {
+        "slug": "evangelicalism",
+        "kind": "latest-figures",
+        "note": "Latest Figures block refreshed (5 figures); dates bumped"
+      }
+    ],
+    "fetched": 2,
+    "hits": 15
   }
 }

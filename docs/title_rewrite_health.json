@@ -1,18 +1,17 @@
 {
-  "run_at": "2026-12-07T10:06:43Z",
-  "sent": 113,
-  "skipped": 25,
-  "accepted": 90,
-  "rejected": 23,
+  "run_at": "2026-12-08T10:06:49Z",
+  "sent": 116,
+  "skipped": 20,
+  "accepted": 94,
+  "rejected": 22,
   "errors": 0,
-  "retried": 16,
-  "retry_accepted": 14,
+  "retried": 7,
+  "retry_accepted": 6,
   "rejected_by_reason": {
-    "DEMOTE_ALL_CAPS": 2,
+    "DEMOTE_ALL_CAPS": 1,
     "DEMOTE_CLAIMLESS_SHORT": 6,
-    "META_REPLY": 14,
-    "REWRITE_UNCREDITED_OPINION": 1
+    "META_REPLY": 15
   },
-  "accepted_rate": 0.796,
+  "accepted_rate": 0.81,
   "warn_below": 0.6
 }
