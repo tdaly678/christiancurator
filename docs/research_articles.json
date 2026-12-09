@@ -1,39 +1,80 @@
 [
   {
-    "source_name": "The Roys Report",
-    "source_category": "church life",
+    "source_name": "Lifeway Research",
+    "source_category": "culture",
     "source_type": "christian",
     "independent": false,
-    "creates_voices": true,
+    "creates_voices": false,
     "role": "primary",
-    "author": "Jason Wollschleger",
-    "title": "US churches closing at record rates: congregations choosing a ‘good death’",
-    "original_title": "US churches closing at record rates: congregations choosing a ‘good death’",
-    "url": "https://roysreport.com/us-churches-closing-at-record-rates-congregations-choosing-a-good-death/",
-    "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"150\" src=\"https://roysreport.com/wp-content/uploads/2026/12/Last-Sunday-in-an-Empty-Church-150x150.png\" style=\"float: right; margin-left: 15px;\" width=\"150\" />Twenty years ago, I was living in Seattle, working on my Ph.D. and raising three young kids. For a while my family had attended a vibrant church that was growing and looking for more space. It got it — for free. Another congregation, where the typical member was much older, was struggling to keep the [&#8230;]<!-- 124525-1796673692 -->",
+    "author": "Aaron Earls",
+    "title": "Americans Less Sure Christmas Celebrates a Historical Event",
+    "original_title": "Americans Less Sure Christmas Celebrates a Historical Event",
+    "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
+    "summary": "<p>Compared to 2021, a similar share of Americans today believe Christmas celebrates a historical event, but fewer strongly agree today. <br /><a class=\"more-link is-small m-t-md\" href=\"https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/\" rel=\"bookmark\">Read More</a></p>\n<p>The post <a href=\"https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/\">Americans Less Sure Christmas Celebrates a Historical Event</a> appeared first on <a href=\"https://research.lifeway.com\">Lifeway Research</a>.</p>",
     "full_content": "",
-    "published": "Tue, 08 Dec 2026 02:01:32 +0000",
-    "fetched_at": "2026-12-08T10:01:02.941256",
+    "published": "Tue, 08 Dec 2026 15:45:00 +0000",
+    "fetched_at": "2026-12-09T10:01:04.425195",
     "score": 7,
     "tags": [
-      "church life",
-      "data"
+      "data",
+      "culture"
     ],
-    "rewritten_title": "US Churches Close at Record Rates as Congregations Plan Exits",
-    "canonical_url": "https://roysreport.com/us-churches-closing-at-record-rates-congregations-choosing-a-good-death",
-    "importance": 7.75,
-    "depth": 5.0,
+    "rewritten_title": "Fewer Americans Strongly Believe Christmas Celebrates Historical Event",
+    "canonical_url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event",
+    "importance": 8.5,
+    "depth": 4.0,
     "personas": [
       "pastor",
       "professional"
     ],
-    "topic_cluster": "church_decline_closures",
+    "topic_cluster": "christmas_secularization",
     "perspective": "neutral",
     "scored_by": "claude",
     "base_score": 7.0,
     "base_importance": 7.0,
+    "base_depth": 4.0,
+    "final_score": 8.5,
+    "boosts": {
+      "recency": 1.5
+    },
+    "boost_total": 1.5,
+    "recency_boost": 1.5
+  },
+  {
+    "source_name": "Lifeway Research",
+    "source_category": "culture",
+    "source_type": "christian",
+    "independent": false,
+    "creates_voices": false,
+    "role": "primary",
+    "author": "Jana Magruder",
+    "title": "3 Things Gen Z Teaches Leaders About Discipling the Next Generation",
+    "original_title": "3 Things Gen Z Teaches Leaders About Discipling the Next Generation",
+    "url": "https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation/",
+    "summary": "<p>A recent Lifeway Research study shows what Gen Z would highlight from their experience to those discipling the next generation. <br /><a class=\"more-link is-small m-t-md\" href=\"https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation/\" rel=\"bookmark\">Read More</a></p>\n<p>The post <a href=\"https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation/\">3 Things Gen Z Teaches Leaders About Discipling the Next Generation</a> appeared first on <a href=\"https://research.lifeway.com\">Lifeway Research</a>.</p>",
+    "full_content": "",
+    "published": "Wed, 09 Dec 2026 07:44:00 +0000",
+    "fetched_at": "2026-12-09T10:01:04.425195",
+    "score": 6,
+    "tags": [
+      "data",
+      "church life"
+    ],
+    "rewritten_title": "What Gen Z Teaches About Discipling the Next Generation",
+    "canonical_url": "https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation",
+    "importance": 6.75,
+    "depth": 5.0,
+    "personas": [
+      "pastor",
+      "parent"
+    ],
+    "topic_cluster": "gen_z_discipleship",
+    "perspective": "neutral",
+    "scored_by": "claude",
+    "base_score": 6.0,
+    "base_importance": 6.0,
     "base_depth": 5.0,
-    "final_score": 7.75,
+    "final_score": 6.75,
     "boosts": {
       "recency": 1.5,
       "diversity_penalty": -0.75
@@ -42,100 +83,48 @@
     "recency_boost": 1.5
   },
   {
-    "source_name": "Ryan Burge",
-    "source_category": "culture",
-    "source_type": "christian",
-    "independent": true,
-    "creates_voices": true,
-    "highlight": "research",
-    "role": "primary",
-    "author": "Ryan Burge",
-    "title": "How Evangelical Are You?",
-    "original_title": "How Evangelical Are You?",
-    "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
-    "summary": "I built a 17-question scale to find out.",
-    "full_content": "<p><em>There&#8217;s an interactive quiz embedded at the bottom of this post. It&#8217;s only available to paid subscribers. If you want to upgrade to annual subscription for $48 for the year. You can do so with the button below.</em> </p><p class=\"button-wrapper\"><a class=\"button primary\" href=\"https://www.graphsaboutreligion.com/subscribe?coupon=290a94c5\"><span>20% off an annual subscription</span></a></p><p><em>Paid subscribers can expect a lot more of these types of interactive quizlets, dashboards, and maps in 2027.</em> </p><div><hr /></div><p><span>I talk to a lot of media folks during the course of a week. In fact, on some days, that&#8217;s basically all I do. There was a Friday in September when I took four calls from reporters at major outlets in the United States, and those conversations lasted over three hours in total. That&#8217;s the unseen part of my job, by the way. People often remark, &#8220;You seem to be in every news story I see about religion.&#8221; There&#8217;s a reason for that: </span><strong><span>I answer reporters&#8217; emails very quickly, and I&#8217;m almost always willing to talk to them at a moment&#8217;s notice.</span></strong></p><p><span>But there&#8217;s a hidden benefit to taking all these calls: they are tremendous fodder for newsletter ideas. Reporters often approach religion from an angle I don&#8217;t, and I find that really refreshing. Their way of thinking is similar to mine, but not identical. After some of those calls, I jot down a short sentence in my note-taking app so I can explore it later. This one simply read:<br /><br /></span><strong><span>&#8220;Am I really an evangelical?&#8221;</span></strong></p><p><span>A reporter asked me that a few months ago. It was funny that she thought I was the best person to answer it&#8212;I&#8217;m certainly not a theologian or a religious historian. But as she kept talking, I completely understood what she was trying to ask. </span><strong><span>She wanted to know if some of her beliefs and practices aligned with those who identify as evangelical Christians</span></strong><span>. And guess what? That&#8217;s absolutely a question I can answer.</span></p><p><span>Let me make this point clear: the definition of evangelical I am using here is based on </span><strong><span>self-identification</span></strong><span>. Survey respondents were asked, &#8220;Would you describe yourself as a born-again or evangelical Christian, or not?&#8221; I should clarify that this question was not asked of every respondent; it was only posed to those who identified as Protestant, Catholic, LDS, Orthodox Christian, Jehovah&#8217;s Witness, or Other Christian. So, I am going to show you both the share of the full sample who self-identified as evangelical and the share of the Christian subsample who answered in the affirmative.</span></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!WlaU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F712ce3ec-9a06-4040-9d1c-1490ff7cbe52_2048x1365.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"970\" src=\"https://substackcdn.com/image/fetch/$s_!WlaU!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F712ce3ec-9a06-4040-9d1c-1490ff7cbe52_2048x1365.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><strong><span>The first thing that becomes readily apparent here is that the share of younger adults who identify as evangelical is much lower than among their parents or grandparents</span></strong><span>. For the oldest age group, at least one-third say they are evangelical or born-again. However, there&#8217;s a clear inflection point when comparing those born in the 1970s versus the 1980s. Among the 1970s cohort, 31% identify as evangelical. For those born in the 1980s, that figure drops to just 25%, and it dips even further among the youngest cohorts down to 21%.</span></p><p><span>Now look at the blue bars in the graph above&#8212;the pattern is completely different. In fact, I&#8217;m not sure there&#8217;s a clear trend line in either direction. About half of Christians in every single birth cohort say they are born-again or evangelical. While it fluctuates slightly, it&#8217;s never more than a few percentage points away from 50%. </span><strong><span>Mathematically, this means the overall Christian share of the population is shrinking, but within that smaller group, the proportion identifying as evangelical remains roughly constant</span></strong><span>. Fascinating.</span></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!xJkQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32d0ff47-b33e-48a1-904c-94686c23c831_2048x1229.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"874\" src=\"https://substackcdn.com/image/fetch/$s_!xJkQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32d0ff47-b33e-48a1-904c-94686c23c831_2048x1229.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><span>Next, I looked at the data through a political lens to see if Democrats were more or less likely to identify as evangelical compared to Republicans. The blue dots represent only those respondents who were asked the evangelical identification question, and the results aren&#8217;t particularly surprising.</span></p><p><strong><span>Among Democrats who identify as Christian and were born in the 1950s, 39% say they are evangelical, compared to 40% among the youngest Christian Democrats.</span></strong><span> What about Republicans? The overall level of evangelical identification is higher than among Democrats, which aligns with our standard understanding of the &#8220;God Gap&#8221;&#8212;the difference is typically around fifteen percentage points. Again, the shift across birth decades is not dramatic; the percentage stays fairly anchor-bound around 55%, with most cohorts falling within a few points of that baseline.</span></p><p><span>The orange circles, however, represent the share of the full sample who self-identify as evangelical, and here we see significantly more movement. </span><strong><span>Among older Democrats, 22% identify as evangelical/born-again, but that percentage declines among younger cohorts, dropping to 14% among the youngest Democrats&#8212;an 8-point drop overall.</span></strong><span><br /><br />The Republican numbers are naturally higher. For Republicans born before 1950, 47% self-identify as evangelical. The more interesting story, however, is how rapidly those percentages decline among younger Republicans: for those born in 1990 or later, just one-third say they are evangelical&#8212;</span><strong><span>a decline of nearly 14 percentage points</span></strong><span>. The </span><a href=\"https://www.nytimes.com/2024/05/10/opinion/religion-republican-conservatives.html\"><span>post-Religious Right</span></a><span> may well be becoming an empirical reality.</span></p><p><span>Now one thing that confounds all of this is race, of course. Among Democrats who identify as Christians, a big share of them are people of color. As I have </span><a href=\"https://www.graphsaboutreligion.com/p/which-racial-group-is-the-most-religious\"><span>written about before</span></a><span>, African-Americans and Hispanics are noticeably more religious than their white counterparts. But do non-white Christians say that they are evangelical?</span></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!OTPL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9da88f7e-f332-4cdb-84ab-7433c0aee8dd_2048x1229.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"874\" src=\"https://substackcdn.com/image/fetch/$s_!OTPL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9da88f7e-f332-4cdb-84ab-7433c0aee8dd_2048x1229.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><span>For Black Americans, the answer is a resounding yes. Among Christians, Black Americans are the racial group most inclined to describe themselves as evangelical or born-again, and it isn&#8217;t particularly close. About two-thirds of middle-aged Black Christians identify as evangelical/born-again&#8212;15 to 20 percentage points higher than their white counterparts. </span><strong><span>Simply put, Black Christians are easily the most likely to identify as evangelical, which may come as a surprise to many people.</span></strong></p><p><span>For other racial groups, the picture is more mixed. Among white Christians, the percentage identifying as evangelical remains fairly stable across birth cohorts, almost always hovering between 45% and 50%. That trend holds for Hispanic Christians as well, although among the youngest cohort, the figure drops to 42%.</span></p><p><span>With that descriptive foundation laid, I want to return to the question that motivated this post: Am I an evangelical? Here is how I went about answering it:</span></p><ol><li><p><span>I restricted the sample to Christians in the Pew Religious Landscape Study (RLS) who answered the evangelical self-identification question. That yielded 22,345 respondents who indicated whether or not they describe themselves as born-again or evangelical.</span></p></li><li><p><span>I then selected 17 predictors to help explain who claims the label. Most were questions measuring religious beliefs and practices, but I also included key demographic and political variables: birth decade, race, gender, party identification, and political ideology.</span></p></li><li><p><span>Using these predictors and applying Pew&#8217;s survey weights, I built a statistical model to estimate each individual&#8217;s probability of identifying as evangelical. Rather than arbitrarily assigning point values (e.g., earning two points for church attendance or one point for identifying as a Republican), the model learned these relationships directly from the data. I then multiplied each predicted probability by ten, converting an 80% probability into a score of 8.</span></p></li><li><p><span>To evaluate model accuracy, I used a five-fold cross-validation approach. I split the sample into five roughly equal groups, trained the model on four of them, and predicted responses for the held-out fifth group. I repeated this process until every respondent received an out-of-sample prediction. The predictions aligned well with self-reported identities: among Christians scoring between 8 and 9, about 86% identified as evangelical or born-again.</span></p></li></ol><p><span>Here is how the evangelical score was distributed across the full sample compared to the Christian-only subsample:</span></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!H78w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F836402ec-db3f-4208-93da-5c83a6b1bd5b_2048x1229.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"874\" src=\"https://substackcdn.com/image/fetch/$s_!H78w!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F836402ec-db3f-4208-93da-5c83a6b1bd5b_2048x1229.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><strong><span>Unsurprisingly, nearly half of all Americans scored very low on the evangelical index.</span></strong><span> Most people do not regularly engage in practices common among evangelicals, such as attending church frequently or viewing the Bible as central to their faith. Naturally, a scale focused on a specifically Protestant framework will yield low scores for Jews, Muslims, atheists, and members of other traditions.</span></p><p><strong><span>What stood out to me was that Christians are spread almost evenly across the spectrum, with roughly 20% falling into each category.</span></strong><span> While I didn&#8217;t explicitly design the model to create equal quintiles&#8212;these scores represent fixed numeric ranges&#8212;the distribution underscores that evangelicalism is better understood as a continuum rather than a simple binary state. </span><strong><span>The core premise of this analysis is that a person can be &#8220;more evangelical&#8221; or &#8220;less evangelical&#8221; relative to someone else; it isn&#8217;t an all-or-nothing identity.</span></strong></p><p><span>Here is a quick look behind the scenes at a few variables that proved most predictive of an evangelical identity:</span></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!L0mt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa285dfb2-f4f2-4fcd-94a4-83d7a6bd1ea1_2048x1024.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"728\" src=\"https://substackcdn.com/image/fetch/$s_!L0mt!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa285dfb2-f4f2-4fcd-94a4-83d7a6bd1ea1_2048x1024.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><span>The positive coefficients at the top correspond to factors that increased the likelihood of self-identifying as evangelical. </span><strong><span>The single strongest predictor was holding a creationist view of human origins</span></strong><span>. Other significant positive factors included identifying as Black and believing in God with absolute certainty&#8212;findings that align logically with broader demographic and religious trends.</span></p><p><span>What factors predicted a lower likelihood of identifying as evangelical? </span><strong><span>The most decisive factor was a person&#8217;s view of the Bible.</span></strong><span> Across all variables in the model, attitude toward Scripture was by far the strongest negative indicator when moving away from traditional views.</span></p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!ELn9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f606d4c-4178-4d0e-92be-728160beb638_2048x1024.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"728\" src=\"https://substackcdn.com/image/fetch/$s_!ELn9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f606d4c-4178-4d0e-92be-728160beb638_2048x1024.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><span>Using &#8220;extremely important&#8221; as the baseline, shifting your response to &#8220;very important&#8221; lowers your predicted evangelical score by nearly 0.8 points on a 0&#8211;10 scale. Selecting &#8220;somewhat important&#8221; reduces it further by 1.4 points, while choosing &#8220;not too important&#8221; or &#8220;not at all important&#8221; leads to a drop of around 2 points. </span><strong><span>If this exercise makes one thing clear, it&#8217;s that evangelicals place a uniquely high priority on the importance of the Bible.</span></strong></p><p><span>As you might expect, I built an interactive quiz based on the 17 survey questions used to construct the scale.</span></p><h4><span>This quiz is only available to paid subscribers, but below is an example of what it looks like after you have completed the 17 question battery. </span></h4><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!4r20!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee218c16-0988-4541-a9f9-accac4c63c30_807x1084.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"1084\" src=\"https://substackcdn.com/image/fetch/$s_!4r20!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee218c16-0988-4541-a9f9-accac4c63c30_807x1084.png\" width=\"807\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><div class=\"subscription-widget-wrap-editor\"><div class=\"subscription-widget show-subscribe\"><div class=\"preamble\"><p class=\"cta-caption\">This post has bonus content for paid subscribers. Upgrade to get full access.</p></div><form class=\"subscription-widget-subscribe\"><input class=\"email-input\" name=\"email\" tabindex=\"-1\" type=\"email\" /><input class=\"button primary\" type=\"submit\" value=\"Upgrade\" /><div class=\"fake-input-wrapper\"><div class=\"fake-input\"></div><div class=\"fake-button\"></div></div></form></div></div><p><strong><span>Ultimately, asking &#8220;Are you an evangelical?&#8221; opens up a fascinating conversation, but the data suggests it&#8217;s best viewed as a spectrum&#8212;some people are simply more &#8220;evangelical-adjacent&#8221; than others.</span></strong></p><p><span>And now I wait for the comments from my evangelical friends about the theological and historical roots of evangelicalism and how it&#8217;s an &#8220;all or nothing&#8221; distinction. <br /><br />I am bracing for impact. </span></p><p><em><span>Code for this post can be </span><a href=\"https://gist.github.com/ryanburge/41802088e110c0b4f37089f280bda860\"><span>found here</span></a><span>.</span></em></p><div><hr /></div><p><em>Ryan P. Burge is a professor of practice at the <a href=\"https://rap.wustl.edu/\">Danforth Center on Religion and Politics</a> at Washington University.</em></p><div class=\"captioned-image-container\"><figure><div class=\"image-link image2\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"312\" src=\"https://substackcdn.com/image/fetch/$s_!SsQw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0a06359-62cb-4793-8eeb-f206b5d2cf3f_1456x312.webp\" width=\"1456\" /><div></div></div></div></figure></div><p></p>",
-    "published": "Mon, 07 Dec 2026 12:30:43 +0000",
-    "fetched_at": "2026-12-08T10:01:06.746769",
-    "score": 5,
-    "tags": [
-      "culture",
-      "data"
-    ],
-    "rewritten_title": "How Evangelical Are You?",
-    "canonical_url": "https://graphsaboutreligion.com/p/how-evangelical-are-you",
-    "importance": 7.0,
-    "depth": 5.0,
-    "personas": [
-      "professional",
-      "student"
-    ],
-    "topic_cluster": "unique",
-    "perspective": "neutral",
-    "scored_by": "claude",
-    "base_score": 5.0,
-    "base_importance": 5.0,
-    "base_depth": 5.0,
-    "final_score": 7.0,
-    "boosts": {
-      "recency": 1.5,
-      "frequency": 0.5
-    },
-    "boost_total": 2.0,
-    "frequency_boost": 0.75,
-    "source_posts_30d": 10,
-    "voice_score": 5,
-    "voice_rules": [
-      "BOOST_ISSUE_QUESTION"
-    ],
-    "recency_boost": 1.5,
-    "trending_boost": 1.0,
-    "rewrite_skipped": "KEEP_HIGHLIGHT"
-  },
-  {
     "source_name": "Pew Research",
     "source_category": "culture",
     "source_type": "christian",
     "independent": false,
     "creates_voices": false,
     "role": "primary",
-    "author": "Luxuan Wang and Sawyer Reed",
-    "title": "How Americans Use Search Engines to Get News",
-    "original_title": "How Americans Use Search Engines to Get News",
-    "url": "https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/",
-    "summary": "Seven-in-ten U.S. adults say they get news from Google or other search engines at least sometimes, often to learn more about a story or check whether it's true.",
+    "author": "Joanne Haner",
+    "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+    "original_title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+    "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+    "summary": "More than half of Americans who ever get news from AI chatbots say they encounter information that’s inaccurate at least sometimes (57%).",
     "full_content": "",
-    "published": "Mon, 07 Dec 2026 17:50:40 +0000",
-    "fetched_at": "2026-12-08T10:01:06.881541",
+    "published": "Mon, 07 Dec 2026 17:52:31 +0000",
+    "fetched_at": "2026-12-09T10:01:04.760160",
     "score": 4,
     "tags": [
-      "culture",
-      "data"
+      "data",
+      "culture"
     ],
-    "rewritten_title": "How Americans Use Search Engines for News",
-    "canonical_url": "https://pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news",
-    "importance": 6.0,
+    "rewritten_title": "AI Chatbots Deliver Inaccurate News to Majority of Users",
+    "canonical_url": "https://pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025",
+    "importance": 3.75,
     "depth": 2.0,
     "personas": [
       "professional"
     ],
-    "topic_cluster": "news_consumption_search",
-    "perspective": "news",
+    "topic_cluster": "ai_information",
+    "perspective": "neutral",
     "scored_by": "claude",
     "base_score": 4.0,
     "base_importance": 4.0,
     "base_depth": 2.0,
-    "final_score": 6.0,
+    "final_score": 3.75,
     "boosts": {
-      "recency": 1.5,
-      "voice": 0.5
+      "recency": 0.75,
+      "voice": -1.0
     },
-    "boost_total": 2.0,
-    "voice_score": 5,
+    "boost_total": 0.75,
+    "voice_score": -10,
     "voice_rules": [
-      "BOOST_ISSUE_QUESTION"
+      "DEMOTE_LENGTH"
     ],
-    "recency_boost": 1.5,
-    "rewrite_retried": "REWRITE_CHANGES_MODALITY"
+    "recency_boost": 0.75
   }
 ]

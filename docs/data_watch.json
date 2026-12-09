@@ -263,16 +263,28 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation": {
+      "date": "2026-12-09",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
+    },
+    "https://pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025": {
+      "date": "2026-12-09",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
+    },
+    "https://pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics": {
+      "date": "2026-12-09",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
     }
   },
   "fresh": {
     "politics-and-the-church": [
-      {
-        "date": "2026-11-08",
-        "title": "A First Look at Polling Performance in 2026",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/06/a-first-look-at-polling-performance-in-2026/",
-        "source": "Pew Research"
-      },
       {
         "date": "2026-11-12",
         "title": "Pastoring after the midterm elections",
@@ -319,6 +331,12 @@
         "date": "2026-12-05",
         "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
         "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
+        "source": "Pew Research"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
+        "url": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
         "source": "Pew Research"
       }
     ],
@@ -438,15 +456,15 @@
     ],
     "discipleship": [
       {
-        "date": "2026-11-08",
-        "title": "2026 Christmas Gift Guide: Save on Resources for Everyone",
-        "url": "https://feeds.ligonier.org/~/972439013/0/ligonierministriesblog",
-        "source": "Ligonier Ministries"
-      },
-      {
         "date": "2026-11-20",
         "title": "New Insights Report Helps Churches Connect Evangelism and Discipleship",
         "url": "https://research.lifeway.com/2026/11/19/new-insights-report-helps-churches-connect-evangelism-and-discipleship/",
+        "source": "Lifeway Research"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "3 Things Gen Z Teaches Leaders About Discipling the Next Generation",
+        "url": "https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation/",
         "source": "Lifeway Research"
       }
     ],
@@ -510,14 +528,6 @@
         "source": "ERLC"
       }
     ],
-    "preaching": [
-      {
-        "date": "2026-11-08",
-        "title": "Preaching in Paragraphs",
-        "url": "https://reformation21.org/preaching-in-paragraphs/",
-        "source": "Reformation21"
-      }
-    ],
     "technology-and-discipleship": [
       {
         "date": "2026-11-12",
@@ -547,6 +557,12 @@
         "date": "2026-12-08",
         "title": "Americans Increasingly Say They See AI Summaries in Search Results",
         "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+        "source": "Pew Research"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
         "source": "Pew Research"
       }
     ],
@@ -621,6 +637,12 @@
         "date": "2026-12-08",
         "title": "Americans Increasingly Say They See AI Summaries in Search Results",
         "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+        "source": "Pew Research"
+      },
+      {
+        "date": "2026-12-09",
+        "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
         "source": "Pew Research"
       }
     ],
@@ -814,32 +836,77 @@
       }
     ]
   },
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "last_run": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "stories": [
       {
-        "title": "How Evangelical Are You?",
-        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
-        "source": "Ryan Burge",
+        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
+        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
           "data_tag": true
         },
+        "topics": [],
+        "trend": 9.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "3 Things Gen Z Teaches Leaders About Discipling the Next Generation",
+        "url": "https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [
+            "research",
+            "study"
+          ],
+          "data_tag": true
+        },
         "topics": [
-          "evangelicalism"
+          "discipleship"
         ],
-        "trend": 8.0,
+        "trend": 7.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "verified 45% (Ryan Burge, ask-first) for evangelicalism",
-          "verified 86% (Ryan Burge, ask-first) for evangelicalism"
+          "no verifiable figure on the page: link only"
+        ]
+      },
+      {
+        "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
+        "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "biblical-literacy"
+        ],
+        "trend": 7.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-07 (0 verified figure(s))"
         ]
       },
       {
@@ -850,14 +917,58 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "Seven-in-ten"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": true
         },
         "topics": [],
         "trend": 7.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "57%"
+          ],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [
+          "technology-and-discipleship",
+          "artificial-intelligence"
+        ],
+        "trend": 4.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
+        ]
+      },
+      {
+        "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
+        "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+        "source": "The Guardian",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "survey"
+          ],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 4.6,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -892,9 +1003,7 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "77%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": false
         },
@@ -907,7 +1016,7 @@
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
+          "page already checked on 2026-12-08 (0 verified figure(s))"
         ]
       },
       {
@@ -933,8 +1042,31 @@
         ]
       },
       {
-        "title": "We Will Never See a 10 Million Member Denomination Again",
-        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+        "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
+        "url": "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [
+          "politics-and-the-church"
+        ],
+        "trend": 3.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
+        ]
+      },
+      {
+        "title": "How Evangelical Are You?",
+        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
         "source": "Ryan Burge",
         "signals": {
           "publishers": [
@@ -944,35 +1076,15 @@
           "words": [],
           "data_tag": true
         },
-        "topics": [],
+        "topics": [
+          "evangelicalism"
+        ],
         "trend": 3.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
-        "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "politics-and-the-church"
-        ],
-        "trend": 2.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
           "linked in Fresh From the Digest",
-          "page already checked on 2026-12-05 (0 verified figure(s))"
+          "page already checked on 2026-12-08 (2 verified figure(s))"
         ]
       },
       {
@@ -1063,6 +1175,26 @@
         ]
       },
       {
+        "title": "We Will Never See a 10 Million Member Denomination Again",
+        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "Acknowledgments",
         "url": "https://www.pewresearch.org/religion/2026/12/03/holidays-acknowledgments/",
         "source": "Pew Research",
@@ -1121,40 +1253,10 @@
         "actions": [
           "no topic page matched"
         ]
-      },
-      {
-        "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
-        "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "biblical-literacy",
-          "biblical-inerrancy"
-        ],
-        "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-07 (0 verified figure(s))"
-        ]
       }
     ],
-    "pages": [
-      {
-        "slug": "evangelicalism",
-        "kind": "latest-figures",
-        "note": "Latest Figures block refreshed (5 figures); dates bumped"
-      }
-    ],
-    "fetched": 2,
-    "hits": 15
+    "pages": [],
+    "fetched": 3,
+    "hits": 19
   }
 }

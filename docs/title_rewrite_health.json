@@ -1,17 +1,18 @@
 {
-  "run_at": "2026-12-08T10:06:49Z",
-  "sent": 116,
+  "run_at": "2026-12-09T10:06:34Z",
+  "sent": 119,
   "skipped": 20,
-  "accepted": 94,
-  "rejected": 22,
+  "accepted": 99,
+  "rejected": 20,
   "errors": 0,
-  "retried": 7,
-  "retry_accepted": 6,
+  "retried": 11,
+  "retry_accepted": 10,
   "rejected_by_reason": {
     "DEMOTE_ALL_CAPS": 1,
     "DEMOTE_CLAIMLESS_SHORT": 6,
-    "META_REPLY": 15
+    "HARD_REJECT_PROMO": 1,
+    "META_REPLY": 12
   },
-  "accepted_rate": 0.81,
+  "accepted_rate": 0.832,
   "warn_below": 0.6
 }

@@ -1,83 +1,5 @@
 {
  "entries": {
-  "https://livingarchivenewsletter.substack.com/p/the-wedding-that-never-was": {
-   "url": "https://livingarchivenewsletter.substack.com/p/the-wedding-that-never-was",
-   "canonical_url": "https://livingarchivenewsletter.substack.com/p/the-wedding-that-never-was",
-   "anchor": "The Wedding That Never Was",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-1-2026/",
-   "found_on": "2026-12-01",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-01",
-   "title": "The Wedding That Never Was",
-   "source_name": "Catherine Mackenzie"
-  },
-  "https://mereorthodoxy.com/megachurches-accidental-episcopalians": {
-   "url": "https://mereorthodoxy.com/megachurches-accidental-episcopalians/",
-   "canonical_url": "https://mereorthodoxy.com/megachurches-accidental-episcopalians",
-   "anchor": "How Independent Megachurches Become Accidental Episcopalians",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-1-2026/",
-   "found_on": "2026-12-01",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-01",
-   "title": "How Independent Megachurches Become Accidental Episcopalians",
-   "source_name": "Mere Orthodoxy"
-  },
-  "https://jvfesko.com/blog/2026/11/30/four-frightening-words": {
-   "url": "https://www.jvfesko.com/blog/2026/11/30/four-frightening-words",
-   "canonical_url": "https://jvfesko.com/blog/2026/11/30/four-frightening-words",
-   "anchor": "Four Frightening Words",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-1-2026/",
-   "found_on": "2026-12-01",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-01",
-   "title": "Four Frightening Words",
-   "source_name": "Reformed Theology"
-  },
-  "https://piercetaylorhibbs.substack.com/p/is-your-theology-good": {
-   "url": "https://piercetaylorhibbs.substack.com/p/is-your-theology-good",
-   "canonical_url": "https://piercetaylorhibbs.substack.com/p/is-your-theology-good",
-   "anchor": "Is Your Theology Good?",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-1-2026/",
-   "found_on": "2026-12-01",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-01",
-   "title": "Is Your Theology Good?",
-   "source_name": "Pierce Taylor Hibbs"
-  },
-  "https://thoughtsworththinking.substack.com/p/home-going-near-the-holidays": {
-   "url": "https://thoughtsworththinking.substack.com/p/home-going-near-the-holidays",
-   "canonical_url": "https://thoughtsworththinking.substack.com/p/home-going-near-the-holidays",
-   "anchor": "Home-Going Near the Holidays",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-1-2026/",
-   "found_on": "2026-12-01",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-01",
-   "title": "Home-Going Near the Holidays",
-   "source_name": "Andy Stearns"
-  },
-  "https://afterprogress.substack.com/p/on-the-givenness-of-being-human": {
-   "url": "https://afterprogress.substack.com/p/on-the-givenness-of-being-human",
-   "canonical_url": "https://afterprogress.substack.com/p/on-the-givenness-of-being-human",
-   "anchor": "On the Givenness of Being Human",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-1-2026/",
-   "found_on": "2026-12-01",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-01",
-   "title": "On The Givenness of Being Human",
-   "source_name": "E.J. LaRow"
-  },
   "https://zakmellgren.substack.com/p/a-friendly-reminder-that-we-invented": {
    "url": "https://zakmellgren.substack.com/p/a-friendly-reminder-that-we-invented",
    "canonical_url": "https://zakmellgren.substack.com/p/a-friendly-reminder-that-we-invented",
@@ -398,8 +320,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
    "found_on": "2026-12-08",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "no title"
   },
   "https://andrewosenga.substack.com/p/the-hardest-thing-is-the-success": {
@@ -409,8 +331,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
    "found_on": "2026-12-08",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
   },
   "https://shelbyray546941.substack.com/p/i-may-become-the-most-repeatedly": {
@@ -420,8 +342,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
    "found_on": "2026-12-08",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
   },
   "https://rethinkingfertility.substack.com/p/rescue-or-surrogacy-why-pro-lifers": {
@@ -431,8 +353,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
    "found_on": "2026-12-08",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
   },
   "https://forthegospel.org/read/the-elder-you-wish-you-never-appointed": {
@@ -447,7 +369,59 @@
    "graduated_on": "2026-12-08",
    "title": "The Elder You Wish You Never Appointed",
    "source_name": "For the Gospel"
+  },
+  "https://practicalshepherding.com/articles/lessons-learned-watching-a-high-profile-pastor-fall": {
+   "url": "https://practicalshepherding.com/articles/lessons-learned-watching-a-high-profile-pastor-fall",
+   "canonical_url": "https://practicalshepherding.com/articles/lessons-learned-watching-a-high-profile-pastor-fall",
+   "anchor": "Lessons Learned Watching a High-Profile Pastor Fall",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-9-2026/",
+   "found_on": "2026-12-09",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-09",
+   "title": "Lessons Learned Watching a High-Profile Pastor Fall",
+   "source_name": "Practical Shepherding"
+  },
+  "https://worshipmatters.com/2026/12/08/what-my-wifes-death-taught-me-about-living": {
+   "url": "https://worshipmatters.com/2026/12/08/what-my-wifes-death-taught-me-about-living/",
+   "canonical_url": "https://worshipmatters.com/2026/12/08/what-my-wifes-death-taught-me-about-living",
+   "anchor": "What My Wife’s Death Taught Me About Living",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-9-2026/",
+   "found_on": "2026-12-09",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-09",
+   "title": "What My Wife's Death Taught Me About Living",
+   "source_name": "Worship Matters"
+  },
+  "https://desiringgod.org/interviews/is-sex-dirty": {
+   "url": "https://www.desiringgod.org/interviews/is-sex-dirty",
+   "canonical_url": "https://desiringgod.org/interviews/is-sex-dirty",
+   "anchor": "Is Sex Dirty?",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-9-2026/",
+   "found_on": "2026-12-09",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-09",
+   "title": "Is Sex Dirty?",
+   "source_name": "Desiring God"
+  },
+  "https://wyattgraham.com/p/exercise-is-to-the-body-what-thinking": {
+   "url": "https://www.wyattgraham.com/p/exercise-is-to-the-body-what-thinking",
+   "canonical_url": "https://wyattgraham.com/p/exercise-is-to-the-body-what-thinking",
+   "anchor": "Exercise Is to the Body What Thinking Is to the Mind",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-9-2026/",
+   "found_on": "2026-12-09",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-09",
+   "title": "Exercise Is to the Body What Thinking Is to the Mind",
+   "source_name": "Wyatt Graham"
   }
  },
- "updated": "2026-12-08T10:01:37+00:00"
+ "updated": "2026-12-09T10:01:15+00:00"
 }
