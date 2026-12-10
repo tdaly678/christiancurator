@@ -244,7 +244,7 @@ def test_retry_fixes_a_question_turned_statement(monkeypatch, capsys):
     assert "turned a question into a statement" in prompts[1]
     assert "Christians Are Called to Generous Giving" in prompts[1]
     assert prompts[1].startswith(prompts[0])          # same rules, plus the reason
-    assert stats == {"sent": 1, "skipped": 0, "accepted": 1, "rejected": 0, "errors": 0,
+    assert stats == {"sent": 1, "skipped": 0, "accepted": 1, "unchanged": 0, "rejected": 0, "errors": 0,
                      "retried": 1, "retry_accepted": 1, "rejected_by_reason": {}}
     out = capsys.readouterr().out
     assert "Rewrite rejected, retrying (REWRITE_CHANGES_MODALITY)" in out
@@ -414,18 +414,21 @@ def test_plausible_rewrites_stay_above_the_warning_line(monkeypatch, capsys, tmp
     out = capsys.readouterr().out
 
     report = json.loads(path.read_text())
-    assert set(report) == {"run_at", "sent", "skipped", "accepted", "rejected", "errors",
+    assert set(report) == {"run_at", "sent", "skipped", "accepted", "unchanged", "rejected", "errors",
                            "retried", "retry_accepted", "rejected_by_reason",
                            "accepted_rate", "warn_below"}
     assert report["sent"] == 20 and report["errors"] == 0
-    assert report["accepted"] + report["rejected"] + report["errors"] == report["sent"]
+    assert (report["accepted"] + report["unchanged"] + report["rejected"] + report["errors"]
+            == report["sent"])
     assert report["accepted_rate"] == report["accepted"] / report["sent"]
     assert report["accepted_rate"] > tr.WARN_ACCEPTED_RATE
-    # Stronger than the warning line: every plausible rewrite here is accepted.
-    assert report["accepted"] == 20, report
+    # Stronger than the warning line: every plausible rewrite here passes. One
+    # reply repeats the publisher title, which counts as unchanged, not as a
+    # rewrite (Dec 10 2026).
+    assert report["accepted"] == 19 and report["unchanged"] == 1, report
     assert report["warn_below"] == tr.WARN_ACCEPTED_RATE == 0.60
     assert "::warning" not in out
-    assert "Title rewrites: 20 sent, 0 skipped, 20 accepted, 0 rejected, 0 errors, 0 retried" in out
+    assert "Title rewrites: 20 sent, 0 skipped, 19 accepted, 1 unchanged, 0 rejected, 0 errors, 0 retried" in out
     assert [a["rewritten_title"] for a in out_articles] == [c for c, _ in FIXTURE]
 
 
@@ -445,8 +448,10 @@ def test_collapse_emits_a_warning_and_is_recorded(monkeypatch, capsys, tmp_path)
     warnings = [line for line in out.splitlines() if line.startswith("::warning")]
     assert len(warnings) == 1
     assert "Only 0 of 20 title rewrites were accepted" in warnings[0]
-    # The fallback is the cleaned publisher title, and each row says why.
-    assert all(a["rewritten_title"] == a["title"] and a["rewrite_rejected"] for a in arts)
+    # The fallback is the cleaned publisher title (in Title Case when the
+    # publisher used sentence case, Dec 10 2026), and each row says why.
+    assert all(a["rewritten_title"].lower() == a["title"].lower() and a["rewrite_rejected"]
+               for a in arts)
     # Every final rejection is logged: one line each, plus one per retry.
     assert out.count("Rewrite rejected (") == 20
     assert out.count("Rewrite rejected, retrying (") == 20

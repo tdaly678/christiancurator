@@ -123,6 +123,9 @@ def history_row(a: dict, day: str) -> dict:
         # Why the front page shows the publisher's title and not a rewrite
         # (Dec 5 2026): a fact or voice guard reason from title_rewriter.
         **({"rewrite_rejected": a["rewrite_rejected"]} if a.get("rewrite_rejected") else {}),
+        # How the shown title came about (Dec 10 2026): accepted, unchanged,
+        # kept, rejected, error or no_summary (curator/title_health.py).
+        **({"rewrite_status": a["rewrite_status"]} if a.get("rewrite_status") else {}),
         "boosts": a.get("boosts", {}),
         "scored_by": a.get("scored_by", "unknown"),
         "clicks": 0,  # filled from GA4 by scripts/fetch_click_counts.py

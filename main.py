@@ -44,7 +44,8 @@ from curator.ai_health import write_report as write_ai_health_report
 from output import (OUTPUT_JSON_PATH, write_output, save_yesterday, load_yesterday, load_shown_urls,
                     load_yesterday_shown, save_article_history)
 from frontend import render_html, update_research_articles
-from frontend.layout import outbound_articles
+from frontend.layout import outbound_articles, HOMEPAGE_PER_SECTION
+from curator.title_health import add_visible, visible_summary_line, visible_title_health
 
 
 def already_ran_today() -> bool:
@@ -164,6 +165,16 @@ def main():
         save_article_history(outbound_articles(layout))
     else:
         print("  (no layout returned; article history not updated)")
+    # What the reader sees first: how many of the lead, subleads and top board
+    # headlines show a rewrite. Stored under "visible" in the rewrite health
+    # file; scripts/check_title_health.py warns on it after the commit.
+    if REWRITE_TITLES_ENABLED and layout:
+        try:
+            visible = visible_title_health(layout, HOMEPAGE_PER_SECTION)
+            print(visible_summary_line(visible))
+            add_visible(REWRITE_HEALTH_PATH, visible)
+        except Exception as e:
+            print(f"  (visible headline health skipped: {type(e).__name__}: {e})")
     # The Debate: candidates, proposals and every rejection with its reason,
     # in the log and the job summary. Never blocks the run.
     try:

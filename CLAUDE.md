@@ -341,6 +341,31 @@ lanes, research) is logged to history with url + canonical_url, one row per arti
   `RETRY_REASONS` (one retry, then the cleaned publisher title) and in `rejected_by_reason`. The fact guards are
   unchanged and run first; a rewrite that adds should or must is still rejected, and the retry now says to drop
   the word, never to add a credit. Tests: `tests/test_title_rewriter_attribution.py`.
+- Visible headlines (Tom, Dec 10 2026: rewriting "broke again"): it had not. The rewriter accepted 81% of sent
+  titles that morning, but the Lead was the raw publisher label "On Passing Through" (its rewrite was rejected
+  `DEMOTE_CLAIMLESS_SHORT` and the fallback still won the Lead) and the first sublead was a sentence case question.
+  It recurred because the Dec 5 and Dec 6 fixes measured the rewriter's accepted share of sent titles, and the lead
+  gate read the publisher title, checked before the rewrite. Nothing looked at the slots the reader judges by, so
+  the top of the page looked rewritten only when the right kind of article won the Lead. Now
+  `curator/title_health.py` (no API client) holds the rule and the metric. `lead_title_problem(article)` judges the
+  displayed title (`rewritten_title or title`): a rejected rewrite's fallback label (`META_REPLY`,
+  `DEMOTE_CLAIMLESS_SHORT`), a fallback that fails the voice gate, a numbered, dated, newsletter or claimless
+  title stays out of the Lead and subleads (`lead_block_eligible()`; `is_claimless()` reads the shown title too)
+  and sits below the other headlines of its board column. Nothing is removed from the page. In the rewriter: a
+  claimless rewrite gets the one retry ("state what the piece claims, with a verb"), `display_title()` strips a
+  leading serial number ("800. "), every title shown without a rewrite goes through `headline_case()` (a sentence
+  case title becomes Title Case, capitals only), a refusal is matched by whole words ("AI Cannot Replace ..." was
+  being read as "i cannot"), and a reply equal to the publisher title counts as `unchanged`, not `accepted`
+  (so `accepted_rate` reads a few points lower than before Dec 10). Each article and history row carries
+  `rewrite_status` (accepted, unchanged, kept, rejected, error, no_summary). `main.py` prints one "Visible
+  headlines" line and stores the counts under `visible` in `docs/title_rewrite_health.json` (lead, subleads and
+  the first 5 of each board column: rewritten, kept, unchanged, fallback, raw, `ok_share`, `lead_is_fallback`,
+  `not_rewritten`). `scripts/check_title_health.py` runs after the commit ("Fail run if title rewriting stalled")
+  and fails the job when the health file is missing or not from this run, nothing was sent, `accepted_rate` is
+  under `FAIL_ACCEPTED_RATE` (0.60), or calls failed and none was accepted; it only warns when the Lead is a raw
+  fallback or under `WARN_VISIBLE_OK_SHARE` (0.50) of the visible slots show a rewrite or a kept title.
+  Questions, podcasts and highlighted sources still keep the publisher title by design. Tests:
+  `tests/test_visible_title_health.py`.
 - `article_history.json` rows now also carry `importance`, `depth`, `base_importance`, `base_depth`, `canonical_url`.
   Rows before 2026-10-31 are single-axis; do not mix them with two-axis rows when tuning.
 

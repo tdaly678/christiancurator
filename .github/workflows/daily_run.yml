@@ -264,6 +264,17 @@ jobs:
         if: always()
         run: python3 scripts/check_feed_health.py
 
+      - name: Fail run if title rewriting stalled
+        # After the commit, so the site still publishes. Exits 1 (GitHub emails
+        # the owner) when docs/title_rewrite_health.json is missing or not from
+        # this run, nothing was sent, or under 60% of sent rewrites were
+        # accepted. Warns only when the Lead or most of the visible headlines
+        # show a raw publisher title (curator/title_health.py, Dec 10 2026).
+        if: always()
+        env:
+          CC_REWRITE_TITLES: '1'
+        run: python3 scripts/check_title_health.py
+
       - name: Fail run if AI steps degraded
         # Runs last so the site is already committed. A non-zero exit here marks
         # the run failed and triggers GitHub's failure email, instead of the

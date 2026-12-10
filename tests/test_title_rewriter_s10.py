@@ -156,4 +156,4 @@ def test_run_summary_line(monkeypatch, capsys):
     ]
     tr.rewrite_titles(arts, enabled=True)
     out = capsys.readouterr().out
-    assert ("Title rewrites: 2 sent, 2 skipped, 1 accepted, 1 rejected, 0 errors") in out
+    assert ("Title rewrites: 2 sent, 2 skipped, 1 accepted, 0 unchanged, 1 rejected, 0 errors") in out
