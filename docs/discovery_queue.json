@@ -1,66 +1,5 @@
 {
  "entries": {
-  "https://zakmellgren.substack.com/p/a-friendly-reminder-that-we-invented": {
-   "url": "https://zakmellgren.substack.com/p/a-friendly-reminder-that-we-invented",
-   "canonical_url": "https://zakmellgren.substack.com/p/a-friendly-reminder-that-we-invented",
-   "anchor": "A Friendly Reminder That We Invented Christmas",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-2-2026/",
-   "found_on": "2026-12-02",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://yourmomhasablog.com/2026/11/30/consider-the-christmas-slowdown": {
-   "url": "https://yourmomhasablog.com/2026/11/30/consider-the-christmas-slowdown/",
-   "canonical_url": "https://yourmomhasablog.com/2026/11/30/consider-the-christmas-slowdown",
-   "anchor": "Consider the Christmas Slowdown",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-2-2026/",
-   "found_on": "2026-12-02",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-02",
-   "title": "Consider the Christmas Slowdown",
-   "source_name": "Your Mom Has A Blog"
-  },
-  "https://andreasanborn.com/2026/11/30/dear-young-influencer": {
-   "url": "https://andreasanborn.com/2026/11/30/dear-young-influencer/",
-   "canonical_url": "https://andreasanborn.com/2026/11/30/dear-young-influencer",
-   "anchor": "Dear Young Influencer",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-2-2026/",
-   "found_on": "2026-12-02",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-02",
-   "title": "Dear Young Influencer",
-   "source_name": "Andrea Sanborn"
-  },
-  "https://thedisciplemakingparent.com/is-your-teen-building-on-the-rock-or-on-the-sand": {
-   "url": "https://www.thedisciplemakingparent.com/is-your-teen-building-on-the-rock-or-on-the-sand/",
-   "canonical_url": "https://thedisciplemakingparent.com/is-your-teen-building-on-the-rock-or-on-the-sand",
-   "anchor": "Is Your Teen Building on the Rock or on the Sand?",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-2-2026/",
-   "found_on": "2026-12-02",
-   "status": "failed",
-   "attempts": 2,
-   "error": "ConnectionError"
-  },
-  "https://biblicalpreaching.net/2026/12/01/let-me-stop-you-there": {
-   "url": "https://biblicalpreaching.net/2026/12/01/let-me-stop-you-there/",
-   "canonical_url": "https://biblicalpreaching.net/2026/12/01/let-me-stop-you-there",
-   "anchor": "Let Me Stop You There",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-2-2026/",
-   "found_on": "2026-12-02",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-02",
-   "title": "Let Me Stop You There",
-   "source_name": "Biblical Preaching"
-  },
   "https://desiringgod.org/articles/apocryphal-gospels-always-sell": {
    "url": "https://www.desiringgod.org/articles/apocryphal-gospels-always-sell",
    "canonical_url": "https://desiringgod.org/articles/apocryphal-gospels-always-sell",
@@ -421,7 +360,68 @@
    "graduated_on": "2026-12-09",
    "title": "Exercise Is to the Body What Thinking Is to the Mind",
    "source_name": "Wyatt Graham"
+  },
+  "https://billmounce.com/my-story": {
+   "url": "https://billmounce.com/my-story",
+   "canonical_url": "https://billmounce.com/my-story",
+   "anchor": "Bill Mounce’s Story",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
+   "found_on": "2026-12-10",
+   "status": "pending",
+   "attempts": 1,
+   "error": "no title"
+  },
+  "https://gracebc.ca/blog/2026/12/9/what-changes-when-you-pray-with-your-spouse": {
+   "url": "https://www.gracebc.ca/blog/2026/12/9/what-changes-when-you-pray-with-your-spouse",
+   "canonical_url": "https://gracebc.ca/blog/2026/12/9/what-changes-when-you-pray-with-your-spouse",
+   "anchor": "What Changes When You Pray With Your Spouse",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
+   "found_on": "2026-12-10",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-10",
+   "title": "What Changes When You Pray With Your Spouse",
+   "source_name": "Grace Baptist Church"
+  },
+  "https://desiringgod.org/articles/six-dangerous-myths-about-disability": {
+   "url": "https://www.desiringgod.org/articles/six-dangerous-myths-about-disability",
+   "canonical_url": "https://desiringgod.org/articles/six-dangerous-myths-about-disability",
+   "anchor": "Six Dangerous Myths About Disability",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
+   "found_on": "2026-12-10",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-10",
+   "title": "Six Dangerous Myths About Disability",
+   "source_name": "Desiring God"
+  },
+  "https://wng.org/opinions/avoiding-the-super-apologist-trap-1796794318": {
+   "url": "https://wng.org/opinions/avoiding-the-super-apologist-trap-1796794318",
+   "canonical_url": "https://wng.org/opinions/avoiding-the-super-apologist-trap-1796794318",
+   "anchor": "Avoiding the “Super-Apologist” Trap",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
+   "found_on": "2026-12-10",
+   "status": "pending",
+   "attempts": 1,
+   "error": "HTTP 405"
+  },
+  "https://caseymccall.com/p/on-passing-through": {
+   "url": "https://www.caseymccall.com/p/on-passing-through",
+   "canonical_url": "https://caseymccall.com/p/on-passing-through",
+   "anchor": "On Passing Through",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
+   "found_on": "2026-12-10",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-10",
+   "title": "On Passing Through",
+   "source_name": "caseymccall.com"
   }
  },
- "updated": "2026-12-09T10:01:15+00:00"
+ "updated": "2026-12-10T10:01:39+00:00"
 }
