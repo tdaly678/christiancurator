@@ -48,12 +48,14 @@ from urllib.parse import urlsplit
 from curator.clusters import build_story_clusters
 from curator.dedup import canonical_url
 from curator.editorial import board_sort_key, content_kind, is_news_report, rank_lead_pool
-from curator.headline_voice import headline_has_claim, is_claimless_short, is_dated_briefing
+from curator.headline_voice import (headline_has_claim, is_claimless_short, is_dated_briefing,
+                                    shown_headline)
 from curator.highlight import age_days, needs_featured_slot
 from curator.lanes import (drop_pinned_duplicates, pinned_video, select_watch_and_listen,
                            select_worth_your_time)
 from curator.media_kind import looks_like_audio_video
 from curator.mission import is_off_mission
+from curator.title_health import lead_title_problem
 from frontend.text import clean_copy, first_sentence
 
 SUBLEAD_COUNT = 3
@@ -177,12 +179,23 @@ def format_duration(seconds) -> str:
 
 
 def is_claimless(a: dict) -> bool:
-    return is_claimless_short(a.get("title") or "")
+    """A claimless label, judged on the title the reader sees (Dec 10 2026).
+
+    Until then this read the publisher title, checked before the rewrite: a
+    label that Claude turned into a claim stayed barred, and a fallback label
+    the rule did not catch on its own ("On Passing Through") took the Lead.
+    """
+    return is_claimless_short(shown_headline(a))
 
 
 def lead_block_eligible(a: dict) -> bool:
-    """May sit in the lead or a sublead (and so in the email's Lead section)."""
-    return not a.get("shown_yesterday") and not is_claimless(a) and headline_has_claim(a)
+    """May sit in the lead or a sublead (and so in the email's Lead section).
+
+    The shown title must hold up: a rejected rewrite's fallback label, a
+    numbered, dated or newsletter title is board fill only
+    (curator.title_health.lead_title_problem)."""
+    return (not a.get("shown_yesterday") and not is_claimless(a) and headline_has_claim(a)
+            and not lead_title_problem(a))
 
 
 def email_eligible(a: dict) -> bool:
@@ -441,6 +454,13 @@ def build_homepage_layout(articles: list[dict], pairings: list[dict] | None = No
             per_source[src_key] = per_source.get(src_key, 0) + 1
             placed.add(a["url"])
 
+    # The homepage prints only the first HOMEPAGE_PER_SECTION of each column.
+    # A title that could not sit in the lead block (a fallback label, a
+    # numbered or newsletter title) moves below the column's other headlines,
+    # still above sunk scandal and off-mission items. Nothing is removed.
+    for key in columns:
+        columns[key].sort(key=lambda a: board_sort_key(a, unclustered)[:2]
+                          + (lead_title_problem(a) is not None,))
     board = [{"key": key, "label": label, "articles": columns[key]} for key, label in BOARD_COLUMNS]
     # Keep sibling lines only on placed stories, and never repeat a URL that
     # has its own slot (a debate side, say).

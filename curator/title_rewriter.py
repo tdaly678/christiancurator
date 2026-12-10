@@ -59,6 +59,21 @@ guide, curator/data/realclear_voice.md (the PROMPT-RULES and PROMPT-EXAMPLES
 blocks), and attribution_scaffold_rejection() rejects the scaffolding with
 REWRITE_ATTRIBUTION_SCAFFOLD, which gets the one retry like the fact guards.
 No fact guard changed.
+
+Dec 10 2026: the rewriter was healthy (81% of sent accepted) but the Lead was a
+raw publisher label, because every fallback path may show one and nothing
+looked at the visible slots (curator/title_health.py has the full account).
+In this module, with every guard rule kept:
+  - a rewrite rejected as a claimless label (DEMOTE_CLAIMLESS_SHORT) gets the
+    one retry, with the instruction to state the claim with a verb
+  - every title shown without a rewrite goes through headline_case(), so a
+    sentence case question is shown in Title Case; display_title() also
+    strips a leading serial number ("800. ")
+  - a refusal is recognized by whole words: "AI Cannot Replace ..." used to
+    match the refusal phrase "i cannot" and was thrown away as a META_REPLY
+  - a reply equal to the publisher title is counted as "unchanged", not
+    "accepted", and each article carries rewrite_status (accepted, unchanged,
+    kept, rejected, error, no_summary) for the visible health counts
 """
 
 import json
@@ -74,8 +89,8 @@ from dotenv import load_dotenv
 from curator.ai_health import record_failure
 from curator.common_vocab import is_common_word
 from curator.headline_voice import (
-    NEWS_VERBS, display_title, hard_reject, hard_reject_description, rewrite_rejection,
-    strip_dashes,
+    NEWS_VERBS, display_title, hard_reject, hard_reject_description, headline_case,
+    rewrite_rejection, strip_dashes,
 )
 from curator.highlight import is_highlighted
 from curator.media_kind import looks_like_audio_video
@@ -161,12 +176,13 @@ RETRY_DELAYS = [5, 15, 30, 60]
 REWRITE_MODEL = "claude-haiku-4-5-20251001"
 
 # A first rewrite rejected for one of these gets one more Claude call with the
-# reason spelled out. Hard rejects, a META_REPLY and the DEMOTE_* voice rules
-# go straight to the cleaned publisher title.
+# reason spelled out. Hard rejects, a META_REPLY and the other DEMOTE_* voice
+# rules go straight to the cleaned publisher title. A claimless label
+# (DEMOTE_CLAIMLESS_SHORT) is fixable, so it is retried (Dec 10 2026).
 RETRY_REASONS = frozenset((
     "REWRITE_CHANGES_MODALITY", "REWRITE_UNCREDITED_OPINION",
     "REWRITE_INVENTED_NOUN", "REWRITE_UNKNOWN_ENTITY",
-    "REWRITE_ATTRIBUTION_SCAFFOLD",
+    "REWRITE_ATTRIBUTION_SCAFFOLD", "DEMOTE_CLAIMLESS_SHORT",
 ))
 
 # Run health. The file is committed by the daily workflow, like
@@ -175,7 +191,8 @@ RETRY_REASONS = frozenset((
 HEALTH_PATH = Path(__file__).parent.parent / "docs" / "title_rewrite_health.json"
 WARN_ACCEPTED_RATE = 0.60
 WARN_MIN_SENT = 10
-STAT_KEYS = ("sent", "skipped", "accepted", "rejected", "errors", "retried", "retry_accepted")
+STAT_KEYS = ("sent", "skipped", "accepted", "unchanged", "rejected", "errors", "retried",
+             "retry_accepted")
 
 
 def _looks_like_headline(text: str) -> bool:
@@ -185,12 +202,17 @@ def _looks_like_headline(text: str) -> bool:
     # Too long to be a headline (>120 chars), or contains phrases typical of a confused/refusal response
     if len(text) > 120:
         return False
-    lower = text.lower()
-    refusal_phrases = [
-        "i need to see", "could you provide", "article summary", "please provide",
-        "i cannot", "i'm unable", "i don't have", "you've included",
-    ]
-    return not any(p in lower for p in refusal_phrases)
+    return not _REFUSAL_RE.search(text.translate(_APOS))
+
+
+# Phrases of a confused or refusing reply, matched as whole words. Until
+# Dec 10 2026 they were substrings, so the headline "AI Cannot Replace the
+# Historian's Interpretive Work" matched "i cannot" and was thrown away.
+_REFUSAL_RE = re.compile(
+    r"\b(?:i need (?:to see|more)|i(?:'d| would) need|could you (?:please )?(?:provide|share)|"
+    r"article summary|please (?:provide|share)|i cannot|i can't|i'm unable|i am unable|"
+    r"i don't have|i do not have|you've included|more information|more context|"
+    r"not enough (?:information|context|detail))\b", re.IGNORECASE)
 
 
 _LABEL_RE = re.compile(r"^(?:realclear|headline|rewritten(?:\s+title|\s+headline)?|title)\s*:\s*",
@@ -214,6 +236,7 @@ def _headline_line(reply: str) -> str:
 
 
 _QUOTES = "\"“”"
+_APOS = str.maketrans({"’": "'", "‘": "'"})
 
 
 def _unwrap_quotes(text: str) -> str:
@@ -232,8 +255,20 @@ def _unwrap_quotes(text: str) -> str:
 
 
 def _fallback_title(article: dict) -> str:
-    """The cleaned publisher title shown when a rewrite is skipped or rejected."""
-    return display_title(article["title"], article.get("source_name")) or article["title"]
+    """The cleaned publisher title shown when a rewrite is skipped or rejected.
+
+    A sentence case title is shown in Title Case (headline_case(): capitals
+    only, no word changes), so a kept question reads like the rest of the page.
+    """
+    return headline_case(display_title(article["title"], article.get("source_name"))
+                         or article["title"])
+
+
+def _same_title(a: str, b: str) -> bool:
+    """Equal once case, punctuation and spacing are set aside."""
+    def squeeze(t):
+        return re.sub(r"[^a-z0-9]", "", (t or "").translate(_APOS).lower())
+    return squeeze(a) == squeeze(b)
 
 
 # ── Fact guards ──────────────────────────────────────────────────────────────
@@ -287,9 +322,6 @@ _BASE_VOCAB = frozenset("""
 """.split())
 _TOKEN_RE = re.compile(r"[A-Za-z][A-Za-z.'\-]*[A-Za-z]|[A-Z]")
 _WORDS_RE = re.compile(r"[A-Za-z][A-Za-z'\-]*")
-
-
-_APOS = str.maketrans({"’": "'", "‘": "'"})
 
 
 def _stem(word: str) -> str:
@@ -581,6 +613,11 @@ def retry_feedback(reason: str, cleaned: str, words: list[str]) -> str:
         named = " or ".join(f"'{w}'" for w in words) or "that noun"
         why = (f"Do not use the word {named}. The original title and summary never use it, so "
                "the headline may not either.")
+    elif reason == "DEMOTE_CLAIMLESS_SHORT":
+        why = ("It is a bare label with no verb, so it does not say what the piece claims. "
+               "State what the piece claims, with a verb, using only what the original title "
+               "and summary say. Do not add should or must, and do not credit the claim to a "
+               "writer.")
     else:  # REWRITE_UNKNOWN_ENTITY
         named = ", ".join(words) or "that name"
         why = (f"Do not name {named}; the piece does not. Use only people, places, works and "
@@ -626,7 +663,7 @@ def rewrite_title(article: dict, vocab: set[str] | None = None,
 
     `stats`, when given, counts the outcome: skipped (kept or nothing to
     ground on), sent (a first Claude call made), then exactly one of accepted,
-    rejected or errors. retried counts second calls made after a fixable
+    unchanged (the reply equals the publisher title), rejected or errors. retried counts second calls made after a fixable
     rejection (RETRY_REASONS) and retry_accepted the ones that passed;
     rejected_by_reason counts each final rejection by its reason.
     """
@@ -634,6 +671,7 @@ def rewrite_title(article: dict, vocab: set[str] | None = None,
     if keep:
         article["rewritten_title"] = _fallback_title(article)
         article["rewrite_skipped"] = keep
+        article["rewrite_status"] = "kept"
         _count(stats, "skipped")
         return article
     summary = article.get("summary") or ""
@@ -643,6 +681,7 @@ def rewrite_title(article: dict, vocab: set[str] | None = None,
     # Skip rewrite entirely if there's nothing to ground it on
     if not summary_text:
         article["rewritten_title"] = _fallback_title(article)
+        article["rewrite_status"] = "no_summary"
         _count(stats, "skipped")
         return article
 
@@ -656,6 +695,7 @@ def rewrite_title(article: dict, vocab: set[str] | None = None,
         print(f"  Title rewrite error for '{article['title']}': {e}")
         record_failure("title_rewriter", e)
         article["rewritten_title"] = _fallback_title(article)
+        article["rewrite_status"] = "error"
         _count(stats, "errors")
         return article
 
@@ -679,10 +719,19 @@ def rewrite_title(article: dict, vocab: set[str] | None = None,
         _log_rejection(article, reply, cleaned, reason, words)
         article["rewrite_rejected"] = reason
         article["rewritten_title"] = _fallback_title(article)
+        article["rewrite_status"] = "rejected"
         _count(stats, "rejected")
         _count_reason(stats, reason)
+    elif _same_title(cleaned, _fallback_title(article)) or _same_title(cleaned, article["title"]):
+        # Claude returned the publisher's title. It passed every gate and is
+        # shown (in Title Case when the publisher used sentence case), but it
+        # is not a rewrite and is not counted as one.
+        article["rewritten_title"] = headline_case(cleaned)
+        article["rewrite_status"] = "unchanged"
+        _count(stats, "unchanged")
     else:
         article["rewritten_title"] = cleaned
+        article["rewrite_status"] = "accepted"
         _count(stats, "accepted")
     return article
 
@@ -723,7 +772,7 @@ def summary_line(stats: dict) -> str:
     """One line per run, so the rejection log is read against the totals."""
     n = {k: stats.get(k, 0) for k in STAT_KEYS}
     line = ("  Title rewrites: {sent} sent, {skipped} skipped, {accepted} accepted, "
-            "{rejected} rejected, {errors} errors, {retried} retried "
+            "{unchanged} unchanged, {rejected} rejected, {errors} errors, {retried} retried "
             "({retry_accepted} accepted on retry)".format(**n))
     by = stats.get("rejected_by_reason") or {}
     if by:

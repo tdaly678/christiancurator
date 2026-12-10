@@ -197,7 +197,7 @@ def test_scaffolded_reply_is_retried_and_the_clean_claim_is_accepted(monkeypatch
     assert a["rewritten_title"] == "Good Stories Shape Moral Character"
     assert a["rewrite_retried"] == SCAFFOLD
     assert "rewrite_rejected" not in a
-    assert stats == {"sent": 1, "skipped": 0, "accepted": 1, "rejected": 0, "errors": 0,
+    assert stats == {"sent": 1, "skipped": 0, "accepted": 1, "unchanged": 0, "rejected": 0, "errors": 0,
                      "retried": 1, "retry_accepted": 1, "rejected_by_reason": {}}
     assert len(prompts) == 2 and prompts[1].startswith(prompts[0])
     feedback = prompts[1][len(prompts[0]):]

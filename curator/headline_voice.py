@@ -103,6 +103,15 @@ never invents wording; it only removes or swaps characters:
     "read more", "continue reading"
   - Title Cases an ALL CAPS shout (acronyms kept); otherwise publisher casing
     is preserved
+  - strips a leading serial number ("800. The Hazards of Moral Wakefulness",
+    "750: AI Tim Keller"; Dec 10 2026). A four digit number before a colon is
+    left alone, since it may be a year ("1984: A Warning")
+
+headline_case(title) (Dec 10 2026) Title Cases a sentence case publisher title
+("Assisted suicide: Why aren't pro-lifers fighting it too?") for the front
+page. It changes capitals only, never a word, and leaves a word that already
+has a capital (names, acronyms) as written. curator.title_rewriter applies it
+to every title it shows without a rewrite.
 
 display_byline(author, source) returns "Author, Outlet" (or whichever exists).
 strip_dashes(text) is the shared no-em-dash sanitizer, also used by the Pulse.
@@ -636,6 +645,66 @@ def _title_case(title: str) -> str:
     return re.sub(r"[A-Za-z][A-Za-z']*", fix, title)
 
 
+# A serial number in front of the title: "800. The Hazards of Moral
+# Wakefulness", "750: AI Tim Keller", "#12. Grace". Up to three digits before a
+# colon (four could be a year: "1984: A Warning"), up to four before a period.
+_LEADING_SERIAL_RE = re.compile(r"^\s*#?(?:\d{1,3}\s*[.:]|\d{4}\s*\.)\s+(?=[A-Za-z\"'“‘])")
+
+
+def has_leading_serial(title: str) -> bool:
+    """True when the title opens with a serial number that display_title() strips."""
+    return strip_leading_serial(title or "") != (title or "")
+
+
+def strip_leading_serial(title: str) -> str:
+    """The title without a leading serial number, when 2+ words remain."""
+    rest = _LEADING_SERIAL_RE.sub("", title or "", count=1)
+    return rest if rest != title and len(_words(rest)) >= 2 else (title or "")
+
+
+_CASE_WORD_RE = re.compile(r"[A-Za-z][A-Za-z'’]*")
+_CLAUSE_OPENERS = ":?!"
+
+
+def is_sentence_case(title: str) -> bool:
+    """True when the publisher wrote the title like a sentence.
+
+    At least two words after the first start in lowercase, and they are at
+    least half of the words that Title Case would capitalize. One lowercase
+    word is not enough ("Notes on de Tocqueville").
+    """
+    words = _CASE_WORD_RE.findall(title or "")
+    rest = [w for w in words[1:] if w.lower() not in _SMALL_WORDS]
+    lower = [w for w in rest if w[0].islower()]
+    return len(lower) >= 2 and len(lower) * 2 >= len(rest)
+
+
+def headline_case(title: str) -> str:
+    """Title Case for a sentence case title; any other title is returned as is.
+
+    Only capitals change. A word that already has a capital (a name, an
+    acronym, "iPhone") is kept as written, small words (_SMALL_WORDS) stay
+    lowercase unless they open the title or follow ":", "?" or "!", and both
+    halves of a hyphenated word are capitalized ("Pro-Lifers").
+    """
+    if not title or not is_sentence_case(title):
+        return title or ""
+
+    def fix(m):
+        w = m.group(0)
+        before = title[:m.start()]
+        if before and (before[-1].isalnum() or before[-1] in "'’"):   # "10th", "'tis"
+            return w
+        if any(c.isupper() for c in w):
+            return w
+        lead = before.rstrip(" \"'“‘(")
+        opens = not lead or lead[-1] in _CLAUSE_OPENERS
+        if not opens and w.lower() in _SMALL_WORDS:
+            return w
+        return w[:1].upper() + w[1:]
+    return _CASE_WORD_RE.sub(fix, title)
+
+
 def display_title(title: str, source: str | None = None) -> str:
     """Conservative display cleanup of a publisher title. Never adds words."""
     if not title:
@@ -643,6 +712,7 @@ def display_title(title: str, source: str | None = None) -> str:
     t = EMOJI_RE.sub("", title)
     t = " ".join(t.split())
     t = _episode_claim(t) or t
+    t = strip_leading_serial(t)
     m = _PIPE_TAIL_RE.search(t)
     if m and len(_words(m.group(1))) <= 6 and len(_words(t[:m.start()])) >= 3:
         t = t[:m.start()]
