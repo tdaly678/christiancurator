@@ -1063,7 +1063,7 @@ def _send_now(campaign_id: int, headers: dict, subject: str) -> bool:
             print(f"::error::Send outcome unknown for campaign {campaign_id}: {e}. "
                   "Not retrying, so no duplicate is possible. Check Brevo by hand.")
             return False
-        match = next((c for c in campaigns if c.get("id") == campaign_id), None)
+        match = next((c for c in campaigns if str(c.get("id")) == str(campaign_id)), None)
         state = _status(match) if match else ""
         if state in SENT_STATUSES:
             print(f"  Campaign {campaign_id} is {state}: the email went out.")

@@ -186,6 +186,58 @@ class SendNowTimeoutTests(unittest.TestCase):
         self.assertEqual(b.sends, 1)
         self.assertEqual(len(b.sent()), 1)
 
+    def _timed_out_send_left_in(self, status):
+        """sendNow is carried out by Brevo but the answer times out, and the
+        campaign shows `status` afterwards."""
+        b = Brevo()
+        real_post = b.post
+
+        def post(url, **kw):
+            try:
+                return real_post(url, **kw)
+            finally:
+                if url != es.BREVO_API_URL:
+                    for c in b.campaigns:
+                        c["status"] = status
+
+        b.post = post
+        b.send_script = ["ok_but_timeout"]
+        return b
+
+    def test_dec_11_rerun_sendnow_timed_out_but_campaign_306_was_sent(self):
+        # 5:24 AM ET rerun: campaign 306 was created, sendNow timed out (30s),
+        # and Brevo still delivered it (5:33 AM ET).
+        b = self._timed_out_send_left_in("sent")
+        b.next_id = 306
+        self.assertTrue(b.run(force=True))
+        self.assertEqual([c["id"] for c in b.campaigns], [306])
+        self.assertEqual(b.sends, 1)
+
+    def test_sendnow_timed_out_and_campaign_queued_is_success_without_resend(self):
+        b = self._timed_out_send_left_in("queued")
+        self.assertTrue(b.run(force=True))
+        self.assertEqual(b.sends, 1)
+
+    def test_sendnow_timed_out_and_campaign_in_process_is_success_without_resend(self):
+        b = self._timed_out_send_left_in("in_process")
+        self.assertTrue(b.run(force=True))
+        self.assertEqual(b.sends, 1)
+
+    def test_sendnow_timed_out_and_campaign_id_listed_as_string(self):
+        b = self._timed_out_send_left_in("sent")
+        real_get = b.get
+
+        def get(url, **kw):
+            resp = real_get(url, **kw)
+            body = resp.json()
+            for c in body["campaigns"]:
+                c["id"] = str(c["id"])
+            return ok(body)
+
+        b.get = get
+        self.assertTrue(b.run(force=True))
+        self.assertEqual(b.sends, 1)
+
     def test_sendnow_timed_out_and_still_draft_retries(self):
         b = Brevo()
         b.send_script = [TIMEOUT, "ok"]
@@ -224,6 +276,37 @@ class SendNowTimeoutTests(unittest.TestCase):
         self.assertFalse(b.run(force=True))
         self.assertEqual(b.sends, 1)
 
+
+
+class TodaysCampaignLookupTests(unittest.TestCase):
+    """Today's sent campaign (306 on Dec 11) must be found by name."""
+
+    def _lookup(self, campaigns):
+        with mock.patch.object(es, "BREVO_API_KEY", "k"), \
+                mock.patch.object(es, "edition_date", return_value=DAY), \
+                mock.patch.object(es.requests, "get",
+                                  return_value=ok({"campaigns": campaigns})):
+            return es.brevo_sent_campaign()
+
+    def test_sent_campaign_306_found_by_name_without_recipient_detail(self):
+        c = {"id": 306, "name": NAME, "status": "sent",
+             "sentDate": "2026-12-11T10:33:00Z"}
+        self.assertEqual(self._lookup([c])["id"], 306)
+
+    def test_queued_campaign_306_found_by_name(self):
+        c = {"id": 306, "name": NAME, "status": "queued",
+             "createdAt": "2026-12-11T10:24:30Z"}
+        self.assertEqual(self._lookup([c])["id"], 306)
+
+    def test_named_campaign_reconciliation_sees_sent_306(self):
+        todays = es._todays_named_campaigns([camp(306, "sent")], DAY)
+        self.assertTrue(any(es._status(c) in es.SENT_STATUSES for c in todays))
+
+    def test_later_unforced_run_does_not_duplicate_sent_306(self):
+        b = Brevo([camp(306, "sent")])
+        self.assertFalse(b.run(force=False))
+        self.assertEqual(b.creates, 0)
+        self.assertEqual(b.sends, 0)
 
 class TimeoutSettingTests(unittest.TestCase):
     def test_write_calls_wait_longer_than_30s(self):
