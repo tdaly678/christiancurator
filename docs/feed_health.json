@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T10:01:40+00:00",
+  "run_at": "2026-12-11T10:26:13+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -240,13 +240,13 @@
       "source": "Kyle Worley",
       "url": "https://sacredslang.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-11",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Phylicia Masonheimer",
@@ -329,13 +329,12 @@
       "source": "Matthew Lee Anderson",
       "url": "https://matthewleeanderson.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-07",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "O. Alan Noble",
@@ -439,7 +438,6 @@
       "newest_date": "2026-09-03",
       "bozo": false,
       "via": "proxy",
-      "retries": 1,
       "stale": true
     },
     {
@@ -621,7 +619,6 @@
       "newest_date": "2026-10-23",
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
       "stale": false
     },
     {
@@ -724,12 +721,13 @@
       "source": "Thomas Kidd",
       "url": "https://thomaskidd.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-02",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Chris Gehrz",
@@ -861,12 +859,17 @@
     }
   ],
   "zero_streaks": {
-    "Matthew Lee Anderson": {
+    "Kyle Worley": {
       "since": "2026-12-11",
       "last_date": "2026-12-11",
       "days": 1
     },
     "Kate Shellnutt": {
+      "since": "2026-12-11",
+      "last_date": "2026-12-11",
+      "days": 1
+    },
+    "Thomas Kidd": {
       "since": "2026-12-11",
       "last_date": "2026-12-11",
       "days": 1

@@ -1,19 +1,18 @@
 {
-  "run_at": "2026-12-11T10:06:08Z",
-  "sent": 124,
-  "skipped": 18,
-  "accepted": 99,
-  "unchanged": 5,
-  "rejected": 20,
+  "run_at": "2026-12-11T10:30:46Z",
+  "sent": 116,
+  "skipped": 21,
+  "accepted": 96,
+  "unchanged": 3,
+  "rejected": 17,
   "errors": 0,
-  "retried": 15,
-  "retry_accepted": 14,
+  "retried": 17,
+  "retry_accepted": 16,
   "rejected_by_reason": {
-    "DEMOTE_ALL_CAPS": 2,
-    "META_REPLY": 17,
-    "REWRITE_INVENTED_NOUN": 1
+    "DEMOTE_ALL_CAPS": 3,
+    "META_REPLY": 14
   },
-  "accepted_rate": 0.798,
+  "accepted_rate": 0.828,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
@@ -23,7 +22,7 @@
     "fallback": 1,
     "raw": 0,
     "ok_share": 0.947,
-    "lead_status": "rewritten",
+    "lead_status": "kept",
     "lead_is_fallback": false,
     "lead_block": {
       "rewritten": 2,
@@ -35,7 +34,7 @@
     "per_column": 5,
     "not_rewritten": [
       {
-        "slot": "news-4",
+        "slot": "news-5",
         "status": "fallback",
         "title": "Recognize and Faithfully Pursue the Opportunities God Presents",
         "reason": "DEMOTE_ALL_CAPS"

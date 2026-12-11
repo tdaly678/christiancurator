@@ -876,26 +876,6 @@
         ]
       },
       {
-        "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
-        "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 7.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "Americans’ Views of AI Turned More Negative in 2026",
         "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
         "source": "Pew Research",
@@ -955,27 +935,7 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 5.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "4 Types of Nonbelievers Who Never Attend Church",
-        "url": "https://research.lifeway.com/2026/12/10/4-types-of-nonbelievers-who-never-attend-church/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 4.75,
+        "trend": 6.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1007,26 +967,23 @@
         ]
       },
       {
-        "title": "How Evangelical Are You?",
-        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
-        "source": "Ryan Burge",
+        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
+        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
           "data_tag": true
         },
-        "topics": [
-          "evangelicalism"
-        ],
-        "trend": 4.0,
+        "topics": [],
+        "trend": 4.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-08 (2 verified figure(s))"
+          "no topic page matched"
         ]
       },
       {
@@ -1077,8 +1034,8 @@
         ]
       },
       {
-        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
-        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
+        "title": "4 Types of Nonbelievers Who Never Attend Church",
+        "url": "https://research.lifeway.com/2026/12/10/4-types-of-nonbelievers-who-never-attend-church/",
         "source": "Lifeway Research",
         "signals": {
           "publishers": [
@@ -1089,7 +1046,7 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 3.5,
+        "trend": 3.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1117,6 +1074,26 @@
         "actions": [
           "linked in Fresh From the Digest",
           "page already checked on 2026-12-09 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
+        "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 2.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
         ]
       },
       {
@@ -1200,6 +1177,29 @@
         ]
       },
       {
+        "title": "How Evangelical Are You?",
+        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [
+          "evangelicalism"
+        ],
+        "trend": 1.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-08 (2 verified figure(s))"
+        ]
+      },
+      {
         "title": "You Know What You Need for Christmas? Graphs about Religion",
         "url": "https://www.graphsaboutreligion.com/p/you-know-what-you-need-for-christmas",
         "source": "Ryan Burge",
@@ -1218,10 +1218,32 @@
         "actions": [
           "no topic page matched"
         ]
+      },
+      {
+        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
+        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
+        "source": "J.A. Medders",
+        "signals": {
+          "publishers": [
+            "YouVersion"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "biblical-literacy"
+        ],
+        "trend": -0.75,
+        "outlets": 1,
+        "on_digest": false,
+        "actions": [
+          "page already checked on 2026-12-02 (0 verified figure(s))"
+        ]
       }
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 18
+    "hits": 19
   }
 }

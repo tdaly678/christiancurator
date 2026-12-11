@@ -132169,5 +132169,378 @@
     },
     "scored_by": "claude",
     "clicks": 0
+  },
+  {
+    "url": "https://carmenjoyimes.substack.com/p/cheating-our-way-to-emptiness",
+    "title": "AI and Duplicity in Christian Education",
+    "original_title": "Cheating Our Way to Emptiness",
+    "source_name": "Carmen Joy Imes",
+    "date_shown": "2026-12-11",
+    "final_score": 2.5,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "ai_ethics_education",
+    "base_score": 6.0,
+    "importance": 2.5,
+    "depth": 3.0,
+    "base_importance": 6.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://carmenjoyimes.substack.com/p/cheating-our-way-to-emptiness",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.25,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://michaelfbird.substack.com/p/the-nativity-history-or-legend",
+    "title": "The Nativity: History or Legend?",
+    "original_title": "The Nativity: History or Legend?",
+    "source_name": "Michael Bird",
+    "date_shown": "2026-12-11",
+    "final_score": 2.25,
+    "tags": [
+      "apologetics",
+      "theology"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 2.25,
+    "depth": 2.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://michaelfbird.substack.com/p/the-nativity-history-or-legend",
+    "perspective": "neutral",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 1.0,
+      "previously_shown": -4.0,
+      "trending": 0.25,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://jemartisby.substack.com/p/the-first-black-church-i-ever-called",
+    "title": "An Elderly Black Congregation Teaches Faith and Belonging",
+    "original_title": "The First Black Church I Ever Called Home",
+    "source_name": "Jemar Tisby",
+    "date_shown": "2026-12-11",
+    "final_score": 1.75,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "race_faith_belonging",
+    "base_score": 5.0,
+    "importance": 1.75,
+    "depth": 3.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://jemartisby.substack.com/p/the-first-black-church-i-ever-called",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mereorthodoxy.com/evangelicals-on-trial/",
+    "title": "How Historians Shape the Evangelical Story",
+    "original_title": "Evangelicals on Trial",
+    "source_name": "Mere Orthodoxy",
+    "date_shown": "2026-12-11",
+    "final_score": 1.25,
+    "tags": [
+      "apologetics",
+      "culture"
+    ],
+    "topic_cluster": "evangelical_historiography",
+    "base_score": 6.0,
+    "importance": 1.25,
+    "depth": 3.0,
+    "base_importance": 6.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://mereorthodoxy.com/evangelicals-on-trial",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "previously_shown": -4.0,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://chrisgehrz.substack.com/p/the-historian-as-more-than-detective",
+    "title": "AI Cannot Replace the Historian's Judgment",
+    "original_title": "The Historian as (More Than) Detective",
+    "source_name": "Chris Gehrz",
+    "date_shown": "2026-12-11",
+    "final_score": 1.25,
+    "tags": [
+      "apologetics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 1.25,
+    "depth": 1.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://chrisgehrz.substack.com/p/the-historian-as-more-than-detective",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.75,
+      "previously_shown": -4.0,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://firstthings.com/why-jewish-students-arent-choosing-brandeis/",
+    "title": "Why Jewish Students Are Avoiding Brandeis",
+    "original_title": "Why Jewish Students Aren’t Choosing Brandeis",
+    "source_name": "First Things",
+    "date_shown": "2026-12-11",
+    "final_score": 3.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 3.0,
+    "depth": 3.0,
+    "base_importance": 4.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://firstthings.com/why-jewish-students-arent-choosing-brandeis",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 1.5,
+      "voice": 0.5,
+      "diversity_penalty": -3.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
+    "title": "How Evangelical Are You?",
+    "original_title": "How Evangelical Are You?",
+    "source_name": "Ryan Burge",
+    "date_shown": "2026-12-11",
+    "final_score": 0.5,
+    "tags": [
+      "data",
+      "culture"
+    ],
+    "topic_cluster": "evangelical_identity",
+    "base_score": 6.0,
+    "importance": 0.5,
+    "depth": 0.0,
+    "base_importance": 6.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://graphsaboutreligion.com/p/how-evangelical-are-you",
+    "perspective": "neutral",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "voice": 0.5,
+      "previously_shown": -4.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://faithfullymagazine.com/amber-shana-williams-the-chosen-representation/",
+    "title": "Amber Shana Williams on Faith, Grief, and Career Boundaries",
+    "original_title": "Amber Shana Williams Talks ‘The Chosen,’ Representation, and Knowing Her Worth",
+    "source_name": "Faithfully Magazine",
+    "date_shown": "2026-12-11",
+    "final_score": 0.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://faithfullymagazine.com/amber-shana-williams-the-chosen-representation",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 4.0,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://stephenmcalpine.substack.com/p/the-sexular-age-is-no-longer-shouty",
+    "title": "Trans Activism in Australia Shifts From Confrontation to Confidence",
+    "original_title": "The Sexular Age is no longer shouty because it no longer needs to be.",
+    "source_name": "Stephen McAlpine",
+    "date_shown": "2026-12-11",
+    "final_score": 0.25,
+    "tags": [
+      "culture",
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://stephenmcalpine.substack.com/p/the-sexular-age-is-no-longer-shouty",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.5,
+      "previously_shown": 2.5,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/12/jyp-korean-producer-turned-preacher-investigated-accused-of-heresy/",
+    "title": "Korean Bible Teacher Investigated for Heresy Claims",
+    "original_title": "Popular Korean Producer-Turned-Preacher Investigated, Accused of Heresy",
+    "source_name": "Christianity Today",
+    "date_shown": "2026-12-11",
+    "final_score": 0.75,
+    "tags": [
+      "theology",
+      "news"
+    ],
+    "topic_cluster": "korean_producer_heresy",
+    "base_score": 7.0,
+    "importance": 0.75,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://christianitytoday.com/2026/12/jyp-korean-producer-turned-preacher-investigated-accused-of-heresy",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "previously_shown": -4.0,
+      "diversity_penalty": -3.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://nijaykgupta.substack.com/p/2026-engaging-scripture-book-awards-317",
+    "title": "2026 Engaging Scripture Book Awards (Pauline Studies",
+    "original_title": "2026 Engaging Scripture Book Awards (Pauline Studies",
+    "source_name": "Nijay Gupta",
+    "date_shown": "2026-12-11",
+    "final_score": 0.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "biblical_studies_conferences",
+    "base_score": 2.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://nijaykgupta.substack.com/p/2026-engaging-scripture-book-awards-317",
+    "perspective": "news",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.75,
+      "previously_shown": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://nijaykgupta.substack.com/p/2026-engaging-scripture-book-awards-d73",
+    "title": "2026 Engaging Scripture Book Awards (TEXTBOOK)",
+    "original_title": "2026 Engaging Scripture Book Awards (TEXTBOOK)",
+    "source_name": "Nijay Gupta",
+    "date_shown": "2026-12-11",
+    "final_score": -0.75,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "biblical_studies_conferences",
+    "base_score": 2.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://nijaykgupta.substack.com/p/2026-engaging-scripture-book-awards-d73",
+    "perspective": "news",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.75,
+      "voice": 1.25,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://carmenjoyimes.substack.com/p/the-annual-nerdfest-report",
+    "title": "The Annual NerdFest Report",
+    "original_title": "The Annual NerdFest Report",
+    "source_name": "Carmen Joy Imes",
+    "date_shown": "2026-12-11",
+    "final_score": -0.75,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "sbl_2026_denver",
+    "base_score": 2.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://carmenjoyimes.substack.com/p/the-annual-nerdfest-report",
+    "perspective": "news",
+    "rewrite_rejected": "DEMOTE_ALL_CAPS",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "voice": 1.75,
+      "previously_shown": 2.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
   }
 ]
