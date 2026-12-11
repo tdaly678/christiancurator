@@ -874,35 +874,6 @@ def find_sent_campaign(campaigns: list[dict], day: date,
     return None
 
 
-def brevo_sent_campaign(day: date | None = None) -> dict | None:
-    """Ask Brevo whether today's email already went to the list.
-
-    Brevo is the record of what was sent, so this does not depend on git or on
-    any later workflow step having committed. Raises BrevoCheckError when the
-    answer is unknown.
-    """
-    day = day or edition_date()
-    headers = {"accept": "application/json", "api-key": BREVO_API_KEY}
-    params = {"type": "classic", "limit": 50, "offset": 0, "sort": "desc",
-              "excludeHtmlContent": "true"}
-    # The list call is read-only, so a timeout, 429 or 5xx is retried after a
-    # pause: a blip here would otherwise hold a published day's email.
-    for delay in (*BREVO_CHECK_RETRY_DELAYS, None):
-        try:
-            response = requests.get(BREVO_API_URL, params=params, headers=headers, timeout=30)
-            response.raise_for_status()
-            campaigns = response.json().get("campaigns") or []
-            break
-        except (requests.exceptions.RequestException, ValueError) as e:
-            status = getattr(getattr(e, "response", None), "status_code", None)
-            transient = status is None or status == 429 or status >= 500
-            if delay is None or not transient or isinstance(e, ValueError):
-                raise BrevoCheckError(f"could not list Brevo campaigns: {e}") from e
-            print(f"  Brevo campaign check failed ({e}); retrying in {delay}s.")
-            time.sleep(delay)
-    return find_sent_campaign(campaigns, day)
-
-
 def prepare_email(articles: list[dict], yesterday_articles: list[dict] = None,
                   daily_summary: dict = None, research_articles: list[dict] = None,
                   layout: dict = None) -> tuple[str, str]:
@@ -932,6 +903,184 @@ def save_pending_email(subject: str, html_content: str, *, force: bool = False,
     return path
 
 
+# Write calls (create campaign, sendNow). Dec 11 2026: creating the campaign
+# got no answer within 30s and the uncaught ReadTimeout failed the step, with
+# no way to tell whether Brevo had created the campaign. Writes now wait
+# longer, and after a timeout, dropped connection or 5xx they ask Brevo what
+# happened before deciding anything, so a retry can never send twice.
+BREVO_WRITE_TIMEOUT = (10, 90)  # (connect, read) seconds
+BREVO_WRITE_RETRY_DELAYS = (10, 30)
+BREVO_STATUS_SETTLE_SECONDS = 5
+# Brevo statuses that mean a campaign has not gone to the list yet.
+UNSENT_STATUSES = {"draft", "suspended"}
+
+
+def campaign_name(day: date | None = None) -> str:
+    """The Brevo name of the daily campaign, e.g. 'Christian Curator | December 11, 2026'."""
+    day = day or edition_date()
+    return f"{BREVO_SENDER_NAME} | {day.strftime('%B %-d, %Y')}"
+
+
+def _status(campaign: dict) -> str:
+    return str(campaign.get("status", "")).replace("-", "_").lower()
+
+
+def _brevo_campaigns() -> list[dict]:
+    """List Brevo campaigns (read-only, retried). Raises BrevoCheckError."""
+    # The list call is read-only, so a timeout, 429 or 5xx is retried after a
+    # pause: a blip here would otherwise hold a published day's email.
+    headers = {"accept": "application/json", "api-key": BREVO_API_KEY}
+    params = {"type": "classic", "limit": 50, "offset": 0, "sort": "desc",
+              "excludeHtmlContent": "true"}
+    for delay in (*BREVO_CHECK_RETRY_DELAYS, None):
+        try:
+            response = requests.get(BREVO_API_URL, params=params, headers=headers, timeout=30)
+            response.raise_for_status()
+            return response.json().get("campaigns") or []
+        except (requests.exceptions.RequestException, ValueError) as e:
+            status = getattr(getattr(e, "response", None), "status_code", None)
+            transient = status is None or status == 429 or status >= 500
+            if delay is None or not transient or isinstance(e, ValueError):
+                raise BrevoCheckError(f"could not list Brevo campaigns: {e}") from e
+            print(f"  Brevo campaign check failed ({e}); retrying in {delay}s.")
+            time.sleep(delay)
+    return []  # unreachable
+
+
+def brevo_sent_campaign(day: date | None = None) -> dict | None:
+    """Ask Brevo whether today's email already went to the list.
+
+    Brevo is the record of what was sent, so this does not depend on git or on
+    any later workflow step having committed. Raises BrevoCheckError when the
+    answer is unknown.
+    """
+    day = day or edition_date()
+    return find_sent_campaign(_brevo_campaigns(), day)
+
+
+def _todays_named_campaigns(campaigns: list[dict], day: date) -> list[dict]:
+    """Campaigns carrying today's daily name (drafts included), newest first."""
+    name = campaign_name(day)
+    return [c for c in campaigns if str(c.get("name", "")).strip() == name]
+
+
+def _transient(exc: Exception) -> bool:
+    """A failure where Brevo may or may not have carried out the request."""
+    if isinstance(exc, requests.exceptions.HTTPError):
+        status = getattr(exc.response, "status_code", None)
+        return status is not None and (status >= 500 or status == 429)
+    # Timeouts, dropped or refused connections, TLS errors: no usable answer.
+    return isinstance(exc, requests.exceptions.RequestException)
+
+
+def _create_campaign(payload: dict, headers: dict, day: date) -> tuple[int | None, bool]:
+    """Create today's campaign. Returns (campaign_id, already_sent).
+
+    campaign_id is None when nothing could be created safely. already_sent is
+    True when Brevo shows today's campaign already went out (a create that
+    timed out on our side but that Brevo finished and something then sent, or
+    another run).
+    """
+    delays = list(BREVO_WRITE_RETRY_DELAYS)
+    attempt = 0
+    while True:
+        attempt += 1
+        try:
+            response = requests.post(BREVO_API_URL, json=payload, headers=headers,
+                                     timeout=BREVO_WRITE_TIMEOUT)
+            response.raise_for_status()
+            campaign_id = response.json().get("id")
+            print(f"  Campaign created: ID {campaign_id}")
+            return campaign_id, False
+        except requests.exceptions.HTTPError as e:
+            if not _transient(e):
+                print(f"  Brevo campaign creation error: {e}")
+                print(f"  Brevo response: {e.response.text}")
+                return None, False
+            problem = e
+        except requests.exceptions.RequestException as e:
+            problem = e
+        except ValueError as e:
+            problem = e  # 2xx with an unreadable body: the campaign may exist
+
+        # The outcome is unknown. Ask Brevo before doing anything else.
+        print(f"  Brevo campaign creation got no clear answer ({problem}). "
+              "Checking Brevo for today's campaign before retrying.")
+        try:
+            campaigns = _brevo_campaigns()
+        except BrevoCheckError as e:
+            print(f"::error::Email not sent: campaign creation outcome unknown and {e}. "
+                  "Not retrying, so no duplicate is possible. Check Brevo by hand.")
+            return None, False
+        todays = _todays_named_campaigns(campaigns, day)
+        if any(_status(c) in SENT_STATUSES for c in todays):
+            # Includes the odd case where the create call also sent it.
+            print("  Brevo shows today's campaign already sent. Not sending again.")
+            return None, True
+        # Any unsent draft with today's name is today's email (an earlier
+        # attempt that created it but never sent it), so reuse it.
+        new_drafts = [c for c in todays if _status(c) in UNSENT_STATUSES]
+        if new_drafts:
+            campaign_id = new_drafts[0].get("id")
+            print(f"  Brevo did create the campaign (draft ID {campaign_id}). Using it.")
+            return campaign_id, False
+        if not delays:
+            print(f"::error::Email not sent: Brevo campaign creation failed {attempt} times "
+                  f"({problem}) and no campaign was created.")
+            return None, False
+        delay = delays.pop(0)
+        print(f"  No campaign was created. Retrying in {delay}s.")
+        time.sleep(delay)
+
+
+def _send_now(campaign_id: int, headers: dict, subject: str) -> bool:
+    """Send a created campaign. After an unclear answer, checks its status."""
+    send_url = f"{BREVO_API_URL}/{campaign_id}/sendNow"
+    delays = list(BREVO_WRITE_RETRY_DELAYS)
+    while True:
+        try:
+            response = requests.post(send_url, headers=headers, timeout=BREVO_WRITE_TIMEOUT)
+            response.raise_for_status()
+            print(f"  Email sent successfully via Brevo: '{subject}'")
+            return True
+        except requests.exceptions.HTTPError as e:
+            status = getattr(e.response, "status_code", None)
+            if not _transient(e) and status != 429:
+                print(f"  Brevo send error: {e}")
+                print(f"  Brevo response: {e.response.text}")
+                print(f"  Campaign was created (ID {campaign_id}). Log into Brevo to send manually.")
+                return False
+            problem = e
+        except requests.exceptions.RequestException as e:
+            problem = e
+
+        print(f"  Brevo sendNow got no clear answer ({problem}). Checking the campaign status.")
+        # Give Brevo a moment to move the campaign out of draft before looking.
+        time.sleep(BREVO_STATUS_SETTLE_SECONDS)
+        try:
+            campaigns = _brevo_campaigns()
+        except BrevoCheckError as e:
+            print(f"::error::Send outcome unknown for campaign {campaign_id}: {e}. "
+                  "Not retrying, so no duplicate is possible. Check Brevo by hand.")
+            return False
+        match = next((c for c in campaigns if c.get("id") == campaign_id), None)
+        state = _status(match) if match else ""
+        if state in SENT_STATUSES:
+            print(f"  Campaign {campaign_id} is {state}: the email went out.")
+            return True
+        if state not in UNSENT_STATUSES:
+            print(f"::error::Send outcome unknown for campaign {campaign_id} "
+                  f"(status {state or 'not listed'}). Not retrying. Check Brevo by hand.")
+            return False
+        if not delays:
+            print(f"::error::Email not sent: campaign {campaign_id} is still {state} after "
+                  "retries. Log into Brevo to send it manually.")
+            return False
+        delay = delays.pop(0)
+        print(f"  Campaign {campaign_id} is still {state}. Retrying sendNow in {delay}s.")
+        time.sleep(delay)
+
+
 def send_campaign(subject: str, html_content: str, *, force: bool = False) -> bool:
     """Create and send the Brevo campaign. True only when Brevo accepted the send.
 
@@ -940,6 +1089,10 @@ def send_campaign(subject: str, html_content: str, *, force: bool = False) -> bo
     closed: a missed email can be sent by hand, a duplicate cannot be unsent).
     On a date in curator/email_skip_dates.py it never calls Brevo, even with
     `force`, and returns False (nothing was sent).
+
+    Timeouts, dropped connections and 5xx on the create or sendNow call are
+    reconciled against Brevo's campaign list (Dec 11 2026). A retry happens
+    only when Brevo shows the earlier call did not take effect.
     """
     skip = email_skip_notice()
     if skip:
@@ -952,9 +1105,10 @@ def send_campaign(subject: str, html_content: str, *, force: bool = False) -> bo
         print("  Warning: BREVO_SENDER_EMAIL not set. Skipping email send.")
         return False
 
+    day = edition_date()
     if not force:
         try:
-            already = brevo_sent_campaign()
+            already = brevo_sent_campaign(day)
         except BrevoCheckError as e:
             print(f"::error::Email not sent: {e}. Nothing was sent, so no duplicate is "
                   "possible. Rerun the workflow with force_email once Brevo answers, "
@@ -966,14 +1120,13 @@ def send_campaign(subject: str, html_content: str, *, force: bool = False) -> bo
                   "Not sending again. Use force_email to send anyway.")
             return False
 
-    today = edition_date().strftime("%B %-d, %Y")
     headers = {
         "accept": "application/json",
         "api-key": BREVO_API_KEY,
         "content-type": "application/json",
     }
     payload = {
-        "name": f"Christian Curator | {today}",
+        "name": campaign_name(day),
         "subject": subject,
         "sender": {"name": BREVO_SENDER_NAME, "email": BREVO_SENDER_EMAIL},
         "type": "classic",
@@ -981,27 +1134,13 @@ def send_campaign(subject: str, html_content: str, *, force: bool = False) -> bo
         "recipients": {"listIds": [BREVO_LIST_ID]},
     }
 
-    try:
-        response = requests.post(BREVO_API_URL, json=payload, headers=headers, timeout=30)
-        response.raise_for_status()
-        campaign_id = response.json().get("id")
-        print(f"  Campaign created: ID {campaign_id}")
-    except requests.exceptions.HTTPError as e:
-        print(f"  Brevo campaign creation error: {e}")
-        print(f"  Brevo response: {e.response.text}")
-        return False
-
-    try:
-        send_url = f"{BREVO_API_URL}/{campaign_id}/sendNow"
-        response = requests.post(send_url, headers=headers, timeout=30)
-        response.raise_for_status()
-        print(f"  Email sent successfully via Brevo: '{subject}'")
+    campaign_id, already_sent = _create_campaign(payload, headers, day)
+    if already_sent:
+        # The list already has today's email, which is the outcome we want.
         return True
-    except requests.exceptions.HTTPError as e:
-        print(f"  Brevo send error: {e}")
-        print(f"  Brevo response: {e.response.text}")
-        print(f"  Campaign was created (ID {campaign_id}) — log into Brevo to send manually.")
+    if campaign_id is None:
         return False
+    return _send_now(campaign_id, headers, subject)
 
 
 def send_email(articles: list[dict], yesterday_articles: list[dict] = None,
