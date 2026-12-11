@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-10T10:01:38+00:00",
+  "run_at": "2026-12-11T10:01:40+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -17,7 +17,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "byline_from_page": {
         "resolved": 10,
@@ -42,15 +42,14 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
         "no_byline": 0,
-        "failed": 2,
-        "from_feed": 1,
+        "failed": 5,
         "errors": {
-          "HTTP 405; proxy HTTP 400": 2
+          "HTTP 405; proxy HTTP 400": 5
         }
       },
       "stale": false
@@ -61,7 +60,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 50,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "stale": false
     },
@@ -71,7 +70,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -81,7 +80,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -91,7 +90,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -116,7 +115,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 43,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -142,7 +141,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "stale": false
     },
@@ -152,7 +151,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "stale": false
     },
@@ -162,7 +161,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "byline_from_page": {
         "resolved": 15,
@@ -177,7 +176,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "byline_from_page": {
         "resolved": 15,
@@ -201,8 +200,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 39,
-      "newest_date": "2026-12-10",
+      "n_entries": 32,
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -212,7 +211,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 54,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -221,8 +220,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 70,
-      "newest_date": "2026-12-10",
+      "n_entries": 72,
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -243,22 +242,22 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-05",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
+      "retries": 2,
       "stale": false
     },
     {
       "source": "Phylicia Masonheimer",
       "url": "https://phyliciamasonheimer.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-09",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Laura Wifler",
@@ -288,7 +287,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-10",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "stale": false
     },
@@ -321,7 +320,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -330,12 +329,13 @@
       "source": "Matthew Lee Anderson",
       "url": "https://matthewleeanderson.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-07",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "O. Alan Noble",
@@ -353,7 +353,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-07",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "stale": false
     },
@@ -363,16 +363,15 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "url_dropped": [
+        "How Americans use search engines to get news",
         "What is your civic personality?",
-        "❄️ How Americans celebrate the holidays",
-        "How Americans followed the 2026 midterm results",
-        "How Americans Celebrate and Feel About the Holidays"
+        "❄️ How Americans celebrate the holidays"
       ],
       "byline_from_page": {
-        "resolved": 16,
+        "resolved": 17,
         "no_byline": 0,
         "failed": 0
       },
@@ -440,6 +439,7 @@
       "newest_date": "2026-09-03",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": true
     },
     {
@@ -470,7 +470,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "stale": false
     },
@@ -499,14 +499,13 @@
       "source": "Kate Shellnutt",
       "url": "https://kateshellnutt.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 13,
-      "newest_date": "2026-10-30",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
-      "user_agent": "reader",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Albert Mohler",
@@ -514,7 +513,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 12,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -524,7 +523,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -622,6 +621,7 @@
       "newest_date": "2026-10-23",
       "bozo": false,
       "via": "proxy",
+      "retries": 2,
       "stale": false
     },
     {
@@ -630,7 +630,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -653,7 +653,6 @@
       "newest_date": "2026-11-29",
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
       "stale": false
     },
     {
@@ -672,7 +671,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-07",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -683,7 +682,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -738,7 +737,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -749,11 +748,9 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-03",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "user_agent": "reader",
       "stale": false
     },
     {
@@ -762,7 +759,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-07",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -794,7 +791,7 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "stale": false
     },
@@ -858,15 +855,20 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 1000,
-      "newest_date": "2026-12-07",
+      "newest_date": "2026-12-10",
       "bozo": false,
       "stale": false
     }
   ],
   "zero_streaks": {
-    "Phylicia Masonheimer": {
-      "since": "2026-12-10",
-      "last_date": "2026-12-10",
+    "Matthew Lee Anderson": {
+      "since": "2026-12-11",
+      "last_date": "2026-12-11",
+      "days": 1
+    },
+    "Kate Shellnutt": {
+      "since": "2026-12-11",
+      "last_date": "2026-12-11",
       "days": 1
     }
   }

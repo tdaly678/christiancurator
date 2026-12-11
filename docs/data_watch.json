@@ -828,24 +828,26 @@
       }
     ]
   },
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "last_run": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "stories": [
       {
-        "title": "4 Types of Nonbelievers Who Never Attend Church",
-        "url": "https://research.lifeway.com/2026/12/10/4-types-of-nonbelievers-who-never-attend-church/",
-        "source": "Lifeway Research",
+        "title": "What American Religion Looked Like in 1916",
+        "url": "https://www.graphsaboutreligion.com/p/what-american-religion-looked-like",
+        "source": "Ryan Burge",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Ryan Burge"
           ],
           "figures": [],
-          "words": [],
+          "words": [
+            "census"
+          ],
           "data_tag": true
         },
         "topics": [],
-        "trend": 9.5,
+        "trend": 10.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -853,19 +855,40 @@
         ]
       },
       {
-        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
-        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
-        "source": "Lifeway Research",
+        "title": "Gen Z Christians Give Their Time and Their Voice More Than Their Money. That Still Counts.",
+        "url": "https://relevantmagazine.com/justice/gen-z-christians-care-about-the-world-theyre-just-not-sure-their-help-matters/",
+        "source": "Relevant Magazine",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "poll",
+            "respondents"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 7.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
+        "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Pew Research Center"
           ],
           "figures": [],
           "words": [],
           "data_tag": true
         },
         "topics": [],
-        "trend": 9.5,
+        "trend": 7.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -885,39 +908,16 @@
           "data_tag": true
         },
         "topics": [
-          "fasting",
           "technology-and-discipleship",
-          "artificial-intelligence"
+          "artificial-intelligence",
+          "fasting"
         ],
         "trend": 7.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
-        ]
-      },
-      {
-        "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
-        "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "biblical-literacy"
-        ],
-        "trend": 7.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-07 (0 verified figure(s))"
+          "page already checked on 2026-12-10 (0 verified figure(s))"
         ]
       },
       {
@@ -941,26 +941,45 @@
         ]
       },
       {
-        "title": "The Bible Wrapped: Readers Turned to a New Verse in 2026",
-        "url": "https://www.christianitytoday.com/2026/12/top-bible-verses-romans-isaiah-youversion-bible-gateway-anxiety/",
-        "source": "Christianity Today",
+        "title": "Roughly 1% of U.S. Fathers Living With a Partner Are Stay-at-Home Dads",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/10/roughly-1-of-us-fathers-living-with-a-partner-are-stay-at-home-dads/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "YouVersion"
+            "Pew Research Center"
+          ],
+          "figures": [
+            "5%"
+          ],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 5.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "4 Types of Nonbelievers Who Never Attend Church",
+        "url": "https://research.lifeway.com/2026/12/10/4-types-of-nonbelievers-who-never-attend-church/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
           "data_tag": true
         },
-        "topics": [
-          "biblical-literacy"
-        ],
-        "trend": 7.0,
+        "topics": [],
+        "trend": 4.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
+          "no topic page matched"
         ]
       },
       {
@@ -980,32 +999,6 @@
           "artificial-intelligence"
         ],
         "trend": 4.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-09 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "3 Things Gen Z Teaches Leaders About Discipling the Next Generation",
-        "url": "https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [
-            "research",
-            "study"
-          ],
-          "data_tag": true
-        },
-        "topics": [
-          "discipleship"
-        ],
-        "trend": 4.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1037,6 +1030,29 @@
         ]
       },
       {
+        "title": "3 Things Gen Z Teaches Leaders About Discipling the Next Generation",
+        "url": "https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [
+          "discipleship"
+        ],
+        "trend": 4.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-09 (0 verified figure(s))"
+        ]
+      },
+      {
         "title": "Americans Increasingly Say They See AI Summaries in Search Results",
         "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
         "source": "Pew Research",
@@ -1058,6 +1074,26 @@
         "actions": [
           "linked in Fresh From the Digest",
           "page already checked on 2026-12-08 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
+        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 3.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
         ]
       },
       {
@@ -1104,53 +1140,6 @@
         ]
       },
       {
-        "title": "Live and Let Live: How Americans Really Feel About Abortion",
-        "url": "https://www.graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "christian-ethics",
-          "abortion"
-        ],
-        "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-01 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
-        "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "technology"
-        ],
-        "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-05 (0 verified figure(s))"
-        ]
-      },
-      {
         "title": "Muslims Projected to Outnumber Christians Globally by 2035",
         "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
         "source": "Lifeway Research",
@@ -1191,26 +1180,6 @@
         ]
       },
       {
-        "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 1.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
         "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
         "source": "The Guardian",
@@ -1223,7 +1192,27 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 1.0,
+        "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "You Know What You Need for Christmas? Graphs about Religion",
+        "url": "https://www.graphsaboutreligion.com/p/you-know-what-you-need-for-christmas",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 1.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1232,7 +1221,7 @@
       }
     ],
     "pages": [],
-    "fetched": 2,
+    "fetched": 0,
     "hits": 18
   }
 }
