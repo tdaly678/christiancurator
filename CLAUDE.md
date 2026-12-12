@@ -842,6 +842,23 @@ tape, 17px, the homepage size), headline lists and the footer, in the cream pape
 - Tape labels on older pages are mapped by class in `site.css` (`.cc-day-label`, `.cc-vp-label`,
   `.cc-debate-label`, ...). New markup should use `class="cc-tape"` (`alt` tilts it the other way).
 
+### Signup placement (Dec 12 2026)
+Every signup form posts to the same Cloudflare Worker (`https://orange-bird-0b93.tdaly678.workers.dev/`) with the
+same reCAPTCHA v3 key, honeypot and JSON body (`email`, `token`, `honeypot`; forms off the homepage also send
+`source`, which the Worker ignores and GA4 `signup` records). reCAPTCHA loads on first focus or on submit.
+- Homepage (`frontend/template.html`): a signup band, `.cc-signup-top` (`id="cc-email-box-top"`, form
+  `cc-signup-form-top`, GA4 source `home-top`), sits right after the lead and Daily Pulse on every screen size
+  (it was phone only, as `.cc-signup-mobile`, until this date). The dark module `#cc-email-box` stays at the end
+  of the sections; the header button and the footer Subscribe link still point at it. One script wires both forms.
+- Edition pages (`/archive/YYYY-MM-DD/`), voice pages and hubs (`/voices/<slug>/`) and topic pages
+  (`/topics/<slug>/`): `site_skin.apply_chrome()` writes one block at the end of `<main>` between
+  `<!-- CC-INLINE-SIGNUP:START/END -->` (`inline_signup_html()`; hidden `source` = `edition:<day>`, `voice:<slug>`
+  or `topic:<slug>`, read from the canonical link). Styles are in `site.css`; the wiring is
+  `docs/assets/signup.js`, linked with a `?v=` content hash. Index pages, About, the digest page and 404 get none.
+  The nine topic pages with a top block keep its compact signup line as well. After editing `signup.js`,
+  `site.css` or the block, run `python scripts/apply_site_skin.py --apply`. Tests: `tests/test_inline_signup.py`,
+  `tests/test_homepage_layout.py`.
+
 ### Header style: one block, three files (Dec 5 2026)
 The header design (green band across the top of the page, larger wordmark, tagline between two short green rules,
 nav strip under a thin and a heavy rule with uppercase links, separators and a 3px bar for hover and the current

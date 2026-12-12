@@ -1,7 +1,7 @@
 """Calm two-column homepage (Dec 2026, mockup approved by Tom).
 
 Covers: the tagline, five headlines per section with a More link, no 70-topic
-grid, the compact topic row and footer topic links, the phone-only signup after
+grid, the compact topic row and footer topic links, the signup band after
 the Daily Pulse, the Subscribe on YouTube link, the pinned eschatology video
 (a youtube.com/watch link, deduped against the feeds), no dashes and no count
 lines. The board still selects BOARD_PER_COLUMN articles; only the display is cut.
@@ -193,16 +193,21 @@ def test_topic_slugs_exist():
 
 # ── signup ─────────────────────────────────────────────────────────────────
 
-def test_mobile_signup_right_after_pulse_and_shares_the_worker(html):
+def test_signup_band_right_after_pulse_on_every_screen_and_shares_the_worker(html):
     pulse_end = html.index("</aside>")
-    mobile = html.index('class="cc-signup-mobile"')
-    assert pulse_end < mobile < html.index('class="cc-sections"')
-    assert 'id="cc-signup-form-m"' in html and 'id="cc-signup-form"' in html
-    assert "wire(document.getElementById('cc-signup-form-m')" in html
+    band = html.index('class="cc-signup-top"')
+    assert pulse_end < band < html.index('class="cc-sections"')
+    assert 'id="cc-signup-form-top"' in html and 'id="cc-signup-form"' in html
+    assert "wire(document.getElementById('cc-signup-form-top')" in html
     assert html.count("orange-bird-0b93.tdaly678.workers.dev") == 1
-    # Hidden on desktop, shown in the phone media query.
-    assert ".cc-signup-mobile { display: none; }" in html
-    assert ".cc-signup-mobile { display: block;" in html
+    # Shown on desktop and phones (it was phone only until Dec 12 2026); ids stay unique.
+    assert "cc-signup-mobile" not in html
+    assert not re.search(r"\.cc-signup-top\s*\{[^}]*display:\s*none", html)
+    for ident in ("cc-email-box", "cc-email-box-top", "cc-signup-form", "cc-signup-form-top",
+                  "cc-signup-email", "cc-signup-email-top"):
+        assert html.count(f'id="{ident}"') == 1, ident
+    band_html = html[band:html.index('class="cc-sections"')]
+    assert 'aria-label="Your email address"' in band_html and 'name="honeypot"' in band_html
 
 
 def test_dark_signup_module_kept(html):
