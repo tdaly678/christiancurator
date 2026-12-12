@@ -293,6 +293,12 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall": {
+      "date": "2026-12-12",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
     }
   },
   "fresh": {
@@ -368,12 +374,6 @@
     ],
     "evangelicalism": [
       {
-        "date": "2026-11-11",
-        "title": "Most SBC Churches Confident About Future, but Issues Loom",
-        "url": "https://research.lifeway.com/2026/11/10/most-sbc-churches-confident-about-future-but-issues-loom/",
-        "source": "Lifeway Research"
-      },
-      {
         "date": "2026-11-18",
         "title": "Young Adults Say Church, Home, and Smartphones Have Shaped Their Faith",
         "url": "https://research.lifeway.com/2026/11/17/young-adults-say-church-home-and-smartphones-have-shaped-their-faith/",
@@ -398,6 +398,12 @@
         "title": "Who Do Teenagers Turn To When They Doubt Their Religion?",
         "url": "https://www.graphsaboutreligion.com/p/who-do-teenagers-turn-to-when-they",
         "source": "Ryan Burge"
+      },
+      {
+        "date": "2026-12-12",
+        "title": "Latter-day Saints Tend to Have More Children, and Atheists and Agnostics Fewer, Than Americans Overall",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+        "source": "Pew Research"
       }
     ],
     "biblical-literacy": [
@@ -456,12 +462,6 @@
     ],
     "pastoral-ministry": [
       {
-        "date": "2026-11-11",
-        "title": "Leaving Well: 5 Ways to Prepare Your Church for Pastoral Transition",
-        "url": "https://research.lifeway.com/2026/11/11/leaving-well-5-ways-to-prepare-your-church-for-pastoral-transition/",
-        "source": "Lifeway Research"
-      },
-      {
         "date": "2026-11-12",
         "title": "Pastoring after the midterm elections",
         "url": "https://erlc.com/resource/pastoring-after-the-midterm-elections/",
@@ -487,12 +487,6 @@
       }
     ],
     "local-church": [
-      {
-        "date": "2026-11-11",
-        "title": "Leaving Well: 5 Ways to Prepare Your Church for Pastoral Transition",
-        "url": "https://research.lifeway.com/2026/11/11/leaving-well-5-ways-to-prepare-your-church-for-pastoral-transition/",
-        "source": "Lifeway Research"
-      },
       {
         "date": "2026-11-18",
         "title": "4 Ways to Reach Unchurched Men",
@@ -828,53 +822,10 @@
       }
     ]
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "last_run": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "stories": [
-      {
-        "title": "What American Religion Looked Like in 1916",
-        "url": "https://www.graphsaboutreligion.com/p/what-american-religion-looked-like",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [
-            "census"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 10.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Gen Z Christians Give Their Time and Their Voice More Than Their Money. That Still Counts.",
-        "url": "https://relevantmagazine.com/justice/gen-z-christians-care-about-the-world-theyre-just-not-sure-their-help-matters/",
-        "source": "Relevant Magazine",
-        "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "poll",
-            "respondents"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 7.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
       {
         "title": "Americans’ Views of AI Turned More Negative in 2026",
         "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
@@ -901,8 +852,53 @@
         ]
       },
       {
-        "title": "How Americans Use Search Engines to Get News",
-        "url": "https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/",
+        "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
+        "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
+        "source": "The New York Times",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "researchers"
+          ],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 7.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Latter-day Saints Tend to Have More Children, and Atheists and Agnostics Fewer, Than Americans Overall",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "35%"
+          ],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [
+          "christian-parenting"
+        ],
+        "trend": 7.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
+        ]
+      },
+      {
+        "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
+        "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
         "source": "Pew Research",
         "signals": {
           "publishers": [
@@ -913,7 +909,50 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 7.0,
+        "trend": 7.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Honest to God? Study suggests law students at religious schools cheat less",
+        "url": "https://roysreport.com/honest-to-god-study-suggests-law-students-at-religious-schools-cheat-less/",
+        "source": "The Roys Report",
+        "signals": {
+          "publishers": [],
+          "figures": [
+            "4.4%",
+            "0.7%"
+          ],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 6.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "What American Religion Looked Like in 1916",
+        "url": "https://www.graphsaboutreligion.com/p/what-american-religion-looked-like",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [
+            "census"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 6.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -928,14 +967,12 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "5%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": true
         },
         "topics": [],
-        "trend": 6.5,
+        "trend": 5.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -967,26 +1004,6 @@
         ]
       },
       {
-        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
-        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 4.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "3 Things Gen Z Teaches Leaders About Discipling the Next Generation",
         "url": "https://research.lifeway.com/2026/12/09/3-things-gen-z-teaches-leaders-about-discipling-the-next-generation/",
         "source": "Lifeway Research",
@@ -1010,30 +1027,6 @@
         ]
       },
       {
-        "title": "Americans Increasingly Say They See AI Summaries in Search Results",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "technology-and-discipleship",
-          "artificial-intelligence"
-        ],
-        "trend": 3.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-08 (0 verified figure(s))"
-        ]
-      },
-      {
         "title": "4 Types of Nonbelievers Who Never Attend Church",
         "url": "https://research.lifeway.com/2026/12/10/4-types-of-nonbelievers-who-never-attend-church/",
         "source": "Lifeway Research",
@@ -1046,7 +1039,7 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 3.0,
+        "trend": 3.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1077,26 +1070,6 @@
         ]
       },
       {
-        "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
-        "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 2.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "Appendix: Detailed tables",
         "url": "https://www.pewresearch.org/internet/2026/12/09/ai-attitudes-appendix-detailed-tables/",
         "source": "Pew Research",
@@ -1117,16 +1090,44 @@
         ]
       },
       {
-        "title": "Muslims Projected to Outnumber Christians Globally by 2035",
-        "url": "https://research.lifeway.com/2026/12/03/muslims-projected-to-outnumber-christians-globally-by-2035/",
-        "source": "Lifeway Research",
+        "title": "How Evangelical Are You?",
+        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
+        "source": "Ryan Burge",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Ryan Burge"
           ],
           "figures": [],
           "words": [],
           "data_tag": true
+        },
+        "topics": [
+          "evangelicalism"
+        ],
+        "trend": 2.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-08 (2 verified figure(s))"
+        ]
+      },
+      {
+        "title": "Methodology",
+        "url": "https://www.pewresearch.org/social-trends/2026/12/10/stay-at-home-moms-methodology/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [
+            "census",
+            "statistics",
+            "survey",
+            "surveys"
+          ],
+          "data_tag": false
         },
         "topics": [],
         "trend": 2.0,
@@ -1157,46 +1158,23 @@
         ]
       },
       {
-        "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-        "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-        "source": "The Guardian",
-        "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "survey"
-          ],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "How Evangelical Are You?",
-        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
-        "source": "Ryan Burge",
+        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
+        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
           "data_tag": true
         },
-        "topics": [
-          "evangelicalism"
-        ],
-        "trend": 1.5,
+        "topics": [],
+        "trend": 1.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-08 (2 verified figure(s))"
+          "no topic page matched"
         ]
       },
       {
@@ -1218,32 +1196,10 @@
         "actions": [
           "no topic page matched"
         ]
-      },
-      {
-        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
-        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
-        "source": "J.A. Medders",
-        "signals": {
-          "publishers": [
-            "YouVersion"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "biblical-literacy"
-        ],
-        "trend": -0.75,
-        "outlets": 1,
-        "on_digest": false,
-        "actions": [
-          "page already checked on 2026-12-02 (0 verified figure(s))"
-        ]
       }
     ],
     "pages": [],
-    "fetched": 0,
-    "hits": 19
+    "fetched": 1,
+    "hits": 17
   }
 }

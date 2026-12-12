@@ -1,32 +1,34 @@
 {
-  "run_at": "2026-12-11T10:30:46Z",
-  "sent": 116,
-  "skipped": 21,
-  "accepted": 96,
-  "unchanged": 3,
-  "rejected": 17,
+  "run_at": "2026-12-12T10:06:56Z",
+  "sent": 126,
+  "skipped": 18,
+  "accepted": 106,
+  "unchanged": 1,
+  "rejected": 19,
   "errors": 0,
-  "retried": 17,
-  "retry_accepted": 16,
+  "retried": 24,
+  "retry_accepted": 22,
   "rejected_by_reason": {
-    "DEMOTE_ALL_CAPS": 3,
-    "META_REPLY": 14
+    "DEMOTE_ALL_CAPS": 1,
+    "DEMOTE_CLAIMLESS_SHORT": 1,
+    "META_REPLY": 16,
+    "REWRITE_INVENTED_NOUN": 1
   },
-  "accepted_rate": 0.828,
+  "accepted_rate": 0.841,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 13,
-    "kept": 5,
+    "rewritten": 16,
+    "kept": 2,
     "unchanged": 0,
-    "fallback": 1,
-    "raw": 0,
+    "fallback": 0,
+    "raw": 1,
     "ok_share": 0.947,
-    "lead_status": "kept",
+    "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
-      "rewritten": 2,
-      "kept": 2,
+      "rewritten": 3,
+      "kept": 1,
       "unchanged": 0,
       "fallback": 0,
       "raw": 0
@@ -34,10 +36,9 @@
     "per_column": 5,
     "not_rewritten": [
       {
-        "slot": "news-5",
-        "status": "fallback",
-        "title": "Recognize and Faithfully Pursue the Opportunities God Presents",
-        "reason": "DEMOTE_ALL_CAPS"
+        "slot": "news-3",
+        "status": "raw",
+        "title": "Police Say Suspect in Fatal Shooting at Milwaukee Muslim Center Was 19 Years Old"
       }
     ]
   }

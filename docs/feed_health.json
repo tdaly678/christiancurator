@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T10:26:13+00:00",
+  "run_at": "2026-12-12T10:01:34+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -17,7 +17,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "byline_from_page": {
         "resolved": 10,
@@ -31,8 +31,8 @@
       "url": "https://feed.desiringgod.org/articles-by-desiring-god.rss",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 647,
-      "newest_date": "2026-12-04",
+      "n_entries": 648,
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -42,14 +42,15 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "byline_from_page": {
-        "resolved": 0,
+        "resolved": 1,
         "no_byline": 0,
-        "failed": 5,
+        "failed": 9,
+        "from_feed": 8,
         "errors": {
-          "HTTP 405; proxy HTTP 400": 5
+          "HTTP 405; proxy HTTP 400": 9
         }
       },
       "stale": false
@@ -60,7 +61,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 50,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -70,7 +71,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -90,7 +91,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -103,8 +104,8 @@
       "newest_date": "2026-12-10",
       "bozo": false,
       "byline_from_page": {
-        "resolved": 4,
-        "no_byline": 6,
+        "resolved": 5,
+        "no_byline": 5,
         "failed": 0
       },
       "stale": false
@@ -126,7 +127,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 50,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "byline_from_page": {
         "resolved": 20,
@@ -141,7 +142,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -151,7 +152,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -191,7 +192,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -200,8 +201,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 32,
-      "newest_date": "2026-12-11",
+      "n_entries": 29,
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -210,8 +211,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 54,
-      "newest_date": "2026-12-11",
+      "n_entries": 55,
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -220,8 +221,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 72,
-      "newest_date": "2026-12-11",
+      "n_entries": 70,
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -231,7 +232,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -240,13 +241,12 @@
       "source": "Kyle Worley",
       "url": "https://sacredslang.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Phylicia Masonheimer",
@@ -296,7 +296,7 @@
       "url": "https://careynieuwhof.com/feed/",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 12,
+      "n_entries": 10,
       "newest_date": "2026-12-08",
       "bozo": false,
       "sponsored_dropped": [
@@ -320,7 +320,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -342,7 +342,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-07",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -362,12 +362,12 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "url_dropped": [
+        "What are Americans’ favorite foreign cuisines?",
         "How Americans use search engines to get news",
-        "What is your civic personality?",
-        "❄️ How Americans celebrate the holidays"
+        "What is your civic personality?"
       ],
       "byline_from_page": {
         "resolved": 17,
@@ -438,6 +438,7 @@
       "newest_date": "2026-09-03",
       "bozo": false,
       "via": "proxy",
+      "retries": 2,
       "stale": true
     },
     {
@@ -460,6 +461,7 @@
       "newest_date": "2026-11-27",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -468,7 +470,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -478,7 +480,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -491,6 +493,7 @@
       "newest_date": "2026-12-04",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -521,7 +524,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -566,6 +569,8 @@
       "newest_date": "2026-09-03",
       "bozo": false,
       "via": "proxy",
+      "retries": 4,
+      "user_agent": "reader",
       "stale": true
     },
     {
@@ -574,7 +579,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -584,7 +589,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -627,7 +632,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -647,9 +652,10 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-29",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -658,7 +664,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-05",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -690,9 +696,10 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
+      "retries": 2,
       "stale": false
     },
     {
@@ -704,6 +711,7 @@
       "newest_date": "2026-12-08",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -721,13 +729,12 @@
       "source": "Thomas Kidd",
       "url": "https://thomaskidd.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-02",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Chris Gehrz",
@@ -738,6 +745,7 @@
       "newest_date": "2026-12-10",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -768,7 +776,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-04",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -779,7 +787,7 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -789,7 +797,7 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-11",
       "bozo": false,
       "stale": false
     },
@@ -859,20 +867,10 @@
     }
   ],
   "zero_streaks": {
-    "Kyle Worley": {
-      "since": "2026-12-11",
-      "last_date": "2026-12-11",
-      "days": 1
-    },
     "Kate Shellnutt": {
       "since": "2026-12-11",
-      "last_date": "2026-12-11",
-      "days": 1
-    },
-    "Thomas Kidd": {
-      "since": "2026-12-11",
-      "last_date": "2026-12-11",
-      "days": 1
+      "last_date": "2026-12-12",
+      "days": 2
     }
   }
 }

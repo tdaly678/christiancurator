@@ -1,5 +1,96 @@
 [
   {
+    "source_name": "Pew Research",
+    "source_category": "culture",
+    "source_type": "christian",
+    "independent": false,
+    "creates_voices": false,
+    "role": "primary",
+    "author": "Jonathan Evans",
+    "title": "Latter-day Saints Tend to Have More Children, and Atheists and Agnostics Fewer, Than Americans Overall",
+    "original_title": "Latter-day Saints Tend to Have More Children, and Atheists and Agnostics Fewer, Than Americans Overall",
+    "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+    "summary": "35% of Latter-day Saints ages 30 and older have had four or more children. That’s a much higher share than for any other religious group we can analyze separately.",
+    "full_content": "",
+    "published": "Fri, 11 Dec 2026 15:54:01 +0000",
+    "fetched_at": "2026-12-12T10:00:59.808202",
+    "score": 6,
+    "tags": [
+      "data",
+      "family"
+    ],
+    "rewritten_title": "Latter-day Saints Have More Children Than Other Religious Groups",
+    "canonical_url": "https://pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall",
+    "importance": 6.5,
+    "depth": 4.0,
+    "personas": [
+      "professional",
+      "parent"
+    ],
+    "topic_cluster": "religious_demographic_trends",
+    "perspective": "neutral",
+    "scored_by": "claude",
+    "base_score": 6.0,
+    "base_importance": 6.0,
+    "base_depth": 4.0,
+    "final_score": 6.5,
+    "boosts": {
+      "recency": 1.5,
+      "voice": -1.0
+    },
+    "boost_total": 1.5,
+    "voice_score": -10,
+    "voice_rules": [
+      "DEMOTE_LENGTH"
+    ],
+    "recency_boost": 1.5,
+    "rewrite_status": "accepted"
+  },
+  {
+    "source_name": "The Roys Report",
+    "source_category": "church life",
+    "source_type": "christian",
+    "independent": false,
+    "creates_voices": true,
+    "role": "primary",
+    "author": "Daniel Silliman",
+    "title": "Honest to God? Study suggests law students at religious schools cheat less",
+    "original_title": "Honest to God? Study suggests law students at religious schools cheat less",
+    "url": "https://roysreport.com/honest-to-god-study-suggests-law-students-at-religious-schools-cheat-less/",
+    "summary": "<img alt=\"cheating law school\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"150\" src=\"https://roysreport.com/wp-content/uploads/2026/12/Cheating-exams-150x150.jpg\" style=\"float: right; margin-left: 15px;\" width=\"150\" />Law students at religious universities did not do as well as their secular-school counterparts on the 2020 bar exams. Nonreligious schools saw passing rates increase 4.4%. At faith-based schools, there was an increase of just 0.7%. Michael Conklin, assistant professor of business law at Texas A&#38;M University, thinks that might be a good thing, even [&#8230;]<!-- 124727-1796998010 -->",
+    "full_content": "",
+    "published": "Fri, 11 Dec 2026 20:06:50 +0000",
+    "fetched_at": "2026-12-12T10:00:56.999876",
+    "score": 5,
+    "tags": [
+      "data",
+      "culture"
+    ],
+    "rewritten_title": "Law Students at Religious Schools Trail on Bar Exams",
+    "canonical_url": "https://roysreport.com/honest-to-god-study-suggests-law-students-at-religious-schools-cheat-less",
+    "importance": 5.75,
+    "depth": 4.0,
+    "personas": [
+      "professional",
+      "student"
+    ],
+    "topic_cluster": "religious_education_ethics",
+    "perspective": "neutral",
+    "scored_by": "claude",
+    "base_score": 5.0,
+    "base_importance": 5.0,
+    "base_depth": 4.0,
+    "final_score": 5.75,
+    "boosts": {
+      "recency": 1.5,
+      "diversity_penalty": -0.75
+    },
+    "boost_total": 1.5,
+    "recency_boost": 1.5,
+    "rewrite_retried": "REWRITE_UNKNOWN_ENTITY",
+    "rewrite_status": "accepted"
+  },
+  {
     "source_name": "Ryan Burge",
     "source_category": "culture",
     "source_type": "christian",
@@ -14,20 +105,19 @@
     "summary": "The Census Bureau once tried to count every church in America. Here&#8217;s what they found.",
     "full_content": "<div class=\"captioned-image-container\"><figure><div class=\"image-link image2\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"220\" src=\"https://substackcdn.com/image/fetch/$s_!GKH5!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd07faf8e-2831-4e8f-b4c7-95d231be59cf_1100x220.webp\" width=\"1100\" /><div></div></div></div></figure></div><p><em>This post has been unlocked through a generous grant from the <a href=\"https://lillyendowment.org/\">Lilly Endowment</a> for the <a href=\"https://thearda.com/\">Association of Religion Data Archives</a> (ARDA). The graphs you see here use data that is publicly available for download and analysis through link(s) provided in the text below.</em></p>\n      <p>\n          <a href=\"https://www.graphsaboutreligion.com/p/what-american-religion-looked-like\">\n              Read more\n          </a>\n      </p>",
     "published": "Thu, 10 Dec 2026 12:30:29 +0000",
-    "fetched_at": "2026-12-11T10:25:36.645836",
+    "fetched_at": "2026-12-12T10:00:59.681400",
     "score": 7,
     "tags": [
       "data",
-      "news"
+      "church life"
     ],
     "rewritten_title": "What American Religion Looked Like in 1916",
     "canonical_url": "https://graphsaboutreligion.com/p/what-american-religion-looked-like",
-    "importance": 9.0,
-    "depth": 4.0,
+    "importance": 5.0,
+    "depth": 0.0,
     "personas": [
       "pastor",
-      "professional",
-      "student"
+      "professional"
     ],
     "topic_cluster": "american_religion_history",
     "perspective": "news",
@@ -35,10 +125,12 @@
     "base_score": 7.0,
     "base_importance": 7.0,
     "base_depth": 4.0,
-    "final_score": 9.0,
+    "final_score": 5.0,
     "boosts": {
-      "recency": 1.5,
-      "frequency": 0.5
+      "recency": 0.75,
+      "frequency": 0.75,
+      "voice": 0.5,
+      "previously_shown": -4.0
     },
     "boost_total": 2.0,
     "frequency_boost": 0.75,
@@ -47,98 +139,11 @@
     "voice_rules": [
       "BOOST_ISSUE_QUESTION"
     ],
-    "recency_boost": 1.5,
+    "shown_yesterday": true,
+    "previously_shown": true,
+    "recency_boost": 0.75,
+    "independent_floor_boosted": true,
     "rewrite_skipped": "KEEP_HIGHLIGHT",
     "rewrite_status": "kept"
-  },
-  {
-    "source_name": "Relevant Magazine",
-    "source_category": "culture",
-    "source_type": "christian",
-    "independent": false,
-    "creates_voices": true,
-    "role": "primary",
-    "author": "Liam Adams",
-    "title": "Gen Z Christians Give Their Time and Their Voice More Than Their Money. That Still Counts.",
-    "original_title": "Gen Z Christians Give Their Time and Their Voice More Than Their Money. That Still Counts.",
-    "url": "https://relevantmagazine.com/justice/gen-z-christians-care-about-the-world-theyre-just-not-sure-their-help-matters/",
-    "summary": "Christians in their 20s are showing up for people in need overseas. They’re just doing it differently than their parents did. In a new poll of 1,000 churched, faith-engaged U.S. Christians, conducted in September by the research firm Pinkston for Our Call, respondents were asked how they had acted on global issues over the past&#8230;",
-    "full_content": "<p>Christians in their 20s are showing up for people in need overseas. They’re just doing it differently than their parents did.</p>\n<p>In <a href=\"https://www.accordnetwork.org/ourcall\" rel=\"noopener\" target=\"_blank\">a new poll</a> of 1,000 churched, faith-engaged U.S. Christians, conducted in September by the research firm Pinkston for Our Call, respondents were asked how they had acted on global issues over the past three years. Among 18- to 29-year-olds, 34% said they had volunteered their time or skills, compared with 18% of Christians 62 and older.</p>\n<p>The gap kept going from there. Young adults were almost four times as likely as Christians 62 and older to raise awareness about a global need on social media, and more than three times as likely to contact public officials about one. They were far less likely to donate to a charity.</p>\n<p>“Counting only dollars undercounts Gen Z,” the report says. “A share, a shift, or a call is their first step toward giving.”</p>\n<p>That volunteering is aimed abroad. The survey asked only about international issues, so a Saturday at the local food bank doesn’t count here. Respondents put hunger, child protection and health care at the top of the causes they care most about, but the report doesn’t break down which causes they volunteered for or what the work looked like. Mission and service trips were counted separately, and only 11% of Gen Z respondents had taken one, so volunteering on a global need and going overseas aren’t the same thing in these numbers.</p>\n<p>Their reasons are deeply rooted in faith. Young adult respondents were the most likely of any generation to say sharing the Gospel with all nations is “definitely” part of why they help, and two-thirds said the same about the Bible’s call to care for the vulnerable. Nearly half strongly agreed that helping people suffering in other countries matters as much as helping people in their own community.</p>\n<p>They also think differently about what good help looks like. The word “sustainability” motivates them far more than it does older Christians, and they’re more likely to name economic opportunity, like support for small businesses, as a cause that matters most. Half see the people receiving aid as potential leaders of change or as capable people facing barriers. The report’s read: Gen Z wants to “fund futures, not only rescues.”</p>\n<p>What holds them back is doubt. More than half of the young adults surveyed agreed that global need is so overwhelming they doubt their support will have much impact, roughly double the share of Christians 62 and older. “This isn’t apathy,” the report says. “Gen Z’s barrier is efficacy, not empathy.”</p>\n<p>Their worries about aid are different, too. Older Christians mostly worry about waste and fraud. Young adults were five times as likely to worry that aid can do harm. “Gen Z’s trust question isn’t ‘Is it stolen?’ but ‘Does it help or harm?’” the report says.</p>\n<p>Some of the doubt rests on a mistake. Asked what share of the federal budget goes to foreign aid, most young respondents guessed 6% or more. Only one in 10 knew the real answer: less than 1%. The report calls that “a simple, shareable fact that answers Gen Z’s sense the need is too big to dent.”</p>\n<p>And the proof that reassures older Christians doesn’t move them much. Fund breakdowns and impact data mattered to more than half of respondents 62 and older and to fewer than a third of those in their 20s. What they want to see, the researchers found, is the lasting change their own participation creates.</p>\n<p>The report’s recommendation is to start with what young adults are already doing. “Prioritize ways they can respond beyond a donation first,” the authors wrote, “and it could turn doubt into commitment.”</p>\n<p>“Gen Z doesn’t need to be convinced to care,” they wrote. “What they need is to believe their part matters.”</p>\n<h4>TAKE ACTION</h4>\n<p><a href=\"https://www.fmsc.org/get-involved/volunteer-now\" rel=\"noopener\" target=\"_blank\">Feed My Starving Children</a>, a Christian hunger-relief group, runs volunteer meal-packing sessions at its own sites and at MobilePack events hosted by churches and schools; the meals are shipped to partners feeding children around the world. <a href=\"https://www.worldvision.org/sponsor-a-child\" rel=\"noopener\" target=\"_blank\">Sponsoring a child through World Vision</a>, at $43 a month, helps fund checkups, clean water and health care in that child’s community. The <a href=\"https://www.againstmalaria.com/Donate.aspx\" rel=\"noopener\" target=\"_blank\">Against Malaria Foundation</a> buys long-lasting insecticide-treated bed nets for $2 apiece and says 100% of public donations go to nets. And pray for the people on the other end of that help, and for the young Christians still wondering whether their part matters.</p>",
-    "published": "Thu, 10 Dec 2026 23:01:25 +0000",
-    "fetched_at": "2026-12-11T10:25:35.048721",
-    "score": 7,
-    "tags": [
-      "data",
-      "church life"
-    ],
-    "rewritten_title": "Gen Z Christians Give Time and Voice More Than Money",
-    "canonical_url": "https://relevantmagazine.com/justice/gen-z-christians-care-about-the-world-theyre-just-not-sure-their-help-matters",
-    "importance": 6.75,
-    "depth": 5.0,
-    "personas": [
-      "pastor",
-      "professional"
-    ],
-    "topic_cluster": "gen_z_giving_engagement",
-    "perspective": "neutral",
-    "scored_by": "claude",
-    "base_score": 7.0,
-    "base_importance": 7.0,
-    "base_depth": 5.0,
-    "final_score": 6.75,
-    "boosts": {
-      "recency": 1.5,
-      "voice": -1.0,
-      "diversity_penalty": -0.75
-    },
-    "boost_total": 1.5,
-    "voice_score": -10,
-    "voice_rules": [
-      "DEMOTE_LENGTH"
-    ],
-    "recency_boost": 1.5,
-    "rewrite_status": "accepted"
-  },
-  {
-    "source_name": "Pew Research",
-    "source_category": "culture",
-    "source_type": "christian",
-    "independent": false,
-    "creates_voices": false,
-    "role": "primary",
-    "author": "Jake Hays",
-    "title": "Roughly 1% of U.S. Fathers Living With a Partner Are Stay-at-Home Dads",
-    "original_title": "Roughly 1% of U.S. Fathers Living With a Partner Are Stay-at-Home Dads",
-    "url": "https://www.pewresearch.org/short-reads/2026/12/10/roughly-1-of-us-fathers-living-with-a-partner-are-stay-at-home-dads/",
-    "summary": "About 296,000 fathers today are stay-at-home dads. They account for 5% of all stay-at-home parents.",
-    "full_content": "",
-    "published": "Thu, 10 Dec 2026 14:52:08 +0000",
-    "fetched_at": "2026-12-11T10:25:36.296344",
-    "score": 4,
-    "tags": [
-      "data",
-      "family"
-    ],
-    "rewritten_title": "Stay-at-Home Fathers Remain Rare Among U.S. Dads",
-    "canonical_url": "https://pewresearch.org/short-reads/2026/12/10/roughly-1-of-us-fathers-living-with-a-partner-are-stay-at-home-dads",
-    "importance": 5.5,
-    "depth": 4.0,
-    "personas": [
-      "parent",
-      "professional"
-    ],
-    "topic_cluster": "stay_at_home_parents",
-    "perspective": "neutral",
-    "scored_by": "claude",
-    "base_score": 4.0,
-    "base_importance": 4.0,
-    "base_depth": 4.0,
-    "final_score": 5.5,
-    "boosts": {
-      "recency": 1.5
-    },
-    "boost_total": 1.5,
-    "recency_boost": 1.5,
-    "rewrite_status": "accepted"
   }
 ]
