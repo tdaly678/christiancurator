@@ -9,13 +9,16 @@ runs frontend.site_skin.apply_chrome(), which only:
   - sets the masthead tagline,
   - replaces the footer with the shared footer,
   - repoints the dead /#subscribe anchor to /#cc-email-box,
-  - relabels the top-bar back link "Today".
+  - relabels the top-bar back link "Today",
+  - adds or refreshes the inline Daily Digest signup at the end of <main> on
+    edition, voice and topic pages (CC-INLINE-SIGNUP markers).
 
 Article lists, bios, topic copy, breadcrumbs and schema are never touched.
 The homepage, redirect stubs and docs/email_draft.html are skipped.
 
-Run it after editing docs/assets/site.css (the ?v= hash moves), after changing
-the footer in frontend/site_skin.py, or after adding a hand-written page.
+Run it after editing docs/assets/site.css or docs/assets/signup.js (the ?v=
+hash moves), after changing the footer or the signup block in
+frontend/site_skin.py, or after adding a hand-written page.
 
     python scripts/apply_site_skin.py            # dry run: counts only
     python scripts/apply_site_skin.py --apply    # write

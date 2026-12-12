@@ -19,7 +19,10 @@ touches chrome only:
 6. the header nav: moved out of the top bar where an old backfill nested it
    (14 archive pages from spring 2026), and added where a page had none
    (14 early Daily Pulse pages), and the old Resources dropdown replaced by
-   plain Voices and About links (``flatten_nav()``; Archive is in the footer).
+   plain Voices and About links (``flatten_nav()``; Archive is in the footer);
+7. the inline Daily Digest signup at the end of ``<main>`` on edition, voice
+   and topic pages (``inline_signup_html()``, between ``CC-INLINE-SIGNUP``
+   markers; wired by ``docs/assets/signup.js``).
 
 It never touches the homepage (``<body class="cc-home">``), pages with no
 ``cc-header`` (redirect stubs, the email draft) or anything in the body copy.
@@ -146,6 +149,87 @@ def _fix_header(m: re.Match) -> str:
     return m.group(1) + inner + m.group(3)
 
 
+# ── Inline Daily Digest signup (Dec 12 2026) ────────────────────────────────
+# Edition pages (/archive/YYYY-MM-DD/), voice pages (/voices/<slug>/, hubs
+# included) and topic pages (/topics/<slug>/) end their main content with one
+# signup block. It posts to the same Worker as the homepage form, through
+# docs/assets/signup.js. Index pages, About, the digest page and the 404 page
+# get none (About and the digest page carry their own form).
+SIGNUP_JS_PATH = REPO_ROOT / "docs" / "assets" / "signup.js"
+SIGNUP_START = "<!-- CC-INLINE-SIGNUP:START -->"
+SIGNUP_END = "<!-- CC-INLINE-SIGNUP:END -->"
+SIGNUP_HEADING = "Get the Daily Digest"
+SIGNUP_LINE = ("The day&rsquo;s lead stories, the Daily Pulse and the headlines in news, "
+               "commentary and theology, by email each morning. Free.")
+
+_SIGNUP_RE = re.compile(r"[ \t]*" + re.escape(SIGNUP_START) + r".*?" + re.escape(SIGNUP_END) + r"\n?", re.S)
+_CANONICAL_TAG_RE = re.compile(r"<link\b[^>]*\brel=[\"']canonical[\"'][^>]*>", re.I)
+_CANONICAL_PATH_RE = re.compile(r"""href=["']https?://[^/"']+(/[^"']*)["']""", re.I)
+_SIGNUP_PAGE_RE = re.compile(r"^/(?:(archive)/(\d{4}-\d{2}-\d{2})|(voices|topics)/([a-z0-9][a-z0-9-]*))/$")
+_SIGNUP_KIND = {"archive": "edition", "voices": "voice", "topics": "topic"}
+_MAIN_END_RE = re.compile(r"[ \t]*</main>(?=\s*(?:<!--[^>]*-->\s*)*<footer\s+class=[\"']cc-footer[\"'])")
+
+
+def signup_version() -> str:
+    """Short content hash of signup.js, used as the cache-busting ?v= value."""
+    return hashlib.sha1(SIGNUP_JS_PATH.read_bytes()).hexdigest()[:10]
+
+
+def signup_source(html: str) -> str:
+    """``edition:<day>``, ``voice:<slug>`` or ``topic:<slug>`` from the page's
+    canonical link; "" for any page that gets no inline signup."""
+    tag = _CANONICAL_TAG_RE.search(html)
+    path = _CANONICAL_PATH_RE.search(tag.group(0)) if tag else None
+    m = _SIGNUP_PAGE_RE.match(path.group(1)) if path else None
+    if not m:
+        return ""
+    return f"{_SIGNUP_KIND[m.group(1) or m.group(3)]}:{m.group(2) or m.group(4)}"
+
+
+def inline_signup_html(source: str) -> str:
+    """The signup block: same Worker, reCAPTCHA and honeypot as the homepage form."""
+    return (
+        f'{SIGNUP_START}\n'
+        '<aside class="cc-inline-signup" aria-label="Daily Digest signup" data-pagefind-ignore>\n'
+        f'<p class="cc-inline-signup-heading">{SIGNUP_HEADING}</p>\n'
+        f'<p class="cc-inline-signup-sub">{SIGNUP_LINE}</p>\n'
+        '<form class="cc-inline-signup-form" action="/#cc-email-box" method="post" novalidate>\n'
+        '<div class="cc-inline-signup-row">\n'
+        '<label class="cc-inline-signup-label" for="cc-inline-signup-email">Your email address</label>\n'
+        '<input type="email" name="email" id="cc-inline-signup-email" placeholder="Your email address"'
+        ' required autocomplete="email" />\n'
+        '<button type="submit">Subscribe</button>\n'
+        '</div>\n'
+        f'<input type="hidden" name="source" value="{_esc(source)}" />\n'
+        '<input type="text" name="honeypot" value="" tabindex="-1" autocomplete="off" aria-hidden="true"'
+        ' class="cc-inline-signup-hp" />\n'
+        '</form>\n'
+        '<div class="cc-inline-signup-msg" role="status"></div>\n'
+        '<p class="cc-inline-signup-fine">No spam. Unsubscribe anytime. Protected by reCAPTCHA. Google '
+        '<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> &amp; '
+        '<a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a>.</p>\n'
+        f'<script defer src="/assets/signup.js?v={signup_version()}"></script>\n'
+        '</aside>\n'
+        f'{SIGNUP_END}\n'
+    )
+
+
+def _apply_inline_signup(html: str) -> str:
+    """Put the signup block at the end of ``<main>``, right above the footer."""
+    html = _SIGNUP_RE.sub("", html)
+    source = signup_source(html)
+    if not source:
+        return html
+    block = inline_signup_html(source)
+    if len(_MAIN_END_RE.findall(html)) == 1:
+        return _MAIN_END_RE.sub(lambda m: block + m.group(0), html, count=1)
+    # Two topic pages (religious-liberty, spiritual-abuse) carry the footer
+    # inside <main>, above their last sections: the block still ends <main>.
+    if html.count("</main>") == 1:
+        return html.replace("</main>", block + "</main>", 1)
+    return html
+
+
 def wants_chrome(html: str) -> bool:
     """True for a full site page other than the homepage."""
     if 'class="cc-home"' in html or "</head>" not in html:
@@ -166,6 +250,7 @@ def apply_chrome(html: str) -> str:
         footer = footer_html()
         html = _FOOTER_RE.sub(lambda m: footer, html)
     html = html.replace('href="/#subscribe"', f'href="{SIGNUP_HREF}"')
+    html = _apply_inline_signup(html)
     html = _BACK_HOME_RE.sub(lambda m: m.group(1) + "← Today" + m.group(2), html)
     # An archive page is read on later days, so its lists are not "today's".
     for old, new in _ARCHIVE_LABELS:

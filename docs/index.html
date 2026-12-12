@@ -166,8 +166,21 @@
     .cc-pulse-body p + p { margin-top: 12px; }
     .cc-pulse-body a { text-decoration: underline; text-decoration-color: var(--cc-rule); }
 
-    /* Slim signup after the Pulse: phones only */
-    .cc-signup-mobile { display: none; }
+    /* Signup band right after the lead and the Pulse: every screen size */
+    .cc-signup-top {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 48px; align-items: center;
+      background: var(--cc-card); border: 1px solid var(--cc-rule); border-left: 5px solid var(--cc-green);
+      padding: 24px 30px 22px; margin-top: 32px;
+    }
+    .cc-signup-top-heading { font-family: var(--cc-serif); font-weight: 600; font-size: 24px; line-height: 1.2; }
+    .cc-signup-top-sub { font-family: var(--cc-serif); font-size: 16.5px; line-height: 1.5; color: #2b2925; margin-top: 6px; }
+    .cc-signup-top .cc-signup-row { margin-top: 0; }
+    .cc-signup-top .cc-signup-input { border-color: var(--cc-ink); background: #fff; }
+    .cc-signup-top .cc-signup-submit { background: var(--cc-green); color: #fff; border-color: var(--cc-green); }
+    .cc-signup-top .cc-signup-submit:hover { background: var(--cc-ink); border-color: var(--cc-ink); color: var(--cc-paper); }
+    .cc-signup-top .cc-signup-success { color: var(--cc-green); padding-top: 0; }
+    .cc-signup-top .cc-signup-error { color: #b42318; }
+    .cc-signup-top .cc-signup-privacy { color: var(--cc-muted); font-size: 12.5px; margin-top: 8px; }
 
     /* Sections: two columns on desktop */
     .cc-sections {
@@ -266,6 +279,7 @@
     @media (max-width: 900px) {
       .cc-front { grid-template-columns: minmax(0, 1fr); gap: 40px; }
       .cc-wl-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+      .cc-signup-top { grid-template-columns: minmax(0, 1fr); }
     }
     /* Phone */
     @media (max-width: 700px) {
@@ -281,14 +295,11 @@
       .cc-debate-grid { grid-template-columns: minmax(0, 1fr); }
       body.cc-home .cc-fdd-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
 
-      .cc-signup-mobile { display: block; padding: 22px 0 26px; border-bottom: 1px solid var(--cc-rule); }
-      .cc-signup-mobile-line { display: block; font-family: var(--cc-serif); font-size: 16.5px; margin-bottom: 10px; }
-      .cc-signup-mobile .cc-signup-row { margin-top: 0; flex-wrap: nowrap; }
-      .cc-signup-mobile .cc-signup-input { border-color: var(--cc-ink); background: var(--cc-card); }
-      .cc-signup-mobile .cc-signup-submit { background: var(--cc-ink); color: var(--cc-paper); border-color: var(--cc-ink); }
-      .cc-signup-mobile .cc-signup-success { color: var(--cc-green); }
-      .cc-signup-mobile .cc-signup-error { color: #b42318; }
-      .cc-signup-mobile .cc-signup-privacy { color: var(--cc-muted); font-size: 12px; margin-top: 8px; }
+      .cc-signup-top { padding: 20px 18px 18px; margin-top: 24px; }
+      .cc-signup-top-heading { font-size: 21px; }
+      .cc-signup-top-sub { font-size: 16px; }
+      .cc-signup-top .cc-signup-row { flex-wrap: nowrap; }
+      .cc-signup-top .cc-signup-submit { padding: 10px 14px; }
 
       /* One column; Watch and Listen moves up to follow Church & Theology */
       .cc-sections { grid-template-columns: minmax(0, 1fr); row-gap: 44px; padding: 40px 0; }
@@ -464,26 +475,31 @@ html { border-top: 5px solid var(--cc-green, #2C4A2E); }
   </section>
   
 
-  <!-- SLIM SIGNUP (phones only; same Worker and reCAPTCHA as the main form below) -->
-  <div class="cc-signup-mobile" id="cc-email-box-m">
-    <form id="cc-signup-form-m" class="cc-signup-form" action="#cc-email-box" method="post" novalidate data-source="home-mobile">
-      <label class="cc-signup-mobile-line" for="cc-signup-email-m">This front page arrives by email each morning.</label>
-      <div class="cc-signup-row">
-        <input type="email" name="email" id="cc-signup-email-m" class="cc-signup-input"
-               placeholder="Your email address" required autocomplete="email" />
-        <button type="submit" class="cc-signup-submit">Subscribe</button>
-      </div>
-      <input type="text" name="honeypot" value="" tabindex="-1" autocomplete="off" aria-hidden="true"
-             style="position:absolute;left:-5000px;" />
-    </form>
-    <div id="cc-signup-success-m" class="cc-signup-success" style="display:none;">
-      ✓ You're subscribed. Check your inbox for a confirmation email.
+  <!-- SIGNUP BAND (every screen size; same Worker and reCAPTCHA as the main form below) -->
+  <section class="cc-signup-top" id="cc-email-box-top" aria-labelledby="s-signup-top">
+    <div class="cc-signup-top-copy">
+      <h2 id="s-signup-top" class="cc-signup-top-heading">Get the Daily Digest</h2>
+      <p class="cc-signup-top-sub">This front page arrives by email each morning: the lead stories, the Daily Pulse and the day&rsquo;s headlines. Free.</p>
     </div>
-    <div id="cc-signup-error-m" class="cc-signup-error" role="alert" style="display:none;"></div>
-    <p class="cc-signup-privacy">Protected by reCAPTCHA. Google
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> &amp;
-      <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a>.</p>
-  </div>
+    <div class="cc-signup-top-form">
+      <form id="cc-signup-form-top" class="cc-signup-form" action="#cc-email-box" method="post" novalidate data-source="home-top">
+        <div class="cc-signup-row">
+          <input type="email" name="email" id="cc-signup-email-top" class="cc-signup-input"
+                 placeholder="Your email address" aria-label="Your email address" required autocomplete="email" />
+          <button type="submit" class="cc-signup-submit">Subscribe</button>
+        </div>
+        <input type="text" name="honeypot" value="" tabindex="-1" autocomplete="off" aria-hidden="true"
+               style="position:absolute;left:-5000px;" />
+      </form>
+      <div id="cc-signup-success-top" class="cc-signup-success" role="status" style="display:none;">
+        ✓ You're subscribed. Check your inbox for a confirmation email.
+      </div>
+      <div id="cc-signup-error-top" class="cc-signup-error" role="alert" style="display:none;"></div>
+      <p class="cc-signup-privacy">No spam. Unsubscribe anytime. Protected by reCAPTCHA. Google
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> &amp;
+        <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a>.</p>
+    </div>
+  </section>
 
   <div class="cc-sections">
 
@@ -752,7 +768,7 @@ html { border-top: 5px solid var(--cc-green, #2C4A2E); }
             document.head.appendChild(s);
           }
 
-          // One handler for both forms: the main box and the slim phone form after the Pulse.
+          // One handler for both forms: the main box and the signup band after the Pulse.
           function wire(form, successEl, errorEl) {
             if (!form) return;
             var submitBtn = form.querySelector('.cc-signup-submit');
@@ -837,9 +853,9 @@ html { border-top: 5px solid var(--cc-green, #2C4A2E); }
           wire(document.getElementById('cc-signup-form'),
                document.getElementById('cc-signup-success'),
                document.getElementById('cc-signup-error'));
-          wire(document.getElementById('cc-signup-form-m'),
-               document.getElementById('cc-signup-success-m'),
-               document.getElementById('cc-signup-error-m'));
+          wire(document.getElementById('cc-signup-form-top'),
+               document.getElementById('cc-signup-success-top'),
+               document.getElementById('cc-signup-error-top'));
         })();
       </script>
     </section>
