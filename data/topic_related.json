@@ -18,7 +18,7 @@
     "christian-masculinity": ["complementarianism-egalitarianism", "gender-and-biblical-anthropology", "pornography", "christian-friendship", "marriage-and-family", "vocation-and-work"],
     "christian-nationalism": ["politics-and-the-church", "religious-liberty", "evangelicalism", "racial-reconciliation", "israel-and-prophecy", "christian-masculinity"],
     "christian-parenting": ["marriage-and-family", "christian-education", "discipleship", "technology", "baptism", "pornography"],
-    "christology": ["the-trinity", "atonement", "church-history", "apologetics", "justification-by-faith", "gender-and-biblical-anthropology"],
+    "christology": ["the-trinity", "atonement", "church-history", "apologetics", "justification-by-faith", "eschatology"],
     "church-accountability": ["spiritual-abuse", "church-discipline", "church-governance", "pastoral-ministry", "membership", "evangelicalism"],
     "church-discipline": ["membership", "church-accountability", "church-governance", "forgiveness", "local-church", "spiritual-abuse", "lords-supper"],
     "church-governance": ["church-accountability", "membership", "pastoral-ministry", "church-discipline", "complementarianism-egalitarianism", "church-planting", "baptism"],
@@ -63,12 +63,12 @@
     "small-groups": ["discipleship", "christian-friendship", "local-church", "membership", "biblical-literacy", "spiritual-disciplines", "church-planting"],
     "spiritual-abuse": ["church-accountability", "church-discipline", "faith-deconstruction", "mental-health", "pastoral-ministry", "forgiveness"],
     "spiritual-disciplines": ["fasting", "prayer", "contemplative-prayer", "discipleship", "sanctification", "biblical-literacy"],
-    "spiritual-warfare": ["holy-spirit-spiritual-gifts", "prayer", "anxiety-and-fear", "pornography", "fasting", "sanctification"],
+    "spiritual-warfare": ["holy-spirit-spiritual-gifts", "prayer", "anxiety-and-fear", "suffering-and-providence", "fasting", "sanctification"],
     "stewardship-and-generosity": ["prosperity-gospel", "vocation-and-work", "creation-care", "biblical-justice", "fasting", "local-church"],
     "suffering-and-providence": ["grief-and-lament", "predestination-free-will", "death-and-dying", "prayer", "mental-health", "apologetics", "prosperity-gospel", "anxiety-and-fear"],
     "technology": ["artificial-intelligence", "technology-and-discipleship", "christian-parenting", "pornography", "spiritual-disciplines", "mental-health"],
     "technology-and-discipleship": ["technology", "artificial-intelligence", "discipleship", "small-groups", "missions-and-evangelism", "local-church"],
-    "the-trinity": ["christology", "holy-spirit-spiritual-gifts", "atonement", "church-history", "complementarianism-egalitarianism", "apologetics"],
+    "the-trinity": ["christology", "holy-spirit-spiritual-gifts", "atonement", "church-history", "worship-and-liturgy", "apologetics"],
     "vocation-and-work": ["stewardship-and-generosity", "artificial-intelligence", "discipleship", "christian-masculinity", "pastoral-ministry", "christian-education"],
     "worship-and-liturgy": ["lords-supper", "preaching", "local-church", "church-history", "baptism", "contemplative-prayer", "holy-spirit-spiritual-gifts"]
   }
