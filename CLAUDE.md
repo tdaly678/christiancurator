@@ -821,6 +821,24 @@ schemas: `.christian-orchestrator/team/A-foundation-report.md`.
   "ai" no longer matches "said" or "faith" (this also tightened `crt`).
 - Tests: `tests/test_ai_topic_page.py`.
 
+## Internal links for topic hubs (Dec 13 2026)
+Search Console had indexed 38 of 76 core and topic URLs. `frontend/hub_links.py` gives every hub more plain links.
+- **Homepage All topics list:** `all_topics_html()` renders every live hub, grouped by the six `/topics/` categories,
+  between `<!-- CC-ALL-TOPICS:START/END -->` at the end of `<main>` (styles inline in the block, `data-pos`
+  `home-all-topics`). `render_html()` passes it to `frontend/template.html` as `all_topics_block`, so the daily run
+  keeps it; `scripts/apply_home_topics.py` (dry run by default, `--apply`, `--check`) refreshes `docs/index.html`
+  without a pipeline run. `inject_featured_deep_dives.py` places its block right above the list. The shared footer on
+  other pages is unchanged (six guides plus All topics, Daily Digest and Past editions).
+- **Related topics on each hub:** `scripts/add_related_topics.py` (writes by default; `--dry-run`, `--check`) puts 6
+  links in the `AEO-RELATED-TOPICS` block. `related_map()` takes them from `data/topic_related.json`, an editorial
+  list of each hub's neighbours, closest first, read both ways: the page's 3 closest, then the neighbours that most
+  need links (hubs in `data/topic_link_priority.json`, the ones Google has not indexed, then the hub with the fewest
+  inbound links). Deterministic. The script prints the link total and the inbound count per unindexed hub. It is not
+  in the daily workflow (nothing else rewrites the block); rerun it after editing either data file or adding a topic,
+  and remove a slug from the priority file once Google indexes it.
+- `/topics/` and the sitemaps already listed all 70 live hubs; `ai-and-the-church` is the one redirect stub and is
+  listed nowhere. Tests: `tests/test_hub_links.py`.
+
 ## Site skin: every page matches the homepage (Dec 3 2026)
 The homepage (`frontend/template.html`) carries the approved design inline. Every other page keeps its own inline
 styles and loads `docs/assets/site.css` last in `<head>` (between `<!-- CC-SITE-SKIN:START/END -->`, with a `?v=`

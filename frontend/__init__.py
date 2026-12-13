@@ -178,6 +178,7 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
     from frontend.topic_matcher import match_topics
     from curator.topic_classifier import classify_articles, compute_featured_topics
     from frontend.topics_data import TOPICS, TOPICS_BY_CATEGORY, CATEGORIES
+    from frontend.hub_links import all_topics_html
 
     def strip_html(value):
         """Strip HTML tags and collapse whitespace for use in templates."""
@@ -280,6 +281,7 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
         per_section=HOMEPAGE_PER_SECTION,
         home_topics=homepage_topics(HOMEPAGE_TOPIC_SLUGS),
         footer_topics=homepage_topics(FOOTER_TOPIC_SLUGS),
+        all_topics_block=all_topics_html(),
         youtube_subscribe_url=YOUTUBE_SUBSCRIBE_URL,
         daily_summary=daily_summary,
         research_articles=research_articles or load_research_articles(),
