@@ -41,6 +41,7 @@ TARGETS = [
 
 BLOCK_START = "<!-- CC-FEATURED-DEEP-DIVES:START -->"
 BLOCK_END = "<!-- CC-FEATURED-DEEP-DIVES:END -->"
+ALL_TOPICS_START = "<!-- CC-ALL-TOPICS:START -->"  # frontend/hub_links.py ALL_START
 
 N_TOPICS = 3
 BLURB_LIMIT = 160
@@ -187,6 +188,10 @@ def inject(html: str, block: str) -> str:
         html,
         flags=re.DOTALL,
     )
+    # The homepage ends <main> with the All topics link list
+    # (frontend/hub_links.py); this block sits right above it.
+    if ALL_TOPICS_START in html:
+        return html.replace(ALL_TOPICS_START, block + "\n\n" + ALL_TOPICS_START, 1)
     # Insert before </main>
     if "</main>" in html:
         return html.replace("</main>", block + "\n  </main>", 1)
