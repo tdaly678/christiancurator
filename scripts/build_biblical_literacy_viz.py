@@ -11,7 +11,7 @@ only three marker blocks in docs/topics/biblical-literacy/index.html:
 Charts are server-rendered SVG (no chart library, no JavaScript). The quiz is the only
 piece with a script, and its questions and answers still show without it.
 
-The visible "Last updated" line and the Article `dateModified` move only when the data
+The visible "Latest addition" line and the Article `dateModified` move only when the data
 file changed (a hash of it is stored in the tracker block). The build fails when any row
 lacks a URL or license status, and rows marked ask-first or cite-only are never charted.
 
@@ -783,7 +783,10 @@ def replace_block(page: str, name: str, content: str) -> str:
     return pattern.sub(lambda m: m.group(1) + content + m.group(3), page, count=1)
 
 
-LAST_UPDATED_RE = re.compile(r'(<p class="cc-last-updated">Last updated: )([A-Z][a-z]+ \d{1,2}, \d{4})(</p>)')
+# The label was "Last updated" until Dec 13 2026; either is read, the new one is written.
+LAST_UPDATED_RE = re.compile(
+    r'(<p class="cc-last-updated">)(?:Last updated|Latest addition): ([A-Z][a-z]+ \d{1,2}, \d{4})(</p>)')
+DATE_LABEL = "Latest addition"
 DATE_MODIFIED_RE = re.compile(r'("@type": "Article".*?"dateModified": ")(\d{4}-\d{2}-\d{2})(")', re.S)
 HASH_RE = re.compile(r"<!-- CC-BL-VIZ-DATA-HASH:([0-9a-f]+) -->")
 
@@ -791,15 +794,16 @@ HASH_RE = re.compile(r"<!-- CC-BL-VIZ-DATA-HASH:([0-9a-f]+) -->")
 def page_last_updated(page: str) -> date:
     m = LAST_UPDATED_RE.search(page)
     if not m:
-        raise BuildError("page has no 'Last updated' line")
+        raise BuildError("page has no 'Latest addition' line")
     return datetime.strptime(m.group(2), "%B %d, %Y").date()
 
 
 def set_dates(page: str, new_date: date) -> str:
-    page, n1 = LAST_UPDATED_RE.subn(lambda m: m.group(1) + long_date(new_date) + m.group(3), page, count=1)
+    page, n1 = LAST_UPDATED_RE.subn(
+        lambda m: f"{m.group(1)}{DATE_LABEL}: {long_date(new_date)}{m.group(3)}", page, count=1)
     page, n2 = DATE_MODIFIED_RE.subn(lambda m: m.group(1) + new_date.isoformat() + m.group(3), page, count=1)
     if not (n1 and n2):
-        raise BuildError("could not update Last updated and dateModified")
+        raise BuildError("could not update Latest addition and dateModified")
     return page
 
 

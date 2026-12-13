@@ -8,7 +8,7 @@ Applies AEO improvements to every topic page under docs/topics/<slug>/index.html
      (CSS targets these by class, so visual styling is preserved.)
   2. Insert a TL;DR block immediately after the topic hero, using the
      tldr field from output/aeo_enrichment.json.
-  3. Insert a visible "Last updated: <date>" line inside the hero.
+  3. Insert a visible "Latest addition: <date>" line inside the hero.
   4. Add FAQPage JSON-LD built from the page's existing Key Questions +
      the faq_answers generated in aeo_enrichment.json.
   5. Enrich (or replace) the existing Article JSON-LD so it includes:
@@ -125,7 +125,7 @@ def insert_tldr_block(soup: BeautifulSoup, tldr: str) -> bool:
 
 
 def insert_last_updated(soup: BeautifulSoup, when: str) -> bool:
-    """Insert 'Last updated: April 17, 2026' inside .cc-topic-hero. Idempotent."""
+    """Insert 'Latest addition: April 17, 2026' inside .cc-topic-hero. Idempotent."""
     hero = soup.select_one(".cc-topic-hero")
     if not hero:
         return False
@@ -133,7 +133,7 @@ def insert_last_updated(soup: BeautifulSoup, when: str) -> bool:
     for el in hero.select(".cc-last-updated"):
         el.decompose()
     p = soup.new_tag("p", attrs={"class": "cc-last-updated"})
-    p.string = f"Last updated: {pretty_date(when)}"
+    p.string = f"Latest addition: {pretty_date(when)}"
     hero.append(p)
     return True
 

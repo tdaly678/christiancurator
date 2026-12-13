@@ -20,8 +20,9 @@ For a topic page that has data/topic_reference/<slug>.json, writes, idempotently
    style block so other pages' CSS does not move) and a DefinedTermSet JSON-LD
    (<script ... data-cc-marker="CC-GLOSSARY-SCHEMA">) built from the same items.
    First insert goes at "glossary.place".
-6. "dateModified" in the Article JSON-LD and the visible "Last updated" line are
-   set to "date_modified".
+6. "dateModified" in the Article JSON-LD and the visible "Latest addition" line are
+   set to "date_modified", unless the page already carries a later date (the
+   daily run moves it forward when a newer piece is listed on the hub).
 
 Schema of data/topic_reference/<slug>.json:
 
@@ -111,7 +112,9 @@ GLOSS_CSS = ("<style>.cc-glossary{margin-top:2.5rem;padding-top:1.75rem;border-t
              "margin-top:0.9rem;}.cc-glossary dd{font-size:15px;color:#333;line-height:1.65;margin:0.2rem 0 0;}"
              ".cc-glossary dd a{color:#2C4A2E;}</style>")
 DATE_MODIFIED_RE = re.compile(r'("dateModified"\s*:\s*")\d{4}-\d{2}-\d{2}(")')
-LAST_UPDATED_RE = re.compile(r'(<p class="cc-last-updated">Last updated: )[^<]*(</p>)')
+# The label was "Last updated" until Dec 13 2026; either is read, the new one is written.
+LAST_UPDATED_RE = re.compile(r'(<p class="cc-last-updated">)(?:Last updated|Latest addition): [^<]*(</p>)')
+DATE_LABEL = "Latest addition"
 
 CSS = """<style>
 .cc-definition { margin-bottom: 2rem; padding: 1.1rem 1.25rem; background: #f0f4f0; border-left: 3px solid #2C4A2E; border-radius: 0 4px 4px 0; }
@@ -365,9 +368,16 @@ def build_page(page_html: str, data: dict) -> str:
         else:
             i = out.index(CSS_START)
             out = out[:i] + schema + "\n" + out[i:]
+    # The data's date is a floor, never a ceiling: the daily run moves the
+    # page date forward when a newer piece is listed on the hub
+    # (frontend/topic_updated.py), and a rebuild must not move it back.
     iso = data["date_modified"]
+    on_page = DATE_MODIFIED_RE.search(out)
+    if on_page:
+        iso = max(iso, on_page.group(0).split('"')[-2])
     out = DATE_MODIFIED_RE.sub(lambda m: m.group(1) + iso + m.group(2), out, count=1)
-    out = LAST_UPDATED_RE.sub(lambda m: m.group(1) + long_date(iso) + m.group(2), out, count=1)
+    out = LAST_UPDATED_RE.sub(
+        lambda m: f"{m.group(1)}{DATE_LABEL}: {long_date(iso)}{m.group(2)}", out, count=1)
     return out
 
 

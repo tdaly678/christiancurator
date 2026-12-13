@@ -21,6 +21,9 @@ TOPICS = [
         "category": "Core Theology",
         "hook": "What exactly did Jesus' death accomplish, and how does it actually save us?",
         "summary": "Evangelical perspectives on the cross, penal substitution, and what Christ's death accomplished for sinners.",
+        # SEO title/description (2026-12-13 search pass): the live <title> is seo_title + " | Christian Curator".
+        "seo_title": "Atonement Theories: Why Did Jesus Die?",
+        "seo_description": "What did Jesus' death accomplish? Penal substitution, Christus Victor and other atonement theories explained, with the best evangelical articles on each.",
         "keywords": [
             "atonement", "penal substitution", "substitutionary atonement", "cross of christ",
             "propitiation", "expiation", "reconciliation", "blood of christ",
@@ -269,6 +272,9 @@ TOPICS = [
         "category": "Spiritual Formation",
         "hook": "Does prayer change what God does, or does it primarily change us?",
         "summary": "Evangelical perspectives on how Christians pray, whether prayer changes things, and building a consistent prayer life.",
+        # SEO title/description (2026-12-13 search pass): the live <title> is seo_title + " | Christian Curator".
+        "seo_title": "Prayer: How to Pray and Why It Matters",
+        "seo_description": "How should Christians pray, and does prayer change things? Evangelical articles on the Lord's Prayer, God's sovereignty, persistence and daily prayer.",
         "keywords": [
             "prayer", "intercession", "pray", "petition", "contemplative prayer",
             "prayer life", "praying", "unanswered prayer",
@@ -281,9 +287,9 @@ TOPICS = [
         "category": "Spiritual Formation",
         "hook": "What does it actually mean to make disciples, and are most churches doing it?",
         "summary": "How Christians grow in maturity: one-on-one mentoring, church programs, and the meaning of making disciples.",
-        # SEO title/description (2026-10-26 CTR pass): the live <title> is seo_title + " | Christian Curator".
+        # SEO title/description (2026-10-26 CTR pass; description shortened 2026-12-13): the live <title> is seo_title + " | Christian Curator".
         "seo_title": "Discipleship: How to Make Disciples",
-        "seo_description": "What is discipleship, and how do you make disciples? Evangelical wisdom on following Jesus, growing to maturity, and helping others obey all Christ commanded.",
+        "seo_description": "What is discipleship, and how do you make disciples? Evangelical articles on following Jesus, growing to maturity and teaching others to obey Christ.",
         "keywords": [
             "discipleship", "disciple-making", "spiritual growth",
             "Christian formation", "mentoring", "one-on-one discipleship",
@@ -538,7 +544,8 @@ TOPICS = [
         "summary": "Why Christians are deconstructing, what churches can do, and what healthy faith rebuilding looks like.",
         # SEO title/description (2026-10-26 CTR pass): the live <title> is seo_title + " | Christian Curator".
         "seo_title": "What Is Faith Deconstruction?",
-        "seo_description": "What is faith deconstruction? Why Christians are deconstructing faith, how doubt differs from unbelief, and how to rebuild on Christ with biblical wisdom.",
+        # Matches the live page (its description was rewritten by hand after the CTR pass).
+        "seo_description": "What is faith deconstruction? What deconstructing your faith means, why Christians deconstruct, and how a deconstructed faith can be rebuilt on Christ.",
         "keywords": [
             "deconstruction", "deconversion", "faith crisis", "questioning faith",
             "leaving evangelicalism", "religious trauma", "faith doubt", "apostasy",
@@ -909,6 +916,9 @@ TOPICS = [
         "category": "Culture & Society",
         "hook": "Is caring for the environment a Christian responsibility, or a distraction from the gospel?",
         "summary": "Evangelical debate over environmental stewardship, climate change, and what it means to care for creation as image-bearers of God.",
+        # SEO title/description (2026-12-13 search pass): the live <title> is seo_title + " | Christian Curator".
+        "seo_title": "What Is Creation Care? Christian Views",
+        "seo_description": "What is creation care? How evangelicals read the Bible on the environment, climate change and stewardship of the earth, with articles from each view.",
         "keywords": [
             "creation care", "environment", "stewardship", "climate change",
             "evangelical environmentalism", "A Rocha", "care of creation",

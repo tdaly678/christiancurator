@@ -803,6 +803,35 @@ schemas: `.christian-orchestrator/team/A-foundation-report.md`.
   Dec 3 2026), then run `build_topic_top.py --slug <slug>` so the Share text follows the TL;DR.
 - Tests: `tests/test_build_topic_top.py`, `tests/test_build_topic_charts.py`.
 
+## Search quick wins: titles, related links, Latest addition (Dec 13 2026)
+- **Search titles and descriptions.** `seo_title` and `seo_description` in `frontend/topics_data.py` are the source
+  for a topic page's `<title>` (plus ` | Christian Curator`), meta description and Article JSON-LD `headline` /
+  `description`. `scripts/sync_topic_head.py` (dry run by default, `--apply`, `--check`, `--slug`) writes them and
+  refreshes the og and twitter tags through `build_topic_og.build_page()`; it changes nothing else, so use it
+  instead of `apply_aeo_upgrades.py` for a title change. Limits: full title 60 characters, description 155. Set this
+  pass: atonement, prayer, creation-care, and a shorter discipleship description. The `/voices/` index head is
+  `VOICES_INDEX_TITLE` / `VOICES_INDEX_DESCRIPTION` in `curator/voice_generator.py`; `apply_voices_index_head()`
+  writes the `<!-- CC-VOICES-HEAD:START/END -->` block on every render. Tests: `tests/test_search_titles.py`.
+- **Related links by hand.** They live in `data/topic_related.json`, the file the Related topics generator reads
+  (see "Related topics on each hub" below), so a plain `python scripts/add_related_topics.py` keeps them. `pinned`
+  lists, per slug, hubs that always get a place in the block right after the three closest neighbours (still 6 links
+  in all), each with a `why`; list a pair only when the pages share a real subject. Today: discipleship from
+  complementarianism-egalitarianism and artificial-intelligence, prayer from artificial-intelligence and
+  predestination-free-will, eschatology from heaven-hell-eternity. `voices_line` names the seven big hubs whose block
+  ends with one line linking `/voices/`. The earlier `data/topic_related/extras.json` and the `--extras` flag are
+  gone. Tests: `tests/test_related_extras.py`.
+- **Latest addition follows the hub.** The visible hub date is labelled "Latest addition:" (it read "Last updated:"
+  until Dec 13 2026; the `cc-last-updated` class is unchanged). Every builder that touches the line reads either
+  label and writes the new one: `frontend/topic_updated.py`, `curator/data_watch.py`,
+  `scripts/build_topic_reference.py`, `scripts/build_biblical_literacy_viz.py`, `scripts/apply_aeo_upgrades.py`.
+  Older notes in this file that say "Last updated" on a topic page mean this line. A topic page's visible line and its
+  Article `dateModified` (also the sitemap lastmod) are the later of the date already on the page and the newest
+  piece in its Recent Articles block. It never moves back and never passes today. `build_recent_articles.py` calls
+  `update_topic_dates()` on all 70 pages every day; `scripts/build_topic_updated.py` is the command line (`--check`).
+  A bare "Updated April 2026" hero line is removed. `build_topic_reference.py` treats its `date_modified` as a
+  floor, and the biblical-literacy tracker (which prints the page date) is redrawn when the date moves
+  (`DATE_FOLLOWERS`). Tests: `tests/test_topic_updated.py`.
+
 ## Flagship AI page and retired topic slugs (Nov 14 2026)
 - `/topics/artificial-intelligence/` replaced `/topics/ai-and-the-church/` (renamed in `topics_data.py`, so the
   count stays 70). Built from agent R's research (`.christian-orchestrator/team2/ai-research-report.md`); build
@@ -833,7 +862,8 @@ Search Console had indexed 38 of 76 core and topic URLs. `frontend/hub_links.py`
   links in the `AEO-RELATED-TOPICS` block. `related_map()` takes them from `data/topic_related.json`, an editorial
   list of each hub's neighbours, closest first, read both ways: the page's 3 closest, then the neighbours that most
   need links (hubs in `data/topic_link_priority.json`, the ones Google has not indexed, then the hub with the fewest
-  inbound links). Deterministic. The script prints the link total and the inbound count per unindexed hub. It is not
+  inbound links). Hand-picked `pinned` pairs in the same file take a place right after the 3 closest, and the hubs
+  under `voices_line` get a closing line linking `/voices/`. Deterministic. The script prints the link total and the inbound count per unindexed hub. It is not
   in the daily workflow (nothing else rewrites the block); rerun it after editing either data file or adding a topic,
   and remove a slug from the priority file once Google indexes it.
 - `/topics/` and the sitemaps already listed all 70 live hubs; `ai-and-the-church` is the one redirect stub and is
@@ -1054,7 +1084,7 @@ Generated from `frontend/topics_data.py` on 2026-09-25. Page titles are the live
 | Slug | Page title |
 |------|------------|
 | apologetics | What Is Christian Apologetics? |
-| atonement | On the Atonement |
+| atonement | Atonement Theories: Why Did Jesus Die? |
 | baptism | On Baptism |
 | biblical-inerrancy | What Is Biblical Inerrancy? |
 | christology | On Christology |
@@ -1106,7 +1136,7 @@ Generated from `frontend/topics_data.py` on 2026-09-25. Page titles are the live
 | grief-and-lament | On Grief & Lament |
 | mental-health | On Mental Health & the Church |
 | pornography | On Pornography & Sexual Purity |
-| prayer | On Prayer |
+| prayer | Prayer: How to Pray and Why It Matters |
 | sanctification | On Sanctification |
 | singleness | On Singleness |
 | spiritual-disciplines | On the Spiritual Disciplines |
@@ -1126,7 +1156,7 @@ Generated from `frontend/topics_data.py` on 2026-09-25. Page titles are the live
 | christian-masculinity | On Christian Masculinity |
 | christian-nationalism | On Christian Nationalism |
 | christian-parenting | On Raising Children in the Faith |
-| creation-care | On Creation Care |
+| creation-care | What Is Creation Care? Christian Views |
 | evangelicalism | On Evangelicalism |
 | marriage-and-family | On Marriage & Family |
 | politics-and-the-church | On the Church & Political Life |
