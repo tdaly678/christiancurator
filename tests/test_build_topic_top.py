@@ -159,7 +159,8 @@ def test_full_block_renders_every_part():
     assert 'data-pos="topic-glance"' in block and 'data-pos="topic-start"' in block
     assert '<a href="/voices/indexed-writer/" data-pos="topic-voices">Indexed Writer</a>' in block
     assert "/voices/hidden-writer/" not in block and "Hidden Writer" in block
-    assert 'name="source" value="topic:faith-deconstruction"' in block
+    # The signup box is written after the block by frontend/site_skin.py (Dec 13 2026).
+    assert "cc-tt-signup" not in block and 'name="source"' not in block
     assert "What changed:</strong> Nov 2026, added the top block" in block
     assert btt.LATEST_START in block and "A fresh piece" in block and "Nov 12" in block
     assert "Print for a group" in block

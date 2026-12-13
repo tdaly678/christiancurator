@@ -22,7 +22,12 @@ touches chrome only:
    plain Voices and About links (``flatten_nav()``; Archive is in the footer);
 7. the inline Daily Digest signup at the end of ``<main>`` on edition, voice
    and topic pages (``inline_signup_html()``, between ``CC-INLINE-SIGNUP``
-   markers; wired by ``docs/assets/signup.js``).
+   markers; wired by ``docs/assets/signup.js``). On a topic page the heading
+   leads with the Daily Digest and names the topic as one thing it covers
+   (``signup_copy()``);
+8. a compact signup box near the top of every topic page (after the top
+   block) and of the Voices index (after the intro line), between
+   ``CC-TOP-SIGNUP`` markers (``top_signup_html()``).
 
 It never touches the homepage (``<body class="cc-home">``), pages with no
 ``cc-header`` (redirect stubs, the email draft) or anything in the body copy.
@@ -186,17 +191,85 @@ def signup_source(html: str) -> str:
     return f"{_SIGNUP_KIND[m.group(1) or m.group(3)]}:{m.group(2) or m.group(4)}"
 
 
-def inline_signup_html(source: str) -> str:
-    """The signup block: same Worker, reCAPTCHA and honeypot as the homepage form."""
+# ── Signup copy by page (Dec 13 2026) ───────────────────────────────────────
+# The daily email is one email for every reader, so no heading promises a
+# topic-only or writer-only email. A topic page's box leads with the Daily
+# Digest and names the topic as one thing it covers: "Get the Daily Digest.
+# The best Christian writing, including on the end times." Voices pages do
+# the same with "including from these voices". The phrase is the topic's
+# display name from topics_data.py in lower case, with proper nouns kept; it
+# follows "including on", so a phrase may open with "the". TOPIC_PHRASES
+# holds the slugs whose display name does not read well inside the sentence.
+# SIGNUP_LINE_SAME sits under those two-sentence headings and says the email
+# is the same for everyone; SIGNUP_LINE_FREE sits under a writer's page.
+SIGNUP_LINE_FREE = ("The Daily Digest is a free email each morning with the day&rsquo;s best "
+                    "Christian writing in news, commentary and theology.")
+SIGNUP_LINE_SAME = ("A free email each morning with news, commentary and theology. "
+                    "Every reader gets the same edition.")
+TOPIC_HEADING = "Get the Daily Digest. The best Christian writing, including on {phrase}."
+VOICES_HEADING = "Get the Daily Digest. The best Christian writing, including from these voices."
+VOICE_PAGE_HEADING = "Get the best Christian writing in your inbox"
+VOICE_HUB_SLUGS = frozenset({"pastors", "theologians-scholars", "apologists", "bible-teachers",
+                             "journalists", "ministry-leaders", "writers", "speakers-creators"})
+PROPER_WORDS = frozenset({"AI", "Bible", "Christ", "Christian", "Christianity", "Christology", "God",
+                          "Holy", "Israel", "Jesus", "Lord's", "Spirit", "Supper", "Trinity"})
+TOPIC_PHRASES = {
+    "artificial-intelligence": "Christianity and AI",
+    "biblical-justice": "biblical justice",
+    "christian-friendship": "Christian friendship",
+    "complementarianism-egalitarianism": "men, women and the church",
+    "eschatology": "the end times",
+    "evangelicalism": "evangelicalism",
+    "faith-deconstruction": "faith deconstruction",
+    "mental-health": "mental health and the church",
+    "pornography": "sexual purity",
+    "spiritual-abuse": "spiritual abuse",
+    "spiritual-disciplines": "the spiritual disciplines",
+}
+_TOPIC_NAMES: dict[str, str] | None = None
+
+
+def _topic_names() -> dict[str, str]:
+    global _TOPIC_NAMES
+    if _TOPIC_NAMES is None:
+        from frontend.topics_data import TOPICS
+        _TOPIC_NAMES = {t["slug"]: t["name"] for t in TOPICS}
+    return _TOPIC_NAMES
+
+
+def topic_phrase(slug: str) -> str:
+    """The topic as it reads mid-sentence ("the Lord's Supper", "Israel and
+    prophecy"); "" for a slug topics_data.py does not know."""
+    if slug in TOPIC_PHRASES:
+        return TOPIC_PHRASES[slug]
+    name = _topic_names().get(slug, "")
+    words = [w if w in PROPER_WORDS else w.lower() for w in name.replace("&", "and").split()]
+    return " ".join(words)
+
+
+def signup_copy(source: str) -> tuple[str, str]:
+    """(heading, one-line value statement) for a page's signup box. Both are
+    plain text; ``&rsquo;`` is the only entity used."""
+    kind, _, slug = source.partition(":")
+    kind = kind.replace("-top", "")
+    if kind == "topic":
+        phrase = topic_phrase(slug)
+        if phrase:
+            phrase = _esc(phrase).replace("&#x27;", "&rsquo;").replace("'", "&rsquo;")
+            return TOPIC_HEADING.format(phrase=phrase), SIGNUP_LINE_SAME
+    if kind == "voices" or (kind == "voice" and slug in VOICE_HUB_SLUGS):
+        return VOICES_HEADING, SIGNUP_LINE_SAME
+    if kind == "voice":
+        return VOICE_PAGE_HEADING, SIGNUP_LINE_FREE
+    return SIGNUP_HEADING, SIGNUP_LINE
+
+
+def _signup_form(source: str, email_id: str) -> str:
     return (
-        f'{SIGNUP_START}\n'
-        '<aside class="cc-inline-signup" aria-label="Daily Digest signup" data-pagefind-ignore>\n'
-        f'<p class="cc-inline-signup-heading">{SIGNUP_HEADING}</p>\n'
-        f'<p class="cc-inline-signup-sub">{SIGNUP_LINE}</p>\n'
         '<form class="cc-inline-signup-form" action="/#cc-email-box" method="post" novalidate>\n'
         '<div class="cc-inline-signup-row">\n'
-        '<label class="cc-inline-signup-label" for="cc-inline-signup-email">Your email address</label>\n'
-        '<input type="email" name="email" id="cc-inline-signup-email" placeholder="Your email address"'
+        f'<label class="cc-inline-signup-label" for="{email_id}">Your email address</label>\n'
+        f'<input type="email" name="email" id="{email_id}" placeholder="Your email address"'
         ' required autocomplete="email" />\n'
         '<button type="submit">Subscribe</button>\n'
         '</div>\n'
@@ -208,26 +281,131 @@ def inline_signup_html(source: str) -> str:
         '<p class="cc-inline-signup-fine">No spam. Unsubscribe anytime. Protected by reCAPTCHA. Google '
         '<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> &amp; '
         '<a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a>.</p>\n'
-        f'<script defer src="/assets/signup.js?v={signup_version()}"></script>\n'
+    )
+
+
+def _signup_script() -> str:
+    return f'<script defer src="/assets/signup.js?v={signup_version()}"></script>\n'
+
+
+def inline_signup_html(source: str) -> str:
+    """The signup block: same Worker, reCAPTCHA and honeypot as the homepage form."""
+    heading, line = signup_copy(source)
+    return (
+        f'{SIGNUP_START}\n'
+        '<aside class="cc-inline-signup" aria-label="Daily Digest signup" data-pagefind-ignore>\n'
+        f'<p class="cc-inline-signup-heading">{heading}</p>\n'
+        f'<p class="cc-inline-signup-sub">{line}</p>\n'
+        + _signup_form(source, "cc-inline-signup-email") + _signup_script() +
         '</aside>\n'
         f'{SIGNUP_END}\n'
     )
 
 
-def _apply_inline_signup(html: str) -> str:
-    """Put the signup block at the end of ``<main>``, right above the footer."""
-    html = _SIGNUP_RE.sub("", html)
-    source = signup_source(html)
+# ── Compact signup near the top (Dec 13 2026) ───────────────────────────────
+# Topic pages get it right after the top block (jump nav, positions, Start
+# here), the Voices index right after its intro line. It is the same form as
+# the end-of-page block, wired by the same signup.js (a page that also has
+# the end block loads the script there, once). Its styles travel inside the
+# block, so site.css and its ?v= hash on every page do not move. The hidden
+# source is "topic-top:<slug>" or "voices-top", so GA4 can tell the two boxes
+# on a topic page apart. The Worker reads only email, token and honeypot.
+TOP_SIGNUP_START = "<!-- CC-TOP-SIGNUP:START -->"
+TOP_SIGNUP_END = "<!-- CC-TOP-SIGNUP:END -->"
+TOPIC_TOP_END = "<!-- CC-TOPIC-TOP:END -->"
+_TOP_SIGNUP_RE = re.compile(r"[ \t]*" + re.escape(TOP_SIGNUP_START) + r".*?" + re.escape(TOP_SIGNUP_END) + r"\n?",
+                            re.S)
+_VOICES_INTRO_RE = re.compile(r"""<p\s+class=(['"])cc-page-desc\1[^>]*>.*?</p>[ \t]*\n?""", re.S)
+_VOICES_INDEX_RE = re.compile(r"^/voices/$")
+TOP_SIGNUP_CSS = (
+    ".cc-top-signup{clear:both;background:#f1ebdc;border:1px solid #d9d0ba;border-left:5px solid #2C4A2E;"
+    "padding:16px 20px 14px;margin:0 0 1.75rem;font-family:'Source Sans 3',sans-serif;text-align:left;"
+    "position:relative;}"
+    ".cc-top-signup .cc-inline-signup-heading{font-family:'Lora',Georgia,serif;font-weight:600;font-size:20px;"
+    "line-height:1.25;color:#1a1a1a;margin:0;}"
+    ".cc-top-signup .cc-inline-signup-sub{font-size:15px;line-height:1.5;color:#444;margin:5px 0 0;max-width:40em;}"
+    ".cc-top-signup .cc-inline-signup-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:11px;max-width:520px;}"
+    ".cc-top-signup .cc-inline-signup-label{position:absolute;width:1px;height:1px;margin:-1px;padding:0;"
+    "overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}"
+    ".cc-top-signup input[type=email]{flex:1 1 220px;min-width:0;font-family:inherit;font-size:16px;"
+    "line-height:1.3;padding:8px 11px;border:1px solid #8a8271;background:#fff;color:#1a1a1a;border-radius:2px;}"
+    ".cc-top-signup input[type=email]:focus{outline:2px solid #2C4A2E;outline-offset:1px;}"
+    ".cc-top-signup button{font-family:inherit;font-weight:700;font-size:15px;line-height:1.3;padding:8px 18px;"
+    "border:1px solid #2C4A2E;background:#2C4A2E;color:#fff;border-radius:2px;cursor:pointer;}"
+    ".cc-top-signup button:hover{background:#3a5f3c;}"
+    ".cc-top-signup button:disabled{opacity:0.7;cursor:default;}"
+    ".cc-top-signup .cc-inline-signup-hp{position:absolute;left:-5000px;}"
+    ".cc-top-signup .cc-inline-signup-msg{font-size:15px;margin:8px 0 0;}"
+    ".cc-top-signup .cc-inline-signup-msg:empty{display:none;}"
+    ".cc-top-signup .cc-inline-signup-msg.is-ok{color:#2C4A2E;font-weight:600;}"
+    ".cc-top-signup .cc-inline-signup-msg.is-err{color:#b42318;}"
+    ".cc-top-signup .cc-inline-signup-fine{font-size:12px;line-height:1.5;color:#6b6b6b;margin:8px 0 0;}"
+    ".cc-top-signup .cc-inline-signup-fine a{color:inherit;text-decoration:underline;}"
+    "@media print{.cc-top-signup{display:none;}}"
+)
+
+
+def top_signup_source(html: str) -> str:
+    """``topic-top:<slug>`` on a topic page, ``voices-top`` on the Voices
+    index; "" for any page that gets no box near the top."""
+    tag = _CANONICAL_TAG_RE.search(html)
+    path = _CANONICAL_PATH_RE.search(tag.group(0)) if tag else None
+    if not path:
+        return ""
+    if _VOICES_INDEX_RE.match(path.group(1)):
+        return "voices-top"
+    m = _SIGNUP_PAGE_RE.match(path.group(1))
+    return f"topic-top:{m.group(4)}" if m and m.group(3) == "topics" else ""
+
+
+def top_signup_html(source: str, *, script: bool = False) -> str:
+    """The compact box. ``script`` adds the signup.js tag, for a page with no
+    end-of-page block to carry it."""
+    heading, line = signup_copy(source)
+    return (
+        f'{TOP_SIGNUP_START}\n'
+        '<aside class="cc-top-signup" aria-label="Daily Digest signup" data-pagefind-ignore>\n'
+        f'<style>{TOP_SIGNUP_CSS}</style>\n'
+        f'<p class="cc-inline-signup-heading">{heading}</p>\n'
+        f'<p class="cc-inline-signup-sub">{line}</p>\n'
+        + _signup_form(source, "cc-top-signup-email") + (_signup_script() if script else "") +
+        '</aside>\n'
+        f'{TOP_SIGNUP_END}\n'
+    )
+
+
+def _apply_top_signup(html: str, *, script: bool) -> str:
+    """Put the compact box after the topic top block or the Voices intro line.
+    A page with neither anchor (or more than one) gets no box."""
+    source = top_signup_source(html)
     if not source:
         return html
+    block = top_signup_html(source, script=script)
+    if source == "voices-top":
+        if len(_VOICES_INTRO_RE.findall(html)) != 1:
+            return html
+        return _VOICES_INTRO_RE.sub(lambda m: m.group(0).rstrip("\n") + "\n" + block, html, count=1)
+    if html.count(TOPIC_TOP_END) != 1:
+        return html
+    return html.replace(TOPIC_TOP_END, TOPIC_TOP_END + "\n" + block.rstrip("\n"), 1)
+
+
+def _apply_inline_signup(html: str) -> str:
+    """Put the signup block at the end of ``<main>``, right above the footer,
+    and the compact box near the top of topic pages and the Voices index."""
+    html = _SIGNUP_RE.sub("", html)
+    html = _TOP_SIGNUP_RE.sub("", html)
+    source = signup_source(html)
+    if not source:
+        return _apply_top_signup(html, script=True)
     block = inline_signup_html(source)
     if len(_MAIN_END_RE.findall(html)) == 1:
-        return _MAIN_END_RE.sub(lambda m: block + m.group(0), html, count=1)
+        html = _MAIN_END_RE.sub(lambda m: block + m.group(0), html, count=1)
     # Two topic pages (religious-liberty, spiritual-abuse) carry the footer
     # inside <main>, above their last sections: the block still ends <main>.
-    if html.count("</main>") == 1:
-        return html.replace("</main>", block + "</main>", 1)
-    return html
+    elif html.count("</main>") == 1:
+        html = html.replace("</main>", block + "</main>", 1)
+    return _apply_top_signup(html, script=SIGNUP_START not in html)
 
 
 def wants_chrome(html: str) -> bool:
