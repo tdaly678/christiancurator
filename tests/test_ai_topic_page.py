@@ -147,7 +147,7 @@ GLOSS_DATA = {
                            {"term": "LLM", "def": "A model that predicts text."}]},
 }
 SKELETON = ('<html><head><!-- CC-TOPIC-ASSETS:START --></head><body>'
-            '<p class="cc-last-updated">Last updated: May 1, 2026</p><!-- END --></body></html>')
+            '<p class="cc-last-updated">Latest addition: May 1, 2026</p><!-- END --></body></html>')
 
 
 def test_glossary_validates():

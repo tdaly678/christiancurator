@@ -38,7 +38,7 @@ TOPIC_PAGE = """<html><head><script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Article", "headline": "On Abortion",
  "datePublished": "2026-04-17", "dateModified": "2026-04-17"}
 </script></head><body><main class="cc-prose">
-<p class="cc-last-updated">Last updated: April 17, 2026</p>
+<p class="cc-last-updated">Latest addition: April 17, 2026</p>
 <section class="cc-synthesis"><p>Synthesis.</p></section>
 <!-- AEO-RELATED-TOPICS:START --><nav>related</nav><!-- AEO-RELATED-TOPICS:END -->
 <section class="cc-article-list"><h2 class="cc-article-list-label">The Evangelical Conversation, Curated</h2>
@@ -210,7 +210,7 @@ def test_insert_once_refresh_in_place_and_bump_dates_only_on_change():
     assert changed
     assert page.count(dw.LF_START) == 1
     assert page.index(dw.LF_END) < page.index("<!-- AEO-RELATED-TOPICS:START -->")
-    assert "Last updated: November 10, 2026" in page and '"dateModified": "2026-11-10"' in page
+    assert "Latest addition: November 10, 2026" in page and '"dateModified": "2026-11-10"' in page
     # curated list and everything outside the block untouched
     assert dw.LF_BLOCK_RE.sub("", page).replace("\n", "") == TOPIC_PAGE.replace(
         "April 17, 2026", "November 10, 2026").replace('"dateModified": "2026-04-17"', '"dateModified": "2026-11-10"').replace("\n", "")
@@ -247,7 +247,7 @@ def test_builder_validates_and_renders_watch_rows_as_text_only():
     assert 'id="data-watch"' in tracker and "42% of U.S. adults" in tracker
     for svg in re.findall(r"<svg.*?</svg>", page, re.S):
         assert "42% of U.S. adults" not in svg
-    assert "Last updated: November 10, 2026" in page  # data changed, so the date moved
+    assert "Latest addition: November 10, 2026" in page  # data changed, so the date moved
     assert new_row["quote"].startswith("Barna found 42%")
     bad = copy.deepcopy(data)
     bad["watch"][-1]["figure"] = "43%"
@@ -297,7 +297,7 @@ def test_run_writes_only_verified_figures_and_alerts_on_403(site):
 
     abortion = (site / "abortion" / "index.html").read_text(encoding="utf-8")
     assert "61% of churchgoers say abortion is morally wrong" in abortion
-    assert "Last updated: November 10, 2026" in abortion
+    assert "Latest addition: November 10, 2026" in abortion
     prayer = (site / "prayer" / "index.html").read_text(encoding="utf-8")
     assert prayer == TOPIC_PAGE  # 403: nothing written
     stories = {s["url"]: s for s in state["last_run"]["stories"]}

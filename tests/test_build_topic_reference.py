@@ -26,7 +26,7 @@ PAGE = """<html><head>
 <link rel="stylesheet" href="/assets/topic.css?v=1"/>
 <!-- CC-TOPIC-ASSETS:END -->
 </head><body><main class="cc-prose"><div class="cc-topic-hero"><h1>T</h1>
-<p class="cc-last-updated">Last updated: April 17, 2026</p></div><section class="cc-tldr" id="tldr"><p>tl;dr</p></section>
+<p class="cc-last-updated">Latest addition: April 17, 2026</p></div><section class="cc-tldr" id="tldr"><p>tl;dr</p></section>
 <section class="cc-synthesis" id="synthesis"><p>s</p></section>
 <!-- CC-TOPIC-VOICES:START --><aside></aside><!-- CC-TOPIC-VOICES:END -->
 </main></body></html>"""
@@ -92,7 +92,7 @@ def test_dates_and_css():
     out = build()
     assert '"dateModified": "2026-11-14"' in out
     assert '"datePublished": "2026-04-01"' in out
-    assert "Last updated: November 14, 2026" in out
+    assert "Latest addition: November 14, 2026" in out
     assert out.index(btr.CSS_START) < out.index("<!-- CC-TOPIC-ASSETS:START -->")
 
 

@@ -18,6 +18,10 @@ hub more plain, crawlable links from other pages:
      * then the relevant hubs that most need links: hubs listed in
        data/topic_link_priority.json (not yet indexed) first, then the hub
        with the fewest inbound related links so far.
+   A hub's ``pinned`` links (same data file: hand-picked pairs that share a
+   real subject, each with a reason) always take a place right after the
+   core neighbours. ``voices_line`` in that file names the hubs whose block
+   ends with one line linking the /voices/ index.
    No randomness: the result depends only on the two data files and the list
    of live topics, so a rerun writes the same links.
 
@@ -49,6 +53,25 @@ def load_neighbours(path: Path = RELATED_PATH) -> dict[str, list[str]]:
         return json.loads(path.read_text(encoding="utf-8")).get("related", {})
     except (OSError, ValueError):
         return {}
+
+
+def _related_data(path: Path = RELATED_PATH) -> dict:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def load_pinned(path: Path = RELATED_PATH) -> dict[str, list[str]]:
+    """{slug: [hub that must be in this page's block, ...]}: the hand-picked
+    pairs under ``pinned`` in data/topic_related.json."""
+    return {slug: list(entry.get("topics") or [])
+            for slug, entry in (_related_data(path).get("pinned") or {}).items()}
+
+
+def voices_line_slugs(path: Path = RELATED_PATH) -> set[str]:
+    """Hubs whose related block ends with the line linking /voices/."""
+    return set(_related_data(path).get("voices_line") or [])
 
 
 def _terms(slug: str) -> set[str]:
@@ -100,16 +123,34 @@ def priority_slugs(path: Path = PRIORITY_PATH) -> set[str]:
 
 
 def related_map(slugs: list[str] | None = None, priority: set[str] | None = None,
-                neighbours: dict[str, list[str]] | None = None) -> dict[str, list[str]]:
-    """{slug: [related slug, ...]} for every live hub, closest first."""
+                neighbours: dict[str, list[str]] | None = None,
+                pinned: dict[str, list[str]] | None = None) -> dict[str, list[str]]:
+    """{slug: [related slug, ...]} for every live hub, closest first.
+
+    ``pinned`` defaults to the data file's pins when the editorial map is
+    read from disk, and to none when a caller passes its own ``neighbours``.
+    """
     slugs = sorted(slugs if slugs is not None else topics_hub.live_slugs())
     priority = (priority_slugs() if priority is None else set(priority)) & set(slugs)
+    if pinned is None:
+        pinned = load_pinned() if neighbours is None else {}
     ranked = candidates(slugs, neighbours)
 
     picks = {a: ranked[a][:CORE_COUNT] for a in slugs}
     inbound = {s: 0 for s in slugs}
     for a in slugs:
         for b in picks[a]:
+            inbound[b] += 1
+
+    # Hand-picked pairs come next, so the fill below can never crowd them out.
+    live = set(slugs)
+    for a in slugs:
+        for b in pinned.get(a, []):
+            if b not in live or b == a or b in picks[a] or len(picks[a]) >= RELATED_COUNT:
+                continue
+            if b not in ranked[a]:
+                ranked[a].append(b)
+            picks[a].append(b)
             inbound[b] += 1
 
     for a in slugs:

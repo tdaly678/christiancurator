@@ -1,11 +1,11 @@
 {
-  "note": "Editorial map of neighbouring topic hubs, closest first. frontend/hub_links.py reads it to build the Related topics block on each hub (scripts/add_related_topics.py). Every slug must be a live topic. A link listed one way also counts the other way.",
+  "note": "Editorial map of neighbouring topic hubs, closest first. frontend/hub_links.py reads it to build the Related topics block on each hub (scripts/add_related_topics.py). Every slug must be a live topic. A link listed one way also counts the other way. pinned: hand-picked pairs that always get a place in the block right after the three closest neighbours (list a pair only when the two pages share a real subject, and say why; the reason is never printed). voices_line: hubs whose block ends with one line linking the /voices/ index.",
   "related": {
     "abortion": ["christian-ethics", "politics-and-the-church", "religious-liberty", "biblical-justice", "death-and-dying", "marriage-and-family"],
     "addiction-and-recovery": ["mental-health", "pornography", "sanctification", "small-groups", "forgiveness", "christian-friendship"],
     "anxiety-and-fear": ["mental-health", "suffering-and-providence", "prayer", "grief-and-lament", "death-and-dying", "contemplative-prayer"],
     "apologetics": ["faith-deconstruction", "biblical-inerrancy", "creation-evolution", "missions-and-evangelism", "progressive-christianity", "suffering-and-providence", "christology"],
-    "artificial-intelligence": ["technology", "technology-and-discipleship", "christian-ethics", "vocation-and-work", "gender-and-biblical-anthropology", "christian-education"],
+    "artificial-intelligence": ["technology", "technology-and-discipleship", "christian-ethics", "vocation-and-work", "gender-and-biblical-anthropology", "christian-education", "discipleship", "prayer"],
     "atonement": ["justification-by-faith", "christology", "the-trinity", "predestination-free-will", "heaven-hell-eternity", "lords-supper", "sanctification", "forgiveness"],
     "baptism": ["lords-supper", "covenant-theology", "membership", "church-governance", "christian-parenting", "worship-and-liturgy", "justification-by-faith", "church-history"],
     "biblical-inerrancy": ["biblical-literacy", "apologetics", "creation-evolution", "covenant-theology", "progressive-christianity", "preaching", "faith-deconstruction"],
@@ -24,7 +24,7 @@
     "church-governance": ["church-accountability", "membership", "pastoral-ministry", "church-discipline", "complementarianism-egalitarianism", "church-planting", "baptism"],
     "church-history": ["evangelicalism", "covenant-theology", "the-trinity", "worship-and-liturgy", "christology", "justification-by-faith", "christian-education"],
     "church-planting": ["missions-and-evangelism", "local-church", "pastoral-ministry", "church-governance", "small-groups", "membership"],
-    "complementarianism-egalitarianism": ["gender-and-biblical-anthropology", "christian-masculinity", "marriage-and-family", "pastoral-ministry", "church-governance", "biblical-sexuality"],
+    "complementarianism-egalitarianism": ["gender-and-biblical-anthropology", "christian-masculinity", "marriage-and-family", "pastoral-ministry", "church-governance", "biblical-sexuality", "discipleship"],
     "contemplative-prayer": ["prayer", "spiritual-disciplines", "fasting", "worship-and-liturgy", "anxiety-and-fear", "grief-and-lament"],
     "covenant-theology": ["israel-and-prophecy", "baptism", "eschatology", "biblical-inerrancy", "lords-supper", "justification-by-faith", "church-history"],
     "creation-care": ["creation-evolution", "stewardship-and-generosity", "biblical-justice", "christian-ethics", "technology", "vocation-and-work"],
@@ -71,5 +71,32 @@
     "the-trinity": ["christology", "holy-spirit-spiritual-gifts", "atonement", "church-history", "worship-and-liturgy", "apologetics"],
     "vocation-and-work": ["stewardship-and-generosity", "artificial-intelligence", "discipleship", "christian-masculinity", "pastoral-ministry", "christian-education"],
     "worship-and-liturgy": ["lords-supper", "preaching", "local-church", "church-history", "baptism", "contemplative-prayer", "holy-spirit-spiritual-gifts"]
-  }
+  },
+  "pinned": {
+    "complementarianism-egalitarianism": {
+      "topics": ["discipleship"],
+      "why": "The page's reading list carries 9Marks, Why Complementarianism Is Crucial to Discipleship."
+    },
+    "artificial-intelligence": {
+      "topics": ["discipleship", "prayer"],
+      "why": "The page quotes the Brentwood Statement on disciple making and the counsel to keep prayer, study and care human."
+    },
+    "predestination-free-will": {
+      "topics": ["prayer"],
+      "why": "The prayer hub opens with the question this page raises: if God is sovereign, why pray?"
+    },
+    "heaven-hell-eternity": {
+      "topics": ["eschatology"],
+      "why": "The final judgment and the new heavens and new earth are the last stations on the eschatology hub's timelines."
+    }
+  },
+  "voices_line": [
+    "artificial-intelligence",
+    "biblical-literacy",
+    "complementarianism-egalitarianism",
+    "eschatology",
+    "faith-deconstruction",
+    "israel-and-prophecy",
+    "predestination-free-will"
+  ]
 }

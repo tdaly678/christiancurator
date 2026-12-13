@@ -10,6 +10,7 @@ Author data schema (voices_data.json):
     "books": [{"title", "amazon_url"}], "initials"}, ...]
 """
 
+import html as _html
 import json
 import os
 import re
@@ -658,8 +659,70 @@ def render_voices_index(*args, **kwargs) -> str:
     return apply_chrome(_render_voices_index_raw(*args, **kwargs))
 
 
+# Search title and description of the /voices/ index (Dec 13 2026). The page
+# ranked on page two under the bare title "Voices". The title is at most 60
+# characters and the description at most 155 (tests/test_search_titles.py).
+VOICES_INDEX_TITLE = "Evangelical Voices: Writers and Pastors | Christian Curator"
+VOICES_INDEX_DESCRIPTION = (
+    "Bios and recent articles from the pastors, theologians, writers and reporters "
+    "whose work Christian Curator curates. Browse evangelical voices by category."
+)
+_VI_START = "<!-- CC-VOICES-HEAD:START -->"
+_VI_END = "<!-- CC-VOICES-HEAD:END -->"
+_VI_MANAGED_RE = re.compile(
+    r'[ \t]*<meta\b[^>]*\b(?:property|name)="(?:description|og:title|og:description'
+    r'|twitter:card|twitter:title|twitter:description)"[^>]*>[ \t]*\n?')
+_VI_BLOCK_RE = re.compile(r"[ \t]*" + re.escape(_VI_START) + r".*?" + re.escape(_VI_END) + r"[ \t]*\n?", re.S)
+_VI_TITLE_RE = re.compile(r"[ \t]*<title>.*?</title>[ \t]*\n?", re.S)
+
+
+def voices_index_head_block() -> str:
+    """The managed head tags of the /voices/ index, between markers."""
+    title = _html.escape(VOICES_INDEX_TITLE, quote=True)
+    desc = _html.escape(VOICES_INDEX_DESCRIPTION, quote=True)
+    return (
+        f"  {_VI_START}\n"
+        f"  <title>{title}</title>\n"
+        f'  <meta name="description" content="{desc}" />\n'
+        f'  <meta property="og:title" content="{title}" />\n'
+        f'  <meta property="og:description" content="{desc}" />\n'
+        f'  <meta name="twitter:card" content="summary_large_image" />\n'
+        f'  <meta name="twitter:title" content="{title}" />\n'
+        f'  <meta name="twitter:description" content="{desc}" />\n'
+        f"  {_VI_END}\n"
+    )
+
+
+def apply_voices_index_head(page: str) -> str:
+    """Set the /voices/ index title, description, og and twitter tags.
+
+    The index is re-rendered every day from the committed page (only the card
+    grid and the count line are replaced), so the head is set here on every
+    render. Idempotent: the tags live in one marker block where <title> was,
+    and any copy elsewhere in <head> is removed.
+    """
+    end = page.find("</head>")
+    if end < 0:
+        return page
+    head, rest = page[:end], page[end:]
+    block = voices_index_head_block()
+    if _VI_START in head:
+        m = _VI_BLOCK_RE.search(head)
+        before, after = head[:m.start()], head[m.end():]
+    else:
+        m = _VI_TITLE_RE.search(head)
+        if not m:
+            return page
+        before, after = head[:m.start()], head[m.end():]
+    return _VI_MANAGED_RE.sub("", before) + block + _VI_MANAGED_RE.sub("", after) + rest
+
+
 def _render_voices_index_raw(authors: list) -> str:
     """Re-render the /voices/ index page with the full sorted author list."""
+    return apply_voices_index_head(_render_voices_index_body(authors))
+
+
+def _render_voices_index_body(authors: list) -> str:
     def sort_key(a):
         parts = re.sub(r'\b(Jr\.?|Sr\.?|PhD\.?)\b', '', a["name"], flags=re.IGNORECASE).strip().split()
         return parts[-1].lower() if parts else a["name"].lower()

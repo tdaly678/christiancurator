@@ -32,7 +32,7 @@ Steps (run by scripts/run_data_watch.py):
          watch rows as a cited text table and never charts them;
        - every other topic gets a marker-bounded "Latest Figures" block
          (quoted sentence, source link, publisher), inserted once and then
-         refreshed in place. "Last updated" and the Article dateModified move
+         refreshed in place. "Latest addition" and the Article dateModified move
          only when the block's content changed.
 
 License status is decided by publisher (PUBLISHERS). Nothing the data watch
@@ -574,12 +574,16 @@ def upsert_block(page: str, block: str) -> str | None:
     return None
 
 
-LAST_UPDATED_RE = re.compile(r'(<p class="cc-last-updated">Last updated: )([A-Z][a-z]+ \d{1,2}, \d{4})(</p>)')
+# The label was "Last updated" until Dec 13 2026; either is read, the new one is written.
+LAST_UPDATED_RE = re.compile(
+    r'(<p class="cc-last-updated">)(?:Last updated|Latest addition): ([A-Z][a-z]+ \d{1,2}, \d{4})(</p>)')
+DATE_LABEL = "Latest addition"
 DATE_MODIFIED_RE = re.compile(r'("@type": "Article".*?"dateModified": ")(\d{4}-\d{2}-\d{2})(")', re.S)
 
 
 def bump_page_dates(page: str, today: date) -> str:
-    page = LAST_UPDATED_RE.sub(lambda m: m.group(1) + long_date(today) + m.group(3), page, count=1)
+    page = LAST_UPDATED_RE.sub(
+        lambda m: f"{m.group(1)}{DATE_LABEL}: {long_date(today)}{m.group(3)}", page, count=1)
     return DATE_MODIFIED_RE.sub(lambda m: m.group(1) + today.isoformat() + m.group(3), page, count=1)
 
 

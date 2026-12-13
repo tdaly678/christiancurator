@@ -8,7 +8,11 @@ For each live topic (retired redirect stubs are skipped):
      page's closest neighbours in data/topic_related.json, then the relevant
      hubs that most need links (data/topic_link_priority.json lists the hubs
      Google has not indexed). The result is deterministic.
-  2. Write a <nav class="cc-related-topics"> block with links to them.
+     Hand-picked pairs ("pinned" in data/topic_related.json) always take a
+     place right after the three closest neighbours.
+  2. Write a <nav class="cc-related-topics"> block with links to them. The
+     hubs listed under "voices_line" in that file end the block with one
+     line linking the /voices/ index.
   3. Add .cc-related-topics CSS (once, idempotent by marker).
 
 Content-additive: does not touch editorial, debate cards, synthesis copy, or
@@ -48,6 +52,11 @@ SECTION_CSS = """
 """
 CSS_MARKER = ".cc-related-topics {"
 
+VOICES_LINE = (
+    '<p class="cc-related-voices" style="font-size:13px;color:#555;margin:0.9rem 0 0;">Browse the writers: '
+    '<a href="/voices/" style="color:#2C4A2E;font-weight:600;">Evangelical voices, with bios and recent articles</a></p>'
+)
+
 
 sys.path.insert(0, str(REPO_ROOT))
 
@@ -67,18 +76,20 @@ def display_name(slug: str) -> str:
     return name.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def build_section_html(related_slugs: list[str]) -> str:
+def build_section_html(related_slugs: list[str], voices: bool = False) -> str:
+    """The block. ``voices`` adds the line that links the /voices/ index."""
     links = [
         f'<a class="cc-related-topic-link" href="/topics/{s}/">{display_name(s)}</a>'
         for s in related_slugs
     ]
     inner = "\n    ".join(links)
+    voices_line = f"\n  {VOICES_LINE}" if voices else ""
     return f"""{MARKER_START}
 <nav aria-label="Related topics" class="cc-related-topics">
   <div class="cc-related-topics-label">Related Deep-Dive Topics</div>
   <div class="cc-related-topics-list">
     {inner}
-  </div>
+  </div>{voices_line}
 </nav>
 {MARKER_END}"""
 
@@ -129,10 +140,22 @@ def current_links(html: str) -> list[str]:
     return re.findall(r'href="/topics/([a-z0-9-]+)/"', m.group(1)) if m else []
 
 
-def render_page(html: str, related_slugs: list[str]) -> str:
-    """The page with its related block (and the block's CSS) up to date."""
+def has_voices_line(html: str) -> bool:
+    """True when the page's related block ends with the /voices/ line."""
+    m = re.search(re.escape(MARKER_START) + r"(.*?)" + re.escape(MARKER_END), html, re.DOTALL)
+    return bool(m and 'class="cc-related-voices"' in m.group(1))
+
+
+def render_page(html: str, related_slugs: list[str], voices: bool | None = None) -> str:
+    """The page with its related block (and the block's CSS) up to date.
+
+    ``voices``: whether the block ends with the /voices/ line. None keeps
+    what the page has now; main() always passes the data file's answer.
+    """
+    if voices is None:
+        voices = has_voices_line(html)
     new_html, _ = inject_css(html)
-    new_html, _ = insert_or_replace_section(new_html, build_section_html(related_slugs))
+    new_html, _ = insert_or_replace_section(new_html, build_section_html(related_slugs, voices))
     return new_html
 
 
@@ -159,13 +182,14 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
 
     related_map = compute_related()
+    voices = hub_links.voices_line_slugs()
     before: dict[str, list[str]] = {}
     stale = []
     for slug, related in related_map.items():
         path = TOPICS_DIR / slug / "index.html"
         html = path.read_text(encoding="utf-8")
         before[slug] = current_links(html)
-        new_html = render_page(html, related)
+        new_html = render_page(html, related, slug in voices)
         if new_html == html:
             continue
         stale.append(slug)

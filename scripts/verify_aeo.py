@@ -7,7 +7,7 @@ Checks every topic page for:
   * One Article JSON-LD with author, datePublished, dateModified
   * One FAQPage JSON-LD with >= 1 mainEntity
   * TL;DR block present
-  * 'Last updated:' line present
+  * 'Latest addition:' line present (class cc-last-updated)
   * All JSON-LD blocks parse as valid JSON
 
 Also renders digest_template.html against minimal mock data to confirm

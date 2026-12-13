@@ -43,6 +43,7 @@ from curator.headline_voice import strip_dashes  # noqa: E402
 from curator.original_titles import lookup, publisher_title  # noqa: E402
 from fetcher.discovery import blocked_reason  # noqa: E402
 from frontend.topic_matcher import TOPICS, _normalise, keyword_in  # noqa: E402
+from frontend.topic_updated import update_topic_dates  # noqa: E402
 
 DOCS_DIR = REPO_ROOT / "docs"
 ARCHIVE_DIR = DOCS_DIR / "archive"
@@ -491,6 +492,10 @@ def main() -> int:
     nv = update_voices()
     nt = update_topics()
     print(f"recent-articles sections: {nv} voice pages, {nt} topic pages updated")
+    # A hub's "Latest addition" line and dateModified follow the newest piece
+    # just listed on it (frontend/topic_updated.py).
+    nd = len(update_topic_dates(TOPICS_DIR))
+    print(f"topic Latest addition lines: {nd} moved")
     return 0
 
 
