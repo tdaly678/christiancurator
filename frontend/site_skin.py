@@ -23,7 +23,8 @@ touches chrome only:
 7. the inline Daily Digest signup at the end of ``<main>`` on edition, voice
    and topic pages (``inline_signup_html()``, between ``CC-INLINE-SIGNUP``
    markers; wired by ``docs/assets/signup.js``). On a topic page the heading
-   names the topic (``signup_copy()``);
+   leads with the Daily Digest and names the topic as one thing it covers
+   (``signup_copy()``);
 8. a compact signup box near the top of every topic page (after the top
    block) and of the Voices index (after the intro line), between
    ``CC-TOP-SIGNUP`` markers (``top_signup_html()``).
@@ -191,14 +192,22 @@ def signup_source(html: str) -> str:
 
 
 # ── Signup copy by page (Dec 13 2026) ───────────────────────────────────────
-# A topic page's box names the topic; Voices pages name the voices. The phrase
-# is the topic's display name from topics_data.py in lower case, with proper
-# nouns kept. TOPIC_PHRASES holds the slugs whose display name does not read
-# well inside the sentence. The daily email is one email for every reader:
-# the copy never promises a topic-only or writer-only email.
+# The daily email is one email for every reader, so no heading promises a
+# topic-only or writer-only email. A topic page's box leads with the Daily
+# Digest and names the topic as one thing it covers: "Get the Daily Digest.
+# The best Christian writing, including on the end times." Voices pages do
+# the same with "including from these voices". The phrase is the topic's
+# display name from topics_data.py in lower case, with proper nouns kept; it
+# follows "including on", so a phrase may open with "the". TOPIC_PHRASES
+# holds the slugs whose display name does not read well inside the sentence.
+# SIGNUP_LINE_SAME sits under those two-sentence headings and says the email
+# is the same for everyone; SIGNUP_LINE_FREE sits under a writer's page.
 SIGNUP_LINE_FREE = ("The Daily Digest is a free email each morning with the day&rsquo;s best "
                     "Christian writing in news, commentary and theology.")
-VOICES_HEADING = "Get the best writing from these voices in your inbox"
+SIGNUP_LINE_SAME = ("A free email each morning with news, commentary and theology. "
+                    "Every reader gets the same edition.")
+TOPIC_HEADING = "Get the Daily Digest. The best Christian writing, including on {phrase}."
+VOICES_HEADING = "Get the Daily Digest. The best Christian writing, including from these voices."
 VOICE_PAGE_HEADING = "Get the best Christian writing in your inbox"
 VOICE_HUB_SLUGS = frozenset({"pastors", "theologians-scholars", "apologists", "bible-teachers",
                              "journalists", "ministry-leaders", "writers", "speakers-creators"})
@@ -247,9 +256,9 @@ def signup_copy(source: str) -> tuple[str, str]:
         phrase = topic_phrase(slug)
         if phrase:
             phrase = _esc(phrase).replace("&#x27;", "&rsquo;").replace("'", "&rsquo;")
-            return f"Get the best writing on {phrase} in your inbox", SIGNUP_LINE_FREE
+            return TOPIC_HEADING.format(phrase=phrase), SIGNUP_LINE_SAME
     if kind == "voices" or (kind == "voice" and slug in VOICE_HUB_SLUGS):
-        return VOICES_HEADING, SIGNUP_LINE_FREE
+        return VOICES_HEADING, SIGNUP_LINE_SAME
     if kind == "voice":
         return VOICE_PAGE_HEADING, SIGNUP_LINE_FREE
     return SIGNUP_HEADING, SIGNUP_LINE

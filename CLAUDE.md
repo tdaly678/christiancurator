@@ -906,9 +906,11 @@ same reCAPTCHA v3 key, honeypot and JSON body (`email`, `token`, `honeypot`; for
   After editing `signup.js`, `site.css` or the block, run `python scripts/apply_site_skin.py --apply`.
   Tests: `tests/test_inline_signup.py`, `tests/test_homepage_layout.py`.
 - Topic and Voices boxes (Dec 13 2026): `site_skin.signup_copy(source)` picks the heading. A topic page says
-  "Get the best writing on <topic> in your inbox" (`topic_phrase()`: the `topics_data.py` name in lower case with
+  "Get the Daily Digest. The best Christian writing, including on <topic>." (`TOPIC_HEADING`; reworded in PR 16
+  review so no box promises a topic-only email; `topic_phrase()`: the `topics_data.py` name in lower case with
   `PROPER_WORDS` kept, or the `TOPIC_PHRASES` override for a name that reads badly mid-sentence); the Voices index
-  and the eight category hubs (`VOICE_HUB_SLUGS`) say "from these voices"; a writer's own page says "Get the best
+  and the eight category hubs (`VOICE_HUB_SLUGS`) end "including from these voices."; both carry the sub line
+  `SIGNUP_LINE_SAME` ("Every reader gets the same edition."); a writer's own page says "Get the best
   Christian writing in your inbox" and does not name the writer, because every reader gets the same email. Edition
   pages keep "Get the Daily Digest". `apply_chrome()` also writes a compact box between
   `<!-- CC-TOP-SIGNUP:START/END -->` (`top_signup_html()`; styles inline in the block, so `site.css` does not move):

@@ -1,7 +1,7 @@
 """Topic and Voices signup boxes (Dec 13 2026).
 
 frontend/site_skin.py apply_chrome() names the topic in a topic page's signup
-copy, writes one compact box near the top of every topic page and of the
+copy (as one thing the Daily Digest covers, never as a topic-only email), writes one compact box near the top of every topic page and of the
 Voices index (CC-TOP-SIGNUP markers) and keeps the end-of-page block
 (CC-INLINE-SIGNUP). Same form, Worker, reCAPTCHA and honeypot as before.
 """
@@ -62,17 +62,47 @@ VOICES_BODY = ('<h1 class="cc-page-title">Voices</h1>\n'
 ])
 def test_heading_names_the_topic_and_keeps_proper_nouns(slug, phrase):
     heading, line = skin.signup_copy(f"topic:{slug}")
-    assert heading == f"Get the best writing on {phrase} in your inbox"
+    assert heading == f"Get the Daily Digest. The best Christian writing, including on {phrase}."
     assert skin.signup_copy(f"topic-top:{slug}") == (heading, line)
-    assert "free email each morning" in line
+    assert "free email each morning" in line and "Every reader gets the same edition" in line
+
+
+def test_no_heading_promises_a_topic_only_or_voices_only_email():
+    """The email is one edition for every reader: the box leads with the Daily
+    Digest and names the topic or the voices as part of it."""
+    sources = [f"topic:{t['slug']}" for t in TOPICS] + ["voices-top", "voice:pastors", "voice:kevin-deyoung"]
+    for source in sources:
+        heading, line = skin.signup_copy(source)
+        assert not re.search(r"best writing (on|from|about)\b", heading), heading
+        assert "in your inbox" not in heading or heading == skin.VOICE_PAGE_HEADING, heading
+        if heading != skin.VOICE_PAGE_HEADING:
+            assert heading.startswith("Get the Daily Digest. The best Christian writing, including "), heading
+            assert heading.endswith(".") and line == skin.SIGNUP_LINE_SAME, heading
+        # the sub line never narrows the email to the page's subject
+        assert not re.search(r"\b(on|about) (this|the) (topic|subject)\b|these voices|this writer", line), line
+
+
+@pytest.mark.parametrize("slug,tail", [
+    ("eschatology", "including on the end times."),
+    ("the-trinity", "including on the Trinity."),
+    ("spiritual-disciplines", "including on the spiritual disciplines."),
+    ("atonement", "including on the atonement."),
+    ("prayer", "including on prayer."),
+])
+def test_phrases_that_open_with_the_read_cleanly(slug, tail):
+    heading = skin.signup_copy(f"topic:{slug}")[0]
+    assert heading.endswith(tail)
+    assert "on the the " not in heading and "on on " not in heading
 
 
 def test_every_topic_has_a_clean_phrase():
     seen = set()
     for t in TOPICS:
         heading, _ = skin.signup_copy("topic:" + t["slug"])
-        assert heading.startswith("Get the best writing on ") and heading.endswith(" in your inbox"), t["slug"]
-        phrase = heading[len("Get the best writing on "):-len(" in your inbox")]
+        lead = "Get the Daily Digest. The best Christian writing, including on "
+        assert heading.startswith(lead) and heading.endswith("."), t["slug"]
+        phrase = heading[len(lead):-1]
+        assert not re.search(r"\bthe the\b|\bon on\b", heading), t["slug"]
         assert phrase and "&amp;" not in phrase and " & " not in phrase, t["slug"]
         assert phrase[0].islower() or phrase.split()[0].rstrip(",") in skin.PROPER_WORDS \
             or phrase.split()[0] == "Christianity", (t["slug"], phrase)
@@ -84,14 +114,16 @@ def test_every_topic_has_a_clean_phrase():
 
 
 def test_voices_copy_and_other_pages():
-    assert skin.signup_copy("voices-top")[0] == "Get the best writing from these voices in your inbox"
+    assert skin.signup_copy("voices-top")[0] == \
+        "Get the Daily Digest. The best Christian writing, including from these voices."
     assert skin.signup_copy("voice:pastors")[0] == skin.VOICES_HEADING
     # A writer's own page does not name the writer: the email is the same for everyone.
     assert skin.signup_copy("voice:kevin-deyoung")[0] == skin.VOICE_PAGE_HEADING
     assert skin.signup_copy("edition:2026-12-12") == (skin.SIGNUP_HEADING, skin.SIGNUP_LINE)
     # A topic slug topics_data.py does not know falls back to the plain heading.
     assert skin.signup_copy("topic:not-a-topic")[0] == skin.SIGNUP_HEADING
-    for text in (skin.VOICES_HEADING, skin.VOICE_PAGE_HEADING, skin.SIGNUP_LINE_FREE, skin.TOP_SIGNUP_CSS):
+    for text in (skin.VOICES_HEADING, skin.VOICE_PAGE_HEADING, skin.TOPIC_HEADING, skin.SIGNUP_LINE_FREE,
+                 skin.SIGNUP_LINE_SAME, skin.TOP_SIGNUP_CSS):
         assert not DASH_RE.search(text)
 
 
@@ -111,7 +143,8 @@ def test_topic_page_gets_one_top_box_and_one_end_block():
     assert skin.TOPIC_TOP_END + "\n" + skin.TOP_SIGNUP_START in out
     # end block: after the copy, last thing in <main>
     assert out.index("Editorial stays.") < out.index(skin.SIGNUP_START) < out.index("</main>")
-    assert HEADING_RE.findall(out) == ["Get the best writing on faith deconstruction in your inbox"] * 2
+    assert HEADING_RE.findall(out) == [
+        "Get the Daily Digest. The best Christian writing, including on faith deconstruction."] * 2
     top = out[out.index(skin.TOP_SIGNUP_START):out.index(skin.TOP_SIGNUP_END)]
     assert 'name="source" value="topic-top:faith-deconstruction"' in top
     assert 'name="source" value="topic:faith-deconstruction"' in out
