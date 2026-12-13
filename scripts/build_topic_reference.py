@@ -11,10 +11,13 @@ For a topic page that has data/topic_reference/<slug>.json, writes, idempotently
    insert goes right before the TL;DR.
 3. <!-- CC-FAQ:START/END -->: <section class="cc-faq" id="faq"> with every
    question and answer visible on the page. First insert goes at "faq.place".
+   A hand-built page is adopted on its first build (adopt_hand_built()): a
+   definition section without markers gets them, and a stray CC-FAQ:START is
+   moved next to the FAQ section.
 4. The FAQPage JSON-LD (<script ... data-cc-marker="AEO-FAQPAGE-SCHEMA">) is
    rewritten from the same items, so the markup always matches the visible
    text (Google's rule for FAQ markup). Answers are stored as HTML; the schema
-   gets the plain text.
+   gets the plain text, without footnote markers (<sup>).
 5. Optional glossary: <!-- CC-GLOSSARY:START/END --> with
    <section class="cc-glossary" id="glossary"> (a <dl> of terms, its own small
    style block so other pages' CSS does not move) and a DefinedTermSet JSON-LD
@@ -38,7 +41,8 @@ Schema of data/topic_reference/<slug>.json:
     "label": "Frequently Asked Questions",
     "title": "Men, Women and the Church, Briefly Answered",
     "place": {"before": "<!-- AEO-RELATED-TOPICS:START -->"},   # first insert only
-    "items": [{"q": "Question?", "a": "Answer HTML (inline tags and links only)."}]
+    "items": [{"q": "Question?", "a": "Answer HTML (inline tags and links only)."}],
+    "after_html": "<p class='cc-faq-note'>...</p>"            # optional: notes or footnotes after the items
   },
   "glossary": {                                              # optional
     "label": "Glossary", "title": "Terms used on this page",
@@ -95,6 +99,9 @@ ISO_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 HREF_RE = re.compile(r'href="([^"]*)"')
 ID_RE = re.compile(r'\bid="([^"]+)"')
 TAG_RE = re.compile(r"<[^>]+>")
+SUP_RE = re.compile(r"<sup\b[^>]*>.*?</sup>", re.DOTALL)   # footnote markers are not answer text
+BARE_DEF_RE = re.compile(r'<section class="cc-definition" id="definition">.*?</section>', re.DOTALL)
+FAQ_SECTION_TAG = '<section class="cc-faq"'
 FAQ_SCHEMA_RE = re.compile(
     r'<script(?=[^>]*type="application/ld\+json")(?=[^>]*data-cc-marker="AEO-FAQPAGE-SCHEMA")[^>]*>.*?</script>',
     re.DOTALL,
@@ -138,7 +145,7 @@ def esc(s) -> str:
 
 
 def plain(fragment: str) -> str:
-    return " ".join(html_mod.unescape(TAG_RE.sub("", fragment)).split())
+    return " ".join(html_mod.unescape(TAG_RE.sub("", SUP_RE.sub("", fragment))).split())
 
 
 def load_flagged(slug: str, path: Path = FLAGGED_PATH) -> list[str]:
@@ -274,10 +281,12 @@ def render_faq(faq: dict) -> str:
         f'<p class="cc-faq-a">{it["a"].strip()}</p>\n</div>'
         for it in faq["items"]
     )
+    after = (faq.get("after_html") or "").strip()
+    after = after + "\n" if after else ""
     return (f'{FAQ_START}\n<section class="cc-faq" id="faq">\n'
             f'<h2 class="cc-faq-label">{esc(faq.get("label") or "Frequently Asked Questions")}</h2>\n'
             f'<div class="cc-faq-title">{esc(faq.get("title") or "Briefly Answered")}</div>\n'
-            f"{items}\n</section>\n{FAQ_END}")
+            f"{items}\n{after}</section>\n{FAQ_END}")
 
 
 def render_schema(faq: dict) -> str:
@@ -344,8 +353,26 @@ def long_date(iso: str) -> str:
     return f"{d.strftime('%B')} {d.day}, {d.year}"
 
 
-def build_page(page_html: str, data: dict) -> str:
+def adopt_hand_built(page_html: str) -> str:
+    """Bring a hand-built page under the markers, so a build replaces its blocks in place.
+
+    A definition section with no markers gets them. A CC-FAQ:START marker that
+    sits away from the FAQ section (biblical-literacy had the Recent Articles
+    block between the two) is moved to right before the section, so the block
+    this builder replaces holds the FAQ and nothing else.
+    """
     out = page_html
+    if DEF_START not in out:
+        out = BARE_DEF_RE.sub(lambda m: f"{DEF_START}\n{m.group(0)}\n{DEF_END}", out, count=1)
+    if FAQ_START in out and FAQ_END in out and FAQ_SECTION_TAG in out:
+        start, sec = out.index(FAQ_START), out.index(FAQ_SECTION_TAG)
+        if start < sec and out[start + len(FAQ_START):sec].strip():
+            out = out[:start] + out[start + len(FAQ_START):sec].lstrip("\n") + FAQ_START + "\n" + out[sec:]
+    return out
+
+
+def build_page(page_html: str, data: dict) -> str:
+    out = adopt_hand_built(page_html)
     head_anchor = ASSETS_START if ASSETS_START in out else "</head>"
     out = put(out, CSS_START, CSS_END, f"{CSS_START}\n{CSS}\n{CSS_END}", {"before": head_anchor})
     if data.get("definition"):

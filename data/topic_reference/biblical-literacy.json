@@ -1,0 +1,47 @@
+{
+  "slug": "biblical-literacy",
+  "date_modified": "2026-12-13",
+  "definition": {
+    "question": "What is biblical literacy, and is it declining?",
+    "html": "<p>Biblical literacy is the ability to read, understand and apply the Bible: knowing what it says, following its one story from creation to new creation with Jesus Christ at the center, and reading a passage in its context. Whether it is declining depends on the survey, but the broad finding is that many Americans revere the Bible and seldom read it. Among the pieces curated below, Benjamin Shaw’s <a href=\"https://www.thegospelcoalition.org/article/biblical-literacy-teach-read/\" rel=\"noopener\" target=\"_blank\">To Foster Biblical Literacy, Teach People to Read</a> ties the problem to the lost habit of reading whole books, and Albert Mohler’s <a href=\"https://albertmohler.com/2016/01/20/the-scandal-of-biblical-illiteracy-its-our-problem-4/\" rel=\"noopener\" target=\"_blank\">The Scandal of Biblical Illiteracy</a> says the remedy belongs to churches and Christian homes.</p>"
+  },
+  "faq": {
+    "label": "Frequently Asked Questions",
+    "title": "Biblical Literacy, Briefly Answered",
+    "items": [
+      {
+        "q": "What is biblical literacy?",
+        "a": "Biblical literacy is the ability to read, understand, and rightly apply the Bible as a whole. It means knowing what Scripture contains (its books, people, events, and teaching), grasping the one storyline that runs from creation to new creation and centers on Jesus Christ, and having the basic skills to interpret a passage in its context. For evangelicals the goal is not trivia but transformation: knowing God through his Word and being shaped by it (2 Timothy 3:16-17)."
+      },
+      {
+        "q": "What is Bible literacy, and is it different from biblical literacy?",
+        "a": "The two phrases mean the same thing and are used interchangeably. “Bible literacy” is simply the more common everyday wording; “biblical literacy” is the term more often used by pastors, educators, and researchers. Both describe a working knowledge of the Bible’s content and story plus the ability to read it accurately for yourself."
+      },
+      {
+        "q": "How do evangelical teachers define biblical literacy?",
+        "a": "Most evangelical definitions combine three things: <em>content</em> (knowing what the Bible says), <em>comprehension</em> (understanding what it means in context), and <em>formation</em> (being changed by it). Jen Wilkin offers a simple working definition in <a href=\"https://www.crossway.org/articles/lets-talk-about-our-bible-literacy-problem/\" rel=\"noopener\" target=\"_blank\">Let’s Talk about Our Bible Literacy Problem</a>: having a Bible in a language you understand and “steadily moving toward knowledge and understanding of the text.” On that definition, literacy is a direction of growth, not a finish line."
+      },
+      {
+        "q": "What does it mean to be biblically literate?",
+        "a": "A biblically literate Christian can find their way around the Bible, tell its big story in their own words, recognize how a passage fits that story, and ask the right first question of a text: what did the author intend? They read whole books rather than isolated verses, know the major covenants and how they point to Christ, and can test what they hear against Scripture, as the Bereans did (Acts 17:11). It is less about a score on a quiz than about being able to hear God speak accurately through his Word."
+      },
+      {
+        "q": "Why does biblical literacy matter?",
+        "a": "Because Scripture is how God makes himself known and forms his people. Faith comes by hearing the word of Christ (Romans 10:17); Scripture equips believers “for every good work” (2 Timothy 3:16-17); and Jesus repeatedly asked his hearers, “Have you not read?” Christians who do not know the Bible are more easily swayed by false teaching, less able to give a reason for their hope (1 Peter 3:15), and more vulnerable when serious doubts arrive. That is one reason biblical literacy and <a href=\"/topics/faith-deconstruction/\">faith deconstruction</a> are so closely connected."
+      },
+      {
+        "q": "How can I become biblically literate?",
+        "a": "Start with steady, whole-book reading rather than random verses: read a book of the Bible straight through, then read it again. Use simple tools such as a map, a timeline, a good study Bible, and a second translation. Learn the Bible’s overarching story so individual passages have a home. Sit under preaching that works through whole books, join a Bible study that reads the text closely, and memorize key passages. Twenty focused minutes a day, kept up for a year, will do more than an ambitious plan abandoned in February."
+      },
+      {
+        "q": "Is biblical literacy declining?",
+        "a": "It depends on the survey and the measure. Barna reports weekly Bible reading rising in 2025, led by Gen Z and Millennials. American Bible Society reports that Scripture engagement came back down in 2026. Lifeway Research finds Gen Z churchgoers study the Bible more than older churchgoers, yet they are among the most likely to say it has not made a significant difference in how they live. Gallup finds fewer Americans than in past decades see the Bible as the literal word of God. Knowledge is a separate question: in Lifeway’s 2026 Bible literacy quiz, two in three churchgoers failed. Our <a href=\"#survey-tracker\">survey tracker</a> sets these surveys side by side, each with its own question and sample. As Albert Mohler argues in <a href=\"https://albertmohler.com/2016/01/20/the-scandal-of-biblical-illiteracy-its-our-problem-4/\" rel=\"noopener\" target=\"_blank\">The Scandal of Biblical Illiteracy</a>, evangelical leaders generally agree the problem is the church’s to fix through preaching, teaching, and family discipleship, not something to blame on secular culture."
+      },
+      {
+        "q": "How can churches improve biblical literacy?",
+        "a": "Churches build biblical literacy by preaching through whole books of the Bible, reading Scripture aloud generously in worship, teaching members how to read (not just what to conclude), and centering small groups on the text itself. Equipping parents for family Bible reading, offering classes on the Bible’s storyline and basic interpretation, and modeling a love for Scripture from the pulpit all compound over time. See also our topics on <a href=\"/topics/discipleship/\">discipleship</a> and <a href=\"/topics/preaching/\">preaching</a>."
+      }
+    ]
+  },
+  "notes": "Dec 13 2026: definition rewritten as a short plain answer linking two pieces from this page's curated list (NEEDS TOM'S REVIEW). FAQ items were lifted word for word from the live hand-written FAQ; only en dashes in verse ranges became hyphens. Edit here, then run build_topic_reference.py and build_topic_top.py for the slug."
+}
