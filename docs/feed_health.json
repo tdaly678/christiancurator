@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-12T10:01:34+00:00",
+  "run_at": "2026-12-13T10:01:19+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-12",
+      "newest_date": "2026-12-13",
       "bozo": false,
       "stale": false
     },
@@ -48,7 +48,7 @@
         "resolved": 1,
         "no_byline": 0,
         "failed": 9,
-        "from_feed": 8,
+        "from_feed": 7,
         "errors": {
           "HTTP 405; proxy HTTP 400": 9
         }
@@ -71,7 +71,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-12",
+      "newest_date": "2026-12-13",
       "bozo": false,
       "stale": false
     },
@@ -81,7 +81,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -91,7 +91,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-12",
+      "newest_date": "2026-12-13",
       "bozo": false,
       "stale": false
     },
@@ -142,7 +142,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "stale": false
     },
@@ -201,8 +201,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 29,
-      "newest_date": "2026-12-12",
+      "n_entries": 32,
+      "newest_date": "2026-12-13",
       "bozo": false,
       "stale": false
     },
@@ -211,8 +211,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 55,
-      "newest_date": "2026-12-12",
+      "n_entries": 56,
+      "newest_date": "2026-12-13",
       "bozo": false,
       "stale": false
     },
@@ -222,7 +222,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 70,
-      "newest_date": "2026-12-12",
+      "newest_date": "2026-12-13",
       "bozo": false,
       "stale": false
     },
@@ -320,7 +320,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-12",
+      "newest_date": "2026-12-13",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -362,15 +362,16 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "url_dropped": [
+        "🏠 Who are America’s stay-at-home parents?",
         "What are Americans’ favorite foreign cuisines?",
         "How Americans use search engines to get news",
         "What is your civic personality?"
       ],
       "byline_from_page": {
-        "resolved": 17,
+        "resolved": 16,
         "no_byline": 0,
         "failed": 0
       },
@@ -447,7 +448,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-11-24",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -461,7 +462,6 @@
       "newest_date": "2026-11-27",
       "bozo": false,
       "via": "proxy",
-      "retries": 1,
       "stale": false
     },
     {
@@ -493,20 +493,19 @@
       "newest_date": "2026-12-04",
       "bozo": false,
       "via": "proxy",
-      "retries": 1,
       "stale": false
     },
     {
       "source": "Kate Shellnutt",
       "url": "https://kateshellnutt.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 13,
+      "newest_date": "2026-10-30",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "retries": 2,
+      "stale": false
     },
     {
       "source": "Albert Mohler",
@@ -524,7 +523,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-12",
+      "newest_date": "2026-12-13",
       "bozo": false,
       "stale": false
     },
@@ -534,7 +533,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -569,8 +568,6 @@
       "newest_date": "2026-09-03",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "user_agent": "reader",
       "stale": true
     },
     {
@@ -632,7 +629,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-12",
+      "newest_date": "2026-12-13",
       "bozo": false,
       "stale": false
     },
@@ -655,7 +652,6 @@
       "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
-      "retries": 1,
       "stale": false
     },
     {
@@ -685,7 +681,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-13",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -699,7 +695,6 @@
       "newest_date": "2026-12-11",
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
       "stale": false
     },
     {
@@ -711,7 +706,8 @@
       "newest_date": "2026-12-08",
       "bozo": false,
       "via": "proxy",
-      "retries": 1,
+      "retries": 2,
+      "user_agent": "reader",
       "stale": false
     },
     {
@@ -742,10 +738,9 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-10",
+      "newest_date": "2026-12-12",
       "bozo": false,
       "via": "proxy",
-      "retries": 1,
       "stale": false
     },
     {
@@ -828,8 +823,8 @@
       "url": "https://feeds.simplecast.com/3NVmUWZO",
       "role": "media",
       "http_status": 200,
-      "n_entries": 555,
-      "newest_date": "2026-12-07",
+      "n_entries": 556,
+      "newest_date": "2026-12-13",
       "bozo": false,
       "apple_episode_urls": 50,
       "stale": false
@@ -866,11 +861,5 @@
       "stale": false
     }
   ],
-  "zero_streaks": {
-    "Kate Shellnutt": {
-      "since": "2026-12-11",
-      "last_date": "2026-12-12",
-      "days": 2
-    }
-  }
+  "zero_streaks": {}
 }

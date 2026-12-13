@@ -1,29 +1,29 @@
 {
-  "run_at": "2026-12-12T10:06:56Z",
-  "sent": 126,
-  "skipped": 18,
-  "accepted": 106,
+  "run_at": "2026-12-13T10:05:57Z",
+  "sent": 121,
+  "skipped": 19,
+  "accepted": 103,
   "unchanged": 1,
-  "rejected": 19,
+  "rejected": 17,
   "errors": 0,
-  "retried": 24,
-  "retry_accepted": 22,
+  "retried": 17,
+  "retry_accepted": 15,
   "rejected_by_reason": {
-    "DEMOTE_ALL_CAPS": 1,
+    "DEMOTE_ALL_CAPS": 2,
     "DEMOTE_CLAIMLESS_SHORT": 1,
-    "META_REPLY": 16,
-    "REWRITE_INVENTED_NOUN": 1
+    "META_REPLY": 13,
+    "REWRITE_UNCREDITED_OPINION": 1
   },
-  "accepted_rate": 0.841,
+  "accepted_rate": 0.851,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 16,
-    "kept": 2,
+    "rewritten": 15,
+    "kept": 4,
     "unchanged": 0,
     "fallback": 0,
-    "raw": 1,
-    "ok_share": 0.947,
+    "raw": 0,
+    "ok_share": 1.0,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
@@ -34,12 +34,6 @@
       "raw": 0
     },
     "per_column": 5,
-    "not_rewritten": [
-      {
-        "slot": "news-3",
-        "status": "raw",
-        "title": "Police Say Suspect in Fatal Shooting at Milwaukee Muslim Center Was 19 Years Old"
-      }
-    ]
+    "not_rewritten": []
   }
 }
