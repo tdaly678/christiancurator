@@ -213,7 +213,7 @@ class Debate(unittest.TestCase):
 class Links(unittest.TestCase):
     def test_site_links_get_utm(self):
         u = es._site_link("https://www.christiancurator.com/#cc-email-box", "subscribe")
-        self.assertIn(f"utm_campaign=daily_{date.today().isoformat()}", u)
+        self.assertIn("utm_campaign=daily&utm_content=subscribe", u)
         self.assertIn("utm_content=subscribe", u)
         self.assertTrue(u.endswith("#cc-email-box"))
 
@@ -278,7 +278,7 @@ class EditorNote(unittest.TestCase):
         self.assertIn('href="https://www.christiancurator.com/topics/biblical-literacy/'
                       '?utm_source=cc_email', out)
         self.assertIn("/topics/biblical-literacy/?utm_source=cc_email&utm_medium=email"
-                      "&utm_campaign=daily_", out)
+                      "&utm_campaign=daily&", out)
         self.assertIn("utm_content=note#survey-tracker", out)
         self.assertIn(">Survey tracker</a>", out)
         self.assertIn(">Front page</a>", out)

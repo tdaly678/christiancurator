@@ -734,9 +734,9 @@ schemas: `.christian-orchestrator/team/A-foundation-report.md`.
 - **Top block:** `scripts/build_topic_top.py` writes `<!-- CC-TOPIC-TOP:START/END -->` right after the TL;DR on all
   70 pages. Every page gets the "On this page" jump nav plus a Share button. A page with
   `data/topic_top/<slug>.json` also gets What changed, "Where evangelicals disagree" (with Share), related debates,
-  Start here (picks must already be in the page's curated list), the Latest line, one key number (Copy with source)
-  and the inline Daily Digest signup (homepage Worker + reCAPTCHA, loaded on focus; hidden `source` = `topic:<slug>`;
-  the Worker ignores `source` today, GA4 `signup` records it). Schema and rules are in the script docstring;
+  Start here (picks must already be in the page's curated list), the Latest line and one key number (Copy with source).
+  The signup box after the block is written by `site_skin.apply_chrome()` since Dec 13 2026 (see Signup placement),
+  not by this builder. Schema and rules are in the script docstring;
   `--check` validates, `--slug` limits, `--dry-run` writes nothing. Names in `data/topic_top/flagged_names.json`
   are refused in the top block until Tom reviews them. Voices link only to existing, unretired, indexable pages.
   The builder is not in the daily workflow: rerun it after a data file changes or when a page gains a new section.
@@ -903,9 +903,20 @@ same reCAPTCHA v3 key, honeypot and JSON body (`email`, `token`, `honeypot`; for
   `<!-- CC-INLINE-SIGNUP:START/END -->` (`inline_signup_html()`; hidden `source` = `edition:<day>`, `voice:<slug>`
   or `topic:<slug>`, read from the canonical link). Styles are in `site.css`; the wiring is
   `docs/assets/signup.js`, linked with a `?v=` content hash. Index pages, About, the digest page and 404 get none.
-  The nine topic pages with a top block keep its compact signup line as well. After editing `signup.js`,
-  `site.css` or the block, run `python scripts/apply_site_skin.py --apply`. Tests: `tests/test_inline_signup.py`,
-  `tests/test_homepage_layout.py`.
+  After editing `signup.js`, `site.css` or the block, run `python scripts/apply_site_skin.py --apply`.
+  Tests: `tests/test_inline_signup.py`, `tests/test_homepage_layout.py`.
+- Topic and Voices boxes (Dec 13 2026): `site_skin.signup_copy(source)` picks the heading. A topic page says
+  "Get the best writing on <topic> in your inbox" (`topic_phrase()`: the `topics_data.py` name in lower case with
+  `PROPER_WORDS` kept, or the `TOPIC_PHRASES` override for a name that reads badly mid-sentence); the Voices index
+  and the eight category hubs (`VOICE_HUB_SLUGS`) say "from these voices"; a writer's own page says "Get the best
+  Christian writing in your inbox" and does not name the writer, because every reader gets the same email. Edition
+  pages keep "Get the Daily Digest". `apply_chrome()` also writes a compact box between
+  `<!-- CC-TOP-SIGNUP:START/END -->` (`top_signup_html()`; styles inline in the block, so `site.css` does not move):
+  right after `CC-TOPIC-TOP:END` on every topic page (hidden `source` = `topic-top:<slug>`) and after the intro
+  line of the Voices index (`voices-top`, the only box on that page). Both boxes use `form.cc-inline-signup-form`
+  and a page carries the `signup.js` tag once. `build_topic_top.py` no longer writes its own signup line
+  (`cc-tt-signup`; a `signup` key in a data file is ignored), so no page has two forms in a row. The Worker reads
+  only `email`, `token` and `honeypot`. Tests: `tests/test_topic_signup_box.py`.
 
 ### Header style: one block, three files (Dec 5 2026)
 The header design (green band across the top of the page, larger wordmark, tagline between two short green rules,
@@ -1038,6 +1049,13 @@ Structure mirrors homepage v2 (same `layout` dict):
 6. **The Debate** (when pairs exist), **Worth Your Time**, **Watch and Listen** (when it has picks)
 7. CTA to the homepage, then the **Go Deeper** spotlight topic (rotation logged in `docs/spotlight_topic_log.json`, no repeats for 70 days)
 8. Forward nudge + footer
+
+Site links and UTM (Dec 13 2026): every christiancurator.com link in the email carries
+`utm_source=cc_email&utm_medium=email&utm_campaign=daily` (`EMAIL_UTM`; the campaign was `daily_<date>` before), plus
+`utm_content=<section>` where a section set one. `add_email_utm()` is the final pass over the finished HTML in
+`build_email_html()`: it tags any site link a section missed, keeps an existing query and `#fragment`, never tags
+twice, and leaves publisher links, `mailto:` links and Brevo merge tags (`{{ unsubscribe }}`) alone. Tests:
+`tests/test_email_utm.py`.
 
 Every headline links **directly to the article URL**. (Homepage anchors `/#a<hash>` were dropped in October 2026 because
 the next day's re-render removes them; if an article has no URL the link falls back to `/archive/YYYY-MM-DD/`.)

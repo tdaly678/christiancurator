@@ -18,7 +18,8 @@ for the inbox:
   Go Deeper (rotating topic spotlight), forward nudge, footer
 
 Every headline links straight to the article URL. Links to christiancurator.com
-carry UTM parameters (utm_content = section); publisher links stay clean.
+carry UTM parameters (utm_content = section; add_email_utm() is the final pass
+that covers every site link); publisher links stay clean.
 """
 
 import html
@@ -127,18 +128,27 @@ def email_skip_notice() -> str | None:
             "no daily email is built or sent. The site still publishes.")
 
 
-def _site_link(url: str, section: str) -> str:
+SITE_HOSTS = ("christiancurator.com", "www.christiancurator.com")
+# One campaign name for every daily email, so GA4 groups all newsletter visits
+# under it (the send date is already a GA4 dimension). utm_content, where a
+# link has one, names the email section.
+EMAIL_UTM = "utm_source=cc_email&utm_medium=email&utm_campaign=daily"
+
+
+def _site_link(url: str, section: str = "") -> str:
     """Add email UTM parameters to a christiancurator.com URL.
 
     Publisher URLs are returned unchanged: Brevo's click tracking covers
-    those, and their owners should see a clean link.
+    those, and their owners should see a clean link. A URL that already has
+    a utm_source is returned unchanged, so tagging twice changes nothing.
     """
     parts = urlsplit(url)
     host = (parts.hostname or "").lower()
-    if host not in ("christiancurator.com", "www.christiancurator.com"):
+    if parts.scheme not in ("http", "https") or host not in SITE_HOSTS:
         return url
-    utm = (f"utm_source=cc_email&utm_medium=email"
-           f"&utm_campaign=daily_{date.today().isoformat()}&utm_content={section}")
+    if re.search(r"(?:^|&)utm_source=", parts.query):
+        return url
+    utm = f"{EMAIL_UTM}&utm_content={section}" if section else EMAIL_UTM
     query = f"{parts.query}&{utm}" if parts.query else utm
     return urlunsplit((parts.scheme, parts.netloc, parts.path, query, parts.fragment))
 
@@ -150,6 +160,33 @@ def _tag_site_hrefs(fragment: str, section: str) -> str:
         tagged = _site_link(url, section)
         return m.group(0) if tagged == url else f'href="{tagged}"'
     return re.sub(r'href="([^"]+)"', _tag, fragment)
+
+
+_HREF_RE = re.compile(r"""\bhref=(["'])(.*?)\1""", re.S)
+
+
+def add_email_utm(html_doc: str) -> str:
+    """Final pass over the finished email: every christiancurator.com link
+    carries the email UTM parameters, whatever part of the builder wrote it.
+
+    A link a section already tagged keeps its utm_content and is not tagged
+    again. An existing query string and a #fragment are kept in place.
+    Publisher links, mailto links and Brevo merge tags (unsubscribe, mirror
+    and update-profile links, written as {{ ... }} or {% ... %}) are left
+    exactly as written.
+    """
+    def _tag(m):
+        raw = m.group(2)
+        if "{{" in raw or "{%" in raw or "unsubscribe" in raw.lower():
+            return m.group(0)
+        url = html.unescape(raw)
+        tagged = _site_link(url)
+        if tagged == url:
+            return m.group(0)
+        if "&amp;" in raw:
+            tagged = tagged.replace("&", "&amp;")
+        return f"href={m.group(1)}{tagged}{m.group(1)}"
+    return _HREF_RE.sub(_tag, html_doc)
 
 
 def _article_link(url: str) -> str:
@@ -720,7 +757,7 @@ def build_email_html(articles: list[dict], yesterday_articles: list[dict] = None
     cta_html            = _render_cta()
     go_deeper_html      = _render_go_deeper(spotlight_topic)
 
-    return f"""<!DOCTYPE html>
+    html_doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -811,6 +848,7 @@ def build_email_html(articles: list[dict], yesterday_articles: list[dict] = None
   </div>
 </body>
 </html>"""
+    return add_email_utm(html_doc)
 
 
 # ── File save ──────────────────────────────────────────────────────────────────

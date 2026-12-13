@@ -18,8 +18,9 @@ Writes, idempotently, on each docs/topics/<slug>/index.html:
      "Where evangelicals disagree" strip (with its own Share button), related
      debates, Start here (three picks from the page's own curated list), the
      Latest line (<!-- CC-TOPIC-LATEST --> markers, refreshed daily by
-     build_recent_articles.py), one key number (with a Copy button), and the
-     inline Daily Digest signup (hidden source field "topic:<slug>").
+     build_recent_articles.py) and one key number (with a Copy button).
+     The signup box that follows the block is written by
+     frontend/site_skin.py (CC-TOP-SIGNUP markers), not by this script.
 
 Schema of data/topic_top/<slug>.json (all keys but "slug" optional):
 
@@ -48,7 +49,7 @@ Schema of data/topic_top/<slug>.json (all keys but "slug" optional):
   "related": [{"slug": "biblical-inerrancy", "question": "Is the Bible without error?"}],  # max 3
   "changes": [{"date": "2026-11-14", "text": "Added the survey charts."}],  # newest shown
   "latest": true,                        # default true
-  "signup": true,                        # default true
+  "signup": true,                        # accepted, ignored since Dec 13 2026
   "notes": "free text for editors; never rendered"
 }
 
@@ -490,25 +491,11 @@ def render_key_number(kn: dict, slug: str) -> str:
     )
 
 
-def render_signup(slug: str) -> str:
-    return (
-        '<aside class="cc-tt-signup" aria-label="Daily Digest signup">'
-        "<p><strong>The Daily Digest:</strong> the best of the evangelical conversation, "
-        "every morning at 5 AM ET.</p>"
-        '<form class="cc-tt-signup-form" action="/#cc-email-box" method="post" novalidate>'
-        '<div class="cc-tt-signup-row">'
-        '<input type="email" name="email" placeholder="Your email address" required autocomplete="email"'
-        ' aria-label="Email address"/>'
-        '<button type="submit">Subscribe</button></div>'
-        f'<input type="hidden" name="source" value="topic:{esc(slug)}"/>'
-        '<input type="text" name="honeypot" value="" tabindex="-1" autocomplete="off" aria-hidden="true"'
-        ' class="cc-tt-signup-hp"/></form>'
-        '<div class="cc-tt-signup-msg" role="status"></div>'
-        '<p class="cc-tt-signup-fine">No spam. Unsubscribe anytime. Protected by reCAPTCHA; Google '
-        '<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> and '
-        '<a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a> apply.</p>'
-        "</aside>"
-    )
+# The top block carried its own compact signup line until Dec 13 2026. The
+# signup box near the top of every topic page is now written by
+# frontend/site_skin.py (CC-TOP-SIGNUP markers, right after this block), so a
+# page never shows two forms in a row. A "signup" key in a data file is still
+# accepted and ignored.
 
 
 def render_latest(items: list[dict]) -> str:
@@ -534,8 +521,6 @@ def render_block(slug: str, page_html: str, data: dict | None, *, voices: VoiceI
             parts.append(render_latest(latest_items or []))
         if data.get("key_number"):
             parts.append(render_key_number(data["key_number"], slug))
-        if data.get("signup", True):
-            parts.append(render_signup(slug))
     body = "\n".join(p for p in parts if p)
     return f'{TOP_START}\n<div class="cc-tt">\n{body}\n</div>\n{TOP_END}'
 
