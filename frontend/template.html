@@ -801,6 +801,9 @@ html { border-top: 5px solid var(--cc-green, #2C4A2E); }
   </nav>
   {% endif %}
 
+  {#- Every topic hub as a plain link (frontend/hub_links.py; markers CC-ALL-TOPICS). -#}
+  {% if all_topics_block is defined and all_topics_block %}
+{{ all_topics_block | safe }}{% endif %}
   </main>
 <script>
   document.addEventListener('click', function (e) {

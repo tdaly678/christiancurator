@@ -1,14 +1,14 @@
 """
-add_related_topics.py — Insert a "Related topics" cross-link block into every
+add_related_topics.py: insert a "Related topics" cross-link block into every
 topic page, positioned between the closing </section> of the synthesis and
 the opening of the "Curated" article list.
 
-For each topic:
-  1. Compute the 4 most related other topics by scoring:
-       - same category: +5
-       - per shared keyword: +2
-       - per shared name-word (>3 chars): +3
-  2. Inject a <nav class="cc-related-topics"> block with links to those 4 topics.
+For each live topic (retired redirect stubs are skipped):
+  1. Take its 6 related hubs from frontend/hub_links.related_map(): the
+     page's closest neighbours in data/topic_related.json, then the relevant
+     hubs that most need links (data/topic_link_priority.json lists the hubs
+     Google has not indexed). The result is deterministic.
+  2. Write a <nav class="cc-related-topics"> block with links to them.
   3. Add .cc-related-topics CSS (once, idempotent by marker).
 
 Content-additive: does not touch editorial, debate cards, synthesis copy, or
@@ -18,13 +18,15 @@ Idempotent: wrapped in AEO-RELATED-TOPICS marker comments; re-run replaces
 the block in place (so the mapping can be recomputed after topics_data
 changes).
 
-Run:
-    cd christiancurator
-    python scripts/add_related_topics.py
+Run (it prints the link totals and the inbound count per unindexed hub):
+    python scripts/add_related_topics.py             # write
+    python scripts/add_related_topics.py --dry-run   # write nothing
+    python scripts/add_related_topics.py --check     # exit 1 if a page is stale
 """
 
 from __future__ import annotations
 
+import argparse
 import re
 import sys
 from pathlib import Path
@@ -47,50 +49,29 @@ SECTION_CSS = """
 CSS_MARKER = ".cc-related-topics {"
 
 
-def load_topics():
-    sys.path.insert(0, str(REPO_ROOT))
-    from frontend.topics_data import TOPICS  # noqa: E402
-    return TOPICS
+sys.path.insert(0, str(REPO_ROOT))
+
+from frontend import hub_links  # noqa: E402
+from frontend.topics_hub import live_slugs, topic_name  # noqa: E402
 
 
-def compute_related(topics: list, top_n: int = 4) -> dict[str, list[str]]:
-    """{slug: [related_slug, ...top_n]} ordered by score desc."""
-    related_map: dict[str, list[str]] = {}
-
-    def score(a, b):
-        s = 0
-        if a["category"] == b["category"]:
-            s += 5
-        akw = {k.lower() for k in a.get("keywords", [])}
-        bkw = {k.lower() for k in b.get("keywords", [])}
-        s += 2 * len(akw & bkw)
-        a_words = {w.lower() for w in a["name"].split() if len(w) > 3}
-        b_words = {w.lower() for w in b["name"].split() if len(w) > 3}
-        s += 3 * len(a_words & b_words)
-        return s
-
-    for t in topics:
-        scored = [
-            (other["slug"], score(t, other))
-            for other in topics
-            if other["slug"] != t["slug"]
-        ]
-        scored.sort(key=lambda x: -x[1])
-        related_map[t["slug"]] = [slug for slug, sc in scored[:top_n] if sc > 0]
-
-    return related_map
+def compute_related() -> dict[str, list[str]]:
+    """{slug: [related slug, ...]} for every live topic (frontend/hub_links.py)."""
+    return hub_links.related_map(live_slugs(TOPICS_DIR))
 
 
-def build_section_html(related_slugs: list[str], by_slug: dict) -> str:
-    links = []
-    for s in related_slugs:
-        t = by_slug[s]
-        display = t["name"]
-        if display.lower().startswith("on "):
-            display = display[3:]
-        links.append(
-            f'<a class="cc-related-topic-link" href="/topics/{s}/">{display}</a>'
-        )
+def display_name(slug: str) -> str:
+    name = topic_name(slug)
+    if name.lower().startswith("on "):
+        name = name[3:]
+    return name.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+def build_section_html(related_slugs: list[str]) -> str:
+    links = [
+        f'<a class="cc-related-topic-link" href="/topics/{s}/">{display_name(s)}</a>'
+        for s in related_slugs
+    ]
     inner = "\n    ".join(links)
     return f"""{MARKER_START}
 <nav aria-label="Related topics" class="cc-related-topics">
@@ -134,7 +115,7 @@ def insert_or_replace_section(html: str, section_html: str) -> tuple[str, bool]:
     m_start = re.search(r'<section[^>]*class="cc-synthesis"[^>]*>', html)
     if not m_start:
         return html, False
-    # Find matching </section> — synthesis doesn't contain nested <section>s
+    # Find matching </section>: the synthesis doesn't contain nested <section>s
     end_m = re.search(r"</section>", html[m_start.end():])
     if not end_m:
         return html, False
@@ -142,44 +123,62 @@ def insert_or_replace_section(html: str, section_html: str) -> tuple[str, bool]:
     return html[:insert_at] + "\n" + section_html + html[insert_at:], True
 
 
-def process_topic_page(slug: str, related_slugs: list[str], by_slug: dict) -> str:
-    path = TOPICS_DIR / slug / "index.html"
-    if not path.exists():
-        return f"{slug}: skipped (no index.html)"
-    if not related_slugs:
-        return f"{slug}: skipped (no related topics computed)"
-    html = path.read_text(encoding="utf-8")
-
-    section = build_section_html(related_slugs, by_slug)
-    new_html, css_added = inject_css(html)
-    new_html, section_added = insert_or_replace_section(new_html, section)
-
-    if not (css_added or section_added):
-        return f"{slug}: no change"
-
-    path.write_text(new_html, encoding="utf-8")
-    parts = []
-    if css_added:
-        parts.append("css")
-    if section_added:
-        parts.append(f"section({len(related_slugs)} links)")
-    return f"{slug}: {', '.join(parts)}"
+def current_links(html: str) -> list[str]:
+    """Slugs the page's related block links to now, in order."""
+    m = re.search(re.escape(MARKER_START) + r"(.*?)" + re.escape(MARKER_END), html, re.DOTALL)
+    return re.findall(r'href="/topics/([a-z0-9-]+)/"', m.group(1)) if m else []
 
 
-def main():
-    topics = load_topics()
-    by_slug = {t["slug"]: t for t in topics}
-    related_map = compute_related(topics, top_n=4)
+def render_page(html: str, related_slugs: list[str]) -> str:
+    """The page with its related block (and the block's CSS) up to date."""
+    new_html, _ = inject_css(html)
+    new_html, _ = insert_or_replace_section(new_html, build_section_html(related_slugs))
+    return new_html
 
-    updated = 0
-    for slug in sorted(related_map.keys()):
-        status = process_topic_page(slug, related_map[slug], by_slug)
-        print(f"  {status}")
-        if "section" in status or "css" in status:
-            updated += 1
 
-    print(f"\nDone: {updated}/{len(related_map)} topic pages updated.")
+def summary(related_map: dict[str, list[str]], before: dict[str, list[str]]) -> str:
+    """Link totals and the inbound count for each hub that is not indexed."""
+    inbound = hub_links.inbound_counts(related_map)
+    old_inbound = hub_links.inbound_counts({s: before.get(s, []) for s in related_map})
+    total = sum(len(v) for v in related_map.values())
+    old_total = sum(len(before.get(s, [])) for s in related_map)
+    lines = [
+        f"Related links: {total} on {len(related_map)} hubs (was {old_total}; {total - old_total} added).",
+        f"Fewest inbound related links on any hub: {min(inbound.values())}.",
+        "Inbound related links for hubs not yet indexed (before -> after):",
+    ]
+    for slug in sorted(hub_links.priority_slugs() & set(related_map)):
+        lines.append(f"  {slug}: {old_inbound.get(slug, 0)} -> {inbound[slug]}")
+    return "\n".join(lines)
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description="Write the Related topics block on every topic page.")
+    ap.add_argument("--check", action="store_true", help="write nothing; exit 1 if any page is stale")
+    ap.add_argument("--dry-run", action="store_true", help="write nothing; print what would change")
+    args = ap.parse_args(argv)
+
+    related_map = compute_related()
+    before: dict[str, list[str]] = {}
+    stale = []
+    for slug, related in related_map.items():
+        path = TOPICS_DIR / slug / "index.html"
+        html = path.read_text(encoding="utf-8")
+        before[slug] = current_links(html)
+        new_html = render_page(html, related)
+        if new_html == html:
+            continue
+        stale.append(slug)
+        if not (args.check or args.dry_run):
+            path.write_text(new_html, encoding="utf-8")
+
+    print(summary(related_map, before))
+    verb = "Stale" if args.check else "Would update" if args.dry_run else "Updated"
+    print(f"{verb}: {len(stale)} of {len(related_map)} topic pages.")
+    if (args.check or args.dry_run) and stale:
+        print("  " + ", ".join(stale))
+    return 1 if args.check and stale else 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
