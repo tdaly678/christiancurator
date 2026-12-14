@@ -788,7 +788,12 @@ schemas: `.christian-orchestrator/team/A-foundation-report.md`.
   Tests: `tests/test_build_topic_timeline.py`.
 - **Definition box and FAQ** (with matching FAQPage schema): `data/topic_reference/<slug>.json` +
   `scripts/build_topic_reference.py`; run before `build_topic_top.py`. It owns that page's `AEO-FAQPAGE-SCHEMA` block,
-  so rerun it after `apply_aeo_upgrades.py` touches the slug. Rebuild order after editing any topic data file or
+  so rerun it after `apply_aeo_upgrades.py` touches the slug. Since Dec 13 2026 faith-deconstruction and
+  biblical-literacy are under it too: their hand-written answer box and FAQ were lifted into data files
+  (`adopt_hand_built()` adds the markers on a first build; `faq.after_html` carries the notes and footnotes;
+  footnote markers stay out of the schema), and the answer box links two pieces from the page's curated list.
+  After the biblical-literacy date moves, rerun `build_biblical_literacy_viz.py`. Tests:
+  `tests/test_hub_answers_faq.py`. Rebuild order after editing any topic data file or
   `topic.css` / `topic.js`: `build_topic_charts.py`, then `build_topic_reference.py`, then `build_topic_top.py`.
 - **Tracking parameters:** `build_recent_articles.strip_tracking()` drops `utm_*` from every Recent Articles and
   Latest link (and `topic_items()`); `check_voices.py` matches links the same way.
