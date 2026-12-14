@@ -1,29 +1,28 @@
 {
-  "run_at": "2026-12-13T10:05:57Z",
-  "sent": 121,
-  "skipped": 19,
-  "accepted": 103,
+  "run_at": "2026-12-14T10:06:53Z",
+  "sent": 128,
+  "skipped": 16,
+  "accepted": 112,
   "unchanged": 1,
-  "rejected": 17,
+  "rejected": 15,
   "errors": 0,
-  "retried": 17,
-  "retry_accepted": 15,
+  "retried": 13,
+  "retry_accepted": 12,
   "rejected_by_reason": {
     "DEMOTE_ALL_CAPS": 2,
-    "DEMOTE_CLAIMLESS_SHORT": 1,
-    "META_REPLY": 13,
+    "META_REPLY": 12,
     "REWRITE_UNCREDITED_OPINION": 1
   },
-  "accepted_rate": 0.851,
+  "accepted_rate": 0.875,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
     "rewritten": 15,
-    "kept": 4,
-    "unchanged": 0,
+    "kept": 3,
+    "unchanged": 1,
     "fallback": 0,
     "raw": 0,
-    "ok_share": 1.0,
+    "ok_share": 0.947,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
@@ -34,6 +33,12 @@
       "raw": 0
     },
     "per_column": 5,
-    "not_rewritten": []
+    "not_rewritten": [
+      {
+        "slot": "news-3",
+        "status": "unchanged",
+        "title": "Trump Extends Religious Liberty Commission for Another Year"
+      }
+    ]
   }
 }
