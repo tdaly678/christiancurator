@@ -316,12 +316,6 @@
   "fresh": {
     "politics-and-the-church": [
       {
-        "date": "2026-11-14",
-        "title": "Where Americans Get News Relates to How They Engage in Public Life",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/13/where-americans-get-news-relates-to-how-they-engage-in-public-life/",
-        "source": "Pew Research"
-      },
-      {
         "date": "2026-11-15",
         "title": "A First Look at Polling Performance in 2026",
         "url": "https://www.pewresearch.org/short-reads/2026/11/12/a-first-look-at-polling-performance-in-2026/",
@@ -413,12 +407,6 @@
       }
     ],
     "biblical-literacy": [
-      {
-        "date": "2026-11-14",
-        "title": "Study: 2 in 3 churchgoers fail Bible literacy quiz",
-        "url": "https://roysreport.com/study-2-in-3-churchgoers-fail-bible-literacy-quiz/",
-        "source": "The Roys Report"
-      },
       {
         "date": "2026-11-17",
         "title": "YouVersion’s Biggest Problem Is Claude, ChatGPT Misquoting the Bible",
@@ -528,12 +516,6 @@
     ],
     "gender-and-biblical-anthropology": [
       {
-        "date": "2026-11-14",
-        "title": "Many Black Adults Say Close Relationships Influence Their Views About Being a Black Man or Woman",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/12/many-black-adults-say-close-relationships-influence-their-views-about-being-a-black-man-or-woman/",
-        "source": "Pew Research"
-      },
-      {
         "date": "2026-11-17",
         "title": "The Religious Gender Gap Is Really a Political Gap",
         "url": "https://www.graphsaboutreligion.com/p/the-religious-gender-gap-is-really",
@@ -541,12 +523,6 @@
       }
     ],
     "racial-reconciliation": [
-      {
-        "date": "2026-11-14",
-        "title": "Many Black Adults Say Close Relationships Influence Their Views About Being a Black Man or Woman",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/12/many-black-adults-say-close-relationships-influence-their-views-about-being-a-black-man-or-woman/",
-        "source": "Pew Research"
-      },
       {
         "date": "2026-11-25",
         "title": "How Household Wealth Varies by Race and Ethnicity in the U.S.",
@@ -784,13 +760,53 @@
       }
     ]
   },
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "last_run": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "stories": [
       {
-        "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
-        "url": "https://www.pewresearch.org/social-trends/2026/12/10/about-1-in-5-u-s-mothers-living-with-a-partner-are-stay-at-home-moms/",
+        "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
+        "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 10.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Why Do We Sing at Christmas?",
+        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 8.5,
+        "outlets": 4,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Religious Composition by Country, 2010-2020",
+        "url": "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020-2/",
         "source": "Pew Research",
         "signals": {
           "publishers": [
@@ -801,34 +817,11 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 7.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "5 Things a Discipleship Ministry Leader Needs to Do",
-        "url": "https://research.lifeway.com/2026/12/14/5-things-a-discipleship-ministry-leader-needs-to-do/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "discipleship"
-        ],
         "trend": 6.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
+          "no topic page matched"
         ]
       },
       {
@@ -845,6 +838,49 @@
         },
         "topics": [],
         "trend": 4.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Striking Findings From 2026",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [
+            "findings",
+            "research"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 3.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "The Conservative Romance of Malfoid",
+        "url": "https://firstthings.com/the-conservative-romance-of-malfoid/",
+        "source": "First Things",
+        "signals": {
+          "publishers": [],
+          "figures": [
+            "80 percent"
+          ],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 3.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -880,13 +916,31 @@
             "Ryan Burge"
           ],
           "figures": [],
-          "words": [
-            "census"
-          ],
+          "words": [],
           "data_tag": true
         },
         "topics": [],
         "trend": 3.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
+        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 2.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -914,26 +968,6 @@
         ]
       },
       {
-        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
-        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 1.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "Latter-day Saints Tend to Have More Children, and Atheists and Agnostics Fewer, Than Americans Overall",
         "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
         "source": "Pew Research",
@@ -941,9 +975,7 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "35%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": true
         },
@@ -979,6 +1011,29 @@
         ]
       },
       {
+        "title": "5 Things a Discipleship Ministry Leader Needs to Do",
+        "url": "https://research.lifeway.com/2026/12/14/5-things-a-discipleship-ministry-leader-needs-to-do/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "discipleship"
+        ],
+        "trend": 1.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-14 (0 verified figure(s))"
+        ]
+      },
+      {
         "title": "How Evangelical Are You?",
         "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
         "source": "Ryan Burge",
@@ -1009,9 +1064,7 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "5%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": true
         },
@@ -1022,10 +1075,30 @@
         "actions": [
           "no topic page matched"
         ]
+      },
+      {
+        "title": "We Will Never See a 10 Million Member Denomination Again",
+        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 0.0,
+        "outlets": 1,
+        "on_digest": false,
+        "actions": [
+          "no topic page matched"
+        ]
       }
     ],
     "pages": [],
-    "fetched": 1,
-    "hits": 11
+    "fetched": 0,
+    "hits": 16
   }
 }
