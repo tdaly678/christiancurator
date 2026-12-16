@@ -1,62 +1,5 @@
 {
  "entries": {
-  "https://reviveourhearts.com/blog/cover-my-defenseless-head-of-women-hair-husbands-a": {
-   "url": "https://www.reviveourhearts.com/blog/cover-my-defenseless-head-of-women-hair-husbands-a/",
-   "canonical_url": "https://reviveourhearts.com/blog/cover-my-defenseless-head-of-women-hair-husbands-a",
-   "anchor": "Cover My Defenseless Head: Of Women, Hair, Husbands, and Glory",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
-   "found_on": "2026-12-08",
-   "status": "failed",
-   "attempts": 2,
-   "error": "no title"
-  },
-  "https://andrewosenga.substack.com/p/the-hardest-thing-is-the-success": {
-   "url": "https://andrewosenga.substack.com/p/the-hardest-thing-is-the-success",
-   "canonical_url": "https://andrewosenga.substack.com/p/the-hardest-thing-is-the-success",
-   "anchor": "The Hardest Thing Is the Success of Our Friends",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
-   "found_on": "2026-12-08",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://shelbyray546941.substack.com/p/i-may-become-the-most-repeatedly": {
-   "url": "https://shelbyray546941.substack.com/p/i-may-become-the-most-repeatedly",
-   "canonical_url": "https://shelbyray546941.substack.com/p/i-may-become-the-most-repeatedly",
-   "anchor": "It’s Worth It to Love",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
-   "found_on": "2026-12-08",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://rethinkingfertility.substack.com/p/rescue-or-surrogacy-why-pro-lifers": {
-   "url": "https://rethinkingfertility.substack.com/p/rescue-or-surrogacy-why-pro-lifers",
-   "canonical_url": "https://rethinkingfertility.substack.com/p/rescue-or-surrogacy-why-pro-lifers",
-   "anchor": "Rescue or Surrogacy? Why Pro-Lifers Disagree About Embryo Adoption",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
-   "found_on": "2026-12-08",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://forthegospel.org/read/the-elder-you-wish-you-never-appointed": {
-   "url": "https://www.forthegospel.org/read/the-elder-you-wish-you-never-appointed",
-   "canonical_url": "https://forthegospel.org/read/the-elder-you-wish-you-never-appointed",
-   "anchor": "The Elder You Wish You Never Appointed",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-8-2026/",
-   "found_on": "2026-12-08",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-08",
-   "title": "The Elder You Wish You Never Appointed",
-   "source_name": "For the Gospel"
-  },
   "https://practicalshepherding.com/articles/lessons-learned-watching-a-high-profile-pastor-fall": {
    "url": "https://practicalshepherding.com/articles/lessons-learned-watching-a-high-profile-pastor-fall",
    "canonical_url": "https://practicalshepherding.com/articles/lessons-learned-watching-a-high-profile-pastor-fall",
@@ -394,8 +337,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-15-2026/",
    "found_on": "2026-12-15",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "no title"
   },
   "https://jvfesko.com/blog/2026/12/14/seminary-education-wisdom-vs-knowledge": {
@@ -410,7 +353,59 @@
    "graduated_on": "2026-12-15",
    "title": "Seminary Education: Wisdom vs. Knowledge",
    "source_name": "Reformed Theology"
+  },
+  "https://thegospelcoalition.org/article/best-christian-music-2026": {
+   "url": "https://www.thegospelcoalition.org/article/best-christian-music-2026/",
+   "canonical_url": "https://thegospelcoalition.org/article/best-christian-music-2026",
+   "anchor": "Best Christian Music of 2026",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-16-2026/",
+   "found_on": "2026-12-16",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-16",
+   "title": "Best Christian Music of 2026",
+   "source_name": "The Gospel Coalition"
+  },
+  "https://ca.thegospelcoalition.org/article/the-pastor-his-emotions-and-his-friends": {
+   "url": "https://ca.thegospelcoalition.org/article/the-pastor-his-emotions-and-his-friends/",
+   "canonical_url": "https://ca.thegospelcoalition.org/article/the-pastor-his-emotions-and-his-friends",
+   "anchor": "The Pastor, His Emotions, and His Friends",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-16-2026/",
+   "found_on": "2026-12-16",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-16",
+   "title": "The Pastor, His Emotions, and His Friends",
+   "source_name": "The Gospel Coalition"
+  },
+  "https://faithfulparadox.com/2026/12/15/joy-is-no-longer-simple": {
+   "url": "https://faithfulparadox.com/2026/12/15/joy-is-no-longer-simple/",
+   "canonical_url": "https://faithfulparadox.com/2026/12/15/joy-is-no-longer-simple",
+   "anchor": "Sorrowful Yet Always Rejoicing: When Joy Is No Longer Simple",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-16-2026/",
+   "found_on": "2026-12-16",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-16",
+   "title": "Sorrowful Yet Always Rejoicing: When Joy Is No Longer Simple",
+   "source_name": "Faithful Paradox"
+  },
+  "https://lisalageorge.com/2026/12/13/mapping-christmas-advents-unseemly-geography": {
+   "url": "https://lisalageorge.com/2026/12/13/mapping-christmas-advents-unseemly-geography/",
+   "canonical_url": "https://lisalageorge.com/2026/12/13/mapping-christmas-advents-unseemly-geography",
+   "anchor": "Mapping Christmas: Advent’s Unseemly Geography",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-16-2026/",
+   "found_on": "2026-12-16",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-16",
+   "title": "Mapping Christmas: Advent’s Unseemly Geography",
+   "source_name": "lisalageorge.com"
   }
  },
- "updated": "2026-12-15T10:01:47+00:00"
+ "updated": "2026-12-16T10:01:42+00:00"
 }

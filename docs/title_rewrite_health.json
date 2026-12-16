@@ -1,28 +1,26 @@
 {
-  "run_at": "2026-12-15T10:06:31Z",
+  "run_at": "2026-12-16T10:06:18Z",
   "sent": 114,
-  "skipped": 20,
-  "accepted": 99,
-  "unchanged": 1,
-  "rejected": 14,
+  "skipped": 18,
+  "accepted": 95,
+  "unchanged": 4,
+  "rejected": 15,
   "errors": 0,
-  "retried": 15,
-  "retry_accepted": 13,
+  "retried": 19,
+  "retry_accepted": 19,
   "rejected_by_reason": {
-    "DEMOTE_CLAIMLESS_SHORT": 1,
-    "META_REPLY": 12,
-    "REWRITE_INVENTED_NOUN": 1
+    "META_REPLY": 15
   },
-  "accepted_rate": 0.868,
+  "accepted_rate": 0.833,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 15,
-    "kept": 4,
-    "unchanged": 0,
+    "rewritten": 17,
+    "kept": 1,
+    "unchanged": 1,
     "fallback": 0,
     "raw": 0,
-    "ok_share": 1.0,
+    "ok_share": 0.947,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
@@ -33,6 +31,12 @@
       "raw": 0
     },
     "per_column": 5,
-    "not_rewritten": []
+    "not_rewritten": [
+      {
+        "slot": "church-4",
+        "status": "unchanged",
+        "title": "What We Lose When We Stop Reading Books"
+      }
+    ]
   }
 }

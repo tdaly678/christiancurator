@@ -311,16 +311,16 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership": {
+      "date": "2026-12-16",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "4 verified figure(s)"
     }
   },
   "fresh": {
     "politics-and-the-church": [
-      {
-        "date": "2026-11-15",
-        "title": "A First Look at Polling Performance in 2026",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/12/a-first-look-at-polling-performance-in-2026/",
-        "source": "Pew Research"
-      },
       {
         "date": "2026-11-17",
         "title": "The Religious Gender Gap Is Really a Political Gap",
@@ -396,6 +396,12 @@
         "title": "How Evangelical Are You?",
         "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
         "source": "Ryan Burge"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "source": "Lifeway Research"
       }
     ],
     "christian-parenting": [
@@ -430,14 +436,6 @@
         "title": "The Bible Wrapped: Readers Turned to a New Verse in 2026",
         "url": "https://www.christianitytoday.com/2026/12/top-bible-verses-romans-isaiah-youversion-bible-gateway-anxiety/",
         "source": "Christianity Today"
-      }
-    ],
-    "predestination-free-will": [
-      {
-        "date": "2026-11-15",
-        "title": "A First Look at Polling Performance in 2026",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/12/a-first-look-at-polling-performance-in-2026/",
-        "source": "Pew Research"
       }
     ],
     "discipleship": [
@@ -673,10 +671,40 @@
         "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
         "source": "Pew Research"
       }
+    ],
+    "baptism": [
+      {
+        "date": "2026-12-16",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "source": "Lifeway Research"
+      }
     ]
   },
   "figures": {
     "evangelicalism": [
+      {
+        "quote": "In 2020, just 8% of churches reported 10 or more baptisms, but that almost tripled to 22% in 2025.",
+        "figure": "8%",
+        "publisher": "Lifeway Research",
+        "license_status": "reuse",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "reported_by": "Lifeway Research",
+        "found_on": "2026-12-16",
+        "id": "watch-622a8431171f"
+      },
+      {
+        "quote": "More than 2 in 5 churches with fewer than 25% of their worship service attendees participating in a Sunday School class or small group (43%) saw no baptisms, nearly twice the overall rate.",
+        "figure": "2 in 5",
+        "publisher": "Lifeway Research",
+        "license_status": "reuse",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "reported_by": "Lifeway Research",
+        "found_on": "2026-12-16",
+        "id": "watch-e11cc1032023"
+      },
       {
         "quote": "Among white Christians, the percentage identifying as evangelical remains fairly stable across birth cohorts, almost always hovering between 45% and 50%.",
         "figure": "45%",
@@ -709,28 +737,6 @@
         "reported_by": "Lifeway Research",
         "found_on": "2026-11-18",
         "id": "watch-c2d9ec215e75"
-      },
-      {
-        "quote": "Two in 3 evangelical young adults (64%) say they know the age at which they gave their life to Christ.",
-        "figure": "Two in 3",
-        "publisher": "Lifeway Research",
-        "license_status": "reuse",
-        "url": "https://research.lifeway.com/2026/11/17/young-adults-say-church-home-and-smartphones-have-shaped-their-faith/",
-        "title": "Young Adults Say Church, Home, and Smartphones Have Shaped Their Faith",
-        "reported_by": "Lifeway Research",
-        "found_on": "2026-11-18",
-        "id": "watch-cc3f7e97de6a"
-      },
-      {
-        "quote": "Almost 9 in 10 churches (86%) say their congregation’s future is at least OK, including 27% that say they are thriving and should continue that way.",
-        "figure": "9 in 10",
-        "publisher": "Lifeway Research",
-        "license_status": "reuse",
-        "url": "https://research.lifeway.com/2026/11/10/most-sbc-churches-confident-about-future-but-issues-loom/",
-        "title": "SBC Churches Express Confidence Despite Emerging Warning Signs",
-        "reported_by": "Lifeway Research",
-        "found_on": "2026-11-11",
-        "id": "watch-8a3bafc30276"
       }
     ],
     "marriage-and-family": [
@@ -758,50 +764,61 @@
         "found_on": "2026-11-20",
         "id": "watch-815a36329411"
       }
+    ],
+    "baptism": [
+      {
+        "quote": "In 2020, just 8% of churches reported 10 or more baptisms, but that almost tripled to 22% in 2025.",
+        "figure": "8%",
+        "publisher": "Lifeway Research",
+        "license_status": "reuse",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "reported_by": "Lifeway Research",
+        "found_on": "2026-12-16",
+        "id": "watch-622a8431171f"
+      },
+      {
+        "quote": "More than 2 in 5 churches with fewer than 25% of their worship service attendees participating in a Sunday School class or small group (43%) saw no baptisms, nearly twice the overall rate.",
+        "figure": "2 in 5",
+        "publisher": "Lifeway Research",
+        "license_status": "reuse",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "reported_by": "Lifeway Research",
+        "found_on": "2026-12-16",
+        "id": "watch-e11cc1032023"
+      }
     ]
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "last_run": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "stories": [
       {
-        "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
-        "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
-        "source": "Ryan Burge",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
           "data_tag": true
         },
-        "topics": [],
-        "trend": 10.0,
+        "topics": [
+          "evangelicalism",
+          "baptism"
+        ],
+        "trend": 10.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Why Do We Sing at Christmas?",
-        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 8.5,
-        "outlets": 4,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
+          "linked in Fresh From the Digest",
+          "verified 8% (Lifeway Research, reuse) for evangelicalism",
+          "verified 2 in 5 (Lifeway Research, reuse) for evangelicalism",
+          "verified 8% (Lifeway Research, reuse) for baptism",
+          "verified 2 in 5 (Lifeway Research, reuse) for baptism"
         ]
       },
       {
@@ -818,6 +835,69 @@
         },
         "topics": [],
         "trend": 6.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "5 Things a Discipleship Ministry Leader Needs to Do",
+        "url": "https://research.lifeway.com/2026/12/14/5-things-a-discipleship-ministry-leader-needs-to-do/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "discipleship"
+        ],
+        "trend": 6.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-14 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
+        "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 5.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "9 Most Popular Christmas Bible Verses",
+        "url": "https://research.lifeway.com/2026/12/16/9-most-popular-christmas-bible-verses/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 5.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -868,66 +948,6 @@
         ]
       },
       {
-        "title": "The Conservative Romance of Malfoid",
-        "url": "https://firstthings.com/the-conservative-romance-of-malfoid/",
-        "source": "First Things",
-        "signals": {
-          "publishers": [],
-          "figures": [
-            "80 percent"
-          ],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 3.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "4 Types of Nonbelievers Who Never Attend Church",
-        "url": "https://research.lifeway.com/2026/12/10/4-types-of-nonbelievers-who-never-attend-church/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 3.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "What American Religion Looked Like in 1916",
-        "url": "https://www.graphsaboutreligion.com/p/what-american-religion-looked-like",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 3.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "Americans Less Sure Christmas Celebrates a Historical Event",
         "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
         "source": "Lifeway Research",
@@ -956,11 +976,39 @@
             "Pew Research Center"
           ],
           "figures": [],
-          "words": [],
-          "data_tag": false
+          "words": [
+            "census",
+            "statistics",
+            "survey",
+            "surveys"
+          ],
+          "data_tag": true
         },
         "topics": [],
         "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Acknowledgements",
+        "url": "https://www.pewresearch.org/social-trends/2026/12/10/acknowledgements-34/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [
+            "report",
+            "research"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 1.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1011,29 +1059,6 @@
         ]
       },
       {
-        "title": "5 Things a Discipleship Ministry Leader Needs to Do",
-        "url": "https://research.lifeway.com/2026/12/14/5-things-a-discipleship-ministry-leader-needs-to-do/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "discipleship"
-        ],
-        "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-14 (0 verified figure(s))"
-        ]
-      },
-      {
         "title": "How Evangelical Are You?",
         "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
         "source": "Ryan Burge",
@@ -1077,28 +1102,61 @@
         ]
       },
       {
-        "title": "We Will Never See a 10 Million Member Denomination Again",
-        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
+        "title": "What American Religion Looked Like in 1916",
+        "url": "https://www.graphsaboutreligion.com/p/what-american-religion-looked-like",
         "source": "Ryan Burge",
         "signals": {
           "publishers": [
             "Ryan Burge"
           ],
           "figures": [],
-          "words": [],
+          "words": [
+            "census"
+          ],
           "data_tag": true
         },
         "topics": [],
-        "trend": 0.0,
+        "trend": 0.25,
         "outlets": 1,
-        "on_digest": false,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Why Do We Sing at Christmas?",
+        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 0.25,
+        "outlets": 2,
+        "on_digest": true,
         "actions": [
           "no topic page matched"
         ]
       }
     ],
-    "pages": [],
-    "fetched": 0,
+    "pages": [
+      {
+        "slug": "baptism",
+        "kind": "latest-figures",
+        "note": "Latest Figures block refreshed (2 figures); dates bumped"
+      },
+      {
+        "slug": "evangelicalism",
+        "kind": "latest-figures",
+        "note": "Latest Figures block refreshed (5 figures); dates bumped"
+      }
+    ],
+    "fetched": 1,
     "hits": 16
   }
 }
