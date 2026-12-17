@@ -1,41 +1,49 @@
 {
-  "run_at": "2026-12-16T10:06:18Z",
-  "sent": 114,
-  "skipped": 18,
-  "accepted": 95,
-  "unchanged": 4,
-  "rejected": 15,
+  "run_at": "2026-12-17T10:07:11Z",
+  "sent": 128,
+  "skipped": 17,
+  "accepted": 105,
+  "unchanged": 2,
+  "rejected": 21,
   "errors": 0,
-  "retried": 19,
-  "retry_accepted": 19,
+  "retried": 18,
+  "retry_accepted": 15,
   "rejected_by_reason": {
-    "META_REPLY": 15
+    "META_REPLY": 18,
+    "REWRITE_CHANGES_MODALITY": 1,
+    "REWRITE_INVENTED_NOUN": 1,
+    "REWRITE_UNCREDITED_OPINION": 1
   },
-  "accepted_rate": 0.833,
+  "accepted_rate": 0.82,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 17,
-    "kept": 1,
-    "unchanged": 1,
+    "rewritten": 15,
+    "kept": 2,
+    "unchanged": 2,
     "fallback": 0,
     "raw": 0,
-    "ok_share": 0.947,
-    "lead_status": "rewritten",
+    "ok_share": 0.895,
+    "lead_status": "unchanged",
     "lead_is_fallback": false,
     "lead_block": {
       "rewritten": 3,
-      "kept": 1,
-      "unchanged": 0,
+      "kept": 0,
+      "unchanged": 1,
       "fallback": 0,
       "raw": 0
     },
     "per_column": 5,
     "not_rewritten": [
       {
-        "slot": "church-4",
+        "slot": "lead",
         "status": "unchanged",
-        "title": "What We Lose When We Stop Reading Books"
+        "title": "Admiring Christ Is Not Following Him"
+      },
+      {
+        "slot": "commentary-3",
+        "status": "unchanged",
+        "title": "Small Prophets Is Comedy at Its Best"
       }
     ]
   }

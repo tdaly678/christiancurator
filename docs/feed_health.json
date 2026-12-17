@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T10:01:41+00:00",
+  "run_at": "2026-12-17T10:01:38+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -42,12 +42,16 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "byline_from_page": {
-        "resolved": 3,
+        "resolved": 0,
         "no_byline": 0,
-        "failed": 0
+        "failed": 2,
+        "from_feed": 1,
+        "errors": {
+          "HTTP 405; proxy HTTP 400": 2
+        }
       },
       "stale": false
     },
@@ -55,11 +59,11 @@
       "source": "Relevant Magazine",
       "url": "https://relevantmagazine.com/feed/",
       "role": "primary",
-      "http_status": 415,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 50,
+      "newest_date": "2026-12-16",
       "bozo": false,
-      "error": "HTTP 415"
+      "stale": false
     },
     {
       "source": "Religion News Service",
@@ -67,7 +71,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -75,11 +79,11 @@
       "source": "The Roys Report",
       "url": "https://julieroys.com/feed/",
       "role": "primary",
-      "http_status": 415,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 100,
+      "newest_date": "2026-12-16",
       "bozo": false,
-      "error": "HTTP 415"
+      "stale": false
     },
     {
       "source": "The Christian Post",
@@ -87,7 +91,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -97,11 +101,11 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-14",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "byline_from_page": {
-        "resolved": 4,
-        "no_byline": 6,
+        "resolved": 5,
+        "no_byline": 5,
         "failed": 0
       },
       "stale": false
@@ -112,7 +116,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 43,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -138,7 +142,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "stale": false
     },
@@ -158,15 +162,12 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "byline_from_page": {
-        "resolved": 0,
+        "resolved": 15,
         "no_byline": 0,
-        "failed": 15,
-        "errors": {
-          "HTTP 403": 15
-        }
+        "failed": 0
       },
       "stale": false
     },
@@ -176,7 +177,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "byline_from_page": {
         "resolved": 1,
@@ -189,19 +190,19 @@
       "source": "Reformation21",
       "url": "https://www.reformation21.org/feed/",
       "role": "primary",
-      "http_status": 415,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 10,
+      "newest_date": "2026-12-16",
       "bozo": false,
-      "error": "HTTP 415"
+      "stale": false
     },
     {
       "source": "BBC News",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 30,
-      "newest_date": "2026-12-16",
+      "n_entries": 32,
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -210,8 +211,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 56,
-      "newest_date": "2026-12-16",
+      "n_entries": 57,
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -220,8 +221,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 73,
-      "newest_date": "2026-12-16",
+      "n_entries": 75,
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -231,7 +232,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -240,13 +241,12 @@
       "source": "Kyle Worley",
       "url": "https://sacredslang.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-13",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Phylicia Masonheimer",
@@ -263,12 +263,13 @@
       "source": "Laura Wifler",
       "url": "https://laurawifler.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-14",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Karen Swallow Prior",
@@ -321,7 +322,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -363,16 +364,17 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-14",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "url_dropped": [
+        "Which U.S. Religious Groups Tend to Have the Most Children?",
         "🏠 Who are America’s stay-at-home parents?",
         "What are Americans’ favorite foreign cuisines?",
         "How Americans use search engines to get news",
         "What is your civic personality?"
       ],
       "byline_from_page": {
-        "resolved": 15,
+        "resolved": 14,
         "no_byline": 1,
         "failed": 0
       },
@@ -384,7 +386,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -426,7 +428,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-09",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -435,13 +437,13 @@
       "source": "Aimee Byrd",
       "url": "https://aimeebyrd.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-16",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "retries": 1,
+      "stale": false
     },
     {
       "source": "Nadya Williams",
@@ -471,7 +473,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "stale": false
     },
@@ -481,7 +483,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-11",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "stale": false
     },
@@ -505,6 +507,7 @@
       "newest_date": "2026-10-30",
       "bozo": false,
       "via": "proxy",
+      "retries": 2,
       "stale": false
     },
     {
@@ -513,7 +516,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 12,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -523,7 +526,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -533,7 +536,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -542,11 +545,12 @@
       "source": "Faithfully Magazine",
       "url": "https://faithfullymagazine.com/feed/",
       "role": "primary",
-      "http_status": 202,
-      "n_entries": 0,
-      "newest_date": null,
-      "bozo": true,
-      "error": "parse error: <unknown>:2:119: not well-formed (invalid token)"
+      "http_status": 200,
+      "n_entries": 4,
+      "newest_date": "2026-12-12",
+      "bozo": false,
+      "user_agent": "reader",
+      "stale": false
     },
     {
       "source": "Sean McDowell",
@@ -554,7 +558,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 6,
-      "newest_date": "2026-12-08",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "stale": false
     },
@@ -562,12 +566,13 @@
       "source": "Hannah Anderson",
       "url": "https://hannahanderson.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 10,
-      "newest_date": "2026-09-03",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": true
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Aaron Renn",
@@ -575,7 +580,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-14",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "stale": false
     },
@@ -596,9 +601,9 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-10-15",
+      "newest_date": "2026-12-16",
       "bozo": false,
-      "stale": true
+      "stale": false
     },
     {
       "source": "Daniel Darling",
@@ -628,7 +633,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "stale": false
     },
@@ -669,7 +674,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-14",
+      "newest_date": "2026-12-16",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -680,7 +685,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-17",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -716,7 +721,6 @@
       "newest_date": "2026-11-09",
       "bozo": false,
       "via": "proxy",
-      "retries": 1,
       "stale": false
     },
     {
@@ -799,8 +803,8 @@
       "url": "https://rss.buzzsprout.com/2612792.rss",
       "role": "media",
       "http_status": 200,
-      "n_entries": 330,
-      "newest_date": "2026-12-09",
+      "n_entries": 331,
+      "newest_date": "2026-12-16",
       "bozo": false,
       "apple_episode_urls": 50,
       "stale": false
@@ -843,8 +847,8 @@
       "url": "https://rss.libsyn.com/shows/40819/destinations/121777.xml",
       "role": "media",
       "http_status": 200,
-      "n_entries": 817,
-      "newest_date": "2026-12-09",
+      "n_entries": 818,
+      "newest_date": "2026-12-16",
       "bozo": false,
       "stale": false
     },
@@ -860,35 +864,15 @@
     }
   ],
   "zero_streaks": {
-    "Relevant Magazine": {
-      "since": "2026-12-15",
-      "last_date": "2026-12-16",
-      "days": 2
-    },
-    "The Roys Report": {
-      "since": "2026-12-15",
-      "last_date": "2026-12-16",
-      "days": 2
-    },
-    "Reformation21": {
-      "since": "2026-12-15",
-      "last_date": "2026-12-16",
-      "days": 2
-    },
-    "Kyle Worley": {
-      "since": "2026-12-16",
-      "last_date": "2026-12-16",
+    "Laura Wifler": {
+      "since": "2026-12-17",
+      "last_date": "2026-12-17",
       "days": 1
     },
-    "Aimee Byrd": {
-      "since": "2026-12-16",
-      "last_date": "2026-12-16",
+    "Hannah Anderson": {
+      "since": "2026-12-17",
+      "last_date": "2026-12-17",
       "days": 1
-    },
-    "Faithfully Magazine": {
-      "since": "2026-12-15",
-      "last_date": "2026-12-16",
-      "days": 2
     }
   }
 }
