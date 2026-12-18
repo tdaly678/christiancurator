@@ -1,0 +1,100 @@
+{
+  "slug": "baptism",
+  "glance": {
+    "question": "Who should be baptized, and what does God do in baptism?",
+    "positions": [
+      {
+        "name": "Believer's Baptism",
+        "claim": "Baptism follows a personal profession of faith, by immersion, as a sign of forgiveness already received.",
+        "anchor": "position-1",
+        "voices": [
+          {
+            "name": "John MacArthur",
+            "slug": "john-macarthur"
+          },
+          {
+            "name": "Thabiti Anyabwile",
+            "slug": "thabiti-anyabwile"
+          },
+          {
+            "name": "David Mathis",
+            "slug": "david-mathis"
+          }
+        ]
+      },
+      {
+        "name": "Covenant Baptism",
+        "claim": "Believers and their children are baptized as a sign and seal of the covenant of grace.",
+        "anchor": "position-2",
+        "voices": [
+          {
+            "name": "R.C. Sproul",
+            "slug": "rc-sproul"
+          },
+          {
+            "name": "Ligon Duncan",
+            "slug": "ligon-duncan"
+          }
+        ]
+      },
+      {
+        "name": "The Lutheran View",
+        "claim": "Baptism is God's work for infants and adults, giving forgiveness and salvation to all who believe.",
+        "anchor": "position-3",
+        "voices": [
+          {
+            "name": "Martin Luther"
+          }
+        ]
+      }
+    ]
+  },
+  "start_here": [
+    {
+      "kind": "Common ground",
+      "url": "https://www.thegospelcoalition.org/blogs/justin-taylor/17-statements-paedobaptist-credobaptist-can-affirm/",
+      "title": "17 Statements That a Paedobaptist and a Credobaptist Can Both Affirm",
+      "author": "Justin Taylor",
+      "outlet": "The Gospel Coalition",
+      "why": "Baptist Mark Dever and Presbyterian David Coffin list what both sides hold before they part."
+    },
+    {
+      "kind": "The Baptist case",
+      "url": "https://www.desiringgod.org/articles/what-does-the-bible-say-about-baptism",
+      "title": "What Does the Bible Say About Baptism? Six Texts We Cannot Ignore",
+      "author": "David Mathis",
+      "outlet": "Desiring God",
+      "why": "Six New Testament texts that Mathis says tie baptism to a believer's own faith."
+    },
+    {
+      "kind": "The Reformed case",
+      "url": "https://learn.ligonier.org/articles/presbyterian-reformed-view-baptism",
+      "title": "What Is the Presbyterian and Reformed View of Baptism?",
+      "author": "Kevin Gardner",
+      "outlet": "Ligonier Ministries",
+      "why": "A short statement of why covenant continuity leads Presbyterians to baptize believers' children."
+    }
+  ],
+  "related": [
+    {
+      "slug": "covenant-theology",
+      "question": "Is the Bible one covenant story or a series of dispensations?"
+    },
+    {
+      "slug": "lords-supper",
+      "question": "Is Christ truly present in the bread and cup, and if so, how?"
+    },
+    {
+      "slug": "membership",
+      "question": "Is formal church membership a biblical requirement or an optional formality?"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "text": "added a plain answer, short answers to six common questions, the positions at a glance and three places to start."
+    }
+  ],
+  "latest": true,
+  "notes": "Dec 18 2026. Position names and claims follow the page's debate cards and the baptism matrix (data/topic_timelines/baptism.json). Voices are the people the page itself places on each side: MacArthur (curated 5, the credobaptist half of the Ligonier Baptism Debate), Anyabwile and Duncan (curated 7, Baptist and Presbyterian), Mathis (curated 3, 'writing as a credobaptist'), Sproul (card, and the paedobaptist half of the same Ligonier series per the curated 5 annotation), Luther (card; his catechisms are the Lutheran column's sources). Not checked in their own words this session. Start here: Taylor and Mathis bylines are on the page; the Ligonier piece prints 'Ligonier Ministries' on the page and Kevin Gardner is the author in data/topic_link_metadata.json (fetched 2026-11-12). No Lutheran pick because the curated list has no Lutheran piece (the Book of Concord links are Key Reads on the card only). No key number: the Lifeway figures in Latest Figures are data-watch rows, not promoted."
+}
