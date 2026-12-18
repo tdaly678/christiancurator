@@ -1,0 +1,100 @@
+{
+  "slug": "spiritual-disciplines",
+  "glance": {
+    "question": "Are the disciplines means of grace, training for the soul, or an inheritance to recover?",
+    "positions": [
+      {
+        "name": "Gospel-Motivated Disciplines: Means, Not Merit",
+        "claim": "God-ordained means the Spirit uses to sanctify believers, practiced in dependence on grace, never as merit.",
+        "anchor": "position-1",
+        "voices": [
+          {
+            "name": "Don Whitney",
+            "slug": "don-whitney"
+          },
+          {
+            "name": "Jerry Bridges"
+          }
+        ]
+      },
+      {
+        "name": "Classical Disciplines as Transformation",
+        "claim": "Christlikeness comes by training, as an athlete trains: sustained practices that reshape desire and character.",
+        "anchor": "position-2",
+        "voices": [
+          {
+            "name": "Dallas Willard",
+            "slug": "dallas-willard"
+          },
+          {
+            "name": "Richard Foster",
+            "slug": "richard-foster"
+          }
+        ]
+      },
+      {
+        "name": "Ancient-Future & Contemplative Recovery",
+        "claim": "Fixed-hour prayer, the church calendar and lectio divina are the whole church's inheritance, open to Protestants.",
+        "anchor": "position-3",
+        "voices": [
+          {
+            "name": "Robert Webber",
+            "slug": "robert-webber"
+          },
+          {
+            "name": "Tish Harrison Warren",
+            "slug": "tish-harrison-warren"
+          }
+        ]
+      }
+    ]
+  },
+  "start_here": [
+    {
+      "kind": "Means of grace",
+      "url": "https://learn.ligonier.org/articles/means-of-grace-prayer",
+      "title": "Why Is Prayer a Means of Grace?",
+      "author": "Barry York",
+      "outlet": "Ligonier Ministries",
+      "why": "The Reformed case that God chooses to work through prayer, the Word and the sacraments."
+    },
+    {
+      "kind": "Training",
+      "url": "https://www.christianitytoday.com/ct/2018/october/richard-foster-effort-opposite-grace-celebration-discipline.html",
+      "title": "Richard Foster: Effort Is Not the Opposite of Grace",
+      "author": "Interview by Kelli B. Trujillo",
+      "outlet": "Christianity Today",
+      "why": "Foster answers the fear that practicing the disciplines is works-righteousness."
+    },
+    {
+      "kind": "Ancient practice",
+      "url": "https://www.christianitytoday.com/2001/01/learning-ancient-rhythms-of-prayer/",
+      "title": "Learning the Ancient Rhythms of Prayer",
+      "author": "Paul Boers",
+      "outlet": "Christianity Today",
+      "why": "An introduction to the Daily Office and fixed-hour prayer, and why some evangelicals are taking them up."
+    }
+  ],
+  "related": [
+    {
+      "slug": "prayer",
+      "question": "Does prayer change what God does, or does it primarily change us?"
+    },
+    {
+      "slug": "fasting",
+      "question": "Is fasting a neglected discipline the church must recover?"
+    },
+    {
+      "slug": "contemplative-prayer",
+      "question": "Are contemplative practices a retrieval of Christian tradition or an import to avoid?"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "text": "added the positions at a glance and three places to start."
+    }
+  ],
+  "latest": true,
+  "notes": "Dec 18 2026. Position names, claims and voices follow the page's debate cards (two names per card; Kevin DeYoung, Tim Challies, John Ortberg, Jan Johnson, Adele Calhoun and Ken Shigematsu left out for space). Not checked in the writers' own words this session. Start here: one pick per position, each a Key Read on its card (York on Position 1, the Foster interview on Position 2, Boers on Position 3). The page's curated bylines print the outlet only, so authors come from data/topic_link_metadata.json (page metadata fetched 2026-11-12): Barry York, 'Interview by Kelli B. Trujillo', Paul Boers. Desiring God's 'What Are Spiritual Disciplines?' would be the natural primer but no author is recorded for it. Whys paraphrase the page's annotations. No key number: none verified."
+}

@@ -1,0 +1,106 @@
+{
+  "slug": "biblical-inerrancy",
+  "glance": {
+    "question": "Is the Bible without error in all it affirms, and is inerrancy the right test?",
+    "positions": [
+      {
+        "name": "Full Inerrancy / Chicago Statement",
+        "claim": "Scripture as originally given is without error in all it affirms, history and science included.",
+        "anchor": "position-1",
+        "voices": [
+          {
+            "name": "J.I. Packer",
+            "slug": "j-i-packer"
+          },
+          {
+            "name": "R.C. Sproul",
+            "slug": "rc-sproul"
+          },
+          {
+            "name": "Wayne Grudem",
+            "slug": "wayne-grudem"
+          },
+          {
+            "name": "Albert Mohler",
+            "slug": "r-albert-mohler"
+          }
+        ]
+      },
+      {
+        "name": "Infallibility Without Full Inerrancy",
+        "claim": "The Bible is fully reliable for faith and practice but may err on historical or scientific details.",
+        "anchor": "position-2",
+        "voices": [
+          {
+            "name": "Jack Rogers"
+          },
+          {
+            "name": "Donald McKim"
+          }
+        ]
+      },
+      {
+        "name": "Canonical / Functional Authority",
+        "claim": "What matters most is what Scripture is for: a story that forms a people and a world.",
+        "anchor": "position-3",
+        "voices": [
+          {
+            "name": "N.T. Wright",
+            "slug": "n-t-wright"
+          },
+          {
+            "name": "John Goldingay"
+          }
+        ]
+      }
+    ]
+  },
+  "start_here": [
+    {
+      "kind": "Primer",
+      "url": "https://learn.ligonier.org/articles/primer-inerrancy",
+      "title": "Biblical Inerrancy",
+      "author": "John H. Gerstner",
+      "outlet": "Ligonier Ministries",
+      "why": "A short statement of what inerrancy means and why it matters to evangelical theology."
+    },
+    {
+      "kind": "Why the word",
+      "url": "https://www.thegospelcoalition.org/blogs/justin-taylor/what-is-inerrancy-and-why-do-we-need-the-word-packer-and-frame/",
+      "title": "What Is Inerrancy and Why Do We Need the Word? Packer and Frame",
+      "author": "Justin Taylor",
+      "outlet": "The Gospel Coalition",
+      "why": "J.I. Packer and John Frame say the term is modern, the doctrine is biblical, and the word is worth keeping."
+    },
+    {
+      "kind": "Reading map",
+      "url": "https://www.9marks.org/article/inerrancy-bible-annotated-bibliography/",
+      "title": "Inerrancy of the Bible: An Annotated Bibliography",
+      "author": "Mark Dever",
+      "outlet": "9Marks",
+      "why": "A guide to the main evangelical books that defend, question and clarify the doctrine."
+    }
+  ],
+  "related": [
+    {
+      "slug": "biblical-literacy",
+      "question": "Why do so many Christians read the Bible so little?"
+    },
+    {
+      "slug": "faith-deconstruction",
+      "question": "What does faithful deconstruction look like, and how should churches respond?"
+    },
+    {
+      "slug": "apologetics",
+      "question": "Should Christians defend the faith with reason and evidence, or simply proclaim the gospel?"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "text": "rewrote the summary to cover all three positions, and added the positions at a glance and three places to start."
+    }
+  ],
+  "latest": true,
+  "notes": "Dec 18 2026. Position names, claims and voices follow the page's own debate cards; nothing was checked against the writers' own texts this session, so Tom should review the names. Left out of the strip on purpose: Clark Pinnock (card, Position 2) and Kevin Vanhoozer (card, Position 3, listed twice there), because their fit with those labels should be confirmed first; B.B. Warfield, Francis Schaeffer, Craig Bartholomew and 'Progressive evangelicals' for space. Start here authors come from data/topic_link_metadata.json (page metadata fetched 2026-11-12), because the page's curated bylines print the outlet only: Gerstner (the publisher's own title in that cache is 'Bible Inerrancy Primer'; the curated list calls it 'Biblical Inerrancy', used here), Justin Taylor, Mark Dever. Whys paraphrase the page's annotations. Page issues seen, not changed: Position 3's Key Reads are the Packer and Frame post and Crossway's Inerrancy Part 1, which defend inerrancy; Position 2 lists Mere Orthodoxy's 'The Strong Doctrine of Biblical Inerrancy'. No key number: none verified."
+}
