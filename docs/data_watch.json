@@ -329,16 +329,22 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit": {
+      "date": "2026-12-18",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
+    },
+    "https://feeds.ligonier.org/~/675815540/0/ligonierministriesblog": {
+      "date": "2026-12-18",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
     }
   },
   "fresh": {
     "politics-and-the-church": [
-      {
-        "date": "2026-11-17",
-        "title": "The Religious Gender Gap Is Really a Political Gap",
-        "url": "https://www.graphsaboutreligion.com/p/the-religious-gender-gap-is-really",
-        "source": "Ryan Burge"
-      },
       {
         "date": "2026-11-22",
         "title": "How Americans View Trump, Key Administration Officials and Democratic Congressional Leaders",
@@ -438,12 +444,6 @@
     ],
     "biblical-literacy": [
       {
-        "date": "2026-11-17",
-        "title": "YouVersion’s Biggest Problem Is Claude, ChatGPT Misquoting the Bible",
-        "url": "https://www.christianitytoday.com/2026/11/youversion-bible-app-ai-claude-chatgpt-bobby-gruenewald/",
-        "source": "Christianity Today"
-      },
-      {
         "date": "2026-12-02",
         "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
         "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
@@ -460,6 +460,12 @@
         "title": "The Bible Wrapped: Readers Turned to a New Verse in 2026",
         "url": "https://www.christianitytoday.com/2026/12/top-bible-verses-romans-isaiah-youversion-bible-gateway-anxiety/",
         "source": "Christianity Today"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "2027 Bible Reading Plans",
+        "url": "https://feeds.ligonier.org/~/675815540/0/ligonierministriesblog",
+        "source": "Ligonier Ministries"
       }
     ],
     "discipleship": [
@@ -506,12 +512,6 @@
     ],
     "technology-and-discipleship": [
       {
-        "date": "2026-11-17",
-        "title": "YouVersion’s Biggest Problem Is Claude, ChatGPT Misquoting the Bible",
-        "url": "https://www.christianitytoday.com/2026/11/youversion-bible-app-ai-claude-chatgpt-bobby-gruenewald/",
-        "source": "Christianity Today"
-      },
-      {
         "date": "2026-11-25",
         "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
         "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
@@ -536,14 +536,6 @@
         "source": "Pew Research"
       }
     ],
-    "gender-and-biblical-anthropology": [
-      {
-        "date": "2026-11-17",
-        "title": "The Religious Gender Gap Is Really a Political Gap",
-        "url": "https://www.graphsaboutreligion.com/p/the-religious-gender-gap-is-really",
-        "source": "Ryan Burge"
-      }
-    ],
     "racial-reconciliation": [
       {
         "date": "2026-11-25",
@@ -559,12 +551,6 @@
       }
     ],
     "artificial-intelligence": [
-      {
-        "date": "2026-11-17",
-        "title": "YouVersion’s Biggest Problem Is Claude, ChatGPT Misquoting the Bible",
-        "url": "https://www.christianitytoday.com/2026/11/youversion-bible-app-ai-claude-chatgpt-bobby-gruenewald/",
-        "source": "Christianity Today"
-      },
       {
         "date": "2026-11-25",
         "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
@@ -591,12 +577,6 @@
       }
     ],
     "biblical-inerrancy": [
-      {
-        "date": "2026-11-17",
-        "title": "YouVersion’s Biggest Problem Is Claude, ChatGPT Misquoting the Bible",
-        "url": "https://www.christianitytoday.com/2026/11/youversion-bible-app-ai-claude-chatgpt-bobby-gruenewald/",
-        "source": "Christianity Today"
-      },
       {
         "date": "2026-12-07",
         "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
@@ -715,6 +695,30 @@
         "url": "https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/",
         "source": "Pew Research"
       }
+    ],
+    "anxiety-and-fear": [
+      {
+        "date": "2026-12-18",
+        "title": "Gallup: America’s Mental Health Never Bounced Back From COVID, and Young Adults Are Among the Hardest Hit",
+        "url": "https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/",
+        "source": "Relevant Magazine"
+      }
+    ],
+    "mental-health": [
+      {
+        "date": "2026-12-18",
+        "title": "Gallup: America’s Mental Health Never Bounced Back From COVID, and Young Adults Are Among the Hardest Hit",
+        "url": "https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/",
+        "source": "Relevant Magazine"
+      }
+    ],
+    "spiritual-disciplines": [
+      {
+        "date": "2026-12-18",
+        "title": "2027 Bible Reading Plans",
+        "url": "https://feeds.ligonier.org/~/675815540/0/ligonierministriesblog",
+        "source": "Ligonier Ministries"
+      }
     ]
   },
   "figures": {
@@ -826,24 +830,24 @@
       }
     ]
   },
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "last_run": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "stories": [
       {
-        "title": "Christian persecution is rising in Europe, not just Africa",
-        "url": "https://www.christianpost.com/voices/christian-persecution-is-rising-in-europe-not-just-africa.html",
-        "source": "The Christian Post",
+        "title": "When America Stopped Building Churches",
+        "url": "https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches",
+        "source": "Ryan Burge",
         "signals": {
-          "publishers": [],
-          "figures": [
-            "44%"
+          "publishers": [
+            "Ryan Burge"
           ],
+          "figures": [],
           "words": [],
           "data_tag": false
         },
         "topics": [],
-        "trend": 9.7,
+        "trend": 10.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -851,48 +855,25 @@
         ]
       },
       {
-        "title": "Baptisms rise at Southern Baptist churches as membership slide continues: study",
-        "url": "https://www.christianpost.com/news/baptism-rise-at-sbc-churches-membership-drop-continues.html",
-        "source": "The Christian Post",
+        "title": "Gallup: America’s Mental Health Never Bounced Back From COVID, and Young Adults Are Among the Hardest Hit",
+        "url": "https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/",
+        "source": "Relevant Magazine",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Gallup"
           ],
-          "figures": [],
+          "figures": [
+            "four in 10",
+            "31%"
+          ],
           "words": [
-            "research"
+            "survey"
           ],
           "data_tag": true
         },
         "topics": [
-          "baptism",
-          "evangelicalism"
-        ],
-        "trend": 9.55,
-        "outlets": 2,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "fetch failed (HTTP 403): link only, no figure written"
-        ],
-        "warning": "data watch: could not fetch https://www.christianpost.com/news/baptism-rise-at-sbc-churches-membership-drop-continues.html (HTTP 403)"
-      },
-      {
-        "title": "The ‘Religious Left’: A Look at Religion Among Democrats",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "prayer",
-          "racial-reconciliation",
-          "politics-and-the-church"
+          "anxiety-and-fear",
+          "mental-health"
         ],
         "trend": 8.5,
         "outlets": 1,
@@ -903,46 +884,27 @@
         ]
       },
       {
-        "title": "Rethinking Midweek Gatherings in the Rural Church",
-        "url": "https://research.lifeway.com/2026/12/17/rethinking-midweek-gatherings-in-the-rural-church/",
-        "source": "Lifeway Research",
+        "title": "2027 Bible Reading Plans",
+        "url": "https://feeds.ligonier.org/~/675815540/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
         "signals": {
           "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 6.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "5 Things a Discipleship Ministry Leader Needs to Do",
-        "url": "https://research.lifeway.com/2026/12/14/5-things-a-discipleship-ministry-leader-needs-to-do/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
+            "YouVersion"
           ],
           "figures": [],
           "words": [],
           "data_tag": false
         },
         "topics": [
-          "discipleship"
+          "biblical-literacy",
+          "spiritual-disciplines"
         ],
-        "trend": 6.5,
-        "outlets": 1,
+        "trend": 7.25,
+        "outlets": 3,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
-          "page already checked on 2026-12-14 (0 verified figure(s))"
+          "no verifiable figure on the page: link only"
         ]
       },
       {
@@ -966,16 +928,40 @@
         ]
       },
       {
-        "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
-        "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
-        "source": "Ryan Burge",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
           "data_tag": true
+        },
+        "topics": [
+          "evangelicalism",
+          "baptism"
+        ],
+        "trend": 5.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-16 (4 verified figure(s))"
+        ]
+      },
+      {
+        "title": "Our Favorite Data Visualizations of 2026",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/17/our-favorite-data-visualizations-of-2026/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
         },
         "topics": [],
         "trend": 5.0,
@@ -1009,65 +995,44 @@
         ]
       },
       {
-        "title": "Last-Minute Gift Ideas for Christmas",
-        "url": "https://feeds.ligonier.org/~/909727595/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [],
-          "figures": [
-            "15%",
-            "50%"
-          ],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 3.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
-        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "evangelicalism",
-          "baptism"
-        ],
-        "trend": 3.5,
-        "outlets": 2,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-16 (4 verified figure(s))"
-        ]
-      },
-      {
-        "title": "Why Do We Sing at Christmas?",
-        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
+        "title": "The ‘Religious Left’: A Look at Religion Among Democrats",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
             "Pew Research Center"
           ],
           "figures": [],
           "words": [],
-          "data_tag": false
+          "data_tag": true
+        },
+        "topics": [
+          "politics-and-the-church",
+          "racial-reconciliation"
+        ],
+        "trend": 3.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-17 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
+        "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
         },
         "topics": [],
-        "trend": 3.25,
-        "outlets": 3,
+        "trend": 2.0,
+        "outlets": 1,
         "on_digest": true,
         "actions": [
           "no topic page matched"
@@ -1114,6 +1079,46 @@
         ]
       },
       {
+        "title": "Rethinking Midweek Gatherings in the Rural Church",
+        "url": "https://research.lifeway.com/2026/12/17/rethinking-midweek-gatherings-in-the-rural-church/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Why Do We Sing at Christmas?",
+        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 1.75,
+        "outlets": 3,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "Acknowledgements",
         "url": "https://www.pewresearch.org/social-trends/2026/12/10/acknowledgements-34/",
         "source": "Pew Research",
@@ -1134,52 +1139,6 @@
         ]
       },
       {
-        "title": "Latter-day Saints Tend to Have More Children, and Atheists and Agnostics Fewer, Than Americans Overall",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "christian-parenting"
-        ],
-        "trend": 1.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-12 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "How Evangelical Are You?",
-        "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "evangelicalism"
-        ],
-        "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-08 (2 verified figure(s))"
-        ]
-      },
-      {
         "title": "Religious Composition by Country, 2010-2020",
         "url": "https://www.pewresearch.org/religion/feature/religious-composition-by-country-2010-2020-2/",
         "source": "Pew Research",
@@ -1193,26 +1152,6 @@
         },
         "topics": [],
         "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Roughly 1% of U.S. Fathers Living With a Partner Are Stay-at-Home Dads",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/10/roughly-1-of-us-fathers-living-with-a-partner-are-stay-at-home-dads/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1240,21 +1179,22 @@
         ]
       },
       {
-        "title": "We Will Never See a 10 Million Member Denomination Again",
-        "url": "https://www.graphsaboutreligion.com/p/we-will-never-see-a-10-million-member",
-        "source": "Ryan Burge",
+        "title": "Last-Minute Gift Ideas for Christmas",
+        "url": "https://feeds.ligonier.org/~/909727595/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
         "signals": {
-          "publishers": [
-            "Ryan Burge"
+          "publishers": [],
+          "figures": [
+            "15%",
+            "50%"
           ],
-          "figures": [],
           "words": [],
-          "data_tag": true
+          "data_tag": false
         },
         "topics": [],
-        "trend": 0.0,
+        "trend": -1.25,
         "outlets": 1,
-        "on_digest": false,
+        "on_digest": true,
         "actions": [
           "no topic page matched"
         ]
@@ -1262,6 +1202,6 @@
     ],
     "pages": [],
     "fetched": 2,
-    "hits": 20
+    "hits": 17
   }
 }

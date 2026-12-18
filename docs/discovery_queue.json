@@ -1,66 +1,5 @@
 {
  "entries": {
-  "https://billmounce.com/my-story": {
-   "url": "https://billmounce.com/my-story",
-   "canonical_url": "https://billmounce.com/my-story",
-   "anchor": "Bill Mounce’s Story",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
-   "found_on": "2026-12-10",
-   "status": "failed",
-   "attempts": 2,
-   "error": "no title"
-  },
-  "https://gracebc.ca/blog/2026/12/9/what-changes-when-you-pray-with-your-spouse": {
-   "url": "https://www.gracebc.ca/blog/2026/12/9/what-changes-when-you-pray-with-your-spouse",
-   "canonical_url": "https://gracebc.ca/blog/2026/12/9/what-changes-when-you-pray-with-your-spouse",
-   "anchor": "What Changes When You Pray With Your Spouse",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
-   "found_on": "2026-12-10",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-10",
-   "title": "What Changes When You Pray With Your Spouse",
-   "source_name": "Grace Baptist Church"
-  },
-  "https://desiringgod.org/articles/six-dangerous-myths-about-disability": {
-   "url": "https://www.desiringgod.org/articles/six-dangerous-myths-about-disability",
-   "canonical_url": "https://desiringgod.org/articles/six-dangerous-myths-about-disability",
-   "anchor": "Six Dangerous Myths About Disability",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
-   "found_on": "2026-12-10",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-10",
-   "title": "Six Dangerous Myths About Disability",
-   "source_name": "Desiring God"
-  },
-  "https://wng.org/opinions/avoiding-the-super-apologist-trap-1796794318": {
-   "url": "https://wng.org/opinions/avoiding-the-super-apologist-trap-1796794318",
-   "canonical_url": "https://wng.org/opinions/avoiding-the-super-apologist-trap-1796794318",
-   "anchor": "Avoiding the “Super-Apologist” Trap",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
-   "found_on": "2026-12-10",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 405"
-  },
-  "https://caseymccall.com/p/on-passing-through": {
-   "url": "https://www.caseymccall.com/p/on-passing-through",
-   "canonical_url": "https://caseymccall.com/p/on-passing-through",
-   "anchor": "On Passing Through",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-10-2026/",
-   "found_on": "2026-12-10",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-10",
-   "title": "On Passing Through",
-   "source_name": "caseymccall.com"
-  },
   "https://desiringgod.org/interviews/are-calvinists-careless-with-sin": {
    "url": "https://www.desiringgod.org/interviews/are-calvinists-careless-with-sin",
    "canonical_url": "https://desiringgod.org/interviews/are-calvinists-careless-with-sin",
@@ -374,8 +313,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-17-2026/",
    "found_on": "2026-12-17",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
   },
   "https://buildingjerusalem.blog/2026/12/16/rejecting-one-embarrassing-bit-of-the-bible-means-well-dispense-with-all-of-it": {
@@ -424,8 +363,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-17-2026/",
    "found_on": "2026-12-17",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
   },
   "https://annekennedy.substack.com/p/you-cant-ever-get-what-you-want": {
@@ -435,10 +374,73 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-17-2026/",
    "found_on": "2026-12-17",
+   "status": "failed",
+   "attempts": 2,
+   "error": "HTTP 403"
+  },
+  "https://barnabaspiper.com/2026/12/how-to-pray-for-pastors-kids.html": {
+   "url": "https://barnabaspiper.com/2026/12/how-to-pray-for-pastors-kids.html",
+   "canonical_url": "https://barnabaspiper.com/2026/12/how-to-pray-for-pastors-kids.html",
+   "anchor": "How to Pray for Pastors’ Kids",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-18-2026/",
+   "found_on": "2026-12-18",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-18",
+   "title": "How To Pray For Pastors' Kids",
+   "source_name": "Barnabaspiper.com"
+  },
+  "https://wordforword.home.blog/2026/12/16/come-early-stay-late": {
+   "url": "https://wordforword.home.blog/2026/12/16/come-early-stay-late/",
+   "canonical_url": "https://wordforword.home.blog/2026/12/16/come-early-stay-late",
+   "anchor": "Come Early, Stay Late",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-18-2026/",
+   "found_on": "2026-12-18",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-18",
+   "title": "Come Early, Stay Late",
+   "source_name": "WordforWord"
+  },
+  "https://harvestusa.org/gta-6-netflix-porn-and-the-loss-of-proper-shame": {
+   "url": "https://harvestusa.org/gta-6-netflix-porn-and-the-loss-of-proper-shame/",
+   "canonical_url": "https://harvestusa.org/gta-6-netflix-porn-and-the-loss-of-proper-shame",
+   "anchor": "GTA 6, Netflix Porn, and the Loss of Proper Shame",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-18-2026/",
+   "found_on": "2026-12-18",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-18",
+   "title": "GTA 6, Netflix Porn, and the Loss of Proper Shame",
+   "source_name": "Harvest USA"
+  },
+  "https://setapart.net/2026/12/15/restore-to-me-the-joy-of-my-salvation-2": {
+   "url": "https://setapart.net/2026/12/15/restore-to-me-the-joy-of-my-salvation-2/",
+   "canonical_url": "https://setapart.net/2026/12/15/restore-to-me-the-joy-of-my-salvation-2",
+   "anchor": "Restore to Me the Joy of My Salvation",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-18-2026/",
+   "found_on": "2026-12-18",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-18",
+   "title": "Restore to Me the Joy of My Salvation",
+   "source_name": "Set Apart"
+  },
+  "https://zacharyconover.substack.com/p/when-disobedience-starts-looking": {
+   "url": "https://zacharyconover.substack.com/p/when-disobedience-starts-looking",
+   "canonical_url": "https://zacharyconover.substack.com/p/when-disobedience-starts-looking",
+   "anchor": "When Disobedience Starts Looking Reasonable",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-18-2026/",
+   "found_on": "2026-12-18",
    "status": "pending",
    "attempts": 1,
    "error": "HTTP 403"
   }
  },
- "updated": "2026-12-17T10:01:39+00:00"
+ "updated": "2026-12-18T10:01:30+00:00"
 }
