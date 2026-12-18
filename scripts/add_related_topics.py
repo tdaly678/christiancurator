@@ -10,7 +10,11 @@ For each live topic (retired redirect stubs are skipped):
      Google has not indexed). The result is deterministic.
      Hand-picked pairs ("pinned" in data/topic_related.json) always take a
      place right after the three closest neighbours.
-  2. Write a <nav class="cc-related-topics"> block with links to them. The
+  2. Write a <nav class="cc-related-topics"> block headed "Keep reading:
+     related debates". Each link shows the hub's name and, under it, the
+     question topics_data.py already holds for that hub (its ``hook``), so
+     the reader sees what the next page argues about. The block's own styles
+     travel inside it (BLOCK_CSS). The
      hubs listed under "voices_line" in that file end the block with one
      line linking the /voices/ index.
   3. Add .cc-related-topics CSS (once, idempotent by marker).
@@ -31,6 +35,7 @@ Run (it prints the link totals and the inbound count per unindexed hub):
 from __future__ import annotations
 
 import argparse
+import html as html_mod
 import re
 import sys
 from pathlib import Path
@@ -52,6 +57,21 @@ SECTION_CSS = """
 """
 CSS_MARKER = ".cc-related-topics {"
 
+LABEL = "Keep reading: related debates"
+# Styles for the name-plus-question links. They sit inside the block, after
+# the page's own .cc-related-topics rules (SECTION_CSS, written once into each
+# page's head), so they win without touching any page's stylesheet.
+BLOCK_CSS = (
+    ".cc-related-topics .cc-related-topics-list{display:grid;"
+    "grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0.6rem 0.8rem;}"
+    ".cc-related-topics .cc-related-topic-link{display:block;padding:9px 12px 10px;letter-spacing:0;}"
+    ".cc-related-topics .cc-related-topic-name{display:block;font-family:'Lora',Georgia,serif;"
+    "font-size:16px;font-weight:600;line-height:1.3;}"
+    ".cc-related-topics .cc-related-topic-q{display:block;font-size:13.5px;font-weight:400;"
+    "line-height:1.45;color:#555;margin-top:3px;}"
+    ".cc-related-topics .cc-related-topic-link:hover .cc-related-topic-q{color:#fff;}"
+)
+
 VOICES_LINE = (
     '<p class="cc-related-voices" style="font-size:13px;color:#555;margin:0.9rem 0 0;">Browse the writers: '
     '<a href="/voices/" style="color:#2C4A2E;font-weight:600;">Evangelical voices, with bios and recent articles</a></p>'
@@ -61,7 +81,10 @@ VOICES_LINE = (
 sys.path.insert(0, str(REPO_ROOT))
 
 from frontend import hub_links  # noqa: E402
+from frontend.topics_data import TOPICS  # noqa: E402
 from frontend.topics_hub import live_slugs, topic_name  # noqa: E402
+
+_HOOKS = {t["slug"]: t.get("hook", "") for t in TOPICS}
 
 
 def compute_related() -> dict[str, list[str]]:
@@ -76,17 +99,28 @@ def display_name(slug: str) -> str:
     return name.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+def question(slug: str) -> str:
+    """The hub's question as topics_data.py words it (``hook``), escaped; ""
+    when the topic has none."""
+    return html_mod.escape(_HOOKS.get(slug, ""), quote=False)
+
+
+def link_html(slug: str) -> str:
+    q = question(slug)
+    q_html = f'<span class="cc-related-topic-q">{q}</span>' if q else ""
+    return (f'<a class="cc-related-topic-link" href="/topics/{slug}/">'
+            f'<span class="cc-related-topic-name">{display_name(slug)}</span>{q_html}</a>')
+
+
 def build_section_html(related_slugs: list[str], voices: bool = False) -> str:
     """The block. ``voices`` adds the line that links the /voices/ index."""
-    links = [
-        f'<a class="cc-related-topic-link" href="/topics/{s}/">{display_name(s)}</a>'
-        for s in related_slugs
-    ]
+    links = [link_html(s) for s in related_slugs]
     inner = "\n    ".join(links)
     voices_line = f"\n  {VOICES_LINE}" if voices else ""
     return f"""{MARKER_START}
-<nav aria-label="Related topics" class="cc-related-topics">
-  <div class="cc-related-topics-label">Related Deep-Dive Topics</div>
+<nav aria-label="Related debates" class="cc-related-topics">
+  <style>{BLOCK_CSS}</style>
+  <div class="cc-related-topics-label">{LABEL}</div>
   <div class="cc-related-topics-list">
     {inner}
   </div>{voices_line}

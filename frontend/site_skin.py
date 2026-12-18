@@ -21,13 +21,16 @@ touches chrome only:
    (14 early Daily Pulse pages), and the old Resources dropdown replaced by
    plain Voices and About links (``flatten_nav()``; Archive is in the footer);
 7. the inline Daily Digest signup at the end of ``<main>`` on edition, voice
-   and topic pages (``inline_signup_html()``, between ``CC-INLINE-SIGNUP``
-   markers; wired by ``docs/assets/signup.js``). On a topic page the heading
+   and topic pages and on the /topics/ index (``inline_signup_html()``,
+   between ``CC-INLINE-SIGNUP`` markers; wired by ``docs/assets/signup.js``). On a topic page the heading
    leads with the Daily Digest and names the topic as one thing it covers
    (``signup_copy()``);
-8. a compact signup box near the top of every topic page (after the top
-   block) and of the Voices index (after the intro line), between
-   ``CC-TOP-SIGNUP`` markers (``top_signup_html()``).
+8. a compact signup box on every topic page and near the top of the Voices
+   index (after the intro line), between ``CC-TOP-SIGNUP`` markers
+   (``top_signup_html()``). A topic page with the richer top block keeps the
+   box right after that block; every other topic page carries it after the
+   debate overview (the framing paragraphs and the key questions), right
+   before the debate (``_after_overview()``).
 
 It never touches the homepage (``<body class="cc-home">``), pages with no
 ``cc-header`` (redirect stubs, the email draft) or anything in the body copy.
@@ -158,8 +161,10 @@ def _fix_header(m: re.Match) -> str:
 # Edition pages (/archive/YYYY-MM-DD/), voice pages (/voices/<slug>/, hubs
 # included) and topic pages (/topics/<slug>/) end their main content with one
 # signup block. It posts to the same Worker as the homepage form, through
-# docs/assets/signup.js. Index pages, About, the digest page and the 404 page
-# get none (About and the digest page carry their own form).
+# docs/assets/signup.js. The /topics/ index ends with the same block (hidden
+# source "topics-index", Dec 18 2026). The other index pages, About, the
+# digest page and the 404 page get none (About and the digest page carry
+# their own form; the Voices index has the compact box near its top).
 SIGNUP_JS_PATH = REPO_ROOT / "docs" / "assets" / "signup.js"
 SIGNUP_START = "<!-- CC-INLINE-SIGNUP:START -->"
 SIGNUP_END = "<!-- CC-INLINE-SIGNUP:END -->"
@@ -172,6 +177,7 @@ _CANONICAL_TAG_RE = re.compile(r"<link\b[^>]*\brel=[\"']canonical[\"'][^>]*>", r
 _CANONICAL_PATH_RE = re.compile(r"""href=["']https?://[^/"']+(/[^"']*)["']""", re.I)
 _SIGNUP_PAGE_RE = re.compile(r"^/(?:(archive)/(\d{4}-\d{2}-\d{2})|(voices|topics)/([a-z0-9][a-z0-9-]*))/$")
 _SIGNUP_KIND = {"archive": "edition", "voices": "voice", "topics": "topic"}
+TOPICS_INDEX_SOURCE = "topics-index"
 _MAIN_END_RE = re.compile(r"[ \t]*</main>(?=\s*(?:<!--[^>]*-->\s*)*<footer\s+class=[\"']cc-footer[\"'])")
 
 
@@ -181,10 +187,13 @@ def signup_version() -> str:
 
 
 def signup_source(html: str) -> str:
-    """``edition:<day>``, ``voice:<slug>`` or ``topic:<slug>`` from the page's
-    canonical link; "" for any page that gets no inline signup."""
+    """``edition:<day>``, ``voice:<slug>``, ``topic:<slug>`` or
+    ``topics-index`` (the /topics/ index) from the page's canonical link; ""
+    for any page that gets no inline signup."""
     tag = _CANONICAL_TAG_RE.search(html)
     path = _CANONICAL_PATH_RE.search(tag.group(0)) if tag else None
+    if path and path.group(1) == "/topics/":
+        return TOPICS_INDEX_SOURCE
     m = _SIGNUP_PAGE_RE.match(path.group(1)) if path else None
     if not m:
         return ""
@@ -303,16 +312,29 @@ def inline_signup_html(source: str) -> str:
 
 
 # ── Compact signup near the top (Dec 13 2026) ───────────────────────────────
-# Topic pages get it right after the top block (jump nav, positions, Start
-# here), the Voices index right after its intro line. It is the same form as
+# The Voices index gets it right after its intro line. A topic page with the
+# richer top block (positions, Start here, a key number: a page with a
+# data/topic_top/<slug>.json file) gets it right after that block. Every
+# other topic page has only the jump links up there, so since Dec 18 2026 the
+# box sits lower, after the debate overview (the cc-editorial framing
+# paragraphs and the key questions) and right before the debate; a page
+# without those sections keeps the box after the top block. It is the same form as
 # the end-of-page block, wired by the same signup.js (a page that also has
 # the end block loads the script there, once). Its styles travel inside the
 # block, so site.css and its ?v= hash on every page do not move. The hidden
 # source is "topic-top:<slug>" or "voices-top", so GA4 can tell the two boxes
-# on a topic page apart. The Worker reads only email, token and honeypot.
+# on a topic page apart; it stayed "topic-top:<slug>" when the box moved down,
+# so the GA4 series is unbroken. The Worker reads only email, token and honeypot.
 TOP_SIGNUP_START = "<!-- CC-TOP-SIGNUP:START -->"
 TOP_SIGNUP_END = "<!-- CC-TOP-SIGNUP:END -->"
+TOPIC_TOP_START = "<!-- CC-TOPIC-TOP:START -->"
 TOPIC_TOP_END = "<!-- CC-TOPIC-TOP:END -->"
+# Parts scripts/build_topic_top.py writes only from a data/topic_top file.
+_RICH_TOP_RE = re.compile(r'class="cc-tt-(?:changed|glance|related|start|num)\b')
+_SECTION_TAG_RE = re.compile(r"<section\b[^>]*>|</section\s*>", re.I)
+_EDITORIAL_RE = re.compile(r"""<section\b[^>]*\bclass=(['"])cc-editorial\1[^>]*>""")
+_KEY_QUESTIONS_RE = re.compile(r"""\s*<section\b[^>]*\bclass=(['"])cc-key-questions\1[^>]*>""")
+_DEBATE_RE = re.compile(r"""<[a-z][a-z0-9]*\b[^>]*\bid=(['"])debate\1""")
 _TOP_SIGNUP_RE = re.compile(r"[ \t]*" + re.escape(TOP_SIGNUP_START) + r".*?" + re.escape(TOP_SIGNUP_END) + r"\n?",
                             re.S)
 _VOICES_INTRO_RE = re.compile(r"""<p\s+class=(['"])cc-page-desc\1[^>]*>.*?</p>[ \t]*\n?""", re.S)
@@ -374,9 +396,51 @@ def top_signup_html(source: str, *, script: bool = False) -> str:
     )
 
 
+def _section_end(html: str, start: int) -> int:
+    """Index just past the ``</section>`` that closes the ``<section>`` opening
+    at ``start`` (nested sections are counted); -1 when it is never closed."""
+    depth = 0
+    for m in _SECTION_TAG_RE.finditer(html, start):
+        depth += -1 if m.group(0).startswith("</") else 1
+        if depth == 0:
+            return m.end()
+    return -1
+
+
+def has_rich_top(html: str) -> bool:
+    """True when the page's top block carries more than the jump links."""
+    start, end = html.find(TOPIC_TOP_START), html.find(TOPIC_TOP_END)
+    return start != -1 and end > start and bool(_RICH_TOP_RE.search(html, start, end))
+
+
+def _after_overview(html: str) -> int:
+    """Where the compact box goes on a topic page with a plain top block:
+    just past the debate overview, meaning the cc-editorial section and the
+    key questions (nested in it on most pages, the next section on the rest).
+    -1 when the page has no single editorial section after the top block, a
+    section is not closed, or the debate does not come after the overview."""
+    top_end = html.find(TOPIC_TOP_END)
+    opens = list(_EDITORIAL_RE.finditer(html))
+    if top_end == -1 or len(opens) != 1 or opens[0].start() < top_end:
+        return -1
+    at = _section_end(html, opens[0].start())
+    if at == -1:
+        return -1
+    key = _KEY_QUESTIONS_RE.match(html, at)
+    if key:
+        at = _section_end(html, key.end() - len(key.group(0).lstrip()))
+        if at == -1:
+            return -1
+    debate = _DEBATE_RE.search(html, top_end)
+    if debate and debate.start() < at:
+        return -1
+    return at
+
+
 def _apply_top_signup(html: str, *, script: bool) -> str:
-    """Put the compact box after the topic top block or the Voices intro line.
-    A page with neither anchor (or more than one) gets no box."""
+    """Put the compact box on a topic page (after the richer top block, else
+    after the debate overview, else after the plain top block) or after the
+    Voices intro line. A page with no anchor (or more than one) gets no box."""
     source = top_signup_source(html)
     if not source:
         return html
@@ -387,12 +451,15 @@ def _apply_top_signup(html: str, *, script: bool) -> str:
         return _VOICES_INTRO_RE.sub(lambda m: m.group(0).rstrip("\n") + "\n" + block, html, count=1)
     if html.count(TOPIC_TOP_END) != 1:
         return html
+    at = -1 if has_rich_top(html) else _after_overview(html)
+    if at != -1:
+        return html[:at] + "\n" + block.rstrip("\n") + html[at:]
     return html.replace(TOPIC_TOP_END, TOPIC_TOP_END + "\n" + block.rstrip("\n"), 1)
 
 
 def _apply_inline_signup(html: str) -> str:
     """Put the signup block at the end of ``<main>``, right above the footer,
-    and the compact box near the top of topic pages and the Voices index."""
+    and the compact box on topic pages and the Voices index."""
     html = _SIGNUP_RE.sub("", html)
     html = _TOP_SIGNUP_RE.sub("", html)
     source = signup_source(html)

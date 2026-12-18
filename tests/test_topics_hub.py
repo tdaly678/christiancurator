@@ -157,6 +157,49 @@ def test_hub_page_plain_links_jump_row_and_no_js_fallback():
     assert "four views" in main.lower()
 
 
+def test_hub_page_start_row_and_bottom_signup():
+    """Dec 18 2026: a "Start with these" row of five hubs sits between the
+    jump links and the categories, and the page ends with the signup block."""
+    from frontend import site_skin
+    from frontend.topics_data import TOPICS
+    page = _page()
+    main = page.split("<main", 1)[1].split("</main>", 1)[0]
+    row = re.search(r'<section class="cc-hub-start" id="cc-hub-start".*?</section>', main, re.S).group(0)
+    assert main.index('class="cc-hub-jump"') < main.index(row) < main.index('class="cc-hub-cat"')
+    assert ">Start with these</h2>" in row
+    slugs = re.findall(r'<a href="/topics/([a-z0-9-]+)/" data-pos="topics-hub-start"', row)
+    assert slugs == list(build_topics_index.START_SLUGS) == [
+        "artificial-intelligence", "faith-deconstruction", "biblical-literacy", "eschatology",
+        "complementarianism-egalitarianism"]
+    assert set(slugs) <= set(live_slugs())
+    names = {t["slug"]: t["name"] for t in TOPICS}
+    hooks = {t["slug"]: t["hook"] for t in TOPICS}
+    for slug in slugs:
+        assert f'>{build_topics_index.esc(names[slug])}</a>' in row, slug
+        assert f'<span class="cc-hub-start-line">{build_topics_index.esc(hooks[slug])}</span>' in row, slug
+    # The row's links are not filter items, and the filter hides the row while a word is typed.
+    assert "cc-hub-topic" not in row and row.count("<a ") == 5
+    assert main.count('data-pos="topics-hub"') == topic_count()
+    assert 'if (start) start.hidden = q.length > 0;' in page
+    assert not re.search("[\u2013\u2014]|&mdash;|&ndash;|#\\w", re.sub(r"<[^>]+>", " ", row))
+    assert not re.search(r"\d", re.sub(r"<[^>]+>", " ", row))  # no counts
+    # Signup: one block, last thing in <main>, GA4 source topics-index.
+    assert page.count(site_skin.SIGNUP_START) == 1 and site_skin.TOP_SIGNUP_START not in page
+    assert main.rstrip().endswith(site_skin.SIGNUP_END)
+    assert 'name="source" value="topics-index"' in main
+    assert page.count('<form class="cc-inline-signup-form"') == 1
+    assert page.count("/assets/signup.js?v=") == 1
+    assert '<a href="/#cc-email-box" class="cc-subscribe-btn">Get the Daily Digest</a>' in page
+
+
+def test_hub_page_start_row_skips_a_slug_with_no_page():
+    sections = [{"id": "doctrine", "name": "Doctrine", "topics": [
+        {"slug": "eschatology", "name": "Eschatology & End Times", "line": "x", "four_views": True, "terms": "x"}]}]
+    row = build_topics_index.build_start_html(sections)
+    assert re.findall(r'href="/topics/([a-z0-9-]+)/"', row) == ["eschatology"]
+    assert build_topics_index.build_start_html([]) == ""
+
+
 def test_hub_page_copy_rules():
     page = _page()
     intro = re.search(r'<p class="cc-hub-intro">(.*?)</p>', page).group(1)

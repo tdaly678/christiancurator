@@ -543,6 +543,13 @@
     .cc-hub-jump { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 0.75rem 0; border-top: 1px solid #e0ddd8; border-bottom: 1px solid #e0ddd8; margin-bottom: 1.75rem; }
     .cc-hub-jump a { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #2C4A2E; text-decoration: none; }
     .cc-hub-jump a:hover { text-decoration: underline; }
+    .cc-hub-start { background: #f1ebdc; border: 1px solid #d9d0ba; border-left: 5px solid #2C4A2E; padding: 14px 20px 6px; margin: 0 0 2rem; }
+    .cc-hub-start-label { font-family: "Source Sans 3", sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #2C4A2E; margin-bottom: 0.7rem; }
+    .cc-hub-start-list { list-style: none; columns: 2 300px; column-gap: 2rem; }
+    .cc-hub-start-list li { break-inside: avoid; padding: 0 0 0.75rem; }
+    .cc-hub-start-list a { font-family: "Lora", Georgia, serif; font-size: 17px; font-weight: 600; color: #1a1a1a; text-decoration: none; line-height: 1.3; }
+    .cc-hub-start-list a:hover { color: #2C4A2E; text-decoration: underline; }
+    .cc-hub-start-line { display: block; font-size: 14px; color: #555; line-height: 1.45; margin-top: 2px; }
     .cc-hub-cat { margin-bottom: 2.25rem; scroll-margin-top: 1rem; }
     .cc-hub-cat-name { font-family: "Lora", Georgia, serif; font-size: 21px; font-weight: 600; padding-bottom: 0.4rem; border-bottom: 1px solid #e0ddd8; margin-bottom: 0.9rem; }
     .cc-hub-list { list-style: none; columns: 3 220px; column-gap: 2rem; }
@@ -599,6 +606,16 @@
       <p class="cc-hub-status" id="cc-hub-status" aria-live="polite"></p>
     </div>
     <nav class="cc-hub-jump" aria-label="Topic categories"><a href="#scripture-and-interpretation">Scripture and Interpretation</a><a href="#doctrine">Doctrine</a><a href="#church-and-practice">Church and Practice</a><a href="#christian-living">Christian Living</a><a href="#culture-and-ethics">Culture and Ethics</a><a href="#faith-and-doubt">Faith and Doubt</a></nav>
+    <section class="cc-hub-start" id="cc-hub-start" aria-labelledby="cc-hub-start-h">
+      <h2 class="cc-hub-start-label" id="cc-hub-start-h">Start with these</h2>
+      <ul class="cc-hub-start-list">
+        <li><a href="/topics/artificial-intelligence/" data-pos="topics-hub-start" data-topic="artificial-intelligence" data-category="culture-and-ethics">Artificial Intelligence</a><span class="cc-hub-start-line">Is AI a tool, a threat, or a test of what it means to be human?</span></li>
+        <li><a href="/topics/faith-deconstruction/" data-pos="topics-hub-start" data-topic="faith-deconstruction" data-category="faith-and-doubt">Deconstruction &amp; Faith</a><span class="cc-hub-start-line">When Christians begin questioning their beliefs, what does faithful deconstruction look like, and how should churches and pastors respond?</span></li>
+        <li><a href="/topics/biblical-literacy/" data-pos="topics-hub-start" data-topic="biblical-literacy" data-category="scripture-and-interpretation">Biblical Literacy</a><span class="cc-hub-start-line">Why do so many Christians read the Bible so little, and what would change if the church actually knew Scripture?</span></li>
+        <li><a href="/topics/eschatology/" data-pos="topics-hub-start" data-topic="eschatology" data-category="doctrine">Eschatology &amp; End Times</a><span class="cc-hub-start-line">Will Christ return before, during, or after a thousand-year reign, and does your eschatology change how you live now?</span></li>
+        <li><a href="/topics/complementarianism-egalitarianism/" data-pos="topics-hub-start" data-topic="complementarianism-egalitarianism" data-category="church-and-practice">Complementarianism &amp; Egalitarianism</a><span class="cc-hub-start-line">Should women serve as pastors and elders, or are those roles reserved for men?</span></li>
+      </ul>
+    </section>
     <p class="cc-hub-empty" id="cc-hub-empty" hidden>No topic matches that word. Try a broader one, or browse the categories.</p>
     <section class="cc-hub-cat" id="scripture-and-interpretation" aria-labelledby="scripture-and-interpretation-h">
       <h2 class="cc-hub-cat-name" id="scripture-and-interpretation-h">Scripture and Interpretation</h2>
@@ -700,6 +717,24 @@
         <li class="cc-hub-topic" data-terms="progressive christianity christian beliefs and evangelical responses to them alisa childers another gospel rachel held evans rob bell brian mclaren emerging church deconstruction biblical authority affirming churches critique post theological liberalism liberal theology mainline"><a href="/topics/progressive-christianity/" data-pos="topics-hub" data-topic="progressive-christianity" data-category="faith-and-doubt">Progressive Christianity</a><span class="cc-hub-line">Progressive Christian beliefs and evangelical responses to them</span></li>
       </ul>
     </section>
+<!-- CC-INLINE-SIGNUP:START -->
+<aside class="cc-inline-signup" aria-label="Daily Digest signup" data-pagefind-ignore>
+<p class="cc-inline-signup-heading">Get the Daily Digest</p>
+<p class="cc-inline-signup-sub">The day&rsquo;s lead stories, the Daily Pulse and the headlines in news, commentary and theology, by email each morning. Free.</p>
+<form class="cc-inline-signup-form" action="/#cc-email-box" method="post" novalidate>
+<div class="cc-inline-signup-row">
+<label class="cc-inline-signup-label" for="cc-inline-signup-email">Your email address</label>
+<input type="email" name="email" id="cc-inline-signup-email" placeholder="Your email address" required autocomplete="email" />
+<button type="submit">Subscribe</button>
+</div>
+<input type="hidden" name="source" value="topics-index" />
+<input type="text" name="honeypot" value="" tabindex="-1" autocomplete="off" aria-hidden="true" class="cc-inline-signup-hp" />
+</form>
+<div class="cc-inline-signup-msg" role="status"></div>
+<p class="cc-inline-signup-fine">No spam. Unsubscribe anytime. Protected by reCAPTCHA. Google <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> &amp; <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a>.</p>
+<script defer src="/assets/signup.js?v=82dcd20a7f"></script>
+</aside>
+<!-- CC-INLINE-SIGNUP:END -->
   </main>
 
   <footer class="cc-footer">
@@ -729,6 +764,7 @@
   var box = document.getElementById("cc-hub-q");
   var status = document.getElementById("cc-hub-status");
   var empty = document.getElementById("cc-hub-empty");
+  var start = document.getElementById("cc-hub-start");
   if (!wrap || !box) return;
   wrap.hidden = false;
   var items = [].slice.call(document.querySelectorAll(".cc-hub-topic"));
@@ -752,6 +788,7 @@
       c.hidden = !c.querySelector(".cc-hub-topic:not([hidden])");
     });
     empty.hidden = shown > 0;
+    if (start) start.hidden = q.length > 0;
     status.textContent = q.length ? (shown === 1 ? "1 topic matches" : shown + " topics match") : "";
   }
   box.addEventListener("input", run);

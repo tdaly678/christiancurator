@@ -55,10 +55,22 @@ def test_block_ends_main_on_edition_voice_and_topic_pages(path, source):
     assert skin.apply_chrome(out) == out
 
 
-@pytest.mark.parametrize("path", ["/archive/", "/voices/", "/topics/", "/about/", "/digest/", "/"])
+@pytest.mark.parametrize("path", ["/archive/", "/voices/", "/about/", "/digest/", "/"])
 def test_other_pages_get_no_block(path):
     out = skin.apply_chrome(page("https://www.christiancurator.com" + path))
     assert skin.SIGNUP_START not in out
+
+
+def test_topics_index_ends_with_the_block():
+    """Dec 18 2026: the /topics/ index is the one index page with the block."""
+    out = skin.apply_chrome(page("https://www.christiancurator.com/topics/"))
+    assert out.count(skin.SIGNUP_START) == 1 and skin.TOP_SIGNUP_START not in out
+    block = out[out.index(skin.SIGNUP_START):out.index(skin.SIGNUP_END)]
+    assert 'name="source" value="topics-index"' in block
+    assert f'<p class="cc-inline-signup-heading">{skin.SIGNUP_HEADING}</p>' in block
+    assert out.index(skin.SIGNUP_END) < out.index("</main>")
+    assert out.count("/assets/signup.js?v=") == 1
+    assert skin.apply_chrome(out) == out
 
 
 def test_homepage_and_stubs_are_left_alone():
@@ -99,7 +111,10 @@ def test_committed_pages_carry_the_block_once_and_no_dashes():
         assert html.count('id="cc-inline-signup-email"') == 1, rel
         assert f'name="source" value="{source}"' in html, rel
         assert html.index(skin.SIGNUP_END) < html.index("</main>"), rel
-    for rel in ("archive/index.html", "voices/index.html", "topics/index.html", "about/index.html",
+    index = (DOCS / "topics" / "index.html").read_text(encoding="utf-8")
+    assert index.count(skin.SIGNUP_START) == 1 and 'name="source" value="topics-index"' in index
+    assert index.index(skin.SIGNUP_END) < index.index("</main>")
+    for rel in ("archive/index.html", "voices/index.html", "about/index.html",
                 "digest/index.html", "404.html", "index.html"):
         assert skin.SIGNUP_START not in (DOCS / rel).read_text(encoding="utf-8"), rel
     assert not DASH_RE.search(skin.inline_signup_html("topic:x"))

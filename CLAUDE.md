@@ -706,7 +706,7 @@ Cross-cutting scripts inject content-additive blocks using HTML-comment markers 
 - `<!-- CC-LATEST-FIGURES:START --> ... END -->`: "Latest Figures" block on topic pages, written by the data watch (above)
 - `CC-TOPIC-ASSETS`, `CC-TOPIC-TOP` (with `CC-TOPIC-LATEST` inside), `CC-CHART:<id>`, `CC-CHART-SECTION:<id>`: see
   "Topic pages: top block, shared assets, click tracking, charts" below
-- `<!-- AEO-RELATED-TOPICS:START --> ... END -->` — "Related Deep-Dive Topics" block on each topic page (inserted by `scripts/add_related_topics.py`, positioned between the synthesis `</section>` and the curated article list)
+- `<!-- AEO-RELATED-TOPICS:START --> ... END -->`: "Keep reading: related debates" block on each topic page (it read "Related Deep-Dive Topics" until Dec 18 2026; inserted by `scripts/add_related_topics.py`, positioned between the synthesis `</section>` and the curated article list)
 - `<!-- AEO-TOPIC-BACKLINKS:START --> ... END -->` — "Featured in Deep-Dive Topics" block on voice pages (inserted by `scripts/update_voice_backlinks.py`, which is also invoked by `main.py` after `render_html` each day)
 - `/* AEO-FAQPAGE-SCHEMA */` — marker comment inside the FAQ JSON-LD script block; `verify_aeo.py` strips this before parsing
 
@@ -863,7 +863,10 @@ Search Console had indexed 38 of 76 core and topic URLs. `frontend/hub_links.py`
   list of each hub's neighbours, closest first, read both ways: the page's 3 closest, then the neighbours that most
   need links (hubs in `data/topic_link_priority.json`, the ones Google has not indexed, then the hub with the fewest
   inbound links). Hand-picked `pinned` pairs in the same file take a place right after the 3 closest, and the hubs
-  under `voices_line` get a closing line linking `/voices/`. Deterministic. The script prints the link total and the inbound count per unindexed hub. It is not
+  under `voices_line` get a closing line linking `/voices/`. Deterministic. Since Dec 18 2026 the block is headed
+  "Keep reading: related debates" and each link shows the hub's name with its `hook` question from
+  `topics_data.py` under it (`link_html()`; styles travel inside the block as `BLOCK_CSS`); links and order are
+  unchanged. The script prints the link total and the inbound count per unindexed hub. It is not
   in the daily workflow (nothing else rewrites the block); rerun it after editing either data file or adding a topic,
   and remove a slug from the priority file once Google indexes it.
 - `/topics/` and the sitemaps already listed all 70 live hubs; `ai-and-the-church` is the one redirect stub and is
@@ -919,6 +922,20 @@ same reCAPTCHA v3 key, honeypot and JSON body (`email`, `token`, `honeypot`; for
   and a page carries the `signup.js` tag once. `build_topic_top.py` no longer writes its own signup line
   (`cc-tt-signup`; a `signup` key in a data file is ignored), so no page has two forms in a row. The Worker reads
   only `email`, `token` and `honeypot`. Tests: `tests/test_topic_signup_box.py`.
+- Compact box placement and the /topics/ index (Dec 18 2026): the compact box stays right after `CC-TOPIC-TOP:END`
+  only on a hub with the richer top block (`has_rich_top()`: the block carries What changed, positions, related
+  debates, Start here or a key number, so a page with a `data/topic_top/<slug>.json` file). On every other hub the
+  top block is only the jump links, so `_after_overview()` puts the box after the debate overview: past the
+  `cc-editorial` section and the key questions (nested in it or the next section; the matching `</section>` is
+  counted), right before `id="debate"`. A page without one editorial section after the top block, with an unclosed
+  section, or with the debate above the overview keeps the box after the top block. The hidden source is still
+  `topic-top:<slug>`, so the GA4 series is unbroken. On anxiety-and-fear the debate sits below the reading list, so
+  the box follows the key questions there. The `/topics/` index ends with the end-of-page block
+  (`signup_source()` returns `topics-index`; heading "Get the Daily Digest") and carries a "Start with these" row
+  of five hubs with their `hook` questions between the category jump links and the categories (`START_SLUGS` and
+  `build_start_html()` in `scripts/build_topics_index.py`, `data-pos="topics-hub-start"`, hidden while the filter
+  box holds a word). Tests: `tests/test_topic_signup_box.py`, `tests/test_inline_signup.py`,
+  `tests/test_topics_hub.py`.
 
 ### Header style: one block, three files (Dec 5 2026)
 The header design (green band across the top of the page, larger wordmark, tagline between two short green rules,

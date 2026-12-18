@@ -6,7 +6,12 @@ The hub lists every live topic in one of six categories (frontend/topics_hub.py)
 each with a one-line description, a "Four views" tag where the page's debate
 grid has four positions, a small "Video" link where the page carries a video
 section (scripts/build_topic_video.py, anchor #video), a row of category jump links (/topics/#doctrine) and a
-type-to-filter box with synonym matching. Every link is plain HTML; the filter
+type-to-filter box with synonym matching. A short "Start with these" row
+(START_SLUGS, each with the topic's question from topics_data.py) sits between
+the jump links and the categories; it is hidden while the filter box holds a
+word. The page ends with the Daily Digest signup block that
+frontend/site_skin.py apply_chrome() writes (hidden source "topics-index").
+Every link is plain HTML; the filter
 box is shown only when JavaScript runs, so the page works without it.
 Schema: CollectionPage with an ItemList of every topic, plus BreadcrumbList.
 
@@ -17,7 +22,8 @@ page is written by scripts/add_topics_nav.py.
 
 Click tracking (P2.1 pattern): every topic link carries data-pos="topics-hub",
 data-topic=<slug> and data-category=<hub category id>. One delegated listener
-sends the GA4 `article_click` event the homepage sends, with position, topic,
+(the Start with these links carry data-pos="topics-hub-start", so the per
+topic counts under topics-hub stay clean) sends the GA4 `article_click` event the homepage sends, with position, topic,
 topic_category, hub_filter (browse / filtered) and link_url, by beacon. The
 links stay plain hrefs: no redirect, no URL parameters, nothing needs JS.
 
@@ -45,6 +51,7 @@ sys.path.insert(0, str(REPO_ROOT))
 from frontend.topics_hub import hub_sections  # noqa: E402
 from frontend.a11y_css import A11Y_BLOCK  # noqa: E402
 from frontend.site_skin import apply_chrome  # noqa: E402
+from frontend.topics_data import TOPICS  # noqa: E402
 
 TITLE = "Topics | Christian Curator"
 DESCRIPTION = ("Every Christian Curator topic guide in one place: Scripture, doctrine, "
@@ -52,6 +59,13 @@ DESCRIPTION = ("Every Christian Curator topic guide in one place: Scripture, doc
 INTRO = ("Each guide gathers the best evangelical writing on one question, sets out where "
          "believers agree and where they part ways, and points to the strongest reading on "
          "every side. Browse by category, or type a word to narrow the list.")
+
+
+# The hubs a new reader is sent to first, in this order (Tom, Dec 18 2026).
+# A slug that is retired or has no page is left out of the row.
+START_SLUGS = ("artificial-intelligence", "faith-deconstruction", "biblical-literacy",
+               "eschatology", "complementarianism-egalitarianism")
+START_LABEL = "Start with these"
 
 
 def esc(s: str) -> str:
@@ -162,6 +176,35 @@ def build_sections_html(sections: list[dict]) -> str:
     return "\n".join(out)
 
 
+def build_start_html(sections: list[dict]) -> str:
+    """The "Start with these" row: START_SLUGS that have a live page, each
+    with the question (``hook``) topics_data.py already holds for it. Its
+    links are not .cc-hub-topic items, so the filter never counts them."""
+    live = {t["slug"]: (t, sec["id"]) for sec in sections for t in sec["topics"]}
+    hooks = {t["slug"]: t.get("hook", "") for t in TOPICS}
+    items = []
+    for slug in START_SLUGS:
+        if slug not in live:
+            continue
+        topic, cat = live[slug]
+        hook = hooks.get(slug, "")
+        line = f'<span class="cc-hub-start-line">{esc(hook)}</span>' if hook else ""
+        items.append(
+            f'        <li><a href="/topics/{slug}/" data-pos="topics-hub-start" data-topic="{slug}" '
+            f'data-category="{cat}">{esc(topic["name"])}</a>{line}</li>'
+        )
+    if not items:
+        return ""
+    return "\n".join([
+        '    <section class="cc-hub-start" id="cc-hub-start" aria-labelledby="cc-hub-start-h">',
+        f'      <h2 class="cc-hub-start-label" id="cc-hub-start-h">{esc(START_LABEL)}</h2>',
+        '      <ul class="cc-hub-start-list">',
+        *items,
+        "      </ul>",
+        "    </section>",
+    ])
+
+
 def build_jump_html(sections: list[dict]) -> str:
     links = "".join(
         f'<a href="#{sec["id"]}">{esc(sec["name"])}</a>' for sec in sections
@@ -227,6 +270,13 @@ PAGE = """<!DOCTYPE html>
     .cc-hub-jump {{ display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 0.75rem 0; border-top: 1px solid #e0ddd8; border-bottom: 1px solid #e0ddd8; margin-bottom: 1.75rem; }}
     .cc-hub-jump a {{ font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #2C4A2E; text-decoration: none; }}
     .cc-hub-jump a:hover {{ text-decoration: underline; }}
+    .cc-hub-start {{ background: #f1ebdc; border: 1px solid #d9d0ba; border-left: 5px solid #2C4A2E; padding: 14px 20px 6px; margin: 0 0 2rem; }}
+    .cc-hub-start-label {{ font-family: "Source Sans 3", sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #2C4A2E; margin-bottom: 0.7rem; }}
+    .cc-hub-start-list {{ list-style: none; columns: 2 300px; column-gap: 2rem; }}
+    .cc-hub-start-list li {{ break-inside: avoid; padding: 0 0 0.75rem; }}
+    .cc-hub-start-list a {{ font-family: "Lora", Georgia, serif; font-size: 17px; font-weight: 600; color: #1a1a1a; text-decoration: none; line-height: 1.3; }}
+    .cc-hub-start-list a:hover {{ color: #2C4A2E; text-decoration: underline; }}
+    .cc-hub-start-line {{ display: block; font-size: 14px; color: #555; line-height: 1.45; margin-top: 2px; }}
     .cc-hub-cat {{ margin-bottom: 2.25rem; scroll-margin-top: 1rem; }}
     .cc-hub-cat-name {{ font-family: "Lora", Georgia, serif; font-size: 21px; font-weight: 600; padding-bottom: 0.4rem; border-bottom: 1px solid #e0ddd8; margin-bottom: 0.9rem; }}
     .cc-hub-list {{ list-style: none; columns: 3 220px; column-gap: 2rem; }}
@@ -275,6 +325,7 @@ PAGE = """<!DOCTYPE html>
       <p class="cc-hub-status" id="cc-hub-status" aria-live="polite"></p>
     </div>
 {jump}
+{start}
     <p class="cc-hub-empty" id="cc-hub-empty" hidden>No topic matches that word. Try a broader one, or browse the categories.</p>
 {sections}
   </main>
@@ -290,6 +341,7 @@ PAGE = """<!DOCTYPE html>
   var box = document.getElementById("cc-hub-q");
   var status = document.getElementById("cc-hub-status");
   var empty = document.getElementById("cc-hub-empty");
+  var start = document.getElementById("cc-hub-start");
   if (!wrap || !box) return;
   wrap.hidden = false;
   var items = [].slice.call(document.querySelectorAll(".cc-hub-topic"));
@@ -313,6 +365,7 @@ PAGE = """<!DOCTYPE html>
       c.hidden = !c.querySelector(".cc-hub-topic:not([hidden])");
     }});
     empty.hidden = shown > 0;
+    if (start) start.hidden = q.length > 0;
     status.textContent = q.length ? (shown === 1 ? "1 topic matches" : shown + " topics match") : "";
   }}
   box.addEventListener("input", run);
@@ -365,6 +418,7 @@ def _render_page_raw(sections: list[dict]) -> str:
         nav_block=canonical_nav(),
         intro=esc(INTRO),
         jump=build_jump_html(sections),
+        start=build_start_html(sections),
         sections=build_sections_html(sections),
         year=date.today().year,
     )
