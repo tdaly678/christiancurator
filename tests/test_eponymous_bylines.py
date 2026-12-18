@@ -132,22 +132,21 @@ def test_archive_page_lead_and_list():
 
 
 def _digest(articles):
-    from frontend.topics_data import CATEGORIES, TOPICS, TOPICS_BY_CATEGORY
+    topic = {"slug": "evangelicalism", "name": "Evangelicalism", "category": "Culture", "hook": "h",
+             "articles": articles}
     return _env().get_template("digest_template.html").render(
-        articles=articles, yesterday_articles=articles, world_news_articles=[],
-        date="December 4, 2026", iso_date="2026-12-04", archive_dates=[], featured_topics=[],
-        topics=TOPICS, topics_by_category=TOPICS_BY_CATEGORY, categories=CATEGORIES,
-        voices_by_name=VOICES)
+        yesterday_articles=articles, featured_topics=[topic], layout={"lead": articles[0], "subleads": articles[1:]},
+        date="December 4, 2026", iso_date="2026-12-04", voices_by_name=VOICES)
 
 
 def test_digest_page_lead_and_list():
     for articles in ([burge(), outlet()], [outlet(final_score=10), burge()]):
         html = _digest(articles)
-        metas = [m for m in re.findall(r'<div class="cc-headline(?:-lead)?-meta">.*?</div>', html, re.S)]
-        assert len(metas) == 4  # today and yesterday, lead and list
+        metas = re.findall(r'<div class="cc-src">.*?</div>', html, re.S)
+        assert len(metas) == 6  # lead and sublead, a featured topic card, yesterday
         burge_metas = [m for m in metas if "Burge" in m]
         outlet_metas = [m for m in metas if "Religion News" in m]
-        assert len(burge_metas) == 2 and len(outlet_metas) == 2
+        assert len(burge_metas) == 3 and len(outlet_metas) == 3
         for m in burge_metas:
             assert BURGE_LINK in m and _text(m) == "Ryan Burge", m
         for m in outlet_metas:

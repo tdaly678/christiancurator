@@ -271,6 +271,7 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
                     pass
         archive_dates = archive_dates[:20]
 
+    shown_updated = updated_label()
     html = template.render(
         articles=articles,
         pairings=template_pairings,
@@ -289,7 +290,7 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
         featured_topics=featured_topics,
         layout=layout,
         pulse_line=pulse_line(daily_summary),
-        updated_label=updated_label(),
+        updated_label=shown_updated,
         article_topic_map=article_topic_map,
         all_topics=TOPICS,
         topics_by_category=TOPICS_BY_CATEGORY,
@@ -309,7 +310,10 @@ def render_html(articles: list[dict], pairings: list[dict], yesterday_articles: 
         render_daily_page(daily_summary, env, matched_topics=matched_topics)
 
     # Render the daily digest page (/digest/)
-    render_digest_page(articles, env, featured_topics=featured_topics, yesterday_articles=yesterday_articles)
+    # Same layout, Pulse and "Updated" label as the homepage just rendered.
+    render_digest_page(articles, env, featured_topics=featured_topics, yesterday_articles=yesterday_articles,
+                       layout=layout, daily_summary=daily_summary, article_topic_map=article_topic_map,
+                       updated=shown_updated)
 
     # Render the daily archive snapshot and update the archive index
     render_archive_page(articles, template_pairings, env, yesterday_articles=yesterday_articles or [],
@@ -562,57 +566,52 @@ def render_archive_page(articles: list[dict], pairings: list[dict], env: Environ
 
 def render_digest_page(articles: list[dict], env: Environment,
                        featured_topics: list = None,
-                       yesterday_articles: list = None):
-    """Render the daily digest page to docs/digest/index.html."""
-    from frontend.topics_data import TOPICS, TOPICS_BY_CATEGORY, CATEGORIES
+                       yesterday_articles: list = None,
+                       layout: dict = None,
+                       daily_summary: dict = None,
+                       article_topic_map: dict = None,
+                       updated: str = None):
+    """Render the Daily Digest page to docs/digest/index.html.
+
+    /digest/ is today's edition under its own address: the same Lead, Daily
+    Pulse, signup band and board as the homepage, from the same ``layout``
+    (frontend/layout.py) and ``daily_summary`` that render_html() gives the
+    homepage template. Below the edition it keeps two things of its own: the
+    featured topic cards and yesterday's top reads. A day with no Pulse or no
+    Lead degrades the way the homepage does; with no ``layout`` at all (an old
+    caller) the edition sections are left out.
+
+    ``updated`` is the header's "Updated H:MM AM ET" label; it defaults to the
+    render time. ``articles`` is kept for callers and is not read: the board
+    comes from ``layout``.
+    """
+    from frontend.layout import HOMEPAGE_PER_SECTION, YOUTUBE_SUBSCRIBE_URL, updated_label
 
     DIGEST_DIR.mkdir(parents=True, exist_ok=True)
 
-    top10 = sorted(
-        [a for a in articles if a.get("source_type") != "world_news"],
-        key=lambda a: a.get("final_score", a.get("score", 0)), reverse=True
-    )[:10]
-
-    world_news_top3 = sorted(
-        [a for a in articles if a.get("source_type") == "world_news"],
-        key=lambda a: a.get("final_score", a.get("score", 0)), reverse=True
-    )[:3]
-
     today = date.today()
-    date_display = today.strftime("%B %-d, %Y")
+    today_iso = today.isoformat()
 
-    # Compute recent archive dates (same as homepage)
-    archive_dates = []
-    if ARCHIVE_DIR.exists():
-        for day_dir in sorted(ARCHIVE_DIR.iterdir(), reverse=True):
-            if day_dir.is_dir() and (day_dir / "index.html").exists():
-                try:
-                    d = date.fromisoformat(day_dir.name)
-                    archive_dates.append({
-                        "iso": day_dir.name,
-                        "display": d.strftime("%B %-d, %Y"),
-                    })
-                except ValueError:
-                    pass
-        archive_dates = archive_dates[:20]
-
-    template = env.get_template("digest_template.html")
     # Top 10 yesterday articles by score
     yesterday_top10 = sorted(
         [a for a in (yesterday_articles or []) if a.get("source_type") != "world_news"],
         key=lambda a: a.get("final_score", a.get("score", 0)), reverse=True
     )[:10]
 
+    template = env.get_template("digest_template.html")
     html = template.render(
-        articles=top10,
+        layout=layout or {},
+        daily_summary=daily_summary,
+        article_topic_map=article_topic_map or {},
+        per_section=HOMEPAGE_PER_SECTION,
+        youtube_subscribe_url=YOUTUBE_SUBSCRIBE_URL,
+        updated_label=updated or updated_label(),
         yesterday_articles=yesterday_top10,
-        world_news_articles=world_news_top3,
-        date=date_display,
-        iso_date=today.isoformat(),
+        yesterday_iso=_previous_edition_iso(today_iso),
+        date=today.strftime("%B %-d, %Y"),
+        weekday=today.strftime("%A"),
+        iso_date=today_iso,
         featured_topics=featured_topics or [],
-        topics_by_category=TOPICS_BY_CATEGORY,
-        categories=CATEGORIES,
-        archive_dates=archive_dates,
         voices_by_name=load_voices_by_name(),
     )
 
@@ -620,6 +619,16 @@ def render_digest_page(articles: list[dict], env: Environment,
     with open(output_path, "w", encoding="utf-8") as f:
         f.write(apply_chrome(html))
     print(f"  Rendered digest page to {output_path}")
+
+
+def _previous_edition_iso(today_iso: str) -> str:
+    """The newest published edition day before ``today_iso``; "" when none."""
+    if not ARCHIVE_DIR.exists():
+        return ""
+    days = [d.name for d in ARCHIVE_DIR.iterdir()
+            if d.is_dir() and re.fullmatch(r"\d{4}-\d{2}-\d{2}", d.name)
+            and d.name < today_iso and (d / "index.html").exists()]
+    return max(days, default="")
 
 
 def _split_author_names(author_str: str) -> list[str]:

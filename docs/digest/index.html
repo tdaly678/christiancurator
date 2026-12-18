@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- CC-FAVICON:START --><link rel="icon" href="/favicon.ico" sizes="any" /><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><!-- CC-FAVICON:END -->
   <title>Daily Digest, December 18, 2026 | Christian Curator</title>
-  <meta name="description" content="Today's best evangelical writing on theology, church life, culture, and more, curated and rewritten for clarity." />
+  <meta name="description" content="The Daily Digest is today's edition of Christian Curator: the lead story, the Daily Pulse and the day's headlines in news, commentary and theology." />
   <link rel="canonical" href="https://www.christiancurator.com/digest/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Christian Curator" />
   <meta property="og:title" content="Daily Digest, December 18, 2026 | Christian Curator" />
-  <meta property="og:description" content="Today's best evangelical writing on theology, church life, culture, and more, curated and rewritten for clarity." />
+  <meta property="og:description" content="The Daily Digest is today's edition of Christian Curator: the lead story, the Daily Pulse and the day's headlines in news, commentary and theology." />
   <meta property="og:url" content="https://www.christiancurator.com/digest/" />
   <meta property="og:image" content="https://www.christiancurator.com/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -21,7 +21,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Daily Digest, December 18, 2026 | Christian Curator" />
-  <meta name="twitter:description" content="Today's best evangelical writing, curated daily." />
+  <meta name="twitter:description" content="Today's edition of Christian Curator: the lead story, the Daily Pulse and the day's headlines." />
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -29,7 +29,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Daily Digest, December 18, 2026 | Christian Curator",
-    "description": "Today's best evangelical writing on theology, church life, culture, and more, curated and rewritten for clarity.",
+    "description": "The Daily Digest is today's edition of Christian Curator: the lead story, the Daily Pulse and the day's headlines in news, commentary and theology.",
     "url": "https://www.christiancurator.com/digest/",
     "mainEntityOfPage": "https://www.christiancurator.com/digest/",
     "datePublished": "2026-12-18",
@@ -57,319 +57,296 @@
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet" />
   <style>
+    /* Daily Digest: today's edition in the homepage design. The rules from
+       :root down to the digest-only block are copied from frontend/template.html
+       and must stay equal to it (tests/test_digest_page.py). The header and
+       footer are restyled by docs/assets/site.css, loaded last. */
+    :root {
+      --cc-paper: #FAF2DF;
+      --cc-card: #FFFBF0;
+      --cc-ink: #141414;
+      --cc-muted: #5c574d;
+      --cc-rule: #e3d6b8;
+      --cc-green: #2C4A2E;
+      --cc-brown: #8B4513;
+      --cc-blue: #4A4A8B;
+      --cc-red: #8B1A1A;
+      --cc-serif: 'Lora', Georgia, serif;
+      --cc-sans: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+      --cc-mono: 'Courier New', Courier, 'American Typewriter', monospace;
+    }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+    html { -webkit-text-size-adjust: 100%; }
     body {
-      font-family: 'Source Sans 3', sans-serif;
-      background: #faf9f7;
-      color: #1a1a1a;
-      font-size: 16px;
-      line-height: 1.5;
+      font-family: var(--cc-sans); background: var(--cc-paper); color: var(--cc-ink);
+      font-size: 17px; line-height: 1.55; overflow-x: hidden;
     }
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+    img { max-width: 100%; display: block; }
 
-    /* ── Header ──────────────────────────────────────────────────── */
-    .cc-root { max-width: 980px; margin: 0 auto; padding: 0 20px 3rem; }
+    .cc-root { max-width: 1160px; margin: 0 auto; padding: 0 28px 3rem; }
 
-    .cc-header { border-bottom: 1px solid #e0ddd8; padding: 0.75rem 0 0; }
-    .cc-top-bar {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 0.75rem; font-size: 12px; color: #6b6b6b; letter-spacing: 0.02em;
-    }
+    /* Header */
+    .cc-top-bar { display: flex; justify-content: flex-end; padding: 16px 0 0; }
     .cc-subscribe-btn {
-      background: #2C4A2E; color: #fff; border: none; padding: 5px 14px;
-      font-size: 12px; border-radius: 3px; cursor: pointer;
-      font-family: 'Source Sans 3', sans-serif; letter-spacing: 0.03em;
-      text-decoration: none; display: inline-block;
+      display: inline-block; background: var(--cc-ink); color: var(--cc-paper);
+      font-family: var(--cc-sans); font-weight: 600; font-size: 14px; padding: 8px 16px; border-radius: 2px;
     }
-    .cc-subscribe-btn:hover { background: #3a5f3c; color: #fff; }
-    .cc-masthead { text-align: center; padding: 0.5rem 0 1rem; border-bottom: 2.5px solid #1a1a1a; }
+    .cc-subscribe-btn:hover { text-decoration: none; background: var(--cc-green); }
+    .cc-masthead { text-align: center; padding: 18px 0 20px; }
     .cc-site-name {
-      font-family: 'Lora', Georgia, serif; font-size: 46px; font-weight: 600;
-      letter-spacing: -0.02em; line-height: 1; color: #1a1a1a; text-decoration: none;
+      font-family: var(--cc-serif); font-weight: 600; font-size: clamp(34px, 6vw, 54px);
+      letter-spacing: -0.01em; line-height: 1.1; color: var(--cc-ink);
     }
-    .cc-tagline {
-      font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase;
-      color: #6b6b6b; margin: 8px 0 0; font-weight: 300;
-    }
+    .cc-tagline { font-family: var(--cc-serif); font-style: italic; font-size: 18px; color: var(--cc-muted); margin-top: 6px; }
     .cc-nav {
-      display: flex; justify-content: center; gap: 2rem;
-      padding: 0.6rem 0 0; border-top: 1px solid #e0ddd8; margin-top: 0.75rem;
+      display: flex; justify-content: center; align-items: center; gap: 34px;
+      border-top: 2px solid var(--cc-ink); border-bottom: 1px solid var(--cc-ink);
+      padding: 4px 0; position: relative; z-index: 5;
     }
-    .cc-nav a {
-      font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: #6b6b6b; text-decoration: none;
+    .cc-nav a, .cc-nav-dropdown-toggle {
+      font-family: var(--cc-sans); font-weight: 600; font-size: 15px; letter-spacing: 0.02em; color: var(--cc-ink);
     }
-    .cc-nav a:hover { color: #2C4A2E; }
-    .cc-nav a.active { color: #1a1a1a; border-bottom: 2px solid #1a1a1a; padding-bottom: 2px; }
+    .cc-nav a:hover, .cc-nav-dropdown-toggle:hover { color: var(--cc-green); }
     .cc-nav-dropdown { position: relative; display: inline-block; }
-    .cc-nav-dropdown-toggle {
-      font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: #6b6b6b; text-decoration: none; cursor: pointer;
-      display: flex; align-items: center; gap: 4px; background: none; border: none;
-      font-family: inherit; padding: 0;
-    }
-    .cc-nav-dropdown-toggle:hover { color: #2C4A2E; }
-    .cc-nav-dropdown-toggle::after { content: '▾'; font-size: 10px; letter-spacing: 0; }
+    .cc-nav-dropdown-toggle { cursor: pointer; background: none; border: none; padding: 0; display: flex; align-items: center; gap: 4px; }
+    .cc-nav-dropdown-toggle::after { content: '\25BE'; font-size: 12px; }
     .cc-nav-dropdown-menu {
-      display: none; position: absolute; top: 100%; left: 50%;
-      transform: translateX(-50%);
-      background: #fff; border: 1px solid #e0ddd8; border-radius: 4px;
-      padding: 14px 0 6px; min-width: 140px; z-index: 100;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+      background: var(--cc-card); border: 1px solid var(--cc-ink); padding: 8px 0; min-width: 140px; z-index: 100;
     }
     .cc-nav-dropdown:hover .cc-nav-dropdown-menu,
     .cc-nav-dropdown:focus-within .cc-nav-dropdown-menu { display: block; }
-    .cc-nav-dropdown-menu a {
-      display: block; padding: 7px 18px;
-      font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      color: #6b6b6b; text-decoration: none; white-space: nowrap;
-    }
-    .cc-nav-dropdown-menu a:hover { color: #2C4A2E; background: #f7f5f2; }
-
+    .cc-nav-dropdown-menu a { display: block; padding: 6px 16px; font-weight: 400; white-space: nowrap; }
+    .cc-nav-dropdown-menu a:hover { background: var(--cc-paper); }
 
     /* CC-NAV-TOPICS-SUBMENU:START */
     .cc-nav a.cc-nav-topics{white-space:nowrap;}
     .cc-nav a.cc-nav-topics[aria-current="page"]{color:#1a1a1a;border-bottom:2px solid #1a1a1a;padding-bottom:2px;}
     /* CC-NAV-TOPICS-SUBMENU:END */
-    /* ── Welcome section ─────────────────────────────────────────── */
-    .cc-welcome {
-      border-bottom: 1px solid #e0ddd8;
-      padding: 2rem 0 1.75rem;
-    }
-    .cc-welcome-hed {
-      font-family: 'Lora', Georgia, serif; font-size: 30px; font-weight: 600;
-      line-height: 1.25; color: #1a1a1a; margin-bottom: 0.6rem;
-    }
-    .cc-welcome-sub {
-      font-size: 14.5px; color: #666; line-height: 1.65;
-    }
-    @media (max-width: 660px) {
-      .cc-welcome-hed { font-size: 24px; }
-      .cc-site-name { font-size: 32px; }
-    }
+    .cc-dateline { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--cc-muted); padding: 10px 0 0; }
 
-    /* ── Featured topics ─────────────────────────────────────────── */
-    .cc-featured { margin-top: 2rem; }
-    .cc-featured-header {
-      display: flex; align-items: baseline; justify-content: space-between;
-      border-bottom: 2px solid #1a1a1a; padding-bottom: 6px; margin-bottom: 1.25rem;
+    /* Tape labels: mockup size x 1.3 (Tom) so they read on phones */
+    .cc-tape {
+      display: inline-block; background: var(--cc-ink); color: var(--cc-paper);
+      font-family: var(--cc-mono); font-weight: 700; font-size: 17px; letter-spacing: 0.12em;
+      text-transform: uppercase; padding: 6px 14px 5px; transform: rotate(-1.2deg);
+      margin-bottom: 18px; line-height: 1.3;
     }
-    .cc-featured-label {
-      font-size: 10px; font-weight: 600; letter-spacing: 0.16em;
-      text-transform: uppercase; color: #1a1a1a;
-    }
-    .cc-featured-date { font-size: 12px; color: #6b6b6b; }
+    .cc-tape.alt { transform: rotate(0.9deg); }
 
-    .cc-featured-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem;
-    }
-    @media (max-width: 860px) { .cc-featured-grid { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 560px) { .cc-featured-grid { grid-template-columns: 1fr; } }
+    /* Source line, shared by every headline */
+    .cc-src { font-size: 14px; color: var(--cc-muted); margin-top: 6px; }
+    .cc-src strong { color: var(--cc-ink); font-weight: 600; }
+    .cc-author-link { color: inherit; font-weight: 600; }
+    .cc-author-link strong { color: var(--cc-ink); }
+    .cc-pub-date { color: var(--cc-muted); }
+    .cc-also { font-size: 14px; color: var(--cc-muted); margin-top: 4px; }
+    .cc-also a { color: var(--cc-ink); text-decoration: underline; text-decoration-color: var(--cc-rule); }
+    .cc-also a:hover { color: var(--cc-green); }
 
-    .cc-featured-card {
-      border: 1px solid #e0ddd8; border-radius: 5px; padding: 1.1rem 1.2rem 1rem;
-      background: #fff; display: flex; flex-direction: column;
-      transition: border-color 0.15s, box-shadow 0.15s;
+    /* Lead + Daily Pulse */
+    .cc-front {
+      display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 56px;
+      padding: 44px 0 52px; border-bottom: 1px solid var(--cc-rule);
     }
-    .cc-featured-card:hover {
-      border-color: #2C4A2E; box-shadow: 0 2px 8px rgba(44,74,46,0.08);
+    .cc-front.no-pulse { grid-template-columns: minmax(0, 1fr); }
+    .cc-lead-title {
+      font-family: var(--cc-serif); font-weight: 600; font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.08; letter-spacing: -0.015em; display: block; color: var(--cc-ink);
     }
-    .cc-featured-cat {
-      font-size: 9.5px; font-weight: 600; text-transform: uppercase;
-      letter-spacing: 0.14em; color: #2C4A2E; margin-bottom: 6px;
+    .cc-lead-preview { font-family: var(--cc-serif); font-size: 20px; line-height: 1.5; color: #2b2925; margin-top: 16px; max-width: 34em; }
+    .cc-lead .cc-src { font-size: 15px; margin-top: 14px; }
+    .cc-topic-link { display: inline-block; margin-top: 14px; font-size: 14px; font-weight: 600; color: var(--cc-green); }
+    .cc-subleads {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px;
+      margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--cc-rule);
     }
-    .cc-featured-name {
-      font-family: 'Lora', Georgia, serif; font-size: 19px; font-weight: 600;
-      line-height: 1.25; color: #1a1a1a; margin-bottom: 10px;
+    .cc-sublead-title { font-family: var(--cc-serif); font-weight: 600; font-size: 19px; line-height: 1.3; display: block; color: var(--cc-ink); }
+    .cc-pulse {
+      background: var(--cc-card); border: 1px solid var(--cc-rule); border-top: 4px solid var(--cc-green);
+      padding: 26px 28px 24px; align-self: start;
     }
-    .cc-featured-hook {
-      font-size: 13px; color: #555; font-style: italic; line-height: 1.6;
-      border-left: 2px solid #2C4A2E; padding-left: 10px;
-      margin-bottom: 14px; flex: 1;
-    }
-    .cc-featured-articles-label {
-      font-size: 12px; font-weight: 600; letter-spacing: 0.12em;
-      text-transform: uppercase; color: #6b6b6b; margin-bottom: 7px;
-    }
-    .cc-featured-article { padding: 5px 0; border-top: 1px solid #f0ede8; }
-    .cc-featured-article:first-of-type { border-top: none; }
-    .cc-featured-article-title {
-      font-size: 12.5px; color: #1a1a1a; text-decoration: none;
-      font-family: 'Lora', Georgia, serif; line-height: 1.35;
-      display: block; margin-bottom: 2px;
-    }
-    .cc-featured-article-title:hover { text-decoration: underline; text-decoration-color: #2C4A2E; }
-    .cc-featured-article-source { font-size: 12px; color: #6b6b6b; }
-    .cc-author-link { color: inherit; font-weight: 600; text-decoration: none; }
-    .cc-author-link:hover { text-decoration: underline; color: #2C4A2E; }
-    .cc-pub-date { color: #6b6b6b; }
-    .cc-featured-cta {
-      display: block; font-size: 12.5px; font-weight: 600; color: #2C4A2E;
-      text-decoration: none; margin-top: 12px; padding-top: 10px;
-      border-top: 1px solid #e0ddd8;
-    }
-    .cc-featured-cta:hover { text-decoration: underline; }
+    .cc-pulse .cc-tape { margin-bottom: 14px; }
+    .cc-pulse-title { font-family: var(--cc-serif); font-weight: 600; font-size: 22px; line-height: 1.3; margin-bottom: 12px; }
+    .cc-pulse-body p { font-family: var(--cc-serif); font-size: 16.5px; line-height: 1.65; color: #2b2925; }
+    .cc-pulse-body p + p { margin-top: 12px; }
+    .cc-pulse-body a { text-decoration: underline; text-decoration-color: var(--cc-rule); }
 
-    /* ── Today's headlines ───────────────────────────────────────── */
-    .cc-headlines { margin-top: 2.75rem; }
-    .cc-headlines-header {
-      display: flex; align-items: baseline; justify-content: space-between;
-      border-bottom: 2px solid #1a1a1a; padding-bottom: 6px; margin-bottom: 1.25rem;
+    /* Signup band right after the lead and the Pulse: every screen size */
+    .cc-signup-top {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 48px; align-items: center;
+      background: var(--cc-card); border: 1px solid var(--cc-rule); border-left: 5px solid var(--cc-green);
+      padding: 24px 30px 22px; margin-top: 32px;
     }
-    .cc-headlines-label {
-      font-size: 10px; font-weight: 600; letter-spacing: 0.16em;
-      text-transform: uppercase; color: #1a1a1a;
-    }
-    .cc-headlines-date { font-size: 12px; color: #6b6b6b; }
-    .cc-headline-lead {
-      padding-bottom: 1rem; margin-bottom: 0.25rem; border-bottom: 1px solid #e0ddd8;
-    }
-    .cc-headline-lead-title {
-      font-family: 'Lora', Georgia, serif; font-size: 22px; font-weight: 600;
-      line-height: 1.25; color: #1a1a1a; text-decoration: none; display: block; margin-bottom: 6px;
-    }
-    .cc-headline-lead-title:hover { text-decoration: underline; text-decoration-color: #2C4A2E; }
-    .cc-headline-lead-meta { font-size: 12px; color: #6b6b6b; }
-    .cc-headline-lead-author { font-weight: 600; color: #555; }
-    .cc-headline-list { display: flex; flex-direction: column; }
-    .cc-headline-item {
-      display: flex; gap: 0; padding: 0.7rem 0;
-      border-bottom: 1px solid #e0ddd8; align-items: flex-start;
-    }
-    .cc-headline-item:last-child { border-bottom: none; }
-    .cc-headline-num {
-      font-size: 12px; font-weight: 600; color: #6b6b6b;
-      min-width: 26px; padding-top: 2px; font-variant-numeric: tabular-nums;
-    }
-    .cc-headline-content { flex: 1; }
-    .cc-headline-title {
-      font-family: 'Lora', Georgia, serif; font-size: 15px; font-weight: 500;
-      line-height: 1.35; color: #1a1a1a; text-decoration: none; display: block; margin-bottom: 3px;
-    }
-    .cc-headline-title:hover { text-decoration: underline; text-decoration-color: #2C4A2E; }
-    .cc-headline-meta { font-size: 12px; color: #6b6b6b; }
-    .cc-headline-author { font-weight: 600; color: #6b6b6b; }
+    .cc-signup-top-heading { font-family: var(--cc-serif); font-weight: 600; font-size: 24px; line-height: 1.2; }
+    .cc-signup-top-sub { font-family: var(--cc-serif); font-size: 16.5px; line-height: 1.5; color: #2b2925; margin-top: 6px; }
+    .cc-signup-top .cc-signup-row { margin-top: 0; }
+    .cc-signup-top .cc-signup-input { border-color: var(--cc-ink); background: #fff; }
+    .cc-signup-top .cc-signup-submit { background: var(--cc-green); color: #fff; border-color: var(--cc-green); }
+    .cc-signup-top .cc-signup-submit:hover { background: var(--cc-ink); border-color: var(--cc-ink); color: var(--cc-paper); }
+    .cc-signup-top .cc-signup-success { color: var(--cc-green); padding-top: 0; }
+    .cc-signup-top .cc-signup-error { color: #b42318; }
+    .cc-signup-top .cc-signup-privacy { color: var(--cc-muted); font-size: 12.5px; margin-top: 8px; }
 
-    /* ── World News ─────────────────────────────────────────────── */
-    .cc-world-news { margin-top: 2.75rem; }
-    .cc-world-news-header {
-      display: flex; align-items: baseline; justify-content: space-between;
-      border-bottom: 2px solid #1E3A6E; padding-bottom: 6px; margin-bottom: 1.25rem;
+    /* Sections: two columns on desktop */
+    .cc-sections {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: 64px; row-gap: 56px; padding: 52px 0;
     }
-    .cc-world-news-label {
-      font-size: 10px; font-weight: 600; letter-spacing: 0.16em;
-      text-transform: uppercase; color: #1E3A6E;
-    }
-    .cc-world-news-sub { font-size: 11px; color: #7a93b8; font-style: italic; }
-    .cc-world-news-card {
-      background: #f0f4fb; border: 1px solid #c5d4ea; border-radius: 6px;
-      padding: 1.25rem 1.4rem; display: flex; flex-direction: column; gap: 0;
-    }
-    .cc-world-news-intro {
-      font-size: 12px; color: #5a7099; letter-spacing: 0.04em;
-      text-transform: uppercase; font-weight: 600; margin-bottom: 0.85rem;
-    }
-    .cc-world-news-item {
-      padding: 0.65rem 0; border-top: 1px solid #d6e2f0;
-      display: flex; gap: 0; align-items: flex-start;
-    }
-    .cc-world-news-item:first-of-type { border-top: none; padding-top: 0; }
-    .cc-world-news-num {
-      font-size: 11px; font-weight: 600; color: #7a93b8;
-      min-width: 26px; padding-top: 2px; font-variant-numeric: tabular-nums;
-    }
-    .cc-world-news-content { flex: 1; }
-    .cc-world-news-title {
-      font-family: 'Lora', Georgia, serif; font-size: 15px; font-weight: 500;
-      line-height: 1.35; color: #12284a; text-decoration: none; display: block; margin-bottom: 3px;
-    }
-    .cc-world-news-title:hover { text-decoration: underline; text-decoration-color: #1E3A6E; }
-    .cc-world-news-meta { font-size: 11px; color: #7a93b8; }
-    .cc-world-news-author { font-weight: 600; color: #4a6a99; }
+    .cc-sec ul, .cc-sec ol { list-style: none; }
+    .cc-sec li { padding: 13px 0; border-bottom: 1px solid var(--cc-rule); }
+    .cc-sec li:first-child { padding-top: 0; }
+    .cc-hl { font-family: var(--cc-serif); font-weight: 500; font-size: 18.5px; line-height: 1.35; display: block; color: var(--cc-ink); }
+    .cc-sec li .cc-src { margin-top: 4px; }
+    .cc-note { font-size: 15px; color: #3d3a34; margin-top: 6px; line-height: 1.5; }
+    .cc-more { display: inline-block; margin-top: 16px; font-weight: 600; font-size: 14.5px; color: var(--cc-green); letter-spacing: 0.01em; }
+    .cc-more::after { content: " \2192"; }
+    .cc-sec-meta { font-size: 14px; color: var(--cc-muted); margin: -8px 0 14px; font-style: italic; font-family: var(--cc-serif); }
+    .cc-sec-wide { grid-column: 1 / -1; }
 
-    /* ── Archive list ────────────────────────────────────────────── */
-    .cc-archive-list { margin-top: 2.75rem; }
-    .cc-archive-list-header {
-      border-bottom: 1px solid #e0ddd8; padding-bottom: 6px; margin-bottom: 1rem;
-      font-size: 12px; font-weight: 600; letter-spacing: 0.16em;
-      text-transform: uppercase; color: #6b6b6b;
-    }
-    .cc-archive-links { display: flex; flex-wrap: wrap; gap: 6px 10px; }
-    .cc-archive-link {
-      font-size: 12px; color: #2C4A2E; text-decoration: none; font-weight: 600;
-    }
-    .cc-archive-link:hover { text-decoration: underline; }
+    /* The Debate */
+    .cc-debate-pair + .cc-debate-pair { margin-top: 1.5rem; }
+    .cc-debate-topic { font-family: var(--cc-serif); font-size: 16px; font-style: italic; color: var(--cc-muted); margin-bottom: 0.6rem; }
+    .cc-debate-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .cc-debate-card { background: var(--cc-card); border: 1px solid var(--cc-rule); border-top: 3px solid var(--cc-green); padding: 0.9rem 1.1rem; }
+    .cc-debate-card.side-b { border-top-color: var(--cc-brown); }
+    .cc-debate-side-label { font-family: var(--cc-mono); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cc-green); margin-bottom: 4px; }
+    .cc-debate-card.side-b .cc-debate-side-label { color: var(--cc-brown); }
 
-    /* ── Yesterday's headlines ──────────────────────────────────── */
-    .cc-yesterday { margin-top: 2.75rem; }
-    .cc-yesterday-header {
-      display: flex; align-items: baseline; justify-content: space-between;
-      border-bottom: 2px solid #1a1a1a; padding-bottom: 6px; margin-bottom: 1.25rem;
-    }
-    .cc-yesterday-label {
-      font-size: 10px; font-weight: 600; letter-spacing: 0.16em;
-      text-transform: uppercase; color: #1a1a1a;
-    }
-    .cc-yesterday-date { font-size: 12px; color: #6b6b6b; }
+    /* Watch and Listen */
+    .cc-wl { border-top: 1px solid var(--cc-rule); border-bottom: 1px solid var(--cc-rule); padding: 48px 0; }
+    .cc-sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 18px; }
+    .cc-yt-sub { font-weight: 600; font-size: 14.5px; color: var(--cc-red); }
+    .cc-wl-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: start; }
+    .cc-wl-grid.no-pin { grid-template-columns: minmax(0, 1fr); }
+    .cc-wl-pinned { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .cc-thumb { position: relative; display: block; border: 2px solid var(--cc-ink); background: var(--cc-ink); aspect-ratio: 16 / 9; overflow: hidden; }
+    .cc-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    .cc-thumb .cc-play { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(20,20,20,0.82); border: 2px solid var(--cc-paper); }
+    .cc-thumb .cc-play::after { content: ""; position: absolute; left: 25px; top: 19px; border-left: 20px solid var(--cc-paper); border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+    .cc-video-title { font-family: var(--cc-serif); font-weight: 600; font-size: 24px; line-height: 1.25; display: block; color: var(--cc-ink); }
+    .cc-wl-list { list-style: none; }
+    .cc-wl-item { padding: 13px 0; border-bottom: 1px solid var(--cc-rule); }
+    .cc-wl-item:first-child { padding-top: 0; }
+    .cc-fmt { font-family: var(--cc-mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cc-muted); }
 
-    /* ── Email signup block ─────────────────────────────────────── */
-    .cc-signup-block {
-      max-width: 540px; margin: 0 auto; text-align: center;
-      padding: 2.25rem 2rem; background: #f3f1ed;
-      border: 1px solid #e0ddd8; border-radius: 6px;
-    }
-    .cc-signup-heading {
-      font-family: 'Lora', Georgia, serif; font-size: 22px; font-weight: 600;
-      color: #1a1a1a; margin-bottom: 0.5rem;
-    }
-    .cc-signup-sub {
-      font-size: 14px; color: #666; margin-bottom: 1.25rem; line-height: 1.5;
-    }
-    .cc-signup-row {
-      display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;
-    }
+    /* Get the Daily Digest (dark module) */
+    .cc-signup-block { background: var(--cc-ink); color: var(--cc-paper); padding: 30px 30px 26px; align-self: start; }
+    .cc-signup-heading { font-family: var(--cc-serif); font-weight: 600; font-size: 26px; line-height: 1.2; }
+    .cc-signup-sub { font-size: 15.5px; color: #e9dfc6; margin-top: 8px; }
+    .cc-signup-row { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
     .cc-signup-input {
-      flex: 1 1 220px; min-width: 180px; max-width: 320px;
-      padding: 9px 13px; font-size: 14px; font-family: 'Source Sans 3', sans-serif;
-      border: 1px solid #c8c4be; border-radius: 4px; background: #fff;
-      color: #1a1a1a; outline: none;
+      flex: 1 1 200px; min-width: 0; font: inherit; font-size: 16px; padding: 10px 12px;
+      border: 1px solid var(--cc-paper); background: var(--cc-paper); color: var(--cc-ink); border-radius: 2px;
     }
-    .cc-signup-input:focus { border-color: #2C4A2E; box-shadow: 0 0 0 2px rgba(44,74,46,0.12); }
     .cc-signup-submit {
-      padding: 9px 22px; background: #2C4A2E; color: #fff; border: none;
-      border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer;
-      font-family: 'Source Sans 3', sans-serif; white-space: nowrap;
-      transition: background 0.15s;
+      font: inherit; font-weight: 700; font-size: 15px; padding: 10px 18px; border: 1px solid var(--cc-paper);
+      background: transparent; color: var(--cc-paper); border-radius: 2px; cursor: pointer;
     }
-    .cc-signup-submit:hover { background: #3a5f3c; }
-    .cc-signup-success {
-      font-size: 14px; color: #2C4A2E; font-weight: 600; padding: 0.5rem 0;
-    }
-    .cc-signup-privacy { font-size: 12px; color: #6b6b6b; margin-top: 0.75rem; }
+    .cc-signup-submit:hover { background: var(--cc-paper); color: var(--cc-ink); }
+    .cc-signup-success { font-size: 15px; font-weight: 600; padding: 0.75rem 0 0; }
+    .cc-signup-error { color: #ffb4a8; margin-top: 8px; font-size: 0.95rem; }
+    .cc-signup-privacy { font-size: 13px; color: #c9bea6; margin-top: 12px; }
+    .cc-signup-privacy a { text-decoration: underline; }
 
-    /* ── Footer ──────────────────────────────────────────────────── */
-    .cc-footer {
-      border-top: 2.5px solid #1a1a1a; margin-top: 2.5rem; padding-top: 1rem;
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 12px; color: #6b6b6b; flex-wrap: wrap; gap: 8px;
+
+    /* Footer */
+    .cc-footer { border-top: 2px solid var(--cc-ink); padding: 24px 0 8px; text-align: center; font-size: 14px; color: var(--cc-muted); }
+    .cc-footer-name { font-family: var(--cc-serif); font-weight: 600; font-size: 18px; color: var(--cc-ink); }
+    .cc-footer-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 24px; margin: 10px 0 4px; font-weight: 600; color: var(--cc-ink); }
+    .cc-footer-topics { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 18px; margin: 0 0 10px; color: var(--cc-ink); }
+    .cc-footer-topics a:hover, .cc-footer-nav a:hover { color: var(--cc-green); }
+
+    /* Tablet */
+    @media (max-width: 900px) {
+      .cc-front { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+      .cc-wl-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+      .cc-signup-top { grid-template-columns: minmax(0, 1fr); }
     }
-    .cc-footer-name { font-family: 'Lora', Georgia, serif; font-weight: 600; font-size: 15px; color: #1a1a1a; }
-    .cc-footer-nav { display: flex; gap: 12px; }
-    .cc-footer-nav a { font-size: 12px; color: #6b6b6b; text-decoration: none; font-weight: 600; }
-    .cc-footer-nav a:hover { color: #2C4A2E; }
+    /* Phone */
+    @media (max-width: 700px) {
+      body { font-size: 16px; }
+      .cc-root { padding: 0 18px 2rem; }
+      .cc-front { padding: 30px 0 32px; }
+      .cc-lead-preview { font-size: 18px; }
+      .cc-subleads { grid-template-columns: minmax(0, 1fr); gap: 18px; margin-top: 28px; }
+      .cc-pulse { padding: 22px 20px 20px; }
+      .cc-nav { gap: 26px; }
+      .cc-dateline { flex-direction: column; gap: 2px; }
+      .cc-signup-block { padding: 24px 20px 22px; }
+      .cc-debate-grid { grid-template-columns: minmax(0, 1fr); }
+
+      .cc-signup-top { padding: 20px 18px 18px; margin-top: 24px; }
+      .cc-signup-top-heading { font-size: 21px; }
+      .cc-signup-top-sub { font-size: 16px; }
+      .cc-signup-top .cc-signup-row { flex-wrap: nowrap; }
+      .cc-signup-top .cc-signup-submit { padding: 10px 14px; }
+
+      /* One column; Watch and Listen moves up to follow Church & Theology */
+      .cc-sections { grid-template-columns: minmax(0, 1fr); row-gap: 44px; padding: 40px 0; }
+      .cc-sec-church { order: 1; }
+      .cc-wl { order: 2; padding: 0; border: none; }
+      .cc-sec-commentary { order: 3; }
+      .cc-sec-news { order: 4; }
+      .cc-debate { order: 5; }
+      .cc-wyt { order: 6; }
+      .cc-research { order: 7; }
+      #cc-email-box { order: 8; }
+    }
+
+    /* DIGEST-ONLY:START (everything above is the homepage's) */
+    .cc-digest-intro { padding: 2px 0 20px; border-bottom: 1px solid var(--cc-rule); }
+    .cc-digest-what { font-family: var(--cc-serif); font-size: 19px; line-height: 1.5; color: #2b2925; max-width: 44em; }
+    .cc-digest-what strong { font-weight: 600; color: var(--cc-ink); }
+    .cc-digest-links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 8px; font-size: 14.5px; font-weight: 600; }
+    .cc-digest-links a { color: var(--cc-green); display: inline-block; padding: 3px 0; }
+
+    /* In the conversation today: three topic guides the day's writing touches */
+    .cc-featured { border-top: 1px solid var(--cc-rule); padding: 48px 0 0; }
+    .cc-featured-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    .cc-featured-card { border-top: 3px solid var(--cc-green); padding-top: 12px; }
+    .cc-featured-card:nth-child(2) { border-top-color: var(--cc-brown); }
+    .cc-featured-card:nth-child(3) { border-top-color: var(--cc-blue); }
+    .cc-featured-cat { font-family: var(--cc-mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cc-muted); }
+    .cc-featured-name { font-family: var(--cc-serif); font-weight: 600; font-size: 21px; line-height: 1.25; margin-top: 4px; }
+    .cc-featured-name a { color: var(--cc-ink); }
+    .cc-featured-name a:hover { color: var(--cc-green); }
+    .cc-featured-hook { font-size: 15px; line-height: 1.5; color: #3d3a34; margin: 6px 0 12px; }
+    .cc-featured-article { padding: 10px 0; border-top: 1px solid var(--cc-rule); }
+    .cc-featured-article .cc-hl { font-size: 16.5px; }
+    .cc-featured-article .cc-src { margin-top: 4px; }
+    .cc-featured-card .cc-more { margin-top: 8px; }
+
+    /* Yesterday's top reads */
+    .cc-yesterday { padding: 48px 0 0; }
+    .cc-yesterday ol { columns: 2; column-gap: 64px; }
+    .cc-yesterday li { break-inside: avoid; }
+    .cc-yesterday li:first-child { padding-top: 13px; }
+
+    @media (max-width: 900px) {
+      .cc-featured-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+    }
+    @media (max-width: 700px) {
+      .cc-digest-what { font-size: 17.5px; }
+      .cc-featured, .cc-yesterday { padding-top: 40px; }
+      .cc-yesterday ol { columns: 1; }
+    }
+    /* DIGEST-ONLY:END */
   /* CC-A11Y:START */.cc-nav{padding-top:0;padding-bottom:0;}.cc-nav a,.cc-nav-dropdown-toggle{display:inline-flex;align-items:center;min-height:44px;}.cc-nav a.active,.cc-nav a[aria-current="page"],.cc-nav a.cc-nav-topics[aria-current="page"]{border-bottom:0;padding-bottom:0;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;}.cc-nav-dropdown-menu a{display:block;min-height:0;padding-top:10px;padding-bottom:10px;}.cc-breadcrumb a,.cc-footer a,.cc-footer-nav a,.cc-section-meta a,.cc-back,.cc-back-link,.cc-hub-jump a{display:inline-block;padding-top:3px;padding-bottom:3px;}.cc-hub-topic a{display:inline-block;padding:2px 0;}/* CC-A11Y:END */
-</style>
+  </style>
 <!-- CC-SITE-SKIN:START --><link rel="stylesheet" href="/assets/site.css?v=5849852385" /><!-- CC-SITE-SKIN:END -->
 </head>
-<body>
+<body class="cc-digest">
 <div class="cc-root">
 
   <!-- Header -->
   <header class="cc-header">
     <div class="cc-top-bar">
-      <span>December 18, 2026</span>
       <a class="cc-subscribe-btn" href="#cc-email-box" onclick="document.getElementById('cc-email-box').scrollIntoView({behavior:'smooth'}); return false;">Get the Daily Digest</a>
     </div>
     <div class="cc-masthead">
@@ -384,425 +361,342 @@
       <a href="/voices/">Voices</a>
       <a href="/about/">About</a>
     </nav>
+    <div class="cc-dateline">
+      <span>Friday, December 18, 2026</span>
+      <span class="cc-strip-updated">Updated 5:07 AM ET</span>
+    </div>
   </header>
-<main>
-
-
-  <!-- Welcome -->
-  <section class="cc-welcome">
-    <h2 class="cc-welcome-hed">The conversations shaping evangelical Christianity.</h2>
-    <p class="cc-welcome-sub">Because every curious Christian deserves clarity on the questions that matter most.</p>
+<main><!-- WHAT THIS PAGE IS -->
+  <section class="cc-digest-intro" aria-label="About the Daily Digest">
+    <p class="cc-digest-what"><strong>The Daily Digest</strong> is today&rsquo;s edition of Christian Curator: the lead story, the Daily Pulse and the day&rsquo;s headlines.</p>
+    <p class="cc-digest-links">
+      <a href="/archive/2026-12-18/" data-pos="digest-edition">Today&rsquo;s full edition, December 18, 2026</a>
+      <a href="/archive/" data-pos="digest-archive">Past editions</a>
+      <a href="/" data-pos="digest-home">Front page</a>
+    </p>
   </section>
-
+  <!-- LEAD + DAILY PULSE -->
   
-  <!-- In the conversation today -->
-  <section class="cc-featured">
-    <div class="cc-featured-header">
-      <div class="cc-featured-label">In the conversation today</div>
-      <div class="cc-featured-date">December 18, 2026</div>
-    </div>
-    <div class="cc-featured-grid">
+  <section class="cc-front" aria-label="Lead story and the Daily Pulse">
+    <div>
       
-      <article class="cc-featured-card">
-        <div class="cc-featured-cat">Culture & Society</div>
-        <div class="cc-featured-name">The Future of Evangelicalism</div>
-        <p class="cc-featured-hook">The state of the evangelical movement: its divisions, decline, identity, and what comes next.</p>
+      
+      <article class="cc-lead" id="a383e3f1d">
+        <span class="cc-tape">The Lead</span>
+        <a href="https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/" class="cc-lead-title" target="_blank" rel="noopener" data-pos="lead" data-src="Christianity Today">The Gospel Extends Beyond Conversions and Culture Wars</a>
         
-        <div class="cc-featured-articles-label">What&rsquo;s being written about this</div>
-        
-        <div class="cc-featured-article">
-          <a class="cc-featured-article-title"
-             href="https://roysreport.com/bill-gothard-disgraced-ministry-leader-dies-at-92/" target="_blank"
-             onclick="gtag('event','article_click',{'article_title':'Bill Gothard, disgraced ministry leader and subject of ‘Shiny Happy People,’ dies at 92','article_source':'The Roys Report','article_url':'https://roysreport.com/bill-gothard-disgraced-ministry-leader-dies-at-92/','link_url':'https://roysreport.com/bill-gothard-disgraced-ministry-leader-dies-at-92/'});">
-            Bill Gothard, disgraced ministry leader and subject of ‘Shiny Happy People,’ dies at 92
-          </a>
-          <span class="cc-featured-article-source"><a href="/voices/kathryn-post/" class="cc-author-link"><strong>Kathryn Post</strong></a> &middot;The Roys Report &middot; <span class="cc-pub-date">Dec 16</span></span>
-        </div>
-        
-        <div class="cc-featured-article">
-          <a class="cc-featured-article-title"
-             href="https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches" target="_blank"
-             onclick="gtag('event','article_click',{'article_title':'When America Stopped Building Churches','article_source':'Ryan Burge','article_url':'https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches','link_url':'https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches'});">
-            When America Stopped Building Churches
-          </a>
-          <span class="cc-featured-article-source"><a href="/voices/ryan-burge/" class="cc-author-link"><strong>Ryan Burge</strong></a> &middot; <span class="cc-pub-date">Dec 17</span></span>
-        </div>
+        <p class="cc-lead-preview">During my junior year of high school, I remember turning on the local news and seeing a story that is burned into my memory. Bay Area Fellowship, now rebranded as Church Unlimited, was giving away a car at their Easter …</p>
+        <div class="cc-src"><a href="/voices/kenny-klinglesmith/" class="cc-author-link"><strong>Kenny Klinglesmith</strong></a>, Christianity Today</div>
         
         
-        <a class="cc-featured-cta" href="/topics/evangelicalism/">Explore this topic &rarr;</a>
+        <a href="/topics/evangelicalism/" class="cc-topic-link">More on The Future of Evangelicalism &rarr;</a>
       </article>
       
-      <article class="cc-featured-card">
-        <div class="cc-featured-cat">Culture & Society</div>
-        <div class="cc-featured-name">Technology & Discipleship</div>
-        <p class="cc-featured-hook">How AI and digital tools are reshaping discipleship, ministry, and evangelical thinking about what it means to be human.</p>
+      <div class="cc-subleads">
         
-        <div class="cc-featured-articles-label">What&rsquo;s being written about this</div>
+        <article class="cc-sublead" id="a7100a969">
+          <a href="https://www.thegospelcoalition.org/article/baptist-boarding-school-jensen-huang-gospel/" class="cc-sublead-title" target="_blank" rel="noopener" data-pos="sublead" data-src="The Gospel Coalition">Baptist Boarding School's Coach Left an Eternal Legacy</a>
+          <div class="cc-src"><a href="/voices/kenny-klinglesmith/" class="cc-author-link"><strong>Kenny Klinglesmith</strong></a>, The Gospel Coalition</div>
+          
+        </article>
         
-        <div class="cc-featured-article">
-          <a class="cc-featured-article-title"
-             href="https://religionnews.com/2026/12/17/with-ai-shift-looming-religious-groups-scramble-to-influence-big-tech/" target="_blank"
-             onclick="gtag('event','article_click',{'article_title':'Behind closed doors, religious groups race to shape AI’s morality and ethics','article_source':'Religion News Service','article_url':'https://religionnews.com/2026/12/17/with-ai-shift-looming-religious-groups-scramble-to-influence-big-tech/','link_url':'https://religionnews.com/2026/12/17/with-ai-shift-looming-religious-groups-scramble-to-influence-big-tech/'});">
-            Behind closed doors, religious groups race to shape AI’s morality and ethics
-          </a>
-          <span class="cc-featured-article-source"><span class="cc-author-link"><strong>Jack Jenkins</strong></span> &middot;Religion News Service &middot; <span class="cc-pub-date">Dec 17</span></span>
-        </div>
+        <article class="cc-sublead" id="ac231a0f2">
+          <a href="https://michaelfbird.substack.com/p/nt-wright-on-micro-churches" class="cc-sublead-title" target="_blank" rel="noopener" data-pos="sublead" data-src="Michael Bird">N.T. Wright on Jesus, Micro Churches, and Anglicanism</a>
+          <div class="cc-src"><a href="/voices/michael-f-bird/" class="cc-author-link"><strong>Michael F. Bird</strong></a>, Michael Bird</div>
+          
+        </article>
         
-        <div class="cc-featured-article">
-          <a class="cc-featured-article-title"
-             href="https://careynieuwhof.com/episode-850/" target="_blank"
-             onclick="gtag('event','article_click',{'article_title':'Episode 850: AI and the End Times: Will Artificial Intelligence Lead the Church Astray? Your Toughest Questions on AI and the Church','article_source':'Carey Nieuwhof','article_url':'https://careynieuwhof.com/episode-850/','link_url':'https://careynieuwhof.com/episode-850/'});">
-            Episode 850: AI and the End Times: Will Artificial Intelligence Lead the Church Astray? Your Toughest Questions on AI and the Church
-          </a>
-          <span class="cc-featured-article-source"><a href="/voices/carey-nieuwhof/" class="cc-author-link"><strong>Carey Nieuwhof</strong></a> &middot; <span class="cc-pub-date">Dec 17</span></span>
-        </div>
+        <article class="cc-sublead" id="a907e44c6">
+          <a href="https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches" class="cc-sublead-title" target="_blank" rel="noopener" data-pos="sublead" data-src="Ryan Burge">When America Stopped Building Churches</a>
+          <div class="cc-src"><a href="/voices/ryan-burge/" class="cc-author-link"><strong>Ryan Burge</strong></a></div>
+          
+        </article>
         
-        
-        <a class="cc-featured-cta" href="/topics/technology-and-discipleship/">Explore this topic &rarr;</a>
-      </article>
+      </div>
       
-      <article class="cc-featured-card">
-        <div class="cc-featured-cat">Culture & Society</div>
-        <div class="cc-featured-name">Artificial Intelligence</div>
-        <p class="cc-featured-hook">How evangelicals think about AI: the image of God, sermons, chatbots, work, and what churches have said.</p>
-        
-        <div class="cc-featured-articles-label">What&rsquo;s being written about this</div>
-        
-        <div class="cc-featured-article">
-          <a class="cc-featured-article-title"
-             href="https://careynieuwhof.com/episode-850/" target="_blank"
-             onclick="gtag('event','article_click',{'article_title':'Episode 850: AI and the End Times: Will Artificial Intelligence Lead the Church Astray? Your Toughest Questions on AI and the Church','article_source':'Carey Nieuwhof','article_url':'https://careynieuwhof.com/episode-850/','link_url':'https://careynieuwhof.com/episode-850/'});">
-            Episode 850: AI and the End Times: Will Artificial Intelligence Lead the Church Astray? Your Toughest Questions on AI and the Church
-          </a>
-          <span class="cc-featured-article-source"><a href="/voices/carey-nieuwhof/" class="cc-author-link"><strong>Carey Nieuwhof</strong></a> &middot; <span class="cc-pub-date">Dec 17</span></span>
-        </div>
-        
-        <div class="cc-featured-article">
-          <a class="cc-featured-article-title"
-             href="https://danielkwilliams.substack.com/p/ai-cant-replace-a-good-historian" target="_blank"
-             onclick="gtag('event','article_click',{'article_title':'AI Can’t Replace a Good Historian','article_source':'Daniel K. Williams','article_url':'https://danielkwilliams.substack.com/p/ai-cant-replace-a-good-historian','link_url':'https://danielkwilliams.substack.com/p/ai-cant-replace-a-good-historian'});">
-            AI Can’t Replace a Good Historian
-          </a>
-          <span class="cc-featured-article-source"><a href="/voices/daniel-k-williams/" class="cc-author-link"><strong>Daniel K. Williams</strong></a> &middot; <span class="cc-pub-date">Dec 15</span></span>
-        </div>
-        
-        
-        <a class="cc-featured-cta" href="/topics/artificial-intelligence/">Explore this topic &rarr;</a>
-      </article>
       
     </div>
+    
+    <aside class="cc-pulse" aria-label="The Daily Pulse">
+      <span class="cc-tape alt">The Daily Pulse</span>
+      <h2 class="cc-pulse-title">Is the gospel bigger than conversions and culture wars</h2>
+      <div class="cc-pulse-body">
+        <p>Evangelical writers are pressing this week on what the gospel is actually for, and whether the church has shrunk it. <a href="https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/" target="_blank" rel="noopener">Kenny Klinglesmith at Christianity Today</a> argues that evangelicals have collapsed the good news into two narrow channels: getting people saved and winning cultural arguments. Both matter, he says, but neither exhausts what Jesus announced. The Gospel Coalition runs a companion piece on a basketball coach at Oneida Baptist Institute whose <a href="https://www.thegospelcoalition.org/article/baptist-boarding-school-jensen-huang-gospel/" target="_blank" rel="noopener">decades of quiet faithfulness</a> shaped students more durably than any revival campaign, which reads as a kind of answer to Klinglesmith: the gospel that extends beyond conversions looks less like a program and more like a person staying.</p>
+        
+      </div>
+      <a class="cc-more" href="/archive/2026-12-18/#daily-pulse">Read the full Pulse</a>
+    </aside>
+    
   </section>
   
 
-  
-  <!-- Today's curated headlines -->
-  <section class="cc-headlines">
-    <div class="cc-headlines-header">
-      <div class="cc-headlines-label">Today&rsquo;s curated headlines</div>
-      <div class="cc-headlines-date">December 18, 2026</div>
+  <!-- SIGNUP BAND (every screen size; same Worker and reCAPTCHA as the main form below) -->
+  <section class="cc-signup-top" id="cc-email-box-top" aria-labelledby="s-signup-top">
+    <div class="cc-signup-top-copy">
+      <h2 id="s-signup-top" class="cc-signup-top-heading">Get the Daily Digest</h2>
+      <p class="cc-signup-top-sub">This edition arrives by email each morning: the lead stories, the Daily Pulse and the day&rsquo;s headlines. Free.</p>
     </div>
-
-    
-    
-    <article class="cc-headline-lead">
-      <a href="https://roysreport.com/bill-gothard-disgraced-ministry-leader-dies-at-92/" class="cc-headline-lead-title" target="_blank" rel="noopener"
-         onclick="gtag('event','article_click',{'article_title':'Bill Gothard, disgraced ministry leader and subject of ‘Shiny Happy People,’ dies at 92','article_source':'The Roys Report','article_url':'https://roysreport.com/bill-gothard-disgraced-ministry-leader-dies-at-92/','link_url':'https://roysreport.com/bill-gothard-disgraced-ministry-leader-dies-at-92/'});">
-        Bill Gothard, disgraced ministry leader and subject of ‘Shiny Happy People,’ dies at 92
-      </a>
-      <div class="cc-headline-lead-meta"><a href="/voices/kathryn-post/" class="cc-author-link cc-headline-lead-author"><strong>Kathryn Post</strong></a> &middot; <span>The Roys Report</span></div>
-    </article>
-
-    
-    <div class="cc-headline-list">
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">2</div>
-        <div class="cc-headline-content">
-          <a href="https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'When America Stopped Building Churches','article_source':'Ryan Burge','article_url':'https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches','link_url':'https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches'});">
-            When America Stopped Building Churches
-          </a>
-          <div class="cc-headline-meta"><a href="/voices/ryan-burge/" class="cc-author-link cc-headline-author"><strong>Ryan Burge</strong></a></div>
+    <div class="cc-signup-top-form">
+      <form id="cc-signup-form-top" class="cc-signup-form" action="#cc-email-box" method="post" novalidate data-source="digest">
+        <div class="cc-signup-row">
+          <input type="email" name="email" id="cc-signup-email-top" class="cc-signup-input"
+                 placeholder="Your email address" aria-label="Your email address" required autocomplete="email" />
+          <button type="submit" class="cc-signup-submit">Subscribe</button>
         </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">3</div>
-        <div class="cc-headline-content">
-          <a href="https://religionnews.com/2026/12/17/former-missionary-who-sexually-abused-boys-in-haiti-sentenced-to-33-years-in-prison/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Former missionary who sexually abused boys in Haiti sentenced to 33 years in prison','article_source':'Religion News Service','article_url':'https://religionnews.com/2026/12/17/former-missionary-who-sexually-abused-boys-in-haiti-sentenced-to-33-years-in-prison/','link_url':'https://religionnews.com/2026/12/17/former-missionary-who-sexually-abused-boys-in-haiti-sentenced-to-33-years-in-prison/'});">
-            Former missionary who sexually abused boys in Haiti sentenced to 33 years in prison
-          </a>
-          <div class="cc-headline-meta"><span class="cc-author-link cc-headline-author"><strong>Peter Smith</strong></span> &middot; <span>Religion News Service</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">4</div>
-        <div class="cc-headline-content">
-          <a href="https://www.christianpost.com/news/christian-acquitted-of-blasphemy-after-4-years-in-pakistan-prison.html" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Pakistani Christian acquitted of blasphemy after 4 years in prison facing death penalty','article_source':'The Christian Post','article_url':'https://www.christianpost.com/news/christian-acquitted-of-blasphemy-after-4-years-in-pakistan-prison.html','link_url':'https://www.christianpost.com/news/christian-acquitted-of-blasphemy-after-4-years-in-pakistan-prison.html'});">
-            Pakistani Christian acquitted of blasphemy after 4 years in prison facing death penalty
-          </a>
-          <div class="cc-headline-meta"><span class="cc-author-link cc-headline-author"><strong>Christian Daily International/Morning Star News</strong></span> &middot; <span>The Christian Post</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">5</div>
-        <div class="cc-headline-content">
-          <a href="https://religionnews.com/2026/12/17/with-ai-shift-looming-religious-groups-scramble-to-influence-big-tech/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Behind closed doors, religious groups race to shape AI’s morality and ethics','article_source':'Religion News Service','article_url':'https://religionnews.com/2026/12/17/with-ai-shift-looming-religious-groups-scramble-to-influence-big-tech/','link_url':'https://religionnews.com/2026/12/17/with-ai-shift-looming-religious-groups-scramble-to-influence-big-tech/'});">
-            Behind closed doors, religious groups race to shape AI’s morality and ethics
-          </a>
-          <div class="cc-headline-meta"><span class="cc-author-link cc-headline-author"><strong>Jack Jenkins</strong></span> &middot; <span>Religion News Service</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">6</div>
-        <div class="cc-headline-content">
-          <a href="https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'The Gospel Is Bigger Than Conversions and Culture Wars','article_source':'Christianity Today','article_url':'https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/','link_url':'https://www.christianitytoday.com/2026/12/the-gospel-bigger-than-conversions-culture-wars/'});">
-            The Gospel Is Bigger Than Conversions and Culture Wars
-          </a>
-          <div class="cc-headline-meta"><a href="/voices/kenny-klinglesmith/" class="cc-author-link cc-headline-author"><strong>Kenny Klinglesmith</strong></a> &middot; <span>Christianity Today</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">7</div>
-        <div class="cc-headline-content">
-          <a href="https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Gallup: America’s Mental Health Never Bounced Back From COVID, and Young Adults Are Among the Hardest Hit','article_source':'Relevant Magazine','article_url':'https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/','link_url':'https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/'});">
-            Gallup: America’s Mental Health Never Bounced Back From COVID, and Young Adults Are Among the Hardest Hit
-          </a>
-          <div class="cc-headline-meta"><span class="cc-author-link cc-headline-author"><strong>RELEVANT Staff</strong></span> &middot; <span>Relevant Magazine</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">8</div>
-        <div class="cc-headline-content">
-          <a href="https://mereorthodoxy.com/feminization-hysteria-is-nothing-new/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Feminization Hysteria is Nothing New','article_source':'Mere Orthodoxy','article_url':'https://mereorthodoxy.com/feminization-hysteria-is-nothing-new/','link_url':'https://mereorthodoxy.com/feminization-hysteria-is-nothing-new/'});">
-            Feminization Hysteria is Nothing New
-          </a>
-          <div class="cc-headline-meta"><span>Mere Orthodoxy</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">9</div>
-        <div class="cc-headline-content">
-          <a href="https://careynieuwhof.com/episode-850/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Episode 850: AI and the End Times: Will Artificial Intelligence Lead the Church Astray? Your Toughest Questions on AI and the Church','article_source':'Carey Nieuwhof','article_url':'https://careynieuwhof.com/episode-850/','link_url':'https://careynieuwhof.com/episode-850/'});">
-            Episode 850: AI and the End Times: Will Artificial Intelligence Lead the Church Astray? Your Toughest Questions on AI and the Church
-          </a>
-          <div class="cc-headline-meta"><a href="/voices/carey-nieuwhof/" class="cc-author-link cc-headline-author"><strong>Carey Nieuwhof</strong></a></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">10</div>
-        <div class="cc-headline-content">
-          <a href="https://michaelfbird.substack.com/p/nt-wright-on-micro-churches" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'N.T. Wright on Micro Churches','article_source':'Michael Bird','article_url':'https://michaelfbird.substack.com/p/nt-wright-on-micro-churches','link_url':'https://michaelfbird.substack.com/p/nt-wright-on-micro-churches'});">
-            N.T. Wright on Micro Churches
-          </a>
-          <div class="cc-headline-meta"><a href="/voices/michael-f-bird/" class="cc-author-link cc-headline-author"><strong>Michael F. Bird</strong></a> &middot; <span>Michael Bird</span></div>
-        </div>
-      </article>
-      
+        <input type="text" name="honeypot" value="" tabindex="-1" autocomplete="off" aria-hidden="true"
+               style="position:absolute;left:-5000px;" />
+      </form>
+      <div id="cc-signup-success-top" class="cc-signup-success" role="status" style="display:none;">
+        ✓ You're subscribed to the Daily Digest.
+      </div>
+      <div id="cc-signup-error-top" class="cc-signup-error" role="alert" style="display:none;"></div>
+      <p class="cc-signup-privacy">No spam. Unsubscribe anytime. Protected by reCAPTCHA. Google
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> &amp;
+        <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a>.</p>
     </div>
   </section>
-  
 
-  
-  <!-- World News -->
-  <section class="cc-world-news">
-    <div class="cc-world-news-header">
-      <div class="cc-world-news-label">World News &amp; Culture</div>
-      <div class="cc-world-news-sub">Stories worth watching</div>
-    </div>
-    <div class="cc-world-news-card">
-      <div class="cc-world-news-intro">From the broader world, filtered for what matters to Christians</div>
-      
-      <article class="cc-world-news-item">
-        <div class="cc-world-news-num">1</div>
-        <div class="cc-world-news-content">
-          <a href="https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession" class="cc-world-news-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'‘Demonic activity is alive and well’: the exorcists of the Caribbean','article_source':'The Guardian','article_url':'https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession','link_url':'https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession'});">
-            ‘Demonic activity is alive and well’: the exorcists of the Caribbean
-          </a>
-          <div class="cc-world-news-meta"><span class="cc-author-link cc-world-news-author"><strong>Natricia Duncan in Kingston</strong></span>, <span class="cc-author-link cc-world-news-author"><strong>Dale Elliott in Castries</strong></span> &middot; <span>The Guardian</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-world-news-item">
-        <div class="cc-world-news-num">2</div>
-        <div class="cc-world-news-content">
-          <a href="https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c?mod=rss_worldnews" class="cc-world-news-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'What Is the House of Lords and What Does It Do?','article_source':'Wall Street Journal','article_url':'https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c?mod=rss_worldnews','link_url':'https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c?mod=rss_worldnews'});">
-            What Is the House of Lords and What Does It Do?
-          </a>
-          <div class="cc-world-news-meta"><span class="cc-author-link cc-world-news-author"><strong>James Hookway</strong></span> &middot; <span>Wall Street Journal</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-world-news-item">
-        <div class="cc-world-news-num">3</div>
-        <div class="cc-world-news-content">
-          <a href="https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center" class="cc-world-news-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'One person dead and another injured in ‘targeted attack’ on Milwaukee mosque','article_source':'The Guardian','article_url':'https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center','link_url':'https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center'});">
-            One person dead and another injured in ‘targeted attack’ on Milwaukee mosque
-          </a>
-          <div class="cc-world-news-meta"><span class="cc-author-link cc-world-news-author"><strong>Maya Yang</strong></span>, <span class="cc-author-link cc-world-news-author"><strong>agencies</strong></span> &middot; <span>The Guardian</span></div>
-        </div>
-      </article>
-      
-    </div>
-  </section>
-  
+  <div class="cc-sections">
 
-  
-  <!-- Yesterday's top articles -->
-  <section class="cc-yesterday">
-    <div class="cc-yesterday-header">
-      <div class="cc-yesterday-label">Yesterday&rsquo;s top reads</div>
-      <div class="cc-yesterday-date">In case you missed it</div>
-    </div>
+    <!-- HEADLINE BOARD: five per section on the page (BOARD_PER_COLUMN are selected) -->
+    
+    <section class="cc-sec cc-sec-church" aria-labelledby="s-church">
+      <h2 id="s-church" class="cc-tape">Church &amp; Theology</h2>
+      <ul>
+        
+        <li class="cc-board-item" id="a451d089a">
+          <a href="https://mereorthodoxy.com/feminization-hysteria-is-nothing-new/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_church" data-src="Mere Orthodoxy">Fears About Feminization Have Long Haunted the Church</a>
+          <div class="cc-src"><strong>Mere Orthodoxy</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="a67a7c2cf">
+          <a href="https://www.9marks.org/article/what-has-changed-in-my-fifteen-years-of-sermon-prep/?utm_source=rss&utm_medium=rss&utm_campaign=what-has-changed-in-my-fifteen-years-of-sermon-prep" class="cc-hl" target="_blank" rel="noopener" data-pos="board_church" data-src="9Marks">What Has Changed in Fifteen Years of Sermon Prep</a>
+          <div class="cc-src"><strong>9Marks</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="a52e4bb96">
+          <a href="https://emilypfreeman.substack.com/p/choose-your-inner-life-anchor" class="cc-hl" target="_blank" rel="noopener" data-pos="board_church" data-src="Emily P. Freeman">A Soul Minimalist Guide for the End of the Year</a>
+          <div class="cc-src"><strong>Emily P. Freeman</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="a136d2a42">
+          <a href="https://www.thegospelcoalition.org/podcasts/tgc-podcast/jesus-son-god-mary/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_church" data-src="The Gospel Coalition">Jesus the Son of God, the Son of Mary</a>
+          <div class="cc-src"><strong>The Gospel Coalition</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="a1b765303">
+          <a href="https://feeds.ligonier.org/~/938275703/0/ligonierministriesblog" class="cc-hl" target="_blank" rel="noopener" data-pos="board_church" data-src="Ligonier Ministries">Who Was Mary?</a>
+          <div class="cc-src"><strong>Ligonier Ministries</strong></div>
+          
+        </li>
+        
+      </ul>
+      <a class="cc-more" href="/archive/2026-12-18/#church-theology">More Church &amp; Theology</a>
+    </section>
+    
+    <section class="cc-sec cc-sec-commentary" aria-labelledby="s-commentary">
+      <h2 id="s-commentary" class="cc-tape alt">Commentary &amp; Debate</h2>
+      <ul>
+        
+        <li class="cc-board-item" id="a51abb7f6">
+          <a href="https://www.christianitytoday.com/2026/12/bethlehem-christmas-nativity-encounter-jerusalem/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_commentary" data-src="Christianity Today">Nativity Exhibit in Bethlehem Draws Muslims, Christians</a>
+          <div class="cc-src"><strong>Christianity Today</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="a57e31d7d">
+          <a href="https://firstthings.com/john-wilsons-year-of-reading-2026/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_commentary" data-src="First Things">John Wilson's Ten Books for 2026</a>
+          <div class="cc-src"><strong>First Things</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="abe2bccea">
+          <a href="https://relevantmagazine.com/current/oped19/gen-z-is-still-lonely-even-when-you-account-for-social-media/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_commentary" data-src="Relevant Magazine">Gen Z's Loneliness Persists Beyond Social Media Use</a>
+          <div class="cc-src"><strong>Relevant Magazine</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="aa8306d28">
+          <a href="https://jemartisby.substack.com/p/who-wins-when-black-and-asian-americans" class="cc-hl" target="_blank" rel="noopener" data-pos="board_commentary" data-src="Jemar Tisby">Who Wins When Black and Asian Americans Turn Against Each Other?</a>
+          <div class="cc-src"><strong>Jemar Tisby</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="ab3636211">
+          <a href="https://firstthings.com/at-war-with-normal/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_commentary" data-src="First Things">deBoer Critiques America's Mental Health Culture</a>
+          <div class="cc-src"><strong>First Things</strong></div>
+          
+        </li>
+        
+      </ul>
+      <a class="cc-more" href="/archive/2026-12-18/#commentary-debate">More Commentary &amp; Debate</a>
+    </section>
+    
+    <section class="cc-sec cc-sec-news" aria-labelledby="s-news">
+      <h2 id="s-news" class="cc-tape">News</h2>
+      <ul>
+        
+        <li class="cc-board-item" id="a4f4424ea">
+          <a href="https://roysreport.com/bill-gothard-disgraced-ministry-leader-dies-at-92/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_news" data-src="The Roys Report">Bill Gothard, Institute Founder, Dies at 92</a>
+          <div class="cc-src"><strong>The Roys Report</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="aa7297d8b">
+          <a href="https://www.christianpost.com/news/christian-acquitted-of-blasphemy-after-4-years-in-pakistan-prison.html" class="cc-hl" target="_blank" rel="noopener" data-pos="board_news" data-src="The Christian Post">Pakistani Christian Acquitted After Four Years on Blasphemy Charge</a>
+          <div class="cc-src"><strong>The Christian Post</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="ad6e18edd">
+          <a href="https://religionnews.com/2026/12/17/with-ai-shift-looming-religious-groups-scramble-to-influence-big-tech/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_news" data-src="Religion News Service">Religious Groups Shape AI Ethics Behind Closed Doors</a>
+          <div class="cc-src"><strong>Religion News Service</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="a21ac7909">
+          <a href="https://www.christianpost.com/news/anglican-priest-among-6-christian-leaders-killed-in-nigeria.html" class="cc-hl" target="_blank" rel="noopener" data-pos="board_news" data-src="The Christian Post">Anglican Priest Among Six Christians Killed in Nigeria</a>
+          <div class="cc-src"><strong>The Christian Post</strong></div>
+          
+        </li>
+        
+        <li class="cc-board-item" id="a648085bb">
+          <a href="https://relevantmagazine.com/current/world/thousands-of-young-kenyans-are-turning-a-downtown-street-into-a-weekly-worship-party/" class="cc-hl" target="_blank" rel="noopener" data-pos="board_news" data-src="Relevant Magazine">Young Kenyans Gather Weekly for Open-Air Gospel Worship</a>
+          <div class="cc-src"><strong>Relevant Magazine</strong></div>
+          
+        </li>
+        
+      </ul>
+      <a class="cc-more" href="/archive/2026-12-18/#news">More News</a>
+    </section>
+    
 
+    <!-- WORTH YOUR TIME (depth lane) -->
+    
+    <section class="cc-sec cc-wyt" aria-labelledby="s-wyt">
+      <h2 id="s-wyt" class="cc-tape alt">Worth Your Time</h2>
+      <p class="cc-sec-meta">Slower reads for formation</p>
+      <ol>
+        
+        <li class="cc-wyt-item" id="ade89ecb0">
+          <a href="https://setapart.net/2026/12/15/restore-to-me-the-joy-of-my-salvation-2/" class="cc-hl" target="_blank" rel="noopener" data-pos="worth_your_time" data-src="Set Apart">Restore to Me the Joy of My Salvation</a>
+          <div class="cc-src"><strong>Set Apart</strong></div>
+          
+          <p class="cc-note">Several years ago, my husband and I sat in a meeting to discuss the options, challenges, and ripple effects of our child’s neurodivergence and subsequent menta…</p>
+        </li>
+        
+        <li class="cc-wyt-item" id="a90b54be6">
+          <a href="https://www.thegospelcoalition.org/reviews/everyday-discipleship/" class="cc-hl" target="_blank" rel="noopener" data-pos="worth_your_time" data-src="The Gospel Coalition">Everyday Discipleship: Why Jesus Cares About All of Life</a>
+          <div class="cc-src"><a href="/voices/matt-ecton/" class="cc-author-link"><strong>Matt Ecton</strong></a>, The Gospel Coalition</div>
+          
+          <p class="cc-note">‘Everyday Discipleship‘ encourages ordinary Christians to live all of life for Christ, because Jesus cares about far more than Sunday mornings.</p>
+        </li>
+        
+        <li class="cc-wyt-item" id="ae11a37c7">
+          <a href="https://mereorthodoxy.com/scrooge/" class="cc-hl" target="_blank" rel="noopener" data-pos="worth_your_time" data-src="Mere Orthodoxy">Grace Wounds the Sinner Into Salvation</a>
+          <div class="cc-src"><strong>Mere Orthodoxy</strong></div>
+          
+          <p class="cc-note">Scrooge had to be wounded by the grace of God, had to see how wicked and wretched he really was. And so does any sinner who longs for salvation.</p>
+        </li>
+        
+        <li class="cc-wyt-item" id="adfca5220">
+          <a href="https://scotmcknight.substack.com/p/nothing-special" class="cc-hl" target="_blank" rel="noopener" data-pos="worth_your_time" data-src="Scot McKnight">Nothing Special</a>
+          <div class="cc-src"><a href="/voices/scot-mcknight/" class="cc-author-link"><strong>Scot McKnight</strong></a></div>
+          
+          <p class="cc-note">By Mike Glenn</p>
+        </li>
+        
+      </ol>
+      <a class="cc-more" href="/archive/2026-12-18/#worth-your-time">More Worth Your Time</a>
+    </section>
+    
+
+    <!-- THE DEBATE (omitted when nothing pairs) -->
+    
+
+    <!-- WATCH AND LISTEN (pinned topic video, then the media lane) -->
     
     
-    <article class="cc-headline-lead">
-      <a href="https://roysreport.com/i-loved-bill-gothard-thats-why-his-death-is-complicated/" class="cc-headline-lead-title" target="_blank" rel="noopener"
-         onclick="gtag('event','article_click',{'article_title':'I Loved Bill Gothard. That’s Why His Death Is Complicated.','article_source':'The Roys Report','article_url':'https://roysreport.com/i-loved-bill-gothard-thats-why-his-death-is-complicated/','link_url':'https://roysreport.com/i-loved-bill-gothard-thats-why-his-death-is-complicated/'});">
-        I Loved Bill Gothard. That’s Why His Death Is Complicated.
-      </a>
-      <div class="cc-headline-lead-meta"><a href="/voices/rachel-lees/" class="cc-author-link cc-headline-lead-author"><strong>Rachel Lees</strong></a> &middot; <span>The Roys Report</span></div>
-    </article>
-
+    <section class="cc-sec cc-sec-wide cc-wl" id="watch-listen" aria-labelledby="s-watch">
+      <div class="cc-sec-head">
+        <h2 id="s-watch" class="cc-tape">Watch and Listen</h2>
+        <a class="cc-yt-sub" href="https://www.youtube.com/@ChristianCurator?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      </div>
+      <div class="cc-wl-grid">
+        
+        <div class="cc-wl-pinned">
+          <a class="cc-thumb" href="https://www.youtube.com/watch?v=L3IzTHCC_mo" target="_blank" rel="noopener" data-pos="watch_listen_pinned" data-src="Christian Curator" aria-label="Watch: 4 Christian End Times Views Explained: Premillennial, Amillennial, Postmillennial">
+            <img src="/assets/video-eschatology-thumb.webp" alt="4 Christian End Times Views Explained: Premillennial, Amillennial, Postmillennial" width="480" height="270" loading="lazy" />
+            <span class="cc-play" aria-hidden="true"></span>
+          </a>
+          <div>
+            <div class="cc-fmt">Christian Curator video &middot; 3 min</div>
+            <a class="cc-video-title" href="https://www.youtube.com/watch?v=L3IzTHCC_mo" target="_blank" rel="noopener" data-pos="watch_listen_pinned" data-src="Christian Curator">4 Christian End Times Views Explained: Premillennial, Amillennial, Postmillennial</a>
+            <a class="cc-more" href="/topics/eschatology/">More on Eschatology & End Times</a>
+          </div>
+        </div>
+        
+        
+        <ul class="cc-wl-list">
+          
+          <li class="cc-wl-item">
+            <div class="cc-fmt">Podcast &middot; 15 min</div>
+            <a href="https://feed.desiringgod.org/link/10715/17571649/do-i-have-a-guardian-angel" class="cc-hl" target="_blank" rel="noopener" data-pos="watch_listen" data-src="Ask Pastor John">Do I Have a Guardian Angel?</a>
+            <div class="cc-src"><strong>Ask Pastor John</strong></div>
+          </li>
+          
+          <li class="cc-wl-item">
+            <div class="cc-fmt">Podcast</div>
+            <a href="https://wng.org/podcasts/the-world-and-everything-in-it-december-18-2026-1797531234" class="cc-hl" target="_blank" rel="noopener" data-pos="watch_listen" data-src="World Magazine">The World and Everything in It: December 18, 2026</a>
+            <div class="cc-src"><strong>World Magazine</strong></div>
+          </li>
+          
+        </ul>
+        
+      </div>
+    </section>
     
-    <div class="cc-headline-list">
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">2</div>
-        <div class="cc-headline-content">
-          <a href="https://www.christianpost.com/voices/christian-persecution-is-rising-in-europe-not-just-africa.html" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Christian persecution is rising in Europe, not just Africa','article_source':'The Christian Post','article_url':'https://www.christianpost.com/voices/christian-persecution-is-rising-in-europe-not-just-africa.html','link_url':'https://www.christianpost.com/voices/christian-persecution-is-rising-in-europe-not-just-africa.html'});">
-            Christian persecution is rising in Europe, not just Africa
-          </a>
-          <div class="cc-headline-meta"><span class="cc-author-link cc-headline-author"><strong>John Stonestreet</strong></span>, <span class="cc-author-link cc-headline-author"><strong>Glenn Sunshine</strong></span> &middot; <span>The Christian Post</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">3</div>
-        <div class="cc-headline-content">
-          <a href="https://relevantmagazine.com/current/world/when-war-with-iran-began-bible-readers-started-searching-for-the-end-times/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'When War With Iran Began, Bible Readers Started Searching for the End Times','article_source':'Relevant Magazine','article_url':'https://relevantmagazine.com/current/world/when-war-with-iran-began-bible-readers-started-searching-for-the-end-times/','link_url':'https://relevantmagazine.com/current/world/when-war-with-iran-began-bible-readers-started-searching-for-the-end-times/'});">
-            When War With Iran Began, Bible Readers Started Searching for the End Times
-          </a>
-          <div class="cc-headline-meta"><span class="cc-author-link cc-headline-author"><strong>RELEVANT Staff</strong></span> &middot; <span>Relevant Magazine</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">4</div>
-        <div class="cc-headline-content">
-          <a href="https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Admiring Christ Is Not Following Him','article_source':'Christianity Today','article_url':'https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/','link_url':'https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/'});">
-            Admiring Christ Is Not Following Him
-          </a>
-          <div class="cc-headline-meta"><a href="/voices/thomas-anderson/" class="cc-author-link cc-headline-author"><strong>Thomas Anderson</strong></a> &middot; <span>Christianity Today</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">5</div>
-        <div class="cc-headline-content">
-          <a href="https://mereorthodoxy.com/abolitionist-theology-wasnt-very-evangelical-but-it-was-apocalyptic/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Abolitionist Theology Wasn’t Very Evangelical, But It Was Apocalyptic','article_source':'Mere Orthodoxy','article_url':'https://mereorthodoxy.com/abolitionist-theology-wasnt-very-evangelical-but-it-was-apocalyptic/','link_url':'https://mereorthodoxy.com/abolitionist-theology-wasnt-very-evangelical-but-it-was-apocalyptic/'});">
-            Abolitionist Theology Wasn’t Very Evangelical, But It Was Apocalyptic
-          </a>
-          <div class="cc-headline-meta"><span>Mere Orthodoxy</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">6</div>
-        <div class="cc-headline-content">
-          <a href="https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'The ‘Religious Left’: A Look at Religion Among Democrats','article_source':'Pew Research','article_url':'https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/','link_url':'https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/'});">
-            The ‘Religious Left’: A Look at Religion Among Democrats
-          </a>
-          <div class="cc-headline-meta"><span class="cc-author-link cc-headline-author"><strong>Chip Rotolo</strong></span> &middot; <span>Pew Research</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">7</div>
-        <div class="cc-headline-content">
-          <a href="https://www.christianpost.com/news/baptism-rise-at-sbc-churches-membership-drop-continues.html" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Baptisms rise at Southern Baptist churches as membership slide continues: study','article_source':'The Christian Post','article_url':'https://www.christianpost.com/news/baptism-rise-at-sbc-churches-membership-drop-continues.html','link_url':'https://www.christianpost.com/news/baptism-rise-at-sbc-churches-membership-drop-continues.html'});">
-            Baptisms rise at Southern Baptist churches as membership slide continues: study
-          </a>
-          <div class="cc-headline-meta"><span class="cc-author-link cc-headline-author"><strong>Leonardo Blair</strong></span> &middot; <span>The Christian Post</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">8</div>
-        <div class="cc-headline-content">
-          <a href="https://www.thegospelcoalition.org/article/quit-sports-betting-help/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Why He Can’t Quit Sports Betting, and How to Help','article_source':'The Gospel Coalition','article_url':'https://www.thegospelcoalition.org/article/quit-sports-betting-help/','link_url':'https://www.thegospelcoalition.org/article/quit-sports-betting-help/'});">
-            Why He Can’t Quit Sports Betting, and How to Help
-          </a>
-          <div class="cc-headline-meta"><a href="/voices/sarah-eekhoff-zylstra/" class="cc-author-link cc-headline-author"><strong>Sarah Eekhoff Zylstra</strong></a> &middot; <span>The Gospel Coalition</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">9</div>
-        <div class="cc-headline-content">
-          <a href="https://religionnews.com/2026/12/16/rns-top-10-religion-and-spirituality-books-of-2026/" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'RNS’ top 10 religion and spirituality books of 2026','article_source':'Religion News Service','article_url':'https://religionnews.com/2026/12/16/rns-top-10-religion-and-spirituality-books-of-2026/','link_url':'https://religionnews.com/2026/12/16/rns-top-10-religion-and-spirituality-books-of-2026/'});">
-            RNS’ top 10 religion and spirituality books of 2026
-          </a>
-          <div class="cc-headline-meta"><a href="/voices/kathryn-post/" class="cc-author-link cc-headline-author"><strong>Kathryn Post</strong></a> &middot; <span>Religion News Service</span></div>
-        </div>
-      </article>
-      
-      <article class="cc-headline-item">
-        <div class="cc-headline-num">10</div>
-        <div class="cc-headline-content">
-          <a href="https://jemartisby.substack.com/p/who-wins-when-black-and-asian-americans" class="cc-headline-title" target="_blank" rel="noopener"
-             onclick="gtag('event','article_click',{'article_title':'Who Wins When Black and Asian Americans Turn Against Each Other?','article_source':'Jemar Tisby','article_url':'https://jemartisby.substack.com/p/who-wins-when-black-and-asian-americans','link_url':'https://jemartisby.substack.com/p/who-wins-when-black-and-asian-americans'});">
-            Who Wins When Black and Asian Americans Turn Against Each Other?
-          </a>
-          <div class="cc-headline-meta"><a href="/voices/jemar-tisby/" class="cc-author-link cc-headline-author"><strong>Jemar Tisby, PhD</strong></a> &middot; <span>Jemar Tisby</span></div>
-        </div>
-      </article>
-      
-    </div>
-  </section>
-  
 
-  <!-- Subscribe -->
-  <div id="cc-email-box" style="margin-top:2.75rem;">
-    <div class="cc-signup-block">
-      <h3 class="cc-signup-heading">Get the Daily Digest</h3>
-      <p class="cc-signup-sub">The morning edition of the front page: the lead stories, the day&rsquo;s headlines in news, commentary and theology, and a few slower reads, sent each morning.</p>
+    <!-- RESEARCH & DATA -->
+    
+    <section class="cc-sec cc-research" aria-labelledby="s-research">
+      <h2 id="s-research" class="cc-tape">Research &amp; Data</h2>
+      <p class="cc-sec-meta">Surveys and studies</p>
+      <ul>
+        
+        <li class="cc-research-item">
+          <a href="https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/" class="cc-hl" target="_blank" rel="noopener" data-pos="research" data-src="Relevant Magazine">Gallup: America’s Mental Health Never Bounced Back From COVID, and Young Adults Are Among the Hardest Hit</a>
+          <div class="cc-src"><strong>Relevant Magazine</strong></div>
+        </li>
+        
+        <li class="cc-research-item">
+          <a href="https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/" class="cc-hl" target="_blank" rel="noopener" data-pos="research" data-src="Lifeway Research">SBC Analysis Finds Rising Baptisms, Shrinking Membership</a>
+          <div class="cc-src"><strong>Lifeway Research</strong></div>
+        </li>
+        
+      </ul>
+      <a class="cc-more" href="/topics/biblical-literacy/">More Research &amp; Data</a>
+    </section>
+    
+
+    <!-- Subscribe -->
+    <section id="cc-email-box" class="cc-signup-block" aria-labelledby="s-signup">
+      <h2 id="s-signup" class="cc-signup-heading">Get the Daily Digest</h2>
+      <p class="cc-signup-sub">The morning edition of this page: the lead stories, the day&rsquo;s headlines in news, commentary and theology, and a few slower reads, sent each morning.</p>
 
       <form id="cc-signup-form" class="cc-signup-form"
             action="#cc-email-box"
             method="post"
-            novalidate>
+            novalidate data-source="digest">
         <div class="cc-signup-row">
           <input type="email" name="email" id="cc-signup-email"
                  class="cc-signup-input"
                  placeholder="Your email address"
+                 aria-label="Your email address"
                  required autocomplete="email" />
           <button type="submit" class="cc-signup-submit">Subscribe</button>
         </div>
@@ -812,120 +706,249 @@
       </form>
 
       <div id="cc-signup-success" class="cc-signup-success" style="display:none;">
-        ✓ You're subscribed. Check your inbox for a confirmation email.
+        ✓ You're subscribed to the Daily Digest.
       </div>
-      <div id="cc-signup-error" class="cc-signup-error" role="alert"
-           style="display:none; color:#b42318; margin-top:8px; font-size:0.95rem;"></div>
+      <div id="cc-signup-error" class="cc-signup-error" role="alert" style="display:none;"></div>
       <p class="cc-signup-privacy">
         No spam. Unsubscribe anytime.<br>
-        <span style="font-size:0.8rem; color:#6b6b6b;">
-          Protected by reCAPTCHA. Google
-          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> &amp;
-          <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a>.
-        </span>
+        Protected by reCAPTCHA. Google
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy</a> &amp;
+        <a href="https://policies.google.com/terms" target="_blank" rel="noopener">Terms</a>.
       </p>
-    </div>
 
-    <!-- reCAPTCHA v3 (invisible), loaded on first focus of the form (or on submit), not at startup. Badge hidden via CSS; required disclaimer text is shown near the form above. -->
-    <style>.grecaptcha-badge { visibility: hidden !important; }</style>
+      <!-- reCAPTCHA v3 (invisible), loaded on first focus of the form (or on submit), not at startup. Badge hidden via CSS; required disclaimer text is shown near the form above. -->
+      <style>.grecaptcha-badge { visibility: hidden !important; }</style>
 
-    <script>
-      (function () {
-        var WORKER_URL = 'https://orange-bird-0b93.tdaly678.workers.dev/';
-        var RECAPTCHA_SITE_KEY = '6LfNEL4sAAAAAMOuBd1AqaSaL6GLd9WnkOXSjkMV';
-
-        var form = document.getElementById('cc-signup-form');
-        var successEl = document.getElementById('cc-signup-success');
-        var errorEl = document.getElementById('cc-signup-error');
-        var submitBtn = form.querySelector('.cc-signup-submit');
-        var emailInput = form.querySelector('input[name="email"]');
-        var honeypotInput = form.querySelector('input[name="honeypot"]');
-        var originalBtnText = submitBtn.textContent;
-        var captchaLoaded = false;
-        function loadCaptcha() {
-          if (captchaLoaded) return;
-          captchaLoaded = true;
-          var s = document.createElement('script');
-          s.src = 'https://www.google.com/recaptcha/api.js?render=' + RECAPTCHA_SITE_KEY;
-          s.async = true;
-          document.head.appendChild(s);
-        }
-        form.addEventListener('focusin', loadCaptcha);
-
-        function showError(msg) {
-          errorEl.textContent = msg;
-          errorEl.style.display = 'block';
-        }
-        function resetButton() {
-          submitBtn.disabled = false;
-          submitBtn.textContent = originalBtnText;
-        }
-
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          errorEl.style.display = 'none';
-
-          var email = (emailInput.value || '').trim();
-          var honeypot = honeypotInput.value || '';
-
-          if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
-            showError('Please enter a valid email address.');
-            return;
+      <script>
+        (function () {
+          var WORKER_URL = 'https://orange-bird-0b93.tdaly678.workers.dev/';
+          var RECAPTCHA_SITE_KEY = '6LfNEL4sAAAAAMOuBd1AqaSaL6GLd9WnkOXSjkMV';
+          var captchaLoaded = false;
+          function loadCaptcha() {
+            if (captchaLoaded) return;
+            captchaLoaded = true;
+            var s = document.createElement('script');
+            s.src = 'https://www.google.com/recaptcha/api.js?render=' + RECAPTCHA_SITE_KEY;
+            s.async = true;
+            document.head.appendChild(s);
           }
 
-          submitBtn.disabled = true;
-          submitBtn.textContent = 'Subscribing…';
+          // One handler for both forms: the main box and the signup band after the Pulse.
+          function wire(form, successEl, errorEl) {
+            if (!form) return;
+            var submitBtn = form.querySelector('.cc-signup-submit');
+            var emailInput = form.querySelector('input[name="email"]');
+            var honeypotInput = form.querySelector('input[name="honeypot"]');
+            var originalBtnText = submitBtn.textContent;
+            form.addEventListener('focusin', loadCaptcha);
 
-          loadCaptcha();
-          var tries = 0;
-          (function waitForCaptcha() {
-          if (typeof grecaptcha === 'undefined' || !grecaptcha.ready) {
-            if (++tries > 50) {
-              showError('Verification is still loading. Please try again in a moment.');
-              resetButton();
-              return;
+            function showError(msg) {
+              errorEl.textContent = msg;
+              errorEl.style.display = 'block';
             }
-            return setTimeout(waitForCaptcha, 200);
+            function resetButton() {
+              submitBtn.disabled = false;
+              submitBtn.textContent = originalBtnText;
+            }
+
+            form.addEventListener('submit', function (e) {
+              e.preventDefault();
+              errorEl.style.display = 'none';
+
+              var email = (emailInput.value || '').trim();
+              var honeypot = honeypotInput.value || '';
+
+              if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+                showError('Please enter a valid email address.');
+                return;
+              }
+
+              submitBtn.disabled = true;
+              submitBtn.textContent = 'Subscribing…';
+
+              loadCaptcha();
+              var tries = 0;
+              (function waitForCaptcha() {
+              if (typeof grecaptcha === 'undefined' || !grecaptcha.ready) {
+                if (++tries > 50) {
+                  showError('Verification is still loading. Please try again in a moment.');
+                  resetButton();
+                  return;
+                }
+                return setTimeout(waitForCaptcha, 200);
+              }
+
+              grecaptcha.ready(function () {
+                grecaptcha.execute(RECAPTCHA_SITE_KEY, { action: 'subscribe' })
+                  .then(function (token) {
+                    return fetch(WORKER_URL, {
+                      method: 'POST',
+                      headers: { 'Content-Type': 'application/json' },
+                      body: JSON.stringify({ email: email, token: token, honeypot: honeypot })
+                    });
+                  })
+                  .then(function (resp) {
+                    return resp.json().then(function (data) { return { ok: resp.ok, data: data }; });
+                  })
+                  .then(function (res) {
+                    if (res.ok && res.data && res.data.success) {
+                      form.style.display = 'none';
+                      if (res.data.alreadySubscribed) {
+                        successEl.innerHTML = '✓ You\'re already subscribed. Thank you.';
+                      }
+                      successEl.style.display = 'block';
+                      if (typeof gtag === 'function') {
+                        gtag('event', 'signup', { method: 'email', source: form.getAttribute('data-source') || 'digest' });
+                      }
+                    } else {
+                      showError((res.data && res.data.error) || 'Signup failed. Please try again.');
+                      resetButton();
+                    }
+                  })
+                  .catch(function (err) {
+                    console.error('Signup error:', err);
+                    showError('Network error. Please try again.');
+                    resetButton();
+                  });
+              });
+              })();
+            });
           }
 
-          grecaptcha.ready(function () {
-            grecaptcha.execute(RECAPTCHA_SITE_KEY, { action: 'subscribe' })
-              .then(function (token) {
-                return fetch(WORKER_URL, {
-                  method: 'POST',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ email: email, token: token, honeypot: honeypot })
-                });
-              })
-              .then(function (resp) {
-                return resp.json().then(function (data) { return { ok: resp.ok, data: data }; });
-              })
-              .then(function (res) {
-                if (res.ok && res.data && res.data.success) {
-                  form.style.display = 'none';
-                  if (res.data.alreadySubscribed) {
-                    successEl.innerHTML = '✓ You\'re already subscribed. Thank you.';
-                  }
-                  successEl.style.display = 'block';
-                  if (typeof gtag === 'function') {
-                    gtag('event', 'signup', { method: 'email' });
-                  }
-                } else {
-                  showError((res.data && res.data.error) || 'Signup failed. Please try again.');
-                  resetButton();
-                }
-              })
-              .catch(function (err) {
-                console.error('Signup error:', err);
-                showError('Network error. Please try again.');
-                resetButton();
-              });
-          });
-          })();
-        });
-      })();
-    </script>
+          wire(document.getElementById('cc-signup-form'),
+               document.getElementById('cc-signup-success'),
+               document.getElementById('cc-signup-error'));
+          wire(document.getElementById('cc-signup-form-top'),
+               document.getElementById('cc-signup-success-top'),
+               document.getElementById('cc-signup-error-top'));
+        })();
+      </script>
+    </section>
+
   </div>
+  <!-- IN THE CONVERSATION TODAY -->
+  <section class="cc-featured" aria-labelledby="s-featured">
+    <h2 id="s-featured" class="cc-tape">In the conversation today</h2>
+    <div class="cc-featured-grid">
+      
+      <article class="cc-featured-card">
+        <div class="cc-featured-cat">Culture &amp; Society</div>
+        <h3 class="cc-featured-name"><a href="/topics/evangelicalism/" data-pos="digest-topic">The Future of Evangelicalism</a></h3>
+        <p class="cc-featured-hook">The state of the evangelical movement: its divisions, decline, identity, and what comes next.</p>
+        
+        <div class="cc-featured-article">
+          <a href="https://roysreport.com/bill-gothard-disgraced-ministry-leader-dies-at-92/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-featured" data-src="The Roys Report">Bill Gothard, disgraced ministry leader and subject of ‘Shiny Happy People,’ dies at 92</a>
+          <div class="cc-src"><a href="/voices/kathryn-post/" class="cc-author-link"><strong>Kathryn Post</strong></a>, The Roys Report &middot; <span class="cc-pub-date">Dec 16</span></div>
+        </div>
+        
+        <div class="cc-featured-article">
+          <a href="https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-featured" data-src="Ryan Burge">When America Stopped Building Churches</a>
+          <div class="cc-src"><a href="/voices/ryan-burge/" class="cc-author-link"><strong>Ryan Burge</strong></a> &middot; <span class="cc-pub-date">Dec 17</span></div>
+        </div>
+        
+        <a class="cc-more" href="/topics/evangelicalism/" data-pos="digest-topic">Explore this topic</a>
+      </article>
+      
+      <article class="cc-featured-card">
+        <div class="cc-featured-cat">Culture &amp; Society</div>
+        <h3 class="cc-featured-name"><a href="/topics/technology-and-discipleship/" data-pos="digest-topic">Technology &amp; Discipleship</a></h3>
+        <p class="cc-featured-hook">How AI and digital tools are reshaping discipleship, ministry, and evangelical thinking about what it means to be human.</p>
+        
+        <div class="cc-featured-article">
+          <a href="https://religionnews.com/2026/12/17/with-ai-shift-looming-religious-groups-scramble-to-influence-big-tech/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-featured" data-src="Religion News Service">Behind closed doors, religious groups race to shape AI’s morality and ethics</a>
+          <div class="cc-src"><span class="cc-author-link"><strong>Jack Jenkins</strong></span>, Religion News Service &middot; <span class="cc-pub-date">Dec 17</span></div>
+        </div>
+        
+        <div class="cc-featured-article">
+          <a href="https://careynieuwhof.com/episode-850/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-featured" data-src="Carey Nieuwhof">Episode 850: AI and the End Times: Will Artificial Intelligence Lead the Church Astray? Your Toughest Questions on AI and the Church</a>
+          <div class="cc-src"><a href="/voices/carey-nieuwhof/" class="cc-author-link"><strong>Carey Nieuwhof</strong></a> &middot; <span class="cc-pub-date">Dec 17</span></div>
+        </div>
+        
+        <a class="cc-more" href="/topics/technology-and-discipleship/" data-pos="digest-topic">Explore this topic</a>
+      </article>
+      
+      <article class="cc-featured-card">
+        <div class="cc-featured-cat">Culture &amp; Society</div>
+        <h3 class="cc-featured-name"><a href="/topics/artificial-intelligence/" data-pos="digest-topic">Artificial Intelligence</a></h3>
+        <p class="cc-featured-hook">How evangelicals think about AI: the image of God, sermons, chatbots, work, and what churches have said.</p>
+        
+        <div class="cc-featured-article">
+          <a href="https://careynieuwhof.com/episode-850/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-featured" data-src="Carey Nieuwhof">Episode 850: AI and the End Times: Will Artificial Intelligence Lead the Church Astray? Your Toughest Questions on AI and the Church</a>
+          <div class="cc-src"><a href="/voices/carey-nieuwhof/" class="cc-author-link"><strong>Carey Nieuwhof</strong></a> &middot; <span class="cc-pub-date">Dec 17</span></div>
+        </div>
+        
+        <div class="cc-featured-article">
+          <a href="https://danielkwilliams.substack.com/p/ai-cant-replace-a-good-historian" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-featured" data-src="Daniel K. Williams">AI Can’t Replace a Good Historian</a>
+          <div class="cc-src"><a href="/voices/daniel-k-williams/" class="cc-author-link"><strong>Daniel K. Williams</strong></a> &middot; <span class="cc-pub-date">Dec 15</span></div>
+        </div>
+        
+        <a class="cc-more" href="/topics/artificial-intelligence/" data-pos="digest-topic">Explore this topic</a>
+      </article>
+      
+    </div>
+  </section>
+  
+
+  
+  <!-- YESTERDAY'S TOP READS -->
+  <section class="cc-sec cc-yesterday" aria-labelledby="s-yesterday">
+    <h2 id="s-yesterday" class="cc-tape alt">Yesterday&rsquo;s top reads</h2>
+    <ol>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://roysreport.com/i-loved-bill-gothard-thats-why-his-death-is-complicated/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="The Roys Report">I Loved Bill Gothard. That’s Why His Death Is Complicated.</a>
+        <div class="cc-src"><a href="/voices/rachel-lees/" class="cc-author-link"><strong>Rachel Lees</strong></a>, The Roys Report</div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://www.christianpost.com/voices/christian-persecution-is-rising-in-europe-not-just-africa.html" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="The Christian Post">Christian persecution is rising in Europe, not just Africa</a>
+        <div class="cc-src"><span class="cc-author-link"><strong>John Stonestreet</strong></span>, <span class="cc-author-link"><strong>Glenn Sunshine</strong></span>, The Christian Post</div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://relevantmagazine.com/current/world/when-war-with-iran-began-bible-readers-started-searching-for-the-end-times/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="Relevant Magazine">When War With Iran Began, Bible Readers Started Searching for the End Times</a>
+        <div class="cc-src"><span class="cc-author-link"><strong>RELEVANT Staff</strong></span>, Relevant Magazine</div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://www.christianitytoday.com/2026/12/admiring-christ-is-not-following-him-kierkegaard-cultural-christianity-keller/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="Christianity Today">Admiring Christ Is Not Following Him</a>
+        <div class="cc-src"><a href="/voices/thomas-anderson/" class="cc-author-link"><strong>Thomas Anderson</strong></a>, Christianity Today</div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://mereorthodoxy.com/abolitionist-theology-wasnt-very-evangelical-but-it-was-apocalyptic/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="Mere Orthodoxy">Abolitionist Theology Wasn’t Very Evangelical, But It Was Apocalyptic</a>
+        <div class="cc-src"><strong>Mere Orthodoxy</strong></div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="Pew Research">The ‘Religious Left’: A Look at Religion Among Democrats</a>
+        <div class="cc-src"><span class="cc-author-link"><strong>Chip Rotolo</strong></span>, Pew Research</div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://www.christianpost.com/news/baptism-rise-at-sbc-churches-membership-drop-continues.html" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="The Christian Post">Baptisms rise at Southern Baptist churches as membership slide continues: study</a>
+        <div class="cc-src"><span class="cc-author-link"><strong>Leonardo Blair</strong></span>, The Christian Post</div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://www.thegospelcoalition.org/article/quit-sports-betting-help/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="The Gospel Coalition">Why He Can’t Quit Sports Betting, and How to Help</a>
+        <div class="cc-src"><a href="/voices/sarah-eekhoff-zylstra/" class="cc-author-link"><strong>Sarah Eekhoff Zylstra</strong></a>, The Gospel Coalition</div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://religionnews.com/2026/12/16/rns-top-10-religion-and-spirituality-books-of-2026/" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="Religion News Service">RNS’ top 10 religion and spirituality books of 2026</a>
+        <div class="cc-src"><a href="/voices/kathryn-post/" class="cc-author-link"><strong>Kathryn Post</strong></a>, Religion News Service</div>
+      </li>
+      
+      <li class="cc-yesterday-item">
+        <a href="https://jemartisby.substack.com/p/who-wins-when-black-and-asian-americans" class="cc-hl" target="_blank" rel="noopener" data-pos="digest-yesterday" data-src="Jemar Tisby">Who Wins When Black and Asian Americans Turn Against Each Other?</a>
+        <div class="cc-src"><a href="/voices/jemar-tisby/" class="cc-author-link"><strong>Jemar Tisby, PhD</strong></a>, Jemar Tisby</div>
+      </li>
+      
+    </ol>
+    <a class="cc-more" href="/archive/2026-12-17/" data-pos="digest-archive">Yesterday&rsquo;s edition</a>
+  </section>
+  
 
   
   <!-- CC-FEATURED-DEEP-DIVES:START -->
@@ -942,6 +965,21 @@
   <!-- CC-FEATURED-DEEP-DIVES:END -->
 
   </main>
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-pos]');
+    if (!a || typeof gtag !== 'function') return;
+    // link_url feeds GA4's built-in Link URL dimension, which
+    // scripts/fetch_click_counts.py reads to store per-article click counts.
+    gtag('event', 'article_click', {
+      article_title: a.textContent.trim().slice(0, 100),
+      article_source: a.getAttribute('data-src') || '',
+      position: a.getAttribute('data-pos'),
+      link_url: a.href,
+      transport_type: 'beacon'
+    });
+  });
+</script>
 <footer class="cc-footer">
 <div class="cc-footer-name">Christian Curator</div>
 <nav class="cc-footer-nav" aria-label="Footer">

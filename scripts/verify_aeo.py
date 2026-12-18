@@ -17,6 +17,7 @@ the new Article schema block parses as valid JSON.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -117,6 +118,12 @@ def check_digest_template() -> list[str]:
     env.filters["pub_title"] = byline_title
     from frontend.bylines import register_filters
     register_filters(env)
+    # The digest renders the homepage's Lead and board since Dec 18 2026, so it
+    # needs the homepage's filters too.
+    import frontend
+    env.filters["format_author_links"] = frontend.format_author_links
+    env.filters["strip_html"] = lambda v: re.sub(r"<[^>]+>", "", str(v or ""))
+    env.filters["article_anchor"] = lambda url: "a0"
     try:
         tpl = env.get_template("digest_template.html")
     except Exception as e:
