@@ -1,9 +1,11 @@
 """Topic and Voices signup boxes (Dec 13 2026).
 
 frontend/site_skin.py apply_chrome() names the topic in a topic page's signup
-copy (as one thing the Daily Digest covers, never as a topic-only email), writes one compact box near the top of every topic page and of the
+copy (as one thing the Daily Digest covers, never as a topic-only email), writes one compact box on every topic page and near the top of the
 Voices index (CC-TOP-SIGNUP markers) and keeps the end-of-page block
-(CC-INLINE-SIGNUP). Same form, Worker, reCAPTCHA and honeypot as before.
+(CC-INLINE-SIGNUP). Since Dec 18 2026 the compact box follows the top block
+only on a hub with the richer top block; on every other hub it sits after the
+debate overview (framing paragraphs and key questions), before the debate. Same form, Worker, reCAPTCHA and honeypot as before.
 """
 import re
 import sys
@@ -37,9 +39,22 @@ def page(canonical: str, body: str) -> str:
 </div></body></html>"""
 
 
-TOPIC_BODY = ('<section class="cc-tldr" id="tldr"><p>Short answer.</p></section>\n'
-              '<!-- CC-TOPIC-TOP:START -->\n<div class="cc-tt">jump</div>\n<!-- CC-TOPIC-TOP:END -->\n'
-              '<section class="cc-editorial"><p>Editorial stays.</p></section>')
+TLDR = '<section class="cc-tldr" id="tldr"><p>Short answer.</p></section>\n'
+PLAIN_TOP = ('<!-- CC-TOPIC-TOP:START -->\n<div class="cc-tt"><nav class="cc-tt-jump">jump</nav></div>\n'
+             '<!-- CC-TOPIC-TOP:END -->\n')
+RICH_TOP = ('<!-- CC-TOPIC-TOP:START -->\n<div class="cc-tt"><nav class="cc-tt-jump">jump</nav>\n'
+            '<section class="cc-tt-glance" id="at-a-glance">positions</section>\n'
+            '<section class="cc-tt-start" id="start-here">picks</section></div>\n<!-- CC-TOPIC-TOP:END -->\n')
+KEY_QUESTIONS = ('<section class="cc-key-questions" id="key-questions">\n<h2>Key Questions</h2>\n'
+                 '<ul><li>Last question?</li></ul>\n</section>\n')
+DEBATE = '<section class="cc-controversy" id="debate"><h2>The debate.</h2></section>'
+# The two shapes the 61 standard hubs use: key questions inside the editorial
+# section, or as the next section.
+NESTED_OVERVIEW = '<section class="cc-editorial">\n<p>Editorial stays.</p>\n' + KEY_QUESTIONS + '</section>\n'
+SIBLING_OVERVIEW = '<section class="cc-editorial">\n<p>Editorial stays.</p>\n</section>\n' + KEY_QUESTIONS
+# A rich hub: the box stays right after the top block.
+TOPIC_BODY = TLDR + RICH_TOP + NESTED_OVERVIEW + DEBATE
+STANDARD_BODY = TLDR + PLAIN_TOP + NESTED_OVERVIEW + DEBATE
 VOICES_BODY = ('<h1 class="cc-page-title">Voices</h1>\n'
                '<p class="cc-page-desc">The writers we curate.</p>\n<div class="cc-voice-grid">cards</div>')
 
@@ -138,7 +153,7 @@ def test_topic_page_gets_one_top_box_and_one_end_block():
     out = skin.apply_chrome(page("/topics/faith-deconstruction/", TOPIC_BODY))
     assert out.count(skin.TOP_SIGNUP_START) == 1 and out.count(skin.TOP_SIGNUP_END) == 1
     assert out.count(skin.SIGNUP_START) == 1 and out.count(skin.SIGNUP_END) == 1
-    # top box: right after the top block, before the editorial
+    # top box on a rich hub: right after the top block, before the editorial
     assert out.index(skin.TOPIC_TOP_END) < out.index(skin.TOP_SIGNUP_START) < out.index("Editorial stays.")
     assert skin.TOPIC_TOP_END + "\n" + skin.TOP_SIGNUP_START in out
     # end block: after the copy, last thing in <main>
@@ -156,8 +171,58 @@ def test_topic_page_gets_one_top_box_and_one_end_block():
     assert out.count("/assets/signup.js?v=") == 1 and "signup.js" not in top
 
 
+@pytest.mark.parametrize("overview", [NESTED_OVERVIEW, SIBLING_OVERVIEW])
+def test_standard_hub_box_sits_after_the_debate_overview(overview):
+    out = skin.apply_chrome(page("/topics/prayer/", TLDR + PLAIN_TOP + overview + DEBATE))
+    assert out.count(skin.TOP_SIGNUP_START) == 1 and out.count(skin.SIGNUP_START) == 1
+    assert skin.TOPIC_TOP_END + "\n" + skin.TOP_SIGNUP_START not in out
+    box = out.index(skin.TOP_SIGNUP_START)
+    assert out.index("Editorial stays.") < out.index("Last question?") < box < out.index('id="debate"')
+    # the box is outside every section: right after the overview's last </section>
+    before = out[out.index('<section class="cc-editorial">'):box]
+    assert before.endswith("</section>\n")
+    assert before.count("<section") == before.count("</section>")
+    assert out[out.index(skin.TOP_SIGNUP_END):].startswith(skin.TOP_SIGNUP_END + "\n" + DEBATE)
+    top = out[box:out.index(skin.TOP_SIGNUP_END)]
+    assert 'name="source" value="topic-top:prayer"' in top  # GA4 source unchanged by the move
+    assert skin.apply_chrome(out) == out
+    # everything outside the two signup blocks is what the page had
+    stripped = skin._SIGNUP_RE.sub("", skin._TOP_SIGNUP_RE.sub("", out))
+    assert overview + DEBATE in stripped
+
+
+def test_standard_hub_moves_an_old_box_down():
+    """A page written before Dec 18 2026 (box after the top block) is moved."""
+    old = TLDR + PLAIN_TOP + skin.top_signup_html("topic-top:prayer") + NESTED_OVERVIEW + DEBATE
+    out = skin.apply_chrome(page("/topics/prayer/", old))
+    assert out == skin.apply_chrome(page("/topics/prayer/", TLDR + PLAIN_TOP + NESTED_OVERVIEW + DEBATE))
+    assert out.count(skin.TOP_SIGNUP_START) == 1
+
+
+@pytest.mark.parametrize("body", [
+    TLDR + PLAIN_TOP + "<p>No editorial section.</p>" + DEBATE,                      # no overview
+    TLDR + PLAIN_TOP + '<section class="cc-editorial"><p>Never closed.</p>' + DEBATE.replace("</section>", ""),
+    TLDR + PLAIN_TOP + DEBATE + "\n" + NESTED_OVERVIEW,                              # debate before the overview
+    TLDR + PLAIN_TOP + NESTED_OVERVIEW + NESTED_OVERVIEW + DEBATE,                   # two editorial sections
+    NESTED_OVERVIEW + TLDR + PLAIN_TOP + DEBATE,                                     # overview above the top block
+])
+def test_standard_hub_without_the_expected_sections_keeps_the_box_after_the_top_block(body):
+    out = skin.apply_chrome(page("/topics/prayer/", body))
+    assert out.count(skin.TOP_SIGNUP_START) == 1
+    assert skin.TOPIC_TOP_END + "\n" + skin.TOP_SIGNUP_START in out
+    assert skin.apply_chrome(out) == out
+
+
+def test_rich_top_is_read_from_the_block_not_the_page():
+    assert skin.has_rich_top(RICH_TOP) and not skin.has_rich_top(PLAIN_TOP)
+    # a cc-tt-glance class outside the top block does not count
+    assert not skin.has_rich_top(PLAIN_TOP + '<section class="cc-tt-glance">x</section>')
+    assert not skin.has_rich_top("<p>No top block.</p>")
+
+
 def test_idempotent_on_reapply():
-    for canonical, body in (("/topics/prayer/", TOPIC_BODY), ("/voices/", VOICES_BODY),
+    for canonical, body in (("/topics/prayer/", TOPIC_BODY), ("/topics/prayer/", STANDARD_BODY),
+                            ("/voices/", VOICES_BODY),
                             ("/voices/pastors/", "<p>Hub.</p>"), ("/voices/kevin-deyoung/", "<p>Bio.</p>")):
         once = skin.apply_chrome(page(canonical, body))
         assert skin.apply_chrome(once) == once, canonical
@@ -216,6 +281,17 @@ def test_every_committed_topic_page_has_one_of_each_box_naming_the_topic():
         # the old compact line in the top block is gone, so no two forms sit in a row
         assert "cc-tt-signup" not in html, slug
         assert html.index(skin.TOPIC_TOP_END) < html.index(skin.TOP_SIGNUP_START), slug
+        box = html.index(skin.TOP_SIGNUP_START)
+        if (ROOT / "data" / "topic_top" / f"{slug}.json").exists():
+            # the richer top block: the box follows it directly
+            assert skin.has_rich_top(html), slug
+            assert skin.TOPIC_TOP_END + "\n" + skin.TOP_SIGNUP_START in html, slug
+        else:
+            # a standard hub: after the framing paragraphs and key questions, before the debate
+            assert not skin.has_rich_top(html), slug
+            assert html.index('<section class="cc-editorial">') < html.index('id="key-questions"') < box, slug
+            assert box < re.search(r'<[a-z0-9]+[^>]*\bid="debate"', html).start(), slug
+            assert html[:box].endswith("</section>\n"), slug
 
 
 def test_committed_voices_pages():

@@ -139,7 +139,27 @@ def test_related_block_escapes_names_and_has_no_dashes():
     block = art.build_section_html(["worship-and-liturgy", "lords-supper"])
     assert "Worship &amp; Liturgy" in block
     assert not DASH_RE.search(block)
-    assert not re.search(r"\d", re.sub(r"<[^>]+>", " ", block))
+    text = re.sub(r"<style>.*?</style>", "", block, flags=re.S)
+    assert not re.search(r"\d", re.sub(r"<[^>]+>", " ", text))
+
+
+def test_related_block_is_framed_as_debates_with_each_hub_question():
+    """Dec 18 2026: the block is headed "Keep reading: related debates" and
+    each link carries the question topics_data.py holds for that hub."""
+    from frontend.topics_data import TOPICS
+    hooks = {t["slug"]: t["hook"] for t in TOPICS}
+    slugs = ["worship-and-liturgy", "lords-supper", "eschatology"]
+    block = art.build_section_html(slugs)
+    assert '<div class="cc-related-topics-label">Keep reading: related debates</div>' in block
+    assert "Deep-Dive" not in block
+    assert TOPIC_HREF_RE.findall(block) == slugs  # same links, same order
+    for slug in slugs:
+        link = re.search(rf'<a class="cc-related-topic-link" href="/topics/{slug}/">(.*?)</a>', block).group(1)
+        assert '<span class="cc-related-topic-name">' in link
+        question = re.search(r'<span class="cc-related-topic-q">(.*?)</span>', link).group(1)
+        assert art.html_mod.unescape(question) == hooks[slug]
+    # a slug with no question still gets a plain link
+    assert "cc-related-topic-q" not in art.link_html("not-a-topic")
 
 
 def test_check_mode_passes_on_the_committed_pages(capsys):
