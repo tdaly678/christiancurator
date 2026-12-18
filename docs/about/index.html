@@ -698,7 +698,7 @@
       </form>
 
       <div id="cc-signup-success" class="cc-signup-success" style="display:none;">
-        ✓ You&rsquo;re subscribed. Check your inbox for a confirmation email.
+        ✓ You&rsquo;re subscribed to the Daily Digest.
       </div>
       <div id="cc-signup-error" class="cc-signup-error" role="alert"
            style="display:none; color:#b42318; margin-top:8px; font-size:0.95rem;"></div>
@@ -780,7 +780,7 @@
                 return fetch(WORKER_URL, {
                   method: 'POST',
                   headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({ email: email, token: token, honeypot: honeypot })
+                  body: JSON.stringify({ email: email, token: token, honeypot: honeypot, source: 'about' })
                 });
               })
               .then(function (resp) {
@@ -794,7 +794,7 @@
                   }
                   successEl.style.display = 'block';
                   if (typeof gtag === 'function') {
-                    gtag('event', 'signup', { method: 'email' });
+                    gtag('event', 'signup', { method: 'email', source: 'about' });
                   }
                 } else {
                   showError((res.data && res.data.error) || 'Signup failed. Please try again.');

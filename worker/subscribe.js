@@ -2,7 +2,7 @@
  * Christian Curator — email signup Cloudflare Worker
  *
  * Flow:
- *   Browser POSTs { email, token, honeypot } (JSON) →
+ *   Browser POSTs { email, token, honeypot, source? } (JSON) →
  *   Worker verifies reCAPTCHA v3 token with Google →
  *   If score passes threshold, calls Brevo API to add contact to list →
  *   Returns { success: true } or { error: "..." }.
@@ -26,6 +26,10 @@ const ALLOWED_ORIGINS = new Set([
 ]);
 
 const EXPECTED_ACTION = "subscribe";
+
+// Brevo contact attribute that records which form a signup came from.
+const SOURCE_ATTRIBUTE = "SIGNUP_SOURCE";
+const SOURCE_MAX_LENGTH = 64;
 
 export default {
   async fetch(request, env, ctx) {
@@ -105,21 +109,43 @@ export default {
       return json({ error: "Signup is temporarily unavailable." }, 500, corsHeaders);
     }
 
-    let brevoResp;
-    try {
-      brevoResp = await fetch("https://api.brevo.com/v3/contacts", {
+    const contact = {
+      email,
+      listIds: [listId],
+      updateEnabled: true, // if contact exists, just add to list (idempotent-ish)
+    };
+    const postContact = (payload) =>
+      fetch("https://api.brevo.com/v3/contacts", {
         method: "POST",
         headers: {
           "api-key": env.BREVO_API_KEY,
           "Content-Type": "application/json",
           "Accept": "application/json",
         },
-        body: JSON.stringify({
-          email,
-          listIds: [listId],
-          updateEnabled: true, // if contact exists, just add to list (idempotent-ish)
-        }),
+        body: JSON.stringify(payload),
       });
+
+    // Optional signup source (for example "home-top", "about", "topic:prayer"),
+    // stored on the contact as the Brevo attribute SIGNUP_SOURCE.
+    const source = sanitizeSource(body.source);
+
+    let brevoResp;
+    let errText = "";
+    try {
+      brevoResp = await postContact(
+        source ? { ...contact, attributes: { [SOURCE_ATTRIBUTE]: source } } : contact
+      );
+      if (!brevoResp.ok) {
+        errText = await brevoResp.text().catch(() => "");
+        // Brevo refuses a contact that names an attribute the account does not
+        // have (400 invalid_parameter). The source is a nice-to-have: send the
+        // same contact once more without attributes so the signup still lands.
+        if (source && brevoResp.status === 400 && isAttributeError(errText)) {
+          console.error("Brevo refused the source attribute; retrying without it:", errText);
+          brevoResp = await postContact(contact);
+          errText = brevoResp.ok ? "" : await brevoResp.text().catch(() => "");
+        }
+      }
     } catch (err) {
       console.error("Brevo request failed:", err);
       return json({ error: "Signup failed. Please try again." }, 502, corsHeaders);
@@ -128,7 +154,6 @@ export default {
     // Brevo returns 201 for new contact, 204 for existing (with updateEnabled).
     // Anything in 2xx is a win.
     if (!brevoResp.ok) {
-      const errText = await brevoResp.text().catch(() => "");
       console.error("Brevo error:", brevoResp.status, errText);
 
       // 400 with code "duplicate_parameter" = already subscribed. Treat as success.
@@ -145,6 +170,23 @@ export default {
 // ────────────────────────────────────────────────────────────────────
 // Helpers
 // ────────────────────────────────────────────────────────────────────
+
+// A short machine label, or "" when the browser sent none (or junk).
+export function sanitizeSource(value) {
+  if (typeof value !== "string") return "";
+  return value
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9:_-]/g, "")
+    .slice(0, SOURCE_MAX_LENGTH);
+}
+
+// True when a Brevo 400 body blames the attribute, not the contact itself.
+// A duplicate contact is handled by the caller and is never retried.
+export function isAttributeError(errText) {
+  if (!errText || errText.includes("duplicate_parameter")) return false;
+  return /attribute/i.test(errText) || errText.includes(SOURCE_ATTRIBUTE);
+}
 
 function buildCorsHeaders(origin) {
   const headers = {

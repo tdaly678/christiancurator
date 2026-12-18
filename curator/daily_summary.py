@@ -289,6 +289,87 @@ def _markdown_links_to_html(text: str) -> str:
     )
 
 
+# Host misspellings the Pulse writer has produced (archive pages, Jun to Dec
+# 2026). Used only when no candidate URL settles the link.
+KNOWN_HOST_FIXES = {
+    "thegospelcoalcion.org":  "thegospelcoalition.org",
+    "thegospelcoalicion.org": "thegospelcoalition.org",
+    "thegospelcoalicon.org":  "thegospelcoalition.org",
+    "thegospelcoalion.org":   "thegospelcoalition.org",
+}
+MAX_HOST_EDITS = 2
+
+_MD_LINK_RE = re.compile(r'\[([^\]]+)\]\((https?://[^\)]+)\)')
+_URL_PARTS_RE = re.compile(r'^(https?://)([^/?#]+)(.*)$', re.I)
+
+
+def _edit_distance(a: str, b: str) -> int:
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
+        prev = cur
+    return prev[-1]
+
+
+def _host_and_path(url: str) -> tuple[str, str]:
+    """(host without www, path without query, fragment or trailing slash)."""
+    m = _URL_PARTS_RE.match(url.strip())
+    if not m:
+        return "", ""
+    host = m.group(2).lower()
+    if host.startswith("www."):
+        host = host[4:]
+    path = re.split(r"[?#]", m.group(3), maxsplit=1)[0].rstrip("/")
+    return host, path
+
+
+def repair_pulse_url(url: str, candidate_urls) -> str:
+    """The URL the Pulse writer meant, or ``url`` unchanged.
+
+    Claude retypes each article URL into a markdown link and has misspelled
+    the host (thegospelcoalcion.org on six editions). A URL that is one of the
+    candidate article URLs is kept. Otherwise, when exactly one candidate has
+    the same path and a host within MAX_HOST_EDITS edits, that candidate is
+    used. With no such candidate, a host in KNOWN_HOST_FIXES is corrected in
+    place. Anything else (links to earlier editions, other sites) is kept.
+    """
+    candidates = list(candidate_urls or [])
+    if url in candidates:
+        return url
+    host, path = _host_and_path(url)
+    if not host:
+        return url
+    if path:
+        matches = set()
+        for c in candidates:
+            c_host, c_path = _host_and_path(c)
+            if c_path == path and c_host and _edit_distance(host, c_host) <= MAX_HOST_EDITS:
+                matches.add(c)
+        if len(matches) == 1:
+            return matches.pop()
+    for bad, good in KNOWN_HOST_FIXES.items():
+        if host == bad or host.endswith("." + bad):
+            m = _URL_PARTS_RE.match(url.strip())
+            fixed_host = m.group(2)[: len(m.group(2)) - len(bad)] + good
+            return m.group(1) + fixed_host + m.group(3)
+    return url
+
+
+def repair_pulse_links(text: str, candidate_urls) -> str:
+    """Run repair_pulse_url() on every markdown link in a Pulse paragraph.
+    Link text and everything outside the URLs stay exactly as written."""
+    def fix(m):
+        url = m.group(2)
+        repaired = repair_pulse_url(url, candidate_urls)
+        if repaired == url:
+            return m.group(0)
+        print(f"  Daily summary: repaired link {url} -> {repaired}")
+        return f"[{m.group(1)}]({repaired})"
+    return _MD_LINK_RE.sub(fix, text or "")
+
+
 def as_paragraphs(value) -> list[str]:
     """The reply's "paragraphs" as a list of strings.
 
@@ -538,14 +619,18 @@ def generate_daily_summary(articles: list[dict]) -> dict | None:
             print("  Daily summary: empty paragraphs, skipping.")
             return None
 
+        candidate_urls = [a["url"] for a in candidates]
+        # Before the HTML is built, so the page and the email get repaired links.
+        paragraphs_raw = [repair_pulse_links(p, candidate_urls) for p in paragraphs_raw]
         paragraphs_html = [_markdown_links_to_html(p) for p in paragraphs_raw]
         paragraphs_plain = [_strip_markdown_links(p) for p in paragraphs_raw]
 
         related_days = find_related_days(themes, history, today_slug)
         # The homepage and email lead block follow these (curator/editorial.py).
-        candidate_urls = [a["url"] for a in candidates]
         shown = set(candidate_urls)
-        source_urls = [u for u in data.get("sources") or [] if isinstance(u, str) and u in shown]
+        source_urls = [repair_pulse_url(u, candidate_urls)
+                       for u in data.get("sources") or [] if isinstance(u, str)]
+        source_urls = [u for u in source_urls if u in shown]
 
         return {
             "paragraphs_html":  paragraphs_html,

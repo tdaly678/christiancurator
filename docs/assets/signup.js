@@ -70,7 +70,7 @@
             if (res.ok && res.data && res.data.success) {
               form.style.display = 'none';
               say(res.data.alreadySubscribed ? 'You are already subscribed. Thank you.'
-                : 'You are subscribed. Check your inbox for a confirmation email.', true);
+                : 'You are subscribed to the Daily Digest.', true);
               if (typeof gtag === 'function') gtag('event', 'signup', { method: 'email', source: source });
             } else {
               say((res.data && res.data.error) || 'Signup failed. Please try again.');

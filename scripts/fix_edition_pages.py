@@ -48,6 +48,15 @@ OVERRIDES: dict[str, list[tuple[str, str]]] = {
     # Dec 3 2026 accuracy pass: the Pulse named the ERLC staff member who posted
     # the piece; the article page credits Greg Kame.
     "2026-11-12": [("Amanda Hays", "Greg Kame")],
+    # Dec 18 2026: the Pulse writer misspelled The Gospel Coalition's host in a
+    # link. The first published text still has the typo, so it is corrected here.
+    "2026-06-01": [("thegospelcoalicion.org", "thegospelcoalition.org")],
+    "2026-06-12": [("thegospelcoalicion.org", "thegospelcoalition.org")],
+    "2026-08-19": [("thegospelcoalicon.org", "thegospelcoalition.org")],
+    "2026-11-11": [("thegospelcoalcion.org", "thegospelcoalition.org")],
+    "2026-11-23": [("thegospelcoalcion.org", "thegospelcoalition.org")],
+    "2026-11-24": [("thegospelcoalion.org", "thegospelcoalition.org")],
+    "2026-11-28": [("thegospelcoalcion.org", "thegospelcoalition.org")],
 }
 
 

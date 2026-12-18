@@ -193,9 +193,10 @@ def test_same_endpoint_and_fields_as_the_homepage_form():
     js = skin.SIGNUP_JS_PATH.read_text(encoding="utf-8")
     assert js.count("https://orange-bird-0b93.tdaly678.workers.dev/") == 1
     assert "form.cc-inline-signup-form" in js and "honeypot: form.honeypot.value" in js
-    # The Worker reads only these three fields, so the extra "source" field is ignored there.
+    # The Worker reads these four fields; "source" is optional and is stored on the
+    # Brevo contact as SIGNUP_SOURCE (Dec 18 2026; it was ignored before).
     worker = (ROOT / "worker" / "subscribe.js").read_text(encoding="utf-8")
-    assert re.findall(r"body\.(\w+)", worker) == ["email", "token", "honeypot"]
+    assert re.findall(r"body\.(\w+)", worker) == ["email", "token", "honeypot", "source"]
 
 
 # ---------------------------------------------------------------- committed pages
