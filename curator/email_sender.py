@@ -817,7 +817,7 @@ def build_email_html(articles: list[dict], yesterday_articles: list[dict] = None
     <div style="padding:20px 28px 0;text-align:center;">
       <div style="font-size:12px;color:#bbb;line-height:1.7;">
         Know a curious Christian who&rsquo;d enjoy this?&nbsp;
-        <a href="mailto:?subject=Christian%20Curator%20%E2%80%94%20Daily%20Digest&body=Thought%20you%27d%20enjoy%20this%3A%20https%3A%2F%2Fwww.christiancurator.com%2F"
+        <a href="mailto:?subject=Christian%20Curator%3A%20Daily%20Digest&body=Thought%20you%27d%20enjoy%20this%3A%20https%3A%2F%2Fwww.christiancurator.com%2F"
            style="color:#2C4A2E;font-weight:700;text-decoration:none;">
           Forward this email.
         </a>
