@@ -59,10 +59,18 @@ def test_byline_title_ignores_rewrite():
 
 
 def test_archive_and_digest_templates_never_print_the_rewrite():
-    for name in ("archive_template.html", "digest_template.html"):
-        text = (ROOT / "frontend" / name).read_text(encoding="utf-8")
-        assert "rewritten_title" not in text, name
-        assert "|pub_title" in text, name
+    text = (ROOT / "frontend" / "archive_template.html").read_text(encoding="utf-8")
+    assert "rewritten_title" not in text
+    assert "|pub_title" in text
+    # /digest/ is today's edition since Dec 18 2026: its Lead and board are the
+    # front page's, so they show the front page's headline. The digest's own
+    # lists under a writer's byline (featured topics, yesterday) still show the
+    # publisher's headline.
+    digest = (ROOT / "frontend" / "digest_template.html").read_text(encoding="utf-8")
+    edition, own = digest.split("<!-- IN THE CONVERSATION TODAY -->")
+    assert edition.count("rewritten_title") == 1  # the shared headline() macro only
+    assert "rewritten_title" not in own
+    assert own.count("|pub_title") == 2
 
 
 def _archive_day(tmp_path, meta_titles, title_text):
