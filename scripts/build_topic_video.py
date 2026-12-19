@@ -70,7 +70,9 @@ Schema of data/topic_video/<slug>.json:
 
 Rules (validate()): no em or en dashes, no hashtags, never the word "Pastor";
 the YouTube id is 11 safe characters; duration_iso matches duration_seconds;
-the thumbnail file exists under docs/; upload_date is an ISO date.
+the thumbnail file exists under docs/; upload_date is an ISO 8601 datetime
+with an explicit timezone (Google requires one on VideoObject uploadDate), taken from the
+YouTube watch page's uploadDate.
 
 Usage:
   python scripts/build_topic_video.py                 # every slug with a data file
@@ -301,10 +303,8 @@ def validate(data: dict) -> list[str]:
         errors.append("video.duration_iso is not an ISO 8601 duration (PTnMnS)")
     elif abs(secs - float(v["duration_seconds"])) > 0.05:
         errors.append(f"video.duration_iso ({secs}s) does not match duration_seconds ({v['duration_seconds']})")
-    try:
-        date.fromisoformat(v["upload_date"])
-    except ValueError:
-        errors.append("video.upload_date is not an ISO date")
+    if not is_upload_datetime(v["upload_date"]):
+        errors.append("video.upload_date must be an ISO 8601 datetime with a timezone, e.g. 2026-11-19T01:58:07-08:00")
     thumb = v["thumbnail_path"]
     if not thumb.startswith("/") or not (DOCS_DIR / thumb.lstrip("/")).is_file():
         errors.append(f"video.thumbnail_path {thumb} is not a file under docs/")
@@ -341,14 +341,37 @@ def validate_shorts(shorts: dict) -> list[str]:
             errors.append(f"{where}.duration_iso is not an ISO 8601 duration")
         elif abs(secs - float(sh["duration_seconds"])) > 0.05:
             errors.append(f"{where}.duration_iso does not match duration_seconds")
-        try:
-            date.fromisoformat(sh["upload_date"])
-        except ValueError:
-            errors.append(f"{where}.upload_date is not an ISO date")
+        if not is_upload_datetime(sh["upload_date"]):
+            errors.append(f"{where}.upload_date must be an ISO 8601 datetime with a timezone")
         thumb = sh["thumbnail_path"]
         if not thumb.startswith("/") or not (DOCS_DIR / thumb.lstrip("/")).is_file():
             errors.append(f"{where}.thumbnail_path {thumb} is not a file under docs/")
     return errors
+
+
+# VideoObject uploadDate: ISO 8601 datetime with an explicit timezone (Z or +HH:MM / -HH:MM).
+UPLOAD_DATETIME_RE = re.compile(
+    r"^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})(?::(\d{2})(?:\.\d+)?)?(Z|[+-]\d{2}:\d{2})$"
+)
+
+
+def is_upload_datetime(value: object) -> bool:
+    """True for a real calendar datetime written with an explicit timezone offset."""
+    if not isinstance(value, str):
+        return False
+    m = UPLOAD_DATETIME_RE.match(value)
+    if not m:
+        return False
+    y, mo, d, hh, mm, ss, tz = m.groups()
+    try:
+        date(int(y), int(mo), int(d))
+    except ValueError:
+        return False
+    if int(hh) > 23 or int(mm) > 59 or (ss is not None and int(ss) > 60):
+        return False
+    if tz != "Z" and (int(tz[1:3]) > 23 or int(tz[4:6]) > 59):
+        return False
+    return True
 
 
 def schema(v: dict, marker: str = "CC-VIDEO-SCHEMA") -> str:
