@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-18T10:01:29+00:00",
+  "run_at": "2026-12-19T10:01:53+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -17,7 +17,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-17",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "byline_from_page": {
         "resolved": 10,
@@ -47,10 +47,10 @@
       "byline_from_page": {
         "resolved": 0,
         "no_byline": 0,
-        "failed": 5,
-        "from_feed": 4,
+        "failed": 8,
+        "from_feed": 7,
         "errors": {
-          "HTTP 405; proxy HTTP 400": 5
+          "HTTP 405; proxy HTTP 400": 8
         }
       },
       "stale": false
@@ -61,7 +61,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 50,
-      "newest_date": "2026-12-17",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -71,7 +71,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -81,7 +81,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -101,7 +101,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-17",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "byline_from_page": {
         "resolved": 5,
@@ -127,7 +127,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 50,
-      "newest_date": "2026-12-17",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "byline_from_page": {
         "resolved": 20,
@@ -142,7 +142,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-17",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -152,7 +152,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -192,7 +192,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -202,7 +202,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 22,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -212,7 +212,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 58,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -222,7 +222,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 71,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -232,7 +232,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-17",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -241,34 +241,37 @@
       "source": "Kyle Worley",
       "url": "https://sacredslang.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-13",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Phylicia Masonheimer",
       "url": "https://phyliciamasonheimer.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-09",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Laura Wifler",
       "url": "https://laurawifler.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-14",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Karen Swallow Prior",
@@ -287,7 +290,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -320,7 +323,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -331,9 +334,10 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-07",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "via": "proxy",
+      "retries": 2,
       "stale": false
     },
     {
@@ -342,7 +346,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-14",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -360,25 +364,11 @@
       "source": "Pew Research",
       "url": "https://www.pewresearch.org/religion/feed/",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 100,
-      "newest_date": "2026-12-17",
+      "http_status": 403,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
-      "url_dropped": [
-        "Our last newsletter of 2026",
-        "Stay-at-home moms and dads in America",
-        "Which U.S. Religious Groups Tend to Have the Most Children?",
-        "🏠 Who are America’s stay-at-home parents?",
-        "What are Americans’ favorite foreign cuisines?",
-        "How Americans use search engines to get news",
-        "What is your civic personality?"
-      ],
-      "byline_from_page": {
-        "resolved": 12,
-        "no_byline": 1,
-        "failed": 0
-      },
-      "stale": false
+      "error": "HTTP 403"
     },
     {
       "source": "Lifeway Research",
@@ -410,8 +400,6 @@
       "newest_date": "2026-09-18",
       "bozo": false,
       "via": "proxy",
-      "retries": 3,
-      "user_agent": "reader",
       "stale": true
     },
     {
@@ -474,7 +462,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -484,7 +472,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -508,7 +496,8 @@
       "newest_date": "2026-10-30",
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
+      "retries": 4,
+      "user_agent": "reader",
       "stale": false
     },
     {
@@ -527,7 +516,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -580,7 +569,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -633,7 +622,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -696,7 +685,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -705,12 +694,13 @@
       "source": "Carmen Joy Imes",
       "url": "https://carmenjoyimes.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-14",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Beth Felker Jones",
@@ -740,7 +730,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -784,7 +774,7 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     },
@@ -858,10 +848,36 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 1000,
-      "newest_date": "2026-12-17",
+      "newest_date": "2026-12-18",
       "bozo": false,
       "stale": false
     }
   ],
-  "zero_streaks": {}
+  "zero_streaks": {
+    "Kyle Worley": {
+      "since": "2026-12-19",
+      "last_date": "2026-12-19",
+      "days": 1
+    },
+    "Phylicia Masonheimer": {
+      "since": "2026-12-19",
+      "last_date": "2026-12-19",
+      "days": 1
+    },
+    "Laura Wifler": {
+      "since": "2026-12-19",
+      "last_date": "2026-12-19",
+      "days": 1
+    },
+    "Pew Research": {
+      "since": "2026-12-19",
+      "last_date": "2026-12-19",
+      "days": 1
+    },
+    "Carmen Joy Imes": {
+      "since": "2026-12-19",
+      "last_date": "2026-12-19",
+      "days": 1
+    }
+  }
 }

@@ -384,12 +384,6 @@
     ],
     "technology": [
       {
-        "date": "2026-11-18",
-        "title": "Young Adults Say Church, Home, and Smartphones Have Shaped Their Faith",
-        "url": "https://research.lifeway.com/2026/11/17/young-adults-say-church-home-and-smartphones-have-shaped-their-faith/",
-        "source": "Lifeway Research"
-      },
-      {
         "date": "2026-12-05",
         "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
         "url": "https://www.pewresearch.org/science/2026/12/04/key-finding-few-americans-have-confidence-in-tech-company-leaders-to-act-in-the-publics-best-interests/",
@@ -403,12 +397,6 @@
       }
     ],
     "evangelicalism": [
-      {
-        "date": "2026-11-18",
-        "title": "Young Adults Say Church, Home, and Smartphones Have Shaped Their Faith",
-        "url": "https://research.lifeway.com/2026/11/17/young-adults-say-church-home-and-smartphones-have-shaped-their-faith/",
-        "source": "Lifeway Research"
-      },
       {
         "date": "2026-12-02",
         "title": "The State of Theology 2026",
@@ -502,14 +490,6 @@
         "source": "Lifeway Research"
       }
     ],
-    "local-church": [
-      {
-        "date": "2026-11-18",
-        "title": "4 Ways to Reach Unchurched Men",
-        "url": "https://research.lifeway.com/2026/11/18/4-ways-to-reach-unchurched-men/",
-        "source": "Lifeway Research"
-      }
-    ],
     "technology-and-discipleship": [
       {
         "date": "2026-11-25",
@@ -581,14 +561,6 @@
         "date": "2026-12-07",
         "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
         "url": "https://research.lifeway.com/2026/12/07/10-bible-studies-to-propel-bible-literacy-in-your-church/",
-        "source": "Lifeway Research"
-      }
-    ],
-    "marriage-and-family": [
-      {
-        "date": "2026-11-18",
-        "title": "Young Adults Say Church, Home, and Smartphones Have Shaped Their Faith",
-        "url": "https://research.lifeway.com/2026/11/17/young-adults-say-church-home-and-smartphones-have-shaped-their-faith/",
         "source": "Lifeway Research"
       }
     ],
@@ -830,10 +802,31 @@
       }
     ]
   },
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "last_run": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "stories": [
+      {
+        "title": "Gen Z Wants to Give More. The Cost of Living Is Making It Harder.",
+        "url": "https://relevantmagazine.com/justice/gen-z-wants-to-give-more-the-cost-of-living-is-making-it-harder/",
+        "source": "Relevant Magazine",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "polls",
+            "survey"
+          ],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 7.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
       {
         "title": "When America Stopped Building Churches",
         "url": "https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches",
@@ -847,64 +840,11 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 10.0,
+        "trend": 5.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
           "no topic page matched"
-        ]
-      },
-      {
-        "title": "Gallup: America’s Mental Health Never Bounced Back From COVID, and Young Adults Are Among the Hardest Hit",
-        "url": "https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/",
-        "source": "Relevant Magazine",
-        "signals": {
-          "publishers": [
-            "Gallup"
-          ],
-          "figures": [
-            "four in 10",
-            "31%"
-          ],
-          "words": [
-            "survey"
-          ],
-          "data_tag": true
-        },
-        "topics": [
-          "anxiety-and-fear",
-          "mental-health"
-        ],
-        "trend": 8.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
-        ]
-      },
-      {
-        "title": "2027 Bible Reading Plans",
-        "url": "https://feeds.ligonier.org/~/675815540/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [
-            "YouVersion"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "biblical-literacy",
-          "spiritual-disciplines"
-        ],
-        "trend": 7.25,
-        "outlets": 3,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "no verifiable figure on the page: link only"
         ]
       },
       {
@@ -928,30 +868,6 @@
         ]
       },
       {
-        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
-        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "evangelicalism",
-          "baptism"
-        ],
-        "trend": 5.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-16 (4 verified figure(s))"
-        ]
-      },
-      {
         "title": "Our Favorite Data Visualizations of 2026",
         "url": "https://www.pewresearch.org/short-reads/2026/12/17/our-favorite-data-visualizations-of-2026/",
         "source": "Pew Research",
@@ -965,29 +881,6 @@
         },
         "topics": [],
         "trend": 5.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Striking Findings From 2026",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [
-            "findings",
-            "research"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 3.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1019,32 +912,36 @@
         ]
       },
       {
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [
+          "evangelicalism",
+          "baptism"
+        ],
+        "trend": 3.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-16 (4 verified figure(s))"
+        ]
+      },
+      {
         "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
         "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
         "source": "Ryan Burge",
         "signals": {
           "publishers": [
             "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Americans Less Sure Christmas Celebrates a Historical Event",
-        "url": "https://research.lifeway.com/2026/12/08/americans-less-sure-christmas-celebrates-a-historical-event/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
@@ -1091,28 +988,8 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 2.0,
+        "trend": 1.5,
         "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Why Do We Sing at Christmas?",
-        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 1.75,
-        "outlets": 3,
         "on_digest": true,
         "actions": [
           "no topic page matched"
@@ -1179,29 +1056,74 @@
         ]
       },
       {
-        "title": "Last-Minute Gift Ideas for Christmas",
-        "url": "https://feeds.ligonier.org/~/909727595/0/ligonierministriesblog",
+        "title": "2027 Bible Reading Plans",
+        "url": "https://feeds.ligonier.org/~/675815540/0/ligonierministriesblog",
         "source": "Ligonier Ministries",
         "signals": {
-          "publishers": [],
-          "figures": [
-            "15%",
-            "50%"
+          "publishers": [
+            "YouVersion"
           ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "biblical-literacy",
+          "spiritual-disciplines"
+        ],
+        "trend": -2.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-18 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "Why Do We Sing at Christmas?",
+        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
           "words": [],
           "data_tag": false
         },
         "topics": [],
-        "trend": -1.25,
-        "outlets": 1,
-        "on_digest": true,
+        "trend": 4.5,
+        "outlets": 4,
+        "on_digest": false,
         "actions": [
           "no topic page matched"
+        ]
+      },
+      {
+        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
+        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
+        "source": "J.A. Medders",
+        "signals": {
+          "publishers": [
+            "YouVersion"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "biblical-literacy"
+        ],
+        "trend": 0.75,
+        "outlets": 1,
+        "on_digest": false,
+        "actions": [
+          "page already checked on 2026-12-02 (0 verified figure(s))"
         ]
       }
     ],
     "pages": [],
-    "fetched": 2,
-    "hits": 17
+    "fetched": 0,
+    "hits": 15
   }
 }

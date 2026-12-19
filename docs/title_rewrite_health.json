@@ -1,36 +1,48 @@
 {
-  "run_at": "2026-12-18T10:06:53Z",
-  "sent": 132,
-  "skipped": 17,
-  "accepted": 113,
-  "unchanged": 4,
+  "run_at": "2026-12-19T10:06:15Z",
+  "sent": 123,
+  "skipped": 15,
+  "accepted": 105,
+  "unchanged": 3,
   "rejected": 15,
   "errors": 0,
-  "retried": 15,
-  "retry_accepted": 15,
+  "retried": 14,
+  "retry_accepted": 13,
   "rejected_by_reason": {
-    "META_REPLY": 15
+    "META_REPLY": 14,
+    "REWRITE_UNCREDITED_OPINION": 1
   },
-  "accepted_rate": 0.856,
+  "accepted_rate": 0.854,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
     "rewritten": 15,
-    "kept": 4,
-    "unchanged": 0,
+    "kept": 2,
+    "unchanged": 1,
     "fallback": 0,
-    "raw": 0,
-    "ok_share": 1.0,
-    "lead_status": "rewritten",
+    "raw": 1,
+    "ok_share": 0.895,
+    "lead_status": "unchanged",
     "lead_is_fallback": false,
     "lead_block": {
       "rewritten": 3,
-      "kept": 1,
-      "unchanged": 0,
+      "kept": 0,
+      "unchanged": 1,
       "fallback": 0,
       "raw": 0
     },
     "per_column": 5,
-    "not_rewritten": []
+    "not_rewritten": [
+      {
+        "slot": "lead",
+        "status": "unchanged",
+        "title": "Why It Matters Who Gets the Title Pastor"
+      },
+      {
+        "slot": "news-2",
+        "status": "raw",
+        "title": "U.K. Bill Could Criminally Charge Children for Opposing Gender Ideology"
+      }
+    ]
   }
 }
