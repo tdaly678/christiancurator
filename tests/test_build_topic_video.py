@@ -46,7 +46,8 @@ def test_schema_fields():
     assert obj["embedUrl"] == "https://www.youtube-nocookie.com/embed/L3IzTHCC_mo"
     assert obj["thumbnailUrl"].startswith("https://www.christiancurator.com/")
     assert obj["duration"] == "PT3M22S"
-    assert obj["uploadDate"] == "2026-11-19"
+    assert obj["uploadDate"] == DATA["video"]["upload_date"]
+    assert btv.is_upload_datetime(obj["uploadDate"])
 
 
 def test_copy_rules():
