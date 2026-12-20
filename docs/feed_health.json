@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-19T10:01:53+00:00",
+  "run_at": "2026-12-20T10:01:57+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-19",
+      "newest_date": "2026-12-20",
       "bozo": false,
       "stale": false
     },
@@ -42,13 +42,13 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
-        "no_byline": 0,
+        "no_byline": 1,
         "failed": 8,
-        "from_feed": 7,
+        "from_feed": 6,
         "errors": {
           "HTTP 405; proxy HTTP 400": 8
         }
@@ -71,7 +71,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-19",
+      "newest_date": "2026-12-20",
       "bozo": false,
       "stale": false
     },
@@ -91,7 +91,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-20",
       "bozo": false,
       "stale": false
     },
@@ -142,7 +142,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "stale": false
     },
@@ -201,8 +201,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 22,
-      "newest_date": "2026-12-19",
+      "n_entries": 23,
+      "newest_date": "2026-12-20",
       "bozo": false,
       "stale": false
     },
@@ -211,8 +211,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 58,
-      "newest_date": "2026-12-19",
+      "n_entries": 56,
+      "newest_date": "2026-12-20",
       "bozo": false,
       "stale": false
     },
@@ -221,8 +221,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 71,
-      "newest_date": "2026-12-19",
+      "n_entries": 72,
+      "newest_date": "2026-12-20",
       "bozo": false,
       "stale": false
     },
@@ -232,7 +232,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -241,37 +241,34 @@
       "source": "Kyle Worley",
       "url": "https://sacredslang.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-13",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Phylicia Masonheimer",
       "url": "https://phyliciamasonheimer.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-19",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Laura Wifler",
       "url": "https://laurawifler.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-14",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Karen Swallow Prior",
@@ -323,7 +320,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-19",
+      "newest_date": "2026-12-20",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -337,7 +334,6 @@
       "newest_date": "2026-12-18",
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
       "stale": false
     },
     {
@@ -364,11 +360,27 @@
       "source": "Pew Research",
       "url": "https://www.pewresearch.org/religion/feed/",
       "role": "primary",
-      "http_status": 403,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 100,
+      "newest_date": "2026-12-19",
       "bozo": false,
-      "error": "HTTP 403"
+      "url_dropped": [
+        "🤖 What we learned about AI this year",
+        "Americans’ views of AI turned more negative in 2026",
+        "Our last newsletter of 2026",
+        "Stay-at-home moms and dads in America",
+        "Which U.S. Religious Groups Tend to Have the Most Children?",
+        "🏠 Who are America’s stay-at-home parents?",
+        "What are Americans’ favorite foreign cuisines?",
+        "How Americans use search engines to get news",
+        "What is your civic personality?"
+      ],
+      "byline_from_page": {
+        "resolved": 10,
+        "no_byline": 1,
+        "failed": 0
+      },
+      "stale": false
     },
     {
       "source": "Lifeway Research",
@@ -384,12 +396,13 @@
       "source": "Joy Clarkson",
       "url": "https://joyclarkson.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-05",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Mike Cosper",
@@ -485,6 +498,7 @@
       "newest_date": "2026-12-04",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -496,8 +510,6 @@
       "newest_date": "2026-10-30",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "user_agent": "reader",
       "stale": false
     },
     {
@@ -516,7 +528,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-19",
+      "newest_date": "2026-12-20",
       "bozo": false,
       "stale": false
     },
@@ -537,7 +549,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 4,
-      "newest_date": "2026-12-12",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -622,7 +634,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-19",
+      "newest_date": "2026-12-20",
       "bozo": false,
       "stale": false
     },
@@ -674,7 +686,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-20",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -694,13 +706,13 @@
       "source": "Carmen Joy Imes",
       "url": "https://carmenjoyimes.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-14",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "retries": 2,
+      "stale": false
     },
     {
       "source": "Beth Felker Jones",
@@ -730,7 +742,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-19",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -744,6 +756,7 @@
       "newest_date": "2026-12-17",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -761,12 +774,13 @@
       "source": "Nicholas McDonald",
       "url": "https://thebardowl.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-15",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Truth Unites (Gavin Ortlund)",
@@ -815,8 +829,8 @@
       "url": "https://feeds.simplecast.com/3NVmUWZO",
       "role": "media",
       "http_status": 200,
-      "n_entries": 557,
-      "newest_date": "2026-12-14",
+      "n_entries": 558,
+      "newest_date": "2026-12-20",
       "bozo": false,
       "apple_episode_urls": 50,
       "stale": false
@@ -854,29 +868,14 @@
     }
   ],
   "zero_streaks": {
-    "Kyle Worley": {
-      "since": "2026-12-19",
-      "last_date": "2026-12-19",
+    "Joy Clarkson": {
+      "since": "2026-12-20",
+      "last_date": "2026-12-20",
       "days": 1
     },
-    "Phylicia Masonheimer": {
-      "since": "2026-12-19",
-      "last_date": "2026-12-19",
-      "days": 1
-    },
-    "Laura Wifler": {
-      "since": "2026-12-19",
-      "last_date": "2026-12-19",
-      "days": 1
-    },
-    "Pew Research": {
-      "since": "2026-12-19",
-      "last_date": "2026-12-19",
-      "days": 1
-    },
-    "Carmen Joy Imes": {
-      "since": "2026-12-19",
-      "last_date": "2026-12-19",
+    "Nicholas McDonald": {
+      "since": "2026-12-20",
+      "last_date": "2026-12-20",
       "days": 1
     }
   }

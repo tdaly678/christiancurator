@@ -341,6 +341,12 @@
       "status": "fetched",
       "attempts": 1,
       "note": "0 verified figure(s)"
+    },
+    "https://pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026": {
+      "date": "2026-12-20",
+      "status": "fetched",
+      "attempts": 1,
+      "note": "0 verified figure(s)"
     }
   },
   "fresh": {
@@ -514,6 +520,12 @@
         "title": "Americans’ Views of AI Turned More Negative in 2026",
         "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
         "source": "Pew Research"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "What We Learned About AI in 2026",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
+        "source": "Pew Research"
       }
     ],
     "racial-reconciliation": [
@@ -554,6 +566,12 @@
         "title": "Americans’ Views of AI Turned More Negative in 2026",
         "url": "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
         "source": "Pew Research"
+      },
+      {
+        "date": "2026-12-20",
+        "title": "What We Learned About AI in 2026",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
+        "source": "Pew Research"
       }
     ],
     "biblical-inerrancy": [
@@ -565,12 +583,6 @@
       }
     ],
     "missions-and-evangelism": [
-      {
-        "date": "2026-11-19",
-        "title": "Defining Success in Evangelism",
-        "url": "https://research.lifeway.com/2026/11/19/defining-success-in-evangelism/",
-        "source": "Lifeway Research"
-      },
       {
         "date": "2026-11-20",
         "title": "New Insights Report Helps Churches Connect Evangelism and Discipleship",
@@ -802,29 +814,32 @@
       }
     ]
   },
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "last_run": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "stories": [
       {
-        "title": "Gen Z Wants to Give More. The Cost of Living Is Making It Harder.",
-        "url": "https://relevantmagazine.com/justice/gen-z-wants-to-give-more-the-cost-of-living-is-making-it-harder/",
-        "source": "Relevant Magazine",
+        "title": "What We Learned About AI in 2026",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
+        "source": "Pew Research",
         "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "polls",
-            "survey"
+          "publishers": [
+            "Pew Research Center"
           ],
+          "figures": [],
+          "words": [],
           "data_tag": false
         },
-        "topics": [],
-        "trend": 7.75,
+        "topics": [
+          "technology-and-discipleship",
+          "artificial-intelligence"
+        ],
+        "trend": 5.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "no topic page matched"
+          "linked in Fresh From the Digest",
+          "no verifiable figure on the page: link only"
         ]
       },
       {
@@ -834,46 +849,6 @@
         "signals": {
           "publishers": [
             "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 5.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "9 Most Popular Christmas Bible Verses",
-        "url": "https://research.lifeway.com/2026/12/16/9-most-popular-christmas-bible-verses/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 5.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Our Favorite Data Visualizations of 2026",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/17/our-favorite-data-visualizations-of-2026/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
           ],
           "figures": [],
           "words": [],
@@ -912,30 +887,6 @@
         ]
       },
       {
-        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
-        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "evangelicalism",
-          "baptism"
-        ],
-        "trend": 3.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-16 (4 verified figure(s))"
-        ]
-      },
-      {
         "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
         "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
         "source": "Ryan Burge",
@@ -956,28 +907,8 @@
         ]
       },
       {
-        "title": "Methodology",
-        "url": "https://www.pewresearch.org/social-trends/2026/12/10/stay-at-home-moms-methodology/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Rethinking Midweek Gatherings in the Rural Church",
-        "url": "https://research.lifeway.com/2026/12/17/rethinking-midweek-gatherings-in-the-rural-church/",
+        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
+        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
         "source": "Lifeway Research",
         "signals": {
           "publishers": [
@@ -985,30 +916,36 @@
           ],
           "figures": [],
           "words": [],
-          "data_tag": false
+          "data_tag": true
         },
-        "topics": [],
-        "trend": 1.5,
+        "topics": [
+          "evangelicalism",
+          "baptism"
+        ],
+        "trend": 2.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "no topic page matched"
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-16 (4 verified figure(s))"
         ]
       },
       {
-        "title": "Acknowledgements",
-        "url": "https://www.pewresearch.org/social-trends/2026/12/10/acknowledgements-34/",
+        "title": "Our Favorite Data Visualizations of 2026",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/17/our-favorite-data-visualizations-of-2026/",
         "source": "Pew Research",
         "signals": {
           "publishers": [
             "Pew Research Center"
           ],
           "figures": [],
-          "words": [],
+          "words": [
+            "research"
+          ],
           "data_tag": true
         },
         "topics": [],
-        "trend": 1.25,
+        "trend": 1.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1036,26 +973,6 @@
         ]
       },
       {
-        "title": "What American Religion Looked Like in 1916",
-        "url": "https://www.graphsaboutreligion.com/p/what-american-religion-looked-like",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 0.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "2027 Bible Reading Plans",
         "url": "https://feeds.ligonier.org/~/675815540/0/ligonierministriesblog",
         "source": "Ligonier Ministries",
@@ -1071,7 +988,7 @@
           "biblical-literacy",
           "spiritual-disciplines"
         ],
-        "trend": -2.0,
+        "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -1080,50 +997,49 @@
         ]
       },
       {
-        "title": "Why Do We Sing at Christmas?",
-        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
+        "title": "Rethinking Midweek Gatherings in the Rural Church",
+        "url": "https://research.lifeway.com/2026/12/17/rethinking-midweek-gatherings-in-the-rural-church/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Pew Research Center"
+            "Lifeway Research"
           ],
           "figures": [],
           "words": [],
           "data_tag": false
         },
         "topics": [],
-        "trend": 4.5,
-        "outlets": 4,
-        "on_digest": false,
+        "trend": 0.25,
+        "outlets": 1,
+        "on_digest": true,
         "actions": [
           "no topic page matched"
         ]
       },
       {
-        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
-        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
-        "source": "J.A. Medders",
+        "title": "Last-Minute Gift Ideas for Christmas",
+        "url": "https://feeds.ligonier.org/~/909727595/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
         "signals": {
-          "publishers": [
-            "YouVersion"
+          "publishers": [],
+          "figures": [
+            "15%",
+            "50%"
           ],
-          "figures": [],
           "words": [],
           "data_tag": false
         },
-        "topics": [
-          "biblical-literacy"
-        ],
-        "trend": 0.75,
+        "topics": [],
+        "trend": -2.0,
         "outlets": 1,
-        "on_digest": false,
+        "on_digest": true,
         "actions": [
-          "page already checked on 2026-12-02 (0 verified figure(s))"
+          "no topic page matched"
         ]
       }
     ],
     "pages": [],
-    "fetched": 0,
-    "hits": 15
+    "fetched": 1,
+    "hits": 10
   }
 }

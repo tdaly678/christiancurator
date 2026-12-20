@@ -1,79 +1,5 @@
 {
  "entries": {
-  "https://wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a?reflink=desktopwebshare_permalink&st=dGksYe": {
-   "url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a?st=dGksYe&reflink=desktopwebshare_permalink",
-   "canonical_url": "https://wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a?reflink=desktopwebshare_permalink&st=dGksYe",
-   "anchor": "The Newsletter Bonanza Is Slowing Down",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-12-2026/",
-   "found_on": "2026-12-12",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 401"
-  },
-  "https://platformer.news/peak-newsletter-substack-beehiiv": {
-   "url": "https://www.platformer.news/peak-newsletter-substack-beehiiv/",
-   "canonical_url": "https://platformer.news/peak-newsletter-substack-beehiiv",
-   "anchor": "Was 2026 ‘Peak Newsletter’?",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-12-2026/",
-   "found_on": "2026-12-12",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-12",
-   "title": "Was 2026 ‘peak newsletter’?",
-   "source_name": "Platformer"
-  },
-  "https://biblicalarchaeology.org/daily/archaeology-today/antiochus-iv-elephant-coin-unearthed-in-israel": {
-   "url": "https://www.biblicalarchaeology.org/daily/archaeology-today/antiochus-iv-elephant-coin-unearthed-in-israel/",
-   "canonical_url": "https://biblicalarchaeology.org/daily/archaeology-today/antiochus-iv-elephant-coin-unearthed-in-israel",
-   "anchor": "small bronze coin",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-12-2026/",
-   "found_on": "2026-12-12",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-12",
-   "title": "Antiochus IV Elephant Coin Unearthed in Israel",
-   "source_name": "Biblical Archaeology Society"
-  },
-  "https://solamedia.org/offers/sola-newspaper": {
-   "url": "https://solamedia.org/offers/sola-newspaper/",
-   "canonical_url": "https://solamedia.org/offers/sola-newspaper",
-   "anchor": "a new quarterly newspaper",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-12-2026/",
-   "found_on": "2026-12-12",
-   "status": "failed",
-   "attempts": 2,
-   "error": "no title"
-  },
-  "https://music.apple.com/us/album/in-the-bleak-midwinter/1653109422": {
-   "url": "https://music.apple.com/us/album/in-the-bleak-midwinter/1653109422",
-   "canonical_url": "https://music.apple.com/us/album/in-the-bleak-midwinter/1653109422",
-   "anchor": "In the Bleak Midwinter",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-12-2026/",
-   "found_on": "2026-12-12",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-12",
-   "title": "In the Bleak Midwinter by John Van Deusen on Apple Music",
-   "source_name": "AppleÂ Music - Web Player"
-  },
-  "https://rabbitroom.com/merlinsisle": {
-   "url": "https://www.rabbitroom.com/merlinsisle",
-   "canonical_url": "https://rabbitroom.com/merlinsisle",
-   "anchor": "Malcolm Guite’s new epic Arthuriad",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-12-2026/",
-   "found_on": "2026-12-12",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-12",
-   "title": "Malcolm Guite’s new epic Arthuriad",
-   "source_name": "rabbitroom.com"
-  },
   "https://byfaithonline.com/spiritual-gifts-the-local-church-and-ai": {
    "url": "https://byfaithonline.com/spiritual-gifts-the-local-church-and-ai/",
    "canonical_url": "https://byfaithonline.com/spiritual-gifts-the-local-church-and-ai",
@@ -383,8 +309,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
    "found_on": "2026-12-19",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
   },
   "https://theatlantic.com/culture/2026/12/ai-reading-paranoia/689770?gift=OftHK7LlOb9xw2AeueYec44XpbQFn0pocq0LAt_BU5Y": {
@@ -394,8 +320,8 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
    "found_on": "2026-12-19",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
   },
   "https://understandingai.org/p/the-ai-encryption-scare-explained": {
@@ -464,5 +390,5 @@
    "source_name": "AppleÂ Music - Web Player"
   }
  },
- "updated": "2026-12-19T10:01:53+00:00"
+ "updated": "2026-12-20T10:01:58+00:00"
 }
