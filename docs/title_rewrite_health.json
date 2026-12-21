@@ -1,31 +1,31 @@
 {
-  "run_at": "2026-12-20T10:06:47Z",
-  "sent": 125,
-  "skipped": 18,
-  "accepted": 107,
-  "unchanged": 1,
-  "rejected": 17,
+  "run_at": "2026-12-21T10:07:05Z",
+  "sent": 128,
+  "skipped": 16,
+  "accepted": 109,
+  "unchanged": 4,
+  "rejected": 15,
   "errors": 0,
-  "retried": 16,
-  "retry_accepted": 16,
+  "retried": 18,
+  "retry_accepted": 18,
   "rejected_by_reason": {
-    "META_REPLY": 17
+    "META_REPLY": 15
   },
-  "accepted_rate": 0.856,
+  "accepted_rate": 0.852,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
     "rewritten": 16,
-    "kept": 2,
-    "unchanged": 0,
+    "kept": 1,
+    "unchanged": 1,
     "fallback": 0,
     "raw": 1,
-    "ok_share": 0.947,
-    "lead_status": "kept",
+    "ok_share": 0.895,
+    "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
-      "rewritten": 3,
-      "kept": 1,
+      "rewritten": 4,
+      "kept": 0,
       "unchanged": 0,
       "fallback": 0,
       "raw": 0
@@ -33,7 +33,12 @@
     "per_column": 5,
     "not_rewritten": [
       {
-        "slot": "news-4",
+        "slot": "commentary-5",
+        "status": "unchanged",
+        "title": "Five Novels Every Boy Should Read"
+      },
+      {
+        "slot": "news-3",
         "status": "raw",
         "title": "U.K. Bill Could Criminally Charge Children for Opposing Gender Ideology"
       }
