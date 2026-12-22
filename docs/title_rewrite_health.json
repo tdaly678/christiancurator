@@ -1,46 +1,48 @@
 {
-  "run_at": "2026-12-21T10:07:05Z",
-  "sent": 128,
-  "skipped": 16,
-  "accepted": 109,
+  "run_at": "2026-12-22T10:06:46Z",
+  "sent": 116,
+  "skipped": 21,
+  "accepted": 99,
   "unchanged": 4,
-  "rejected": 15,
+  "rejected": 13,
   "errors": 0,
-  "retried": 18,
-  "retry_accepted": 18,
+  "retried": 15,
+  "retry_accepted": 14,
   "rejected_by_reason": {
-    "META_REPLY": 15
+    "DEMOTE_CLAIMLESS_SHORT": 1,
+    "META_REPLY": 11,
+    "REWRITE_LISTICLE": 1
   },
-  "accepted_rate": 0.852,
+  "accepted_rate": 0.853,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 16,
-    "kept": 1,
-    "unchanged": 1,
+    "rewritten": 12,
+    "kept": 5,
+    "unchanged": 2,
     "fallback": 0,
-    "raw": 1,
+    "raw": 0,
     "ok_share": 0.895,
-    "lead_status": "rewritten",
+    "lead_status": "unchanged",
     "lead_is_fallback": false,
     "lead_block": {
-      "rewritten": 4,
-      "kept": 0,
-      "unchanged": 0,
+      "rewritten": 0,
+      "kept": 3,
+      "unchanged": 1,
       "fallback": 0,
       "raw": 0
     },
     "per_column": 5,
     "not_rewritten": [
       {
-        "slot": "commentary-5",
+        "slot": "lead",
         "status": "unchanged",
-        "title": "Five Novels Every Boy Should Read"
+        "title": "Fathers Who Don't Grieve Raise Sons Who Can't Grieve"
       },
       {
-        "slot": "news-3",
-        "status": "raw",
-        "title": "U.K. Bill Could Criminally Charge Children for Opposing Gender Ideology"
+        "slot": "church-1",
+        "status": "unchanged",
+        "title": "Why the West Needs More Than Cultural Christianity"
       }
     ]
   }

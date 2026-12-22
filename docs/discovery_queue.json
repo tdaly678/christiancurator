@@ -1,44 +1,5 @@
 {
  "entries": {
-  "https://byfaithonline.com/spiritual-gifts-the-local-church-and-ai": {
-   "url": "https://byfaithonline.com/spiritual-gifts-the-local-church-and-ai/",
-   "canonical_url": "https://byfaithonline.com/spiritual-gifts-the-local-church-and-ai",
-   "anchor": "Spiritual Gifts, the Local Church, and AI",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-14-2026/",
-   "found_on": "2026-12-14",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-14",
-   "title": "Spiritual Gifts, the Local Church, and AI",
-   "source_name": "byFaith"
-  },
-  "https://blog.newgrowthpress.com/when-the-holidays-hurt-the-heartache-of-family-estrangement": {
-   "url": "https://blog.newgrowthpress.com/when-the-holidays-hurt-the-heartache-of-family-estrangement/",
-   "canonical_url": "https://blog.newgrowthpress.com/when-the-holidays-hurt-the-heartache-of-family-estrangement",
-   "anchor": "When the Holidays Hurt: The Heartache of Family Estrangement",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-14-2026/",
-   "found_on": "2026-12-14",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-14",
-   "title": "When the Holidays Hurt: The Heartache of Family Estrangement by Julie Lowe",
-   "source_name": "New Growth Press Blog"
-  },
-  "https://desiringgod.org/articles/six-reasons-to-flee-sexual-sin": {
-   "url": "https://www.desiringgod.org/articles/six-reasons-to-flee-sexual-sin",
-   "canonical_url": "https://desiringgod.org/articles/six-reasons-to-flee-sexual-sin",
-   "anchor": "Six Reasons to Flee Sexual Sin",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-14-2026/",
-   "found_on": "2026-12-14",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-14",
-   "title": "Six Reasons to Flee Sexual Sin",
-   "source_name": "Desiring God"
-  },
   "https://digitalliturgies.net/p/dont-let-hurry-harass-your-bible": {
    "url": "https://www.digitalliturgies.net/p/dont-let-hurry-harass-your-bible",
    "canonical_url": "https://digitalliturgies.net/p/dont-let-hurry-harass-your-bible",
@@ -396,9 +357,11 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-21-2026/",
    "found_on": "2026-12-21",
-   "status": "pending",
-   "attempts": 1,
-   "error": "HTTP 403"
+   "status": "graduated",
+   "attempts": 2,
+   "graduated_on": "2026-12-22",
+   "title": "The Reactionary Christian Mind",
+   "source_name": "Matthew Adams"
   },
   "https://katielaitkep.substack.com/p/the-enemys-guide-to-self-pity": {
    "url": "https://katielaitkep.substack.com/p/the-enemys-guide-to-self-pity",
@@ -407,9 +370,11 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-21-2026/",
    "found_on": "2026-12-21",
-   "status": "pending",
-   "attempts": 1,
-   "error": "HTTP 403"
+   "status": "graduated",
+   "attempts": 2,
+   "graduated_on": "2026-12-22",
+   "title": "The Enemy’s Guide to Self-Pity",
+   "source_name": "Katie Laitkep"
   },
   "https://desiringgod.org/interviews/do-i-have-a-guardian-angel": {
    "url": "https://www.desiringgod.org/interviews/do-i-have-a-guardian-angel",
@@ -431,10 +396,62 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-21-2026/",
    "found_on": "2026-12-21",
+   "status": "graduated",
+   "attempts": 2,
+   "graduated_on": "2026-12-22",
+   "title": "The world’s a fearful place, my child",
+   "source_name": "Esther Roth"
+  },
+  "https://reformeddogmatika.com/extra-calvinisticum-pastoral-comforts": {
+   "url": "https://reformeddogmatika.com/extra-calvinisticum-pastoral-comforts/",
+   "canonical_url": "https://reformeddogmatika.com/extra-calvinisticum-pastoral-comforts",
+   "anchor": "While Mary Held Him, He Held All Things Together",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-22-2026/",
+   "found_on": "2026-12-22",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-22",
+   "title": "While Mary Held Him, He Held All Things Together",
+   "source_name": "Reformed Dogmatika"
+  },
+  "https://ap.org.au/2026/12/15/a-christmas-story-nagasaki-1944": {
+   "url": "https://ap.org.au/2026/12/15/a-christmas-story-nagasaki-1944/",
+   "canonical_url": "https://ap.org.au/2026/12/15/a-christmas-story-nagasaki-1944",
+   "anchor": "A Christmas Story, Nagasaki, 1944",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-22-2026/",
+   "found_on": "2026-12-22",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-22",
+   "title": "AP Article: A Christmas Story, Nagasaki, 1944",
+   "source_name": "AP"
+  },
+  "https://timariefriesen.com/post/near-and-far-and-more-than-usual": {
+   "url": "https://www.timariefriesen.com/post/near-and-far-and-more-than-usual",
+   "canonical_url": "https://timariefriesen.com/post/near-and-far-and-more-than-usual",
+   "anchor": "Near and Far and More Than Usual",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-22-2026/",
+   "found_on": "2026-12-22",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-22",
+   "title": "Near and Far and More than Usual",
+   "source_name": "Timarie Friesen Writes"
+  },
+  "https://timbriggshere.medium.com/best-christian-folk-worship-of-2026-music-review-7ac11126f928": {
+   "url": "https://timbriggshere.medium.com/best-christian-folk-worship-of-2026-music-review-7ac11126f928",
+   "canonical_url": "https://timbriggshere.medium.com/best-christian-folk-worship-of-2026-music-review-7ac11126f928",
+   "anchor": "Best Christian Folk & Worship of 2026 Music Review",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-22-2026/",
+   "found_on": "2026-12-22",
    "status": "pending",
    "attempts": 1,
    "error": "HTTP 403"
   }
  },
- "updated": "2026-12-21T10:01:52+00:00"
+ "updated": "2026-12-22T10:02:10+00:00"
 }
