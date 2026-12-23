@@ -358,12 +358,6 @@
   "fresh": {
     "politics-and-the-church": [
       {
-        "date": "2026-11-22",
-        "title": "How Americans View Trump, Key Administration Officials and Democratic Congressional Leaders",
-        "url": "https://www.pewresearch.org/politics/2026/11/19/how-americans-view-trump-key-administration-officials-and-democratic-congressional-leaders/",
-        "source": "Pew Research"
-      },
-      {
         "date": "2026-11-23",
         "title": "Catholics Are Going to Church Less—and Voting Republican More",
         "url": "https://www.graphsaboutreligion.com/p/catholics-are-going-to-church-lessand",
@@ -800,10 +794,30 @@
       }
     ]
   },
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "last_run": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "stories": [
+      {
+        "title": "China’s Shrinking Population Will Have a Big Effect on the Religious Landscape Globally",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/21/chinas-shrinking-population-will-have-a-big-effect-on-the-religious-landscape-globally/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 7.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
       {
         "title": "How Much Do You Have to Believe to Go to Church?",
         "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
@@ -819,7 +833,50 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 10.0,
+        "trend": 6.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
+        "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 3.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "84%",
+            "62%"
+          ],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 3.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -839,50 +896,7 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 7.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "3 Things Evangelism is Not",
-        "url": "https://research.lifeway.com/2026/12/21/3-things-evangelism-is-not/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "missions-and-evangelism"
-        ],
-        "trend": 7.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-21 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
-        "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 3.75,
+        "trend": 2.75,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -958,6 +972,29 @@
         ]
       },
       {
+        "title": "3 Things Evangelism is Not",
+        "url": "https://research.lifeway.com/2026/12/21/3-things-evangelism-is-not/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "missions-and-evangelism"
+        ],
+        "trend": 1.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-21 (0 verified figure(s))"
+        ]
+      },
+      {
         "title": "Our Favorite Data Visualizations of 2026",
         "url": "https://www.pewresearch.org/short-reads/2026/12/17/our-favorite-data-visualizations-of-2026/",
         "source": "Pew Research",
@@ -978,27 +1015,6 @@
         ]
       },
       {
-        "title": "Last-Minute Gift Ideas for Christmas",
-        "url": "https://feeds.ligonier.org/~/909727595/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [],
-          "figures": [
-            "15%",
-            "50%"
-          ],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": -1.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "Why Do We Sing at Christmas?",
         "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
         "source": "Ligonier Ministries",
@@ -1011,8 +1027,8 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 3.75,
-        "outlets": 4,
+        "trend": 0.75,
+        "outlets": 2,
         "on_digest": false,
         "actions": [
           "no topic page matched"
@@ -1021,6 +1037,6 @@
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 10
+    "hits": 11
   }
 }

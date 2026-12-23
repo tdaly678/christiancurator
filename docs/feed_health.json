@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-22T10:02:09+00:00",
+  "run_at": "2026-12-23T10:02:04+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "stale": false
     },
@@ -17,7 +17,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-21",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "byline_from_page": {
         "resolved": 10,
@@ -42,10 +42,10 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "byline_from_page": {
-        "resolved": 2,
+        "resolved": 3,
         "no_byline": 0,
         "failed": 0
       },
@@ -67,7 +67,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "stale": false
     },
@@ -87,7 +87,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "stale": false
     },
@@ -112,7 +112,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 43,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -138,7 +138,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-21",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "stale": false
     },
@@ -158,7 +158,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-21",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
@@ -176,7 +176,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
@@ -200,8 +200,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 28,
-      "newest_date": "2026-12-22",
+      "n_entries": 36,
+      "newest_date": "2026-12-23",
       "bozo": false,
       "stale": false
     },
@@ -210,8 +210,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 57,
-      "newest_date": "2026-12-22",
+      "n_entries": 56,
+      "newest_date": "2026-12-23",
       "bozo": false,
       "stale": false
     },
@@ -220,8 +220,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 72,
-      "newest_date": "2026-12-22",
+      "n_entries": 70,
+      "newest_date": "2026-12-23",
       "bozo": false,
       "stale": false
     },
@@ -296,7 +296,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-17",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "sponsored_dropped": [
         "The 2027 Ministry Pipeline: How Unified Systems Move People Toward Discipleship"
@@ -319,7 +319,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -359,11 +359,26 @@
       "source": "Pew Research",
       "url": "https://www.pewresearch.org/religion/feed/",
       "role": "primary",
-      "http_status": 403,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 100,
+      "newest_date": "2026-12-22",
       "bozo": false,
-      "error": "HTTP 403"
+      "url_dropped": [
+        "🤖 What we learned about AI this year",
+        "Americans’ views of AI turned more negative in 2026",
+        "Our last newsletter of 2026",
+        "Stay-at-home moms and dads in America",
+        "Which U.S. Religious Groups Tend to Have the Most Children?",
+        "🏠 Who are America’s stay-at-home parents?",
+        "What are Americans’ favorite foreign cuisines?",
+        "How Americans use search engines to get news"
+      ],
+      "byline_from_page": {
+        "resolved": 12,
+        "no_byline": 0,
+        "failed": 0
+      },
+      "stale": false
     },
     {
       "source": "Lifeway Research",
@@ -438,8 +453,6 @@
       "newest_date": "2026-12-12",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "user_agent": "reader",
       "stale": false
     },
     {
@@ -471,7 +484,7 @@
       "n_entries": 0,
       "newest_date": null,
       "bozo": false,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='garythomas.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='garythomas.com', port=443) at 0x7f871e6d4bc0>, 'Connection to garythomas.com timed out. (connect timeout=15)'))"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='garythomas.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='garythomas.com', port=443) at 0x7f4cfc6884d0>, 'Connection to garythomas.com timed out. (connect timeout=15)'))"
     },
     {
       "source": "Timothy Paul Jones",
@@ -479,7 +492,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-21",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -493,7 +506,6 @@
       "newest_date": "2026-10-30",
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
       "stale": false
     },
     {
@@ -512,7 +524,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "stale": false
     },
@@ -522,10 +534,9 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "via": "proxy",
-      "retries": 1,
       "stale": false
     },
     {
@@ -544,7 +555,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 6,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "stale": false
     },
@@ -552,13 +563,12 @@
       "source": "Hannah Anderson",
       "url": "https://hannahanderson.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 10,
+      "newest_date": "2026-09-03",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": true
     },
     {
       "source": "Aaron Renn",
@@ -566,7 +576,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-18",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "stale": false
     },
@@ -611,6 +621,7 @@
       "newest_date": "2026-10-23",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -619,7 +630,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "stale": false
     },
@@ -671,7 +682,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-23",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -713,12 +724,13 @@
       "source": "Thomas Kidd",
       "url": "https://thomaskidd.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-15",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Chris Gehrz",
@@ -759,7 +771,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-15",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -780,7 +792,7 @@
       "role": "media",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-20",
+      "newest_date": "2026-12-22",
       "bozo": false,
       "stale": false
     },
@@ -852,37 +864,32 @@
   "zero_streaks": {
     "Relevant Magazine": {
       "since": "2026-12-22",
-      "last_date": "2026-12-22",
-      "days": 1
+      "last_date": "2026-12-23",
+      "days": 2
     },
     "The Roys Report": {
       "since": "2026-12-22",
-      "last_date": "2026-12-22",
-      "days": 1
+      "last_date": "2026-12-23",
+      "days": 2
     },
     "Reformation21": {
       "since": "2026-12-22",
-      "last_date": "2026-12-22",
-      "days": 1
-    },
-    "Pew Research": {
-      "since": "2026-12-22",
-      "last_date": "2026-12-22",
-      "days": 1
+      "last_date": "2026-12-23",
+      "days": 2
     },
     "Gary Thomas": {
       "since": "2026-12-22",
-      "last_date": "2026-12-22",
-      "days": 1
+      "last_date": "2026-12-23",
+      "days": 2
     },
     "Faithfully Magazine": {
       "since": "2026-12-22",
-      "last_date": "2026-12-22",
-      "days": 1
+      "last_date": "2026-12-23",
+      "days": 2
     },
-    "Hannah Anderson": {
-      "since": "2026-12-22",
-      "last_date": "2026-12-22",
+    "Thomas Kidd": {
+      "since": "2026-12-23",
+      "last_date": "2026-12-23",
       "days": 1
     }
   }
