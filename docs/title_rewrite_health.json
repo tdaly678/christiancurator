@@ -1,28 +1,29 @@
 {
-  "run_at": "2026-12-23T10:06:38Z",
-  "sent": 109,
+  "run_at": "2026-12-24T10:07:10Z",
+  "sent": 122,
   "skipped": 25,
-  "accepted": 90,
+  "accepted": 99,
   "unchanged": 5,
-  "rejected": 14,
+  "rejected": 18,
   "errors": 0,
-  "retried": 14,
-  "retry_accepted": 12,
+  "retried": 19,
+  "retry_accepted": 16,
   "rejected_by_reason": {
-    "DEMOTE_CLAIMLESS_SHORT": 2,
-    "META_REPLY": 11,
-    "REWRITE_LISTICLE": 1
+    "DEMOTE_CLAIMLESS_SHORT": 1,
+    "META_REPLY": 14,
+    "REWRITE_LISTICLE": 1,
+    "REWRITE_UNKNOWN_ENTITY": 2
   },
-  "accepted_rate": 0.826,
+  "accepted_rate": 0.811,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 14,
+    "rewritten": 13,
     "kept": 3,
     "unchanged": 2,
     "fallback": 0,
-    "raw": 0,
-    "ok_share": 0.895,
+    "raw": 1,
+    "ok_share": 0.842,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
@@ -35,14 +36,19 @@
     "per_column": 5,
     "not_rewritten": [
       {
-        "slot": "church-4",
+        "slot": "church-5",
         "status": "unchanged",
-        "title": "The Conservative Case for AI Acceleration"
+        "title": "How Luther Saved Christmas Carols"
       },
       {
         "slot": "commentary-4",
         "status": "unchanged",
         "title": "Men Have Politically Relevant Feelings Too"
+      },
+      {
+        "slot": "news-1",
+        "status": "raw",
+        "title": "Christian Philosopher, Apologist Alvin Plantinga Dead at 94"
       }
     ]
   }

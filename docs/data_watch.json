@@ -358,12 +358,6 @@
   "fresh": {
     "politics-and-the-church": [
       {
-        "date": "2026-11-23",
-        "title": "Catholics Are Going to Church Less—and Voting Republican More",
-        "url": "https://www.graphsaboutreligion.com/p/catholics-are-going-to-church-lessand",
-        "source": "Ryan Burge"
-      },
-      {
         "date": "2026-11-26",
         "title": "Carousel: Americans’ views of economic policy in 2026",
         "url": "https://www.pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026/",
@@ -477,12 +471,6 @@
       }
     ],
     "pastoral-ministry": [
-      {
-        "date": "2026-11-23",
-        "title": "10 Ways to Form Bold Disciples of Jesus",
-        "url": "https://research.lifeway.com/2026/11/23/10-ways-to-form-bold-disciples-of-jesus/",
-        "source": "Lifeway Research"
-      },
       {
         "date": "2026-12-02",
         "title": "9 Things Every Pastor Can Do to Move Ministry Forward",
@@ -794,30 +782,10 @@
       }
     ]
   },
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "last_run": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "stories": [
-      {
-        "title": "China’s Shrinking Population Will Have a Big Effect on the Religious Landscape Globally",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/21/chinas-shrinking-population-will-have-a-big-effect-on-the-religious-landscape-globally/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 7.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
       {
         "title": "How Much Do You Have to Believe to Go to Church?",
         "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
@@ -834,6 +802,48 @@
         },
         "topics": [],
         "trend": 6.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "The Date of Christmas May Be Older Than the Pagan Festival It Was Supposedly Stolen From",
+        "url": "https://relevantmagazine.com/faith/the-date-of-christmas-may-be-older-than-the-pagan-festival-it-was-supposedly-stolen-from/",
+        "source": "Relevant Magazine",
+        "signals": {
+          "publishers": [],
+          "figures": [],
+          "words": [
+            "new study"
+          ],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 5.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "31%"
+          ],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 5.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -861,29 +871,6 @@
         ]
       },
       {
-        "title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [
-            "84%",
-            "62%"
-          ],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 3.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "4 Hard Questions to Ask Before You Plant a Church",
         "url": "https://research.lifeway.com/2026/12/22/4-hard-questions-to-ask-before-you-plant-a-church/",
         "source": "Lifeway Research",
@@ -896,7 +883,27 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 2.75,
+        "trend": 3.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 3.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -972,26 +979,23 @@
         ]
       },
       {
-        "title": "3 Things Evangelism is Not",
-        "url": "https://research.lifeway.com/2026/12/21/3-things-evangelism-is-not/",
-        "source": "Lifeway Research",
+        "title": "China’s Shrinking Population Will Have a Big Effect on the Religious Landscape Globally",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/21/chinas-shrinking-population-will-have-a-big-effect-on-the-religious-landscape-globally/",
+        "source": "Pew Research",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Pew Research Center"
           ],
           "figures": [],
           "words": [],
-          "data_tag": false
+          "data_tag": true
         },
-        "topics": [
-          "missions-and-evangelism"
-        ],
+        "topics": [],
         "trend": 1.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-21 (0 verified figure(s))"
+          "no topic page matched"
         ]
       },
       {
@@ -1015,6 +1019,29 @@
         ]
       },
       {
+        "title": "3 Things Evangelism is Not",
+        "url": "https://research.lifeway.com/2026/12/21/3-things-evangelism-is-not/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "missions-and-evangelism"
+        ],
+        "trend": 0.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-21 (0 verified figure(s))"
+        ]
+      },
+      {
         "title": "Why Do We Sing at Christmas?",
         "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
         "source": "Ligonier Ministries",
@@ -1027,8 +1054,8 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 0.75,
-        "outlets": 2,
+        "trend": 3.0,
+        "outlets": 5,
         "on_digest": false,
         "actions": [
           "no topic page matched"
@@ -1037,6 +1064,6 @@
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 11
+    "hits": 13
   }
 }
