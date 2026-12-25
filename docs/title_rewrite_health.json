@@ -1,55 +1,38 @@
 {
-  "run_at": "2026-12-24T10:07:10Z",
-  "sent": 122,
-  "skipped": 25,
-  "accepted": 99,
-  "unchanged": 5,
-  "rejected": 18,
+  "run_at": "2026-12-25T10:07:21Z",
+  "sent": 124,
+  "skipped": 27,
+  "accepted": 108,
+  "unchanged": 1,
+  "rejected": 15,
   "errors": 0,
-  "retried": 19,
-  "retry_accepted": 16,
+  "retried": 21,
+  "retry_accepted": 20,
   "rejected_by_reason": {
-    "DEMOTE_CLAIMLESS_SHORT": 1,
-    "META_REPLY": 14,
+    "META_REPLY": 13,
     "REWRITE_LISTICLE": 1,
-    "REWRITE_UNKNOWN_ENTITY": 2
+    "REWRITE_UNCREDITED_OPINION": 1
   },
-  "accepted_rate": 0.811,
+  "accepted_rate": 0.871,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 13,
-    "kept": 3,
-    "unchanged": 2,
+    "rewritten": 15,
+    "kept": 4,
+    "unchanged": 0,
     "fallback": 0,
-    "raw": 1,
-    "ok_share": 0.842,
+    "raw": 0,
+    "ok_share": 1.0,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
-      "rewritten": 4,
-      "kept": 0,
+      "rewritten": 2,
+      "kept": 2,
       "unchanged": 0,
       "fallback": 0,
       "raw": 0
     },
     "per_column": 5,
-    "not_rewritten": [
-      {
-        "slot": "church-5",
-        "status": "unchanged",
-        "title": "How Luther Saved Christmas Carols"
-      },
-      {
-        "slot": "commentary-4",
-        "status": "unchanged",
-        "title": "Men Have Politically Relevant Feelings Too"
-      },
-      {
-        "slot": "news-1",
-        "status": "raw",
-        "title": "Christian Philosopher, Apologist Alvin Plantinga Dead at 94"
-      }
-    ]
+    "not_rewritten": []
   }
 }

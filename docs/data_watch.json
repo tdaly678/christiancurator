@@ -580,14 +580,6 @@
         "source": "ERLC"
       }
     ],
-    "church-history": [
-      {
-        "date": "2026-11-24",
-        "title": "The Church Needs to Know Its History",
-        "url": "https://www.thegospelcoalition.org/reviews/church-know-its-history/",
-        "source": "The Gospel Coalition"
-      }
-    ],
     "abortion": [
       {
         "date": "2026-11-27",
@@ -782,10 +774,72 @@
       }
     ]
   },
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "last_run": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "stories": [
+      {
+        "title": "American Mosques Are Growing",
+        "url": "https://www.graphsaboutreligion.com/p/american-mosques-are-growing",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [
+            "data show"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 8.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Six in ten Americans believe parts of the Christmas story",
+        "url": "https://wng.org/sift/6-in-10-americans-believe-parts-of-the-christmas-story-1797524785",
+        "source": "World Magazine",
+        "signals": {
+          "publishers": [],
+          "figures": [
+            "Six in Ten"
+          ],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 7.6,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 5.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
       {
         "title": "How Much Do You Have to Believe to Go to Church?",
         "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
@@ -801,137 +855,11 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 6.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "The Date of Christmas May Be Older Than the Pagan Festival It Was Supposedly Stolen From",
-        "url": "https://relevantmagazine.com/faith/the-date-of-christmas-may-be-older-than-the-pagan-festival-it-was-supposedly-stolen-from/",
-        "source": "Relevant Magazine",
-        "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "new study"
-          ],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 5.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [
-            "31%"
-          ],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 5.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Education Doesn’t Make People Less Religious. It Changes Their Religion.",
-        "url": "https://www.graphsaboutreligion.com/p/education-doesnt-make-people-less",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 3.75,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "4 Hard Questions to Ask Before You Plant a Church",
-        "url": "https://research.lifeway.com/2026/12/22/4-hard-questions-to-ask-before-you-plant-a-church/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 3.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 3.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "What We Learned About AI in 2026",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/18/what-we-learned-about-ai-in-2026/",
-        "source": "Pew Research",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [
-          "technology-and-discipleship",
-          "artificial-intelligence"
-        ],
         "trend": 2.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-20 (0 verified figure(s))"
+          "no topic page matched"
         ]
       },
       {
@@ -979,6 +907,49 @@
         ]
       },
       {
+        "title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "84%",
+            "62%"
+          ],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 1.75,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "4 Hard Questions to Ask Before You Plant a Church",
+        "url": "https://research.lifeway.com/2026/12/22/4-hard-questions-to-ask-before-you-plant-a-church/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 1.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "China’s Shrinking Population Will Have a Big Effect on the Religious Landscape Globally",
         "url": "https://www.pewresearch.org/short-reads/2026/12/21/chinas-shrinking-population-will-have-a-big-effect-on-the-religious-landscape-globally/",
         "source": "Pew Research",
@@ -991,7 +962,7 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 1.5,
+        "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -999,9 +970,9 @@
         ]
       },
       {
-        "title": "Our Favorite Data Visualizations of 2026",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/17/our-favorite-data-visualizations-of-2026/",
-        "source": "Pew Research",
+        "title": "Why Do We Sing at Christmas?",
+        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
         "signals": {
           "publishers": [
             "Pew Research Center"
@@ -1011,9 +982,9 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
+        "trend": 4.5,
+        "outlets": 6,
+        "on_digest": false,
         "actions": [
           "no topic page matched"
         ]
@@ -1033,37 +1004,16 @@
         "topics": [
           "missions-and-evangelism"
         ],
-        "trend": 0.25,
+        "trend": -0.75,
         "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-21 (0 verified figure(s))"
-        ]
-      },
-      {
-        "title": "Why Do We Sing at Christmas?",
-        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 3.0,
-        "outlets": 5,
         "on_digest": false,
         "actions": [
-          "no topic page matched"
+          "page already checked on 2026-12-21 (0 verified figure(s))"
         ]
       }
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 13
+    "hits": 11
   }
 }
