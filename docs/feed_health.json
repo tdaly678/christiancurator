@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-25T10:01:51+00:00",
+  "run_at": "2026-12-26T10:01:29+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -31,8 +31,8 @@
       "url": "https://feed.desiringgod.org/articles-by-desiring-god.rss",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 650,
-      "newest_date": "2026-12-20",
+      "n_entries": 651,
+      "newest_date": "2026-12-25",
       "bozo": false,
       "stale": false
     },
@@ -42,13 +42,12 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
         "no_byline": 0,
         "failed": 5,
-        "from_feed": 1,
         "errors": {
           "HTTP 405; proxy HTTP 400": 5
         }
@@ -71,7 +70,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-24",
+      "newest_date": "2026-12-25",
       "bozo": false,
       "stale": false
     },
@@ -91,7 +90,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -201,8 +200,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 26,
-      "newest_date": "2026-12-25",
+      "n_entries": 25,
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -211,8 +210,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 55,
-      "newest_date": "2026-12-25",
+      "n_entries": 54,
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -221,8 +220,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 73,
-      "newest_date": "2026-12-25",
+      "n_entries": 72,
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -232,7 +231,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-24",
+      "newest_date": "2026-12-25",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -320,7 +319,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -342,7 +341,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-21",
+      "newest_date": "2026-12-25",
       "bozo": false,
       "stale": false
     },
@@ -503,13 +502,12 @@
       "source": "Kate Shellnutt",
       "url": "https://kateshellnutt.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 13,
+      "newest_date": "2026-10-30",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Albert Mohler",
@@ -527,7 +525,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -611,7 +609,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-14",
+      "newest_date": "2026-12-25",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -625,8 +623,6 @@
       "newest_date": "2026-10-23",
       "bozo": false,
       "via": "proxy",
-      "retries": 3,
-      "user_agent": "reader",
       "stale": true
     },
     {
@@ -635,7 +631,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -707,13 +703,12 @@
       "source": "Carmen Joy Imes",
       "url": "https://carmenjoyimes.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-14",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Beth Felker Jones",
@@ -866,16 +861,5 @@
       "stale": false
     }
   ],
-  "zero_streaks": {
-    "Kate Shellnutt": {
-      "since": "2026-12-25",
-      "last_date": "2026-12-25",
-      "days": 1
-    },
-    "Carmen Joy Imes": {
-      "since": "2026-12-25",
-      "last_date": "2026-12-25",
-      "days": 1
-    }
-  }
+  "zero_streaks": {}
 }

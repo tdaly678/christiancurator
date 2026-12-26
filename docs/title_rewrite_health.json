@@ -1,38 +1,43 @@
 {
-  "run_at": "2026-12-25T10:07:21Z",
-  "sent": 124,
-  "skipped": 27,
-  "accepted": 108,
+  "run_at": "2026-12-26T10:06:45Z",
+  "sent": 132,
+  "skipped": 21,
+  "accepted": 117,
   "unchanged": 1,
-  "rejected": 15,
+  "rejected": 14,
   "errors": 0,
-  "retried": 21,
-  "retry_accepted": 20,
+  "retried": 18,
+  "retry_accepted": 18,
   "rejected_by_reason": {
     "META_REPLY": 13,
-    "REWRITE_LISTICLE": 1,
-    "REWRITE_UNCREDITED_OPINION": 1
+    "REWRITE_LISTICLE": 1
   },
-  "accepted_rate": 0.871,
+  "accepted_rate": 0.886,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 15,
-    "kept": 4,
+    "rewritten": 16,
+    "kept": 2,
     "unchanged": 0,
     "fallback": 0,
-    "raw": 0,
-    "ok_share": 1.0,
+    "raw": 1,
+    "ok_share": 0.947,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
-      "rewritten": 2,
-      "kept": 2,
+      "rewritten": 4,
+      "kept": 0,
       "unchanged": 0,
       "fallback": 0,
       "raw": 0
     },
     "per_column": 5,
-    "not_rewritten": []
+    "not_rewritten": [
+      {
+        "slot": "news-2",
+        "status": "raw",
+        "title": "Ag Secretary Posts After Losing Court Ruling on Christmas Memo"
+      }
+    ]
   }
 }

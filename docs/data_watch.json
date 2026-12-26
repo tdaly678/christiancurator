@@ -480,12 +480,6 @@
     ],
     "technology-and-discipleship": [
       {
-        "date": "2026-11-25",
-        "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
-        "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
-        "source": "Pew Research"
-      },
-      {
         "date": "2026-12-08",
         "title": "Americans Increasingly Say They See AI Summaries in Search Results",
         "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
@@ -512,12 +506,6 @@
     ],
     "racial-reconciliation": [
       {
-        "date": "2026-11-25",
-        "title": "How Household Wealth Varies by Race and Ethnicity in the U.S.",
-        "url": "https://www.pewresearch.org/short-reads/2026/11/24/how-household-wealth-varies-by-race-and-ethnicity-in-the-us/",
-        "source": "Pew Research"
-      },
-      {
         "date": "2026-12-17",
         "title": "The ‘Religious Left’: A Look at Religion Among Democrats",
         "url": "https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/",
@@ -525,12 +513,6 @@
       }
     ],
     "artificial-intelligence": [
-      {
-        "date": "2026-11-25",
-        "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
-        "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
-        "source": "Pew Research"
-      },
       {
         "date": "2026-12-08",
         "title": "Americans Increasingly Say They See AI Summaries in Search Results",
@@ -774,32 +756,10 @@
       }
     ]
   },
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "last_run": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "stories": [
-      {
-        "title": "American Mosques Are Growing",
-        "url": "https://www.graphsaboutreligion.com/p/american-mosques-are-growing",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [
-            "data show"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 8.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
       {
         "title": "Six in ten Americans believe parts of the Christmas story",
         "url": "https://wng.org/sift/6-in-10-americans-believe-parts-of-the-christmas-story-1797524785",
@@ -841,6 +801,28 @@
         ]
       },
       {
+        "title": "American Mosques Are Growing",
+        "url": "https://www.graphsaboutreligion.com/p/american-mosques-are-growing",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [
+            "data show"
+          ],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 3.5,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "How Much Do You Have to Believe to Go to Church?",
         "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
         "source": "Ryan Burge",
@@ -860,30 +842,6 @@
         "on_digest": true,
         "actions": [
           "no topic page matched"
-        ]
-      },
-      {
-        "title": "SBC Analysis Finds Rising Baptisms, Shrinking Membership",
-        "url": "https://research.lifeway.com/2026/12/15/sbc-analysis-finds-rising-baptisms-shrinking-membership/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [
-          "evangelicalism",
-          "baptism"
-        ],
-        "trend": 2.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "linked in Fresh From the Digest",
-          "page already checked on 2026-12-16 (4 verified figure(s))"
         ]
       },
       {
@@ -982,8 +940,8 @@
           "data_tag": false
         },
         "topics": [],
-        "trend": 4.5,
-        "outlets": 6,
+        "trend": 8.25,
+        "outlets": 8,
         "on_digest": false,
         "actions": [
           "no topic page matched"
@@ -1014,6 +972,6 @@
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 11
+    "hits": 10
   }
 }

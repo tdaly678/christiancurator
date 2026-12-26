@@ -14,80 +14,39 @@
     "summary": "Twenty years of data show larger congregations, more professional staff, and stronger communities",
     "full_content": "<div class=\"captioned-image-container\"><figure><div class=\"image-link image2\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"220\" src=\"https://substackcdn.com/image/fetch/$s_!hLCk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b56c626-056a-48ea-aa2e-e94de47dff9f_1100x220.webp\" width=\"1100\" /><div></div></div></div></figure></div><p><em>This post has been unlocked through a generous grant from the <a href=\"https://lillyendowment.org/\">Lilly Endowment</a> for the <a href=\"https://thearda.com/\">Association of Religion Data Archives</a> (ARDA). The graphs you see here use data that is publicly available for download and analysis through link(s) provided in the text below.</em></p>\n      <p>\n          <a href=\"https://www.graphsaboutreligion.com/p/american-mosques-are-growing\">\n              Read more\n          </a>\n      </p>",
     "published": "Thu, 24 Dec 2026 12:30:34 +0000",
-    "fetched_at": "2026-12-25T10:01:15.102205",
+    "fetched_at": "2026-12-26T10:01:16.301094",
     "score": 5,
     "tags": [
-      "data",
+      "news",
       "culture"
     ],
     "rewritten_title": "American Mosques Are Growing",
     "canonical_url": "https://graphsaboutreligion.com/p/american-mosques-are-growing",
-    "importance": 7.0,
-    "depth": 4.0,
+    "importance": 2.5,
+    "depth": 0.0,
     "personas": [
-      "professional",
-      "pastor"
+      "professional"
     ],
-    "topic_cluster": "religious_demographics_us",
+    "topic_cluster": "religious_demographics",
     "perspective": "news",
     "scored_by": "claude",
     "base_score": 5.0,
     "base_importance": 5.0,
     "base_depth": 4.0,
-    "final_score": 7.0,
+    "final_score": 2.5,
     "boosts": {
-      "recency": 1.5,
-      "frequency": 0.5
+      "recency": 0.75,
+      "frequency": 0.75,
+      "previously_shown": -4.0
     },
-    "boost_total": 2.0,
+    "boost_total": 1.5,
     "frequency_boost": 0.75,
     "source_posts_30d": 10,
-    "recency_boost": 1.5,
+    "shown_yesterday": true,
+    "previously_shown": true,
+    "recency_boost": 0.75,
     "rewrite_skipped": "KEEP_HIGHLIGHT",
     "rewrite_status": "kept"
-  },
-  {
-    "source_name": "World Magazine",
-    "source_category": "news",
-    "source_type": "christian",
-    "independent": false,
-    "creates_voices": true,
-    "role": "primary",
-    "author": "Liz Lykins",
-    "title": "Six in ten Americans believe parts of the Christmas story",
-    "original_title": "Six in ten Americans believe parts of the Christmas story",
-    "url": "https://wng.org/sift/6-in-10-americans-believe-parts-of-the-christmas-story-1797524785",
-    "summary": "",
-    "full_content": "",
-    "published": "Thu, 24 Dec 2026 19:02:00 +0000",
-    "fetched_at": "2026-12-25T10:01:12.586063",
-    "score": 5,
-    "tags": [
-      "data",
-      "culture"
-    ],
-    "rewritten_title": "Six in Ten Americans Believe Parts of the Christmas Story",
-    "canonical_url": "https://wng.org/sift/6-in-10-americans-believe-parts-of-the-christmas-story-1797524785",
-    "importance": 6.6,
-    "depth": 4.0,
-    "personas": [
-      "professional",
-      "pastor"
-    ],
-    "topic_cluster": "christmas_americanbeliefs",
-    "perspective": "news",
-    "scored_by": "claude",
-    "base_score": 5.0,
-    "base_importance": 5.0,
-    "base_depth": 4.0,
-    "final_score": 6.6,
-    "boosts": {
-      "tier": 0.1,
-      "recency": 1.5
-    },
-    "boost_total": 1.6,
-    "recency_boost": 1.5,
-    "rewrite_status": "no_summary"
   },
   {
     "source_name": "Ryan Burge",
@@ -104,7 +63,7 @@
     "summary": "About 12% of weekly attenders aren&#8217;t absolutely certain God exists. That small gap in certainty comes with big differences in religious life.",
     "full_content": "<p>In my mind, the biggest macro-level finding in social science right now is the fact that Americans just aren&#8217;t being social anymore. It&#8217;s certainly not a recent revelation. Anyone who has even a passing understanding of the literature has at least heard of Robert Putnam&#8217;s <em><a href=\"https://en.wikipedia.org/wiki/Bowling_Alone\">Bowling Alone</a></em>. Using data that spanned most of the 20th century, Putnam&#8217;s magnum opus makes it incredibly clear that social organizations like the Elks and Moose and bowling leagues had taken a nosedive in terms of participation numbers.</p><p>That same line of thinking has been built upon by the terrific writer and thinker Derek Thompson. His piece from <em>The Atlantic</em> in 2025 called &#8220;<a href=\"https://www.theatlantic.com/magazine/archive/2025/02/american-loneliness-personality-politics/681091/\">The Anti-Social Century</a>&#8221; will likely be one of the most shared pieces to ever show up in that magazine&#8217;s history. And a more recent piece from his Substack entitled &#8220;You Are<a href=\"https://www.derekthompson.org/p/the-death-of-the-american-host\"> No Longer Invited to Dinner</a>&#8221; is a great follow-up. The gist is simply this: <strong>we don&#8217;t hang out anymore. No matter how you measure that concept.</strong> <br /><br />Whenever I get asked about this phenomenon, I always have a pretty easy answer. &#8220;Just go to church.&#8221; Of course, this makes a lot of people very upset to hear. They are repulsed by the idea of church-going for a variety of reasons (some related to church abuse, others much less concrete). But the most common objection I receive is, &#8220;<strong>Won&#8217;t I feel like a phony? I mean, I don&#8217;t believe in any of that.</strong>&#8221;</p><p>Which makes sense, at some level. It would feel weird being asked to stand and recite a creed or a prayer that carries no personal significance. But one thought that I&#8217;ve always had when I hear this: &#8220;<strong>Don&#8217;t you think that there is a significant number of people who show up to weekend worship but don&#8217;t fully believe in God?</strong>&#8221; Well, guess what the point of today&#8217;s post is? Trying to figure out what share of church-attending Americans just don&#8217;t have a strong belief in God.</p><p>The Pew Religious Landscape Survey makes that pretty easy because it has a really detailed question about in-person attendance and belief in God/Higher Power.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!w0tK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7017828-e63c-4933-acc9-dff60e16287b_2048x1195.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"850\" src=\"https://substackcdn.com/image/fetch/$s_!w0tK!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7017828-e63c-4933-acc9-dff60e16287b_2048x1195.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>And this gradient basically shakes out the way that I would have guessed it to, honestly. Among folks who are going to church multiple times per week (that&#8217;s the top row), almost all of them (93%) say that they are absolutely certain of the existence of God. <strong>But then as attendance drops in frequency across the rows, the absolute certainty share just continues its slow and steady slide down</strong>. For instance, among weekly attenders it&#8217;s down to 86%.</p><p>It&#8217;s worth flagging the fact that even among folks who go to church a couple of times a year, a strong majority (58%) say that they are absolutely certain God exists. It&#8217;s only among those who seldom attend or never attend where certain belief dips below half. However, the right-hand side of the graph is pretty sparse, really. <strong>For seldom attenders, just 3% say they are absolutely certain God doesn&#8217;t exist, and it&#8217;s 18% among those who never attend religious services.</strong></p><p>For those in the very bottom row (the never attenders), 55% still said &#8220;yes&#8221; to the simple question of &#8220;Do you believe in God or a universal spirit?&#8221; <strong>It&#8217;s certainly not a lack of belief that is keeping tens of millions of Americans away from church.</strong></p><p>But the Pew data is just a snapshot in time. Has the share of non-believing weekly attendees changed significantly over time? The General Social Survey can answer that question dating back to the late 1980s.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!0e3M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F552c254e-6a85-4a06-a25e-048abd5306e9_1800x1800.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"1456\" src=\"https://substackcdn.com/image/fetch/$s_!0e3M!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F552c254e-6a85-4a06-a25e-048abd5306e9_1800x1800.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>The answer is: not really. In fact, I&#8217;m kind of shocked by two things. <strong>One is how consistent these percentages are across each segment of the GSS data</strong>. The share of weekly attendees who don&#8217;t have a certain belief in God has never dipped lower than 10% and has never been higher than 13%. And those confidence intervals overlap. So, really no substantive change.</p><p><strong>The other thing that jumps out is how consistent the GSS data is compared to the Pew estimate.</strong> In the most recent GSS data, 12% of weekly attendees weren&#8217;t certain of God&#8217;s existence. You know what the calculation is for the Pew data? It&#8217;s 12% as well. So you can basically mark that one down with a lot of confidence.</p><p>But let me drop one graph in here before I start digging deeply into these &#8220;not certain weekly attenders.&#8221; It&#8217;s just a comparison of how much the average American believes in God compared to only those who report regular church attendance.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!CwpL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb976fe4-3402-4c10-854e-00c3ca175490_2048x1755.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"1248\" src=\"https://substackcdn.com/image/fetch/$s_!CwpL!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb976fe4-3402-4c10-854e-00c3ca175490_2048x1755.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>I feel like this is a graph that I will refer to a lot when I get asked about this, so I felt like it was necessary to share. <strong>The share of all Americans who are absolutely certain of God&#8217;s existence is 55%. The United States is a very believing country</strong>. Even today. Then the share of Americans who said that they believed in God and then chose the option right below certain existence was another 22% of all Americans. <strong>Said another way, nearly 8 in 10 Americans chose one of the top two options (out of eight) on the religious belief scale</strong>. That means that about a quarter of Americans chose one of the options that ran from 3 (not too certain God exists) to 8 (absolutely certain God doesn&#8217;t exist).</p><p>Among weekly attenders, belief in God is certainly widespread. Nearly 90% say that they are absolutely certain of the existence of a Higher Power and then another 10% chose the box right below that. Meanwhile, just 2% of weekly attendees are way down on the belief scale. This is an important point to make &#8211; <strong>when we talk about people who go to church often, there are very, very few who just have almost no belief in God</strong>. If they don&#8217;t have a certain belief, most are in the &#8220;I&#8217;m fairly certain God exists&#8221; camp.</p><p>But I wanted to do some digging around on what&#8217;s really going on with these folks who aren&#8217;t certain about God but still show up to a house of worship all the time. For instance, were they also participating in other types of religious activity like prayer and small groups and such?</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!DzWB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8f58cde-38a4-443f-8af4-a0e366b5687a_2048x1024.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"728\" src=\"https://substackcdn.com/image/fetch/$s_!DzWB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8f58cde-38a4-443f-8af4-a0e366b5687a_2048x1024.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p><strong>The answer is made plain in this heatmap &#8211; the folks who are doing all the &#8220;other&#8221; religious behaviors are weekly attending folks who don&#8217;t doubt God&#8217;s existence</strong>. You can see that across the top row. Over 90% of these people say religion is very important to them and nearly the same share say that they pray every single day. What&#8217;s interesting, however, is how much scripture reading drops off. Only &#8532; of people who are certain of God&#8217;s existence and attend services weekly say that they read the Bible on their own outside of religious services. And only half are part of a small group/prayer group.</p><p><strong>But once belief drops even a little bit, other behaviors take a real nosedive</strong>. I mean, among people who attend church weekly and say that they are fairly certain God exists, less than half say that religion is very important to them and about the same share are praying every day. Only a quarter are reading the scriptures or attending a small group. Think of it this way &#8211; just going down one &#8220;click&#8221; on the belief scale leads to a decline in other religious behaviors of 50%. That&#8217;s huge. There&#8217;s something important that happens by being at the very top of the scale of belief. It has a tremendous impact on religious behaviors.</p><p>But that got me wondering if I could really isolate the factors that predict someone being an &#8220;uncertain yet weekly attender.&#8221; So that&#8217;s what I did in the graph below. I just specified a logistic regression where I was trying to predict the share of weekly attenders who were not absolutely certain of God&#8217;s existence.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!uhZe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f451433-7309-43fe-91fc-b48624439e12_2048x2048.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"1456\" src=\"https://substackcdn.com/image/fetch/$s_!uhZe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f451433-7309-43fe-91fc-b48624439e12_2048x2048.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>The dashed line is at 12%, which is the baseline for the entire sample. So anything above that predicts a greater likelihood of being an unsure attender. And there aren&#8217;t that many factors that are that much higher than 12%. <strong>A few that are worth flagging, though: being a Democrat (19%), being a mainline Protestant (17%), being born in the 1990s or later (18%) and being Asian (22%).</strong> Those are really the only factors that make someone more likely to be an uncertain weekly attendee, and most of those really have a moderate impact, at best.</p><p>What doesn&#8217;t seem to matter? All kinds of stuff, really. <strong>Education doesn&#8217;t really pop at all</strong>. It&#8217;s not like someone with a grad degree is way more likely to be a weekly attendee who doesn&#8217;t certainly believe in God compared to someone who stopped at high school. <strong>And age doesn&#8217;t really matter a ton until you get to the youngest cohorts of Americans</strong>. I do see some evidence that men are more likely to be uncertain attenders compared to women (14% vs 8%). But, again, it&#8217;s not like some huge chasm exists there.</p><p>Just one more graph before we close up here. I was really interested in the question of: <strong>can kids be habituated to church-going when they are young that endures even if they stop believing so certainly into adulthood?</strong> That&#8217;s below.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" href=\"https://substackcdn.com/image/fetch/$s_!zFoA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75763852-5c88-42f6-93e0-20152e4cde52_2048x1229.png\" target=\"_blank\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"874\" src=\"https://substackcdn.com/image/fetch/$s_!zFoA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75763852-5c88-42f6-93e0-20152e4cde52_2048x1229.png\" width=\"1456\" /><div class=\"image-link-expand\"><div class=\"pencraft pc-display-flex pc-gap-8 pc-reset\"><button class=\"pencraft pc-reset pencraft icon-container restack-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"var(--color-fg-primary)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewBox=\"0 0 20 20\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><g><path d=\"M2.53001 7.81595C3.49179 4.73911 6.43281 2.5 9.91173 2.5C13.1684 2.5 15.9537 4.46214 17.0852 7.23684L17.6179 8.67647M17.6179 8.67647L18.5002 4.26471M17.6179 8.67647L13.6473 6.91176M17.4995 12.1841C16.5378 15.2609 13.5967 17.5 10.1178 17.5C6.86118 17.5 4.07589 15.5379 2.94432 12.7632L2.41165 11.3235M2.41165 11.3235L1.5293 15.7353M2.41165 11.3235L6.38224 13.0882\"></path></g></svg></button><button class=\"pencraft pc-reset pencraft icon-container view-image buttonBase-nxj3kw\" tabindex=\"0\" type=\"button\"><svg class=\"lucide lucide-maximize2 lucide-maximize-2 icon-noB79L\" fill=\"none\" height=\"20\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" viewBox=\"0 0 24 24\" width=\"20\" xmlns=\"http://www.w3.org/2000/svg\"><polyline points=\"15 3 21 3 21 9\"></polyline><polyline points=\"9 21 3 21 3 15\"></polyline><line x1=\"21\" x2=\"14\" y1=\"3\" y2=\"10\"></line><line x1=\"3\" x2=\"10\" y1=\"21\" y2=\"14\"></line></svg></button></div></div></div></a></figure></div><p>The green line near the top represents folks who are absolutely certain of God&#8217;s existence as adults and it&#8217;s the share who were attending weekly when they took the survey. Here&#8217;s what is fascinating: <strong>among people who certainly believe, but never grew up going to church, only 18% are weekly attenders now</strong>. And even among people who reported going monthly as kids, just 27% of them are going to church on a regular basis in adulthood. That&#8217;s a big deal! <strong>It means that three-quarters of people who certainly believe in God and went to church a dozen times a year as children aren&#8217;t weekly attendees as adults</strong>. Heck, even people who grew up going to church all the time aren&#8217;t going that much as adults. And these are people who certainly believe God exists. <br /><br />But when you compare that green line to the yellow line (which are folks who say that they are fairly certain God exists), the attendance gap is an absolute chasm. Think about this one. For a person who grew up going to church multiple times a week and is fairly certain God exists right now, what&#8217;s the likelihood of them being a weekly church attender as an adult? It&#8217;s just 21%. <strong>In other words, going from a certain belief to one click below that has a 30-point impact on weekly attendance rates.</strong></p><p>So are there non-believing weekly attenders? It really depends on how you measure belief. <strong>Almost no Americans who are at a house of worship frequently say that they don&#8217;t believe in God. It&#8217;s certainly less than 2%</strong>. And the vast majority of the most active have a certain belief in God. It&#8217;s that &#8220;fairly certain&#8221; category that seems the most interesting to me.</p><p>How much belief do you have to have to go to church? Well, for a lot of Americans who rarely attend, belief is not enough. But for those who are there all the time, it&#8217;s rare to find a truly doubtful believer.</p><p><em>Code for this post can be <a href=\"https://gist.github.com/ryanburge/e55b760e20f93e3a81f0f8dfba64e1df\">found here</a>.</em></p><div><hr /></div><p><em>Ryan P. Burge is a professor of practice at the <a href=\"https://rap.wustl.edu/\">Danforth Center on Religion and Politics</a> at Washington University.</em></p><div class=\"captioned-image-container\"><figure><div class=\"image-link image2\"><div class=\"image2-inset\"><source type=\"image/webp\" /><img alt=\"\" class=\"sizing-normal\" height=\"312\" src=\"https://substackcdn.com/image/fetch/$s_!YJWf!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff8b7ed6c-d656-4027-9394-3c6fa353ca03_1456x312.webp\" width=\"1456\" /><div></div></div></div></figure></div>",
     "published": "Mon, 21 Dec 2026 12:30:32 +0000",
-    "fetched_at": "2026-12-25T10:01:15.102205",
+    "fetched_at": "2026-12-26T10:01:16.301094",
     "score": 7,
     "tags": [
       "data",
@@ -118,7 +77,7 @@
       "pastor",
       "professional"
     ],
-    "topic_cluster": "evangelical_belief_practice_gap",
+    "topic_cluster": "church_belief_engagement",
     "perspective": "neutral",
     "scored_by": "claude",
     "base_score": 7.0,
@@ -143,5 +102,49 @@
     "previously_shown": true,
     "rewrite_skipped": "KEEP_HIGHLIGHT",
     "rewrite_status": "kept"
+  },
+  {
+    "source_name": "Pew Research",
+    "source_category": "culture",
+    "source_type": "christian",
+    "independent": false,
+    "creates_voices": false,
+    "role": "primary",
+    "author": "David Kent",
+    "title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
+    "original_title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
+    "url": "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/",
+    "summary": "Most Americans (84%) have been to a concert, but fewer (62%) have ever played an instrument.",
+    "full_content": "",
+    "published": "Tue, 22 Dec 2026 14:58:59 +0000",
+    "fetched_at": "2026-12-26T10:01:16.649315",
+    "score": 1,
+    "tags": [
+      "culture"
+    ],
+    "rewritten_title": "Most Americans Have Attended Concerts; Fewer Play Instruments",
+    "canonical_url": "https://pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument",
+    "importance": 0.75,
+    "depth": 0.0,
+    "personas": [
+      "professional"
+    ],
+    "topic_cluster": "unique",
+    "perspective": "news",
+    "scored_by": "claude",
+    "base_score": 1.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "final_score": 0.75,
+    "boosts": {
+      "recency": -2.0,
+      "previously_shown": 1.0,
+      "trending": 0.75
+    },
+    "boost_total": 0.75,
+    "shown_yesterday": true,
+    "previously_shown": true,
+    "trending_boost": 0.75,
+    "rewrite_status": "accepted"
   }
 ]
