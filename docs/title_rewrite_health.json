@@ -1,40 +1,46 @@
 {
-  "run_at": "2026-12-26T10:06:45Z",
-  "sent": 132,
-  "skipped": 21,
-  "accepted": 117,
+  "run_at": "2026-12-27T10:06:52Z",
+  "sent": 126,
+  "skipped": 20,
+  "accepted": 106,
   "unchanged": 1,
-  "rejected": 14,
+  "rejected": 19,
   "errors": 0,
-  "retried": 18,
-  "retry_accepted": 18,
+  "retried": 17,
+  "retry_accepted": 16,
   "rejected_by_reason": {
-    "META_REPLY": 13,
-    "REWRITE_LISTICLE": 1
+    "META_REPLY": 18,
+    "REWRITE_UNKNOWN_ENTITY": 1
   },
-  "accepted_rate": 0.886,
+  "accepted_rate": 0.841,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 16,
-    "kept": 2,
+    "rewritten": 14,
+    "kept": 3,
     "unchanged": 0,
-    "fallback": 0,
+    "fallback": 1,
     "raw": 1,
-    "ok_share": 0.947,
+    "ok_share": 0.895,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
-      "rewritten": 4,
+      "rewritten": 3,
       "kept": 0,
       "unchanged": 0,
-      "fallback": 0,
+      "fallback": 1,
       "raw": 0
     },
     "per_column": 5,
     "not_rewritten": [
       {
-        "slot": "news-2",
+        "slot": "sublead-2",
+        "status": "fallback",
+        "title": "Better Apologetics Begins with Better Discipleship",
+        "reason": "REWRITE_UNKNOWN_ENTITY"
+      },
+      {
+        "slot": "news-4",
         "status": "raw",
         "title": "Ag Secretary Posts After Losing Court Ruling on Christmas Memo"
       }

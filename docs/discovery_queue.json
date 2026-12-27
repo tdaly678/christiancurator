@@ -1,92 +1,5 @@
 {
  "entries": {
-  "https://jonathonvanmaren.substack.com/p/my-experience-with-hbo-max": {
-   "url": "https://jonathonvanmaren.substack.com/p/my-experience-with-hbo-max",
-   "canonical_url": "https://jonathonvanmaren.substack.com/p/my-experience-with-hbo-max",
-   "anchor": "My Experience With HBO Max",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
-   "found_on": "2026-12-19",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://theatlantic.com/culture/2026/12/ai-reading-paranoia/689770?gift=OftHK7LlOb9xw2AeueYec44XpbQFn0pocq0LAt_BU5Y": {
-   "url": "https://www.theatlantic.com/culture/2026/12/ai-reading-paranoia/689770/?gift=OftHK7LlOb9xw2AeueYec44XpbQFn0pocq0LAt_BU5Y",
-   "canonical_url": "https://theatlantic.com/culture/2026/12/ai-reading-paranoia/689770?gift=OftHK7LlOb9xw2AeueYec44XpbQFn0pocq0LAt_BU5Y",
-   "anchor": "Is This Book Trying to Trick Me?",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
-   "found_on": "2026-12-19",
-   "status": "failed",
-   "attempts": 2,
-   "error": "HTTP 403"
-  },
-  "https://understandingai.org/p/the-ai-encryption-scare-explained": {
-   "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
-   "canonical_url": "https://understandingai.org/p/the-ai-encryption-scare-explained",
-   "anchor": "The AI Encryption Scare, … With a Minimum of Math and Jargon",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
-   "found_on": "2026-12-19",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-19",
-   "title": "The AI encryption scare, explained with a minimum of math and jargon",
-   "source_name": "understandingai.org"
-  },
-  "https://honest-broker.com/p/the-algorithm-problem-is-much-worse": {
-   "url": "https://www.honest-broker.com/p/the-algorithm-problem-is-much-worse",
-   "canonical_url": "https://honest-broker.com/p/the-algorithm-problem-is-much-worse",
-   "anchor": "The Algorithm Problem Is Much Worse Than You Think",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
-   "found_on": "2026-12-19",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-19",
-   "title": "The Algorithm Problem Is Much Worse Than You Think",
-   "source_name": "honest-broker.com"
-  },
-  "https://desiringgod.org/articles/justice-now-and-justice-then": {
-   "url": "https://www.desiringgod.org/articles/justice-now-and-justice-then",
-   "canonical_url": "https://desiringgod.org/articles/justice-now-and-justice-then",
-   "anchor": "Justice Now and Justice Then",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
-   "found_on": "2026-12-19",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-19",
-   "title": "Justice Now and Justice Then",
-   "source_name": "Desiring God"
-  },
-  "https://music.apple.com/us/album/labor-of-love-feat-jill-phillips/1560397415?i=1560397545": {
-   "url": "https://music.apple.com/us/album/labor-of-love-feat-jill-phillips/1560397415?i=1560397545",
-   "canonical_url": "https://music.apple.com/us/album/labor-of-love-feat-jill-phillips/1560397415?i=1560397545",
-   "anchor": "Labor of Love",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
-   "found_on": "2026-12-19",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-19",
-   "title": "Labor of Love (feat. Jill Phillips) by Andrew Peterson on AppleÂ Music",
-   "source_name": "AppleÂ Music - Web Player"
-  },
-  "https://music.apple.com/us/album/o-come-all-you-unfaithful/1791144656?i=1791144657": {
-   "url": "https://music.apple.com/us/album/o-come-all-you-unfaithful/1791144656?i=1791144657",
-   "canonical_url": "https://music.apple.com/us/album/o-come-all-you-unfaithful/1791144656?i=1791144657",
-   "anchor": "O Come, All You Unfaithful",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-19-2026/",
-   "found_on": "2026-12-19",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-19",
-   "title": "O Come, All You Unfaithful by Sovereign Grace Music on AppleÂ Music",
-   "source_name": "AppleÂ Music - Web Player"
-  },
   "https://mdadams.substack.com/p/the-reactionary-christian-mind": {
    "url": "https://mdadams.substack.com/p/the-reactionary-christian-mind",
    "canonical_url": "https://mdadams.substack.com/p/the-reactionary-christian-mind",
@@ -355,10 +268,10 @@
    "found_via": "Tim Challies",
    "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-december-26-2026/",
    "found_on": "2026-12-26",
-   "status": "pending",
-   "attempts": 1,
+   "status": "failed",
+   "attempts": 2,
    "error": "HTTP 403"
   }
  },
- "updated": "2026-12-26T10:01:29+00:00"
+ "updated": "2026-12-27T10:01:46+00:00"
 }

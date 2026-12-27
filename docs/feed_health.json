@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-26T10:01:29+00:00",
+  "run_at": "2026-12-27T10:01:45+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-26",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -70,7 +70,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -90,7 +90,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-26",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -141,7 +141,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-24",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -151,7 +151,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-23",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -191,7 +191,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-24",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "stale": false
     },
@@ -200,8 +200,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 25,
-      "newest_date": "2026-12-26",
+      "n_entries": 32,
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -210,8 +210,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 54,
-      "newest_date": "2026-12-26",
+      "n_entries": 52,
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -220,8 +220,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 72,
-      "newest_date": "2026-12-26",
+      "n_entries": 71,
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -231,7 +231,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -242,7 +242,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-21",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -319,7 +319,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-26",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -328,12 +328,13 @@
       "source": "Matthew Lee Anderson",
       "url": "https://matthewleeanderson.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-24",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "O. Alan Noble",
@@ -361,9 +362,10 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 100,
-      "newest_date": "2026-12-23",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "url_dropped": [
+        "⚡Striking findings from 2026",
         "China’s Shrinking Population and the Global Religious Landscape",
         "🤖 What we learned about AI this year",
         "Americans’ views of AI turned more negative in 2026",
@@ -375,7 +377,7 @@
         "How Americans use search engines to get news"
       ],
       "byline_from_page": {
-        "resolved": 11,
+        "resolved": 10,
         "no_byline": 0,
         "failed": 0
       },
@@ -440,9 +442,10 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-16",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "via": "proxy",
+      "retries": 2,
       "stale": false
     },
     {
@@ -502,12 +505,13 @@
       "source": "Kate Shellnutt",
       "url": "https://kateshellnutt.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 13,
-      "newest_date": "2026-10-30",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Albert Mohler",
@@ -525,7 +529,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-26",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -631,7 +635,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-26",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -703,12 +707,13 @@
       "source": "Carmen Joy Imes",
       "url": "https://carmenjoyimes.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-12-14",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": false
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Beth Felker Jones",
@@ -738,7 +743,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-26",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -861,5 +866,21 @@
       "stale": false
     }
   ],
-  "zero_streaks": {}
+  "zero_streaks": {
+    "Matthew Lee Anderson": {
+      "since": "2026-12-27",
+      "last_date": "2026-12-27",
+      "days": 1
+    },
+    "Kate Shellnutt": {
+      "since": "2026-12-27",
+      "last_date": "2026-12-27",
+      "days": 1
+    },
+    "Carmen Joy Imes": {
+      "since": "2026-12-27",
+      "last_date": "2026-12-27",
+      "days": 1
+    }
+  }
 }

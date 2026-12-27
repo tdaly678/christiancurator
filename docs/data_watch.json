@@ -358,12 +358,6 @@
   "fresh": {
     "politics-and-the-church": [
       {
-        "date": "2026-11-26",
-        "title": "Carousel: Americans’ views of economic policy in 2026",
-        "url": "https://www.pewresearch.org/social-trends/2026/11/24/carousel-americans-views-of-economic-policy-in-2026/",
-        "source": "Pew Research"
-      },
-      {
         "date": "2026-12-05",
         "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
         "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
@@ -756,9 +750,9 @@
       }
     ]
   },
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "last_run": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "stories": [
       {
         "title": "Six in ten Americans believe parts of the Christmas story",
@@ -781,19 +775,21 @@
         ]
       },
       {
-        "title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
-        "source": "Pew Research",
+        "title": "How Much Do You Have to Believe to Go to Church?",
+        "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
+        "source": "Ryan Burge",
         "signals": {
           "publishers": [
-            "Pew Research Center"
+            "Ryan Burge"
           ],
-          "figures": [],
+          "figures": [
+            "12%"
+          ],
           "words": [],
           "data_tag": true
         },
         "topics": [],
-        "trend": 5.25,
+        "trend": 3.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -812,32 +808,10 @@
           "words": [
             "data show"
           ],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 3.5,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "How Much Do You Have to Believe to Go to Church?",
-        "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [
-            "12%"
-          ],
-          "words": [],
           "data_tag": true
         },
         "topics": [],
-        "trend": 2.5,
+        "trend": 2.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -877,7 +851,7 @@
             "62%"
           ],
           "words": [],
-          "data_tag": false
+          "data_tag": true
         },
         "topics": [],
         "trend": 1.75,
@@ -908,6 +882,28 @@
         ]
       },
       {
+        "title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "31%"
+          ],
+          "words": [],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 1.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "China’s Shrinking Population Will Have a Big Effect on the Religious Landscape Globally",
         "url": "https://www.pewresearch.org/short-reads/2026/12/21/chinas-shrinking-population-will-have-a-big-effect-on-the-religious-landscape-globally/",
         "source": "Pew Research",
@@ -923,26 +919,6 @@
         "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Why Do We Sing at Christmas?",
-        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 8.25,
-        "outlets": 8,
-        "on_digest": false,
         "actions": [
           "no topic page matched"
         ]
@@ -972,6 +948,6 @@
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 10
+    "hits": 9
   }
 }
