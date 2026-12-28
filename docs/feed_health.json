@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-27T10:01:45+00:00",
+  "run_at": "2026-12-28T10:02:06+00:00",
   "sources": [
     {
       "source": "The Gospel Coalition",
@@ -7,7 +7,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 60,
-      "newest_date": "2026-12-27",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -42,7 +42,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-26",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
@@ -70,7 +70,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-27",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -90,7 +90,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 30,
-      "newest_date": "2026-12-27",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -115,7 +115,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 42,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -141,7 +141,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-26",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "stale": false
     },
@@ -161,7 +161,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-25",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "byline_from_page": {
         "resolved": 15,
@@ -176,7 +176,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 15,
-      "newest_date": "2026-12-24",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "byline_from_page": {
         "resolved": 0,
@@ -200,8 +200,8 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 32,
-      "newest_date": "2026-12-27",
+      "n_entries": 22,
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -210,8 +210,8 @@
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 52,
-      "newest_date": "2026-12-27",
+      "n_entries": 53,
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -220,8 +220,8 @@
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "role": "primary",
       "http_status": 200,
-      "n_entries": 71,
-      "newest_date": "2026-12-27",
+      "n_entries": 70,
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -231,7 +231,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-27",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "user_agent": "reader",
       "stale": false
@@ -296,7 +296,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "sponsored_dropped": [
         "The 2027 Ministry Pipeline: How Unified Systems Move People Toward Discipleship"
@@ -319,7 +319,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-27",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -328,13 +328,12 @@
       "source": "Matthew Lee Anderson",
       "url": "https://matthewleeanderson.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-24",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "O. Alan Noble",
@@ -413,6 +412,7 @@
       "newest_date": "2026-12-24",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -445,7 +445,6 @@
       "newest_date": "2026-12-26",
       "bozo": false,
       "via": "proxy",
-      "retries": 2,
       "stale": false
     },
     {
@@ -505,13 +504,12 @@
       "source": "Kate Shellnutt",
       "url": "https://kateshellnutt.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 13,
+      "newest_date": "2026-10-30",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Albert Mohler",
@@ -529,7 +527,7 @@
       "role": "discovery",
       "http_status": 200,
       "n_entries": 10,
-      "newest_date": "2026-12-27",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -561,7 +559,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 6,
-      "newest_date": "2026-12-22",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -616,18 +614,20 @@
       "newest_date": "2026-12-25",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
       "source": "Katelyn Beaty",
       "url": "https://katelynbeaty.substack.com/feed",
       "role": "primary",
-      "http_status": 200,
-      "n_entries": 20,
-      "newest_date": "2026-10-23",
+      "http_status": 429,
+      "n_entries": 0,
+      "newest_date": null,
       "bozo": false,
       "via": "proxy",
-      "stale": true
+      "retries": 4,
+      "error": "HTTP 429"
     },
     {
       "source": "Tim Challies",
@@ -635,7 +635,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-27",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "stale": false
     },
@@ -676,7 +676,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-24",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -687,7 +687,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-24",
+      "newest_date": "2026-12-28",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -707,13 +707,12 @@
       "source": "Carmen Joy Imes",
       "url": "https://carmenjoyimes.substack.com/feed",
       "role": "primary",
-      "http_status": 429,
-      "n_entries": 0,
-      "newest_date": null,
+      "http_status": 200,
+      "n_entries": 20,
+      "newest_date": "2026-12-28",
       "bozo": false,
       "via": "proxy",
-      "retries": 4,
-      "error": "HTTP 429"
+      "stale": false
     },
     {
       "source": "Beth Felker Jones",
@@ -743,7 +742,7 @@
       "role": "primary",
       "http_status": 200,
       "n_entries": 20,
-      "newest_date": "2026-12-26",
+      "newest_date": "2026-12-27",
       "bozo": false,
       "via": "proxy",
       "stale": false
@@ -779,6 +778,7 @@
       "newest_date": "2026-12-22",
       "bozo": false,
       "via": "proxy",
+      "retries": 1,
       "stale": false
     },
     {
@@ -828,8 +828,8 @@
       "url": "https://feeds.simplecast.com/3NVmUWZO",
       "role": "media",
       "http_status": 200,
-      "n_entries": 559,
-      "newest_date": "2026-12-21",
+      "n_entries": 560,
+      "newest_date": "2026-12-28",
       "bozo": false,
       "apple_episode_urls": 50,
       "stale": false
@@ -867,19 +867,9 @@
     }
   ],
   "zero_streaks": {
-    "Matthew Lee Anderson": {
-      "since": "2026-12-27",
-      "last_date": "2026-12-27",
-      "days": 1
-    },
-    "Kate Shellnutt": {
-      "since": "2026-12-27",
-      "last_date": "2026-12-27",
-      "days": 1
-    },
-    "Carmen Joy Imes": {
-      "since": "2026-12-27",
-      "last_date": "2026-12-27",
+    "Katelyn Beaty": {
+      "since": "2026-12-28",
+      "last_date": "2026-12-28",
       "days": 1
     }
   }

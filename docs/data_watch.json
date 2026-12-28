@@ -558,12 +558,6 @@
     ],
     "abortion": [
       {
-        "date": "2026-11-27",
-        "title": "ERLC, state leaders respond to Nov. 3 ballot measure successes, failures",
-        "url": "https://erlc.com/press/erlc-state-leaders-respond-to-nov-3-ballot-measure-successes-failures/",
-        "source": "ERLC"
-      },
-      {
         "date": "2026-12-01",
         "title": "Live and Let Live: How Americans Really Feel About Abortion",
         "url": "https://www.graphsaboutreligion.com/p/live-and-let-live-how-americans-really",
@@ -750,9 +744,9 @@
       }
     ]
   },
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "last_run": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "stories": [
       {
         "title": "Six in ten Americans believe parts of the Christmas story",
@@ -797,48 +791,6 @@
         ]
       },
       {
-        "title": "American Mosques Are Growing",
-        "url": "https://www.graphsaboutreligion.com/p/american-mosques-are-growing",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [
-            "data show"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 2.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "When America Stopped Building Churches",
-        "url": "https://www.graphsaboutreligion.com/p/when-america-stopped-building-churches",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 2.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
         "url": "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/",
         "source": "Pew Research",
@@ -851,7 +803,7 @@
             "62%"
           ],
           "words": [],
-          "data_tag": true
+          "data_tag": false
         },
         "topics": [],
         "trend": 1.75,
@@ -889,14 +841,34 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "31%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": true
         },
         "topics": [],
         "trend": 1.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "American Mosques Are Growing",
+        "url": "https://www.graphsaboutreligion.com/p/american-mosques-are-growing",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [
+            "data show"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -919,6 +891,26 @@
         "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Why Do We Sing at Christmas?",
+        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
+        "source": "Ligonier Ministries",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 1.5,
+        "outlets": 4,
+        "on_digest": false,
         "actions": [
           "no topic page matched"
         ]
