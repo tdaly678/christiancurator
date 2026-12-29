@@ -1,26 +1,27 @@
 {
-  "run_at": "2026-12-28T10:07:17Z",
+  "run_at": "2026-12-29T10:06:39Z",
   "sent": 128,
   "skipped": 19,
-  "accepted": 111,
-  "unchanged": 1,
+  "accepted": 105,
+  "unchanged": 7,
   "rejected": 16,
   "errors": 0,
   "retried": 18,
   "retry_accepted": 18,
   "rejected_by_reason": {
-    "META_REPLY": 16
+    "META_REPLY": 15,
+    "REVIEW_SOFT": 1
   },
-  "accepted_rate": 0.867,
+  "accepted_rate": 0.82,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
     "rewritten": 16,
-    "kept": 3,
-    "unchanged": 0,
-    "fallback": 0,
+    "kept": 1,
+    "unchanged": 1,
+    "fallback": 1,
     "raw": 0,
-    "ok_share": 1.0,
+    "ok_share": 0.895,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
@@ -31,6 +32,18 @@
       "raw": 0
     },
     "per_column": 5,
-    "not_rewritten": []
+    "not_rewritten": [
+      {
+        "slot": "church-5",
+        "status": "unchanged",
+        "title": "A Miscellany of Recommendations for the New Year"
+      },
+      {
+        "slot": "commentary-5",
+        "status": "fallback",
+        "title": "Many Paths Off the Same Cliff",
+        "reason": "REVIEW_SOFT"
+      }
+    ]
   }
 }

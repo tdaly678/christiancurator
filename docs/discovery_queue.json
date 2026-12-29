@@ -1,57 +1,5 @@
 {
  "entries": {
-  "https://mdadams.substack.com/p/the-reactionary-christian-mind": {
-   "url": "https://mdadams.substack.com/p/the-reactionary-christian-mind",
-   "canonical_url": "https://mdadams.substack.com/p/the-reactionary-christian-mind",
-   "anchor": "The Reactionary Christian Mind",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-21-2026/",
-   "found_on": "2026-12-21",
-   "status": "graduated",
-   "attempts": 2,
-   "graduated_on": "2026-12-22",
-   "title": "The Reactionary Christian Mind",
-   "source_name": "Matthew Adams"
-  },
-  "https://katielaitkep.substack.com/p/the-enemys-guide-to-self-pity": {
-   "url": "https://katielaitkep.substack.com/p/the-enemys-guide-to-self-pity",
-   "canonical_url": "https://katielaitkep.substack.com/p/the-enemys-guide-to-self-pity",
-   "anchor": "The Enemy’s Guide to Self-Pity",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-21-2026/",
-   "found_on": "2026-12-21",
-   "status": "graduated",
-   "attempts": 2,
-   "graduated_on": "2026-12-22",
-   "title": "The Enemy’s Guide to Self-Pity",
-   "source_name": "Katie Laitkep"
-  },
-  "https://desiringgod.org/interviews/do-i-have-a-guardian-angel": {
-   "url": "https://www.desiringgod.org/interviews/do-i-have-a-guardian-angel",
-   "canonical_url": "https://desiringgod.org/interviews/do-i-have-a-guardian-angel",
-   "anchor": "Do I Have a Guardian Angel?",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-21-2026/",
-   "found_on": "2026-12-21",
-   "status": "graduated",
-   "attempts": 1,
-   "graduated_on": "2026-12-21",
-   "title": "Do I Have a Guardian Angel?",
-   "source_name": "Desiring God"
-  },
-  "https://wildwoodhollow.substack.com/p/the-worlds-a-fearful-place-my-child": {
-   "url": "https://wildwoodhollow.substack.com/p/the-worlds-a-fearful-place-my-child",
-   "canonical_url": "https://wildwoodhollow.substack.com/p/the-worlds-a-fearful-place-my-child",
-   "anchor": "The World’s a Fearful Place, My Child",
-   "found_via": "Tim Challies",
-   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-21-2026/",
-   "found_on": "2026-12-21",
-   "status": "graduated",
-   "attempts": 2,
-   "graduated_on": "2026-12-22",
-   "title": "The world’s a fearful place, my child",
-   "source_name": "Esther Roth"
-  },
   "https://reformeddogmatika.com/extra-calvinisticum-pastoral-comforts": {
    "url": "https://reformeddogmatika.com/extra-calvinisticum-pastoral-comforts/",
    "canonical_url": "https://reformeddogmatika.com/extra-calvinisticum-pastoral-comforts",
@@ -271,7 +219,57 @@
    "status": "failed",
    "attempts": 2,
    "error": "HTTP 403"
+  },
+  "https://jvfesko.com/blog/2026/12/21/never-tell-them-to-leave": {
+   "url": "https://www.jvfesko.com/blog/2026/12/21/never-tell-them-to-leave",
+   "canonical_url": "https://jvfesko.com/blog/2026/12/21/never-tell-them-to-leave",
+   "anchor": "Never Tell Them to Leave",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-29-2026/",
+   "found_on": "2026-12-29",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-29",
+   "title": "Never Tell Them To Leave",
+   "source_name": "Reformed Theology"
+  },
+  "https://gentlereformation.com/2026/12/18/a-realistic-bible-reading-plan-for-next-year": {
+   "url": "https://gentlereformation.com/2026/12/18/a-realistic-bible-reading-plan-for-next-year/",
+   "canonical_url": "https://gentlereformation.com/2026/12/18/a-realistic-bible-reading-plan-for-next-year",
+   "anchor": "A Realistic Bible-Reading Plan for Next Year",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-29-2026/",
+   "found_on": "2026-12-29",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-29",
+   "title": "A Realistic Bible-reading Plan for Next Year",
+   "source_name": "Gentle Reformation"
+  },
+  "https://zakmellgren.substack.com/p/envy-is-cancer-and-christ-is-our": {
+   "url": "https://zakmellgren.substack.com/p/envy-is-cancer-and-christ-is-our",
+   "canonical_url": "https://zakmellgren.substack.com/p/envy-is-cancer-and-christ-is-our",
+   "anchor": "Envy Is Cancer",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-29-2026/",
+   "found_on": "2026-12-29",
+   "status": "pending",
+   "attempts": 1,
+   "error": "HTTP 403"
+  },
+  "https://desiringgod.org/articles/global-cities-are-gateways-for-the-great-commission": {
+   "url": "https://www.desiringgod.org/articles/global-cities-are-gateways-for-the-great-commission",
+   "canonical_url": "https://desiringgod.org/articles/global-cities-are-gateways-for-the-great-commission",
+   "anchor": "Global Cities Are Gateways for the Great Commission",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/a-la-carte-december-29-2026/",
+   "found_on": "2026-12-29",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2026-12-29",
+   "title": "Global Cities Are Gateways for the Great Commission",
+   "source_name": "Desiring God"
   }
  },
- "updated": "2026-12-28T10:02:07+00:00"
+ "updated": "2026-12-29T10:01:32+00:00"
 }

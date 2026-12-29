@@ -744,24 +744,24 @@
       }
     ]
   },
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "last_run": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "stories": [
       {
-        "title": "Six in ten Americans believe parts of the Christmas story",
-        "url": "https://wng.org/sift/6-in-10-americans-believe-parts-of-the-christmas-story-1797524785",
-        "source": "World Magazine",
+        "title": "Leaving Catholicism Is More Complicated Than It Looks",
+        "url": "https://www.graphsaboutreligion.com/p/leaving-catholicism-is-more-complicated",
+        "source": "Ryan Burge",
         "signals": {
-          "publishers": [],
-          "figures": [
-            "Six in Ten"
+          "publishers": [
+            "Ryan Burge"
           ],
+          "figures": [],
           "words": [],
-          "data_tag": true
+          "data_tag": false
         },
         "topics": [],
-        "trend": 7.6,
+        "trend": 7.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -776,9 +776,7 @@
           "publishers": [
             "Ryan Burge"
           ],
-          "figures": [
-            "12%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": true
         },
@@ -798,10 +796,7 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [
-            "84%",
-            "62%"
-          ],
+          "figures": [],
           "words": [],
           "data_tag": false
         },
@@ -834,6 +829,28 @@
         ]
       },
       {
+        "title": "American Mosques Are Growing",
+        "url": "https://www.graphsaboutreligion.com/p/american-mosques-are-growing",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
+          ],
+          "figures": [],
+          "words": [
+            "data show"
+          ],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 1.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
         "url": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
         "source": "Pew Research",
@@ -847,28 +864,6 @@
         },
         "topics": [],
         "trend": 1.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "American Mosques Are Growing",
-        "url": "https://www.graphsaboutreligion.com/p/american-mosques-are-growing",
-        "source": "Ryan Burge",
-        "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
-          "figures": [],
-          "words": [
-            "data show"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -891,26 +886,6 @@
         "trend": 0.25,
         "outlets": 1,
         "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "Why Do We Sing at Christmas?",
-        "url": "https://feeds.ligonier.org/~/932972039/0/ligonierministriesblog",
-        "source": "Ligonier Ministries",
-        "signals": {
-          "publishers": [
-            "Pew Research Center"
-          ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 1.5,
-        "outlets": 4,
-        "on_digest": false,
         "actions": [
           "no topic page matched"
         ]
@@ -940,6 +915,6 @@
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 9
+    "hits": 8
   }
 }
