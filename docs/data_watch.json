@@ -744,24 +744,28 @@
       }
     ]
   },
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "last_run": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "stories": [
       {
-        "title": "Leaving Catholicism Is More Complicated Than It Looks",
-        "url": "https://www.graphsaboutreligion.com/p/leaving-catholicism-is-more-complicated",
-        "source": "Ryan Burge",
+        "title": "More Than Half of Americans Have Made Resolutions on Their Health",
+        "url": "https://research.lifeway.com/2026/12/29/more-than-half-of-americans-have-made-resolutions-on-their-health/",
+        "source": "Lifeway Research",
         "signals": {
           "publishers": [
-            "Ryan Burge"
+            "Lifeway Research"
           ],
-          "figures": [],
-          "words": [],
-          "data_tag": false
+          "figures": [
+            "53%"
+          ],
+          "words": [
+            "study finds"
+          ],
+          "data_tag": true
         },
         "topics": [],
-        "trend": 7.0,
+        "trend": 5.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -769,19 +773,19 @@
         ]
       },
       {
-        "title": "How Much Do You Have to Believe to Go to Church?",
-        "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
-        "source": "Ryan Burge",
+        "title": "Podcast: Thinking Biblically about Statistics (With Jason Wilson)",
+        "url": "https://seanmcdowell.org/podcasts/episode/thinking-biblically-about-statistics-with-jason-wilson",
+        "source": "Sean McDowell",
         "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
+          "publishers": [],
           "figures": [],
-          "words": [],
-          "data_tag": true
+          "words": [
+            "statistics"
+          ],
+          "data_tag": false
         },
         "topics": [],
-        "trend": 3.25,
+        "trend": 5.0,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -796,7 +800,10 @@
           "publishers": [
             "Pew Research Center"
           ],
-          "figures": [],
+          "figures": [
+            "84%",
+            "62%"
+          ],
           "words": [],
           "data_tag": false
         },
@@ -809,19 +816,21 @@
         ]
       },
       {
-        "title": "4 Hard Questions to Ask Before You Plant a Church",
-        "url": "https://research.lifeway.com/2026/12/22/4-hard-questions-to-ask-before-you-plant-a-church/",
-        "source": "Lifeway Research",
+        "title": "How Much Do You Have to Believe to Go to Church?",
+        "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
+        "source": "Ryan Burge",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Ryan Burge"
           ],
-          "figures": [],
+          "figures": [
+            "12%"
+          ],
           "words": [],
-          "data_tag": false
+          "data_tag": true
         },
         "topics": [],
-        "trend": 1.0,
+        "trend": 1.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -837,9 +846,7 @@
             "Ryan Burge"
           ],
           "figures": [],
-          "words": [
-            "data show"
-          ],
+          "words": [],
           "data_tag": false
         },
         "topics": [],
@@ -871,6 +878,49 @@
         ]
       },
       {
+        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
+        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
+        "source": "J.A. Medders",
+        "signals": {
+          "publishers": [
+            "YouVersion"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [
+          "biblical-literacy"
+        ],
+        "trend": 1.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "linked in Fresh From the Digest",
+          "page already checked on 2026-12-02 (0 verified figure(s))"
+        ]
+      },
+      {
+        "title": "4 Hard Questions to Ask Before You Plant a Church",
+        "url": "https://research.lifeway.com/2026/12/22/4-hard-questions-to-ask-before-you-plant-a-church/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 0.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
         "title": "China’s Shrinking Population Will Have a Big Effect on the Religious Landscape Globally",
         "url": "https://www.pewresearch.org/short-reads/2026/12/21/chinas-shrinking-population-will-have-a-big-effect-on-the-religious-landscape-globally/",
         "source": "Pew Research",
@@ -891,30 +941,28 @@
         ]
       },
       {
-        "title": "3 Things Evangelism is Not",
-        "url": "https://research.lifeway.com/2026/12/21/3-things-evangelism-is-not/",
-        "source": "Lifeway Research",
+        "title": "Leaving Catholicism Is More Complicated Than It Looks",
+        "url": "https://www.graphsaboutreligion.com/p/leaving-catholicism-is-more-complicated",
+        "source": "Ryan Burge",
         "signals": {
           "publishers": [
-            "Lifeway Research"
+            "Ryan Burge"
           ],
           "figures": [],
           "words": [],
           "data_tag": false
         },
-        "topics": [
-          "missions-and-evangelism"
-        ],
-        "trend": -0.75,
+        "topics": [],
+        "trend": 0.25,
         "outlets": 1,
-        "on_digest": false,
+        "on_digest": true,
         "actions": [
-          "page already checked on 2026-12-21 (0 verified figure(s))"
+          "no topic page matched"
         ]
       }
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 8
+    "hits": 10
   }
 }
