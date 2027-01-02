@@ -171433,5 +171433,2021 @@
     },
     "scored_by": "claude",
     "clicks": 0
+  },
+  {
+    "url": "https://www.crossway.org/articles/resources-to-help-you-read-study-and-listen-to-gods-word-this-year/",
+    "title": "Bible Study Resources for the New Year",
+    "original_title": "Resources to Help You Read, Study, and Listen to God’s Word This Year",
+    "source_name": "Crossway",
+    "date_shown": "2027-01-02",
+    "final_score": 5.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 5.0,
+    "depth": 4.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://crossway.org/articles/resources-to-help-you-read-study-and-listen-to-gods-word-this-year",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.thegospelcoalition.org/reviews/editors-pick-love-scripture/",
+    "title": "Editor’s Pick: 7 Books to Deepen Your Love for Scripture",
+    "original_title": "Editor’s Pick: 7 Books to Deepen Your Love for Scripture",
+    "source_name": "The Gospel Coalition",
+    "date_shown": "2027-01-02",
+    "final_score": 4.25,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 4.25,
+    "depth": 4.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://thegospelcoalition.org/reviews/editors-pick-love-scripture",
+    "perspective": "neutral",
+    "rewrite_rejected": "REWRITE_LISTICLE",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianpost.com/news/a-race-against-time-to-save-the-bibles-paper-trail.html",
+    "title": "Bible Manuscripts Face Race Against Deterioration",
+    "original_title": "A ‘race against time’ to save the Bible’s paper trail",
+    "source_name": "The Christian Post",
+    "date_shown": "2027-01-02",
+    "final_score": 6.65,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "biblical_manuscript_preservation",
+    "base_score": 6.0,
+    "importance": 6.65,
+    "depth": 6.0,
+    "base_importance": 6.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://christianpost.com/news/a-race-against-time-to-save-the-bibles-paper-trail.html",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "tier": -0.6,
+      "recency": 1.5,
+      "response": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://stephenmcalpine.substack.com/p/dad-died-ten-years-ago-today",
+    "title": "A Father's Death, a Move, and Mortality",
+    "original_title": "Dad Died Ten Years Ago Today",
+    "source_name": "Stephen McAlpine",
+    "date_shown": "2027-01-02",
+    "final_score": 4.0,
+    "tags": [
+      "devotional",
+      "family"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 4.0,
+    "depth": 5.0,
+    "base_importance": 2.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://stephenmcalpine.substack.com/p/dad-died-ten-years-ago-today",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://ca.thegospelcoalition.org/article/what-swiping-does-to-your-soul/",
+    "title": "How Dating Apps Change Your Soul",
+    "original_title": "What Swiping Does to Your Soul",
+    "source_name": "The Gospel Coalition",
+    "date_shown": "2027-01-02",
+    "final_score": 5.5,
+    "tags": [
+      "culture",
+      "family"
+    ],
+    "topic_cluster": "technology_relationships",
+    "base_score": 5.0,
+    "importance": 5.5,
+    "depth": 5.0,
+    "base_importance": 5.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://ca.thegospelcoalition.org/article/what-swiping-does-to-your-soul",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "voice": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://tomsugi.substack.com/p/what-is-lying",
+    "title": "What is Lying?",
+    "original_title": "What is Lying?",
+    "source_name": "Tom Sugimura",
+    "date_shown": "2027-01-02",
+    "final_score": 4.75,
+    "tags": [
+      "theology"
+    ],
+    "topic_cluster": "ethics_and_virtue",
+    "base_score": 3.0,
+    "importance": 4.75,
+    "depth": 6.0,
+    "base_importance": 3.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://tomsugi.substack.com/p/what-is-lying",
+    "perspective": "neutral",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://seanmcdowell.org/blog/why-we-left-the-seventh-day-adventist-church-and-what-it-really-teaches",
+    "title": "Why Seventh-day Adventist Members Leave the Church",
+    "original_title": "Why We Left the Seventh-day Adventist Church (And What It Really Teaches)",
+    "source_name": "Sean McDowell",
+    "date_shown": "2027-01-02",
+    "final_score": 3.25,
+    "tags": [
+      "theology",
+      "church life"
+    ],
+    "topic_cluster": "seventh_day_adventist_doctrine",
+    "base_score": 6.0,
+    "importance": 3.25,
+    "depth": 1.0,
+    "base_importance": 6.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://seanmcdowell.org/blog/why-we-left-the-seventh-day-adventist-church-and-what-it-really-teaches",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.5,
+      "voice": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.wyattgraham.com/p/how-shall-we-use-ai",
+    "title": "How Shall We Use AI?",
+    "original_title": "How Shall We Use AI?",
+    "source_name": "Wyatt Graham",
+    "date_shown": "2027-01-02",
+    "final_score": 3.0,
+    "tags": [
+      "culture",
+      "work"
+    ],
+    "topic_cluster": "ai_and_faith",
+    "base_score": 5.0,
+    "importance": 3.0,
+    "depth": 2.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://wyattgraham.com/p/how-shall-we-use-ai",
+    "perspective": "neutral",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.5,
+      "voice": 0.5,
+      "previously_shown": -4.0,
+      "trending": 0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://michaelfbird.substack.com/p/nt-wright-calls-trumpcyrus-coin-truly",
+    "title": "N.T. Wright on the Trump/Cyrus Coin",
+    "original_title": "N.T. Wright Calls Trump/Cyrus Coin “truly bizarre”",
+    "source_name": "Michael Bird",
+    "date_shown": "2027-01-02",
+    "final_score": 3.0,
+    "tags": [
+      "culture",
+      "apologetics"
+    ],
+    "topic_cluster": "trump_cyrus_coin",
+    "base_score": 5.0,
+    "importance": 3.0,
+    "depth": 1.0,
+    "base_importance": 5.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://michaelfbird.substack.com/p/nt-wright-calls-trumpcyrus-coin-truly",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 1.0,
+      "voice": 0.25,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/justice/31-million-people-went-without-lifesaving-aid-in-2026-the-church-is-helping-fill-the-gap/",
+    "title": "Ukrainian Baptist Pastor Helps Civilians Escape War",
+    "original_title": "31 Million People Went Without Lifesaving Aid in 2026. The Church Is Helping Fill the Gap.",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2027-01-02",
+    "final_score": 2.75,
+    "tags": [
+      "missions",
+      "suffering"
+    ],
+    "topic_cluster": "ukraine_crisis_church_response",
+    "base_score": 7.0,
+    "importance": 2.75,
+    "depth": 1.0,
+    "base_importance": 7.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://relevantmagazine.com/justice/31-million-people-went-without-lifesaving-aid-in-2026-the-church-is-helping-fill-the-gap",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "voice": -1.0,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mitchchase.substack.com/p/its-2027happy-new-year",
+    "title": "Starting Year 5 in Biblical Theology",
+    "original_title": "It’s 2027—Happy New Year!",
+    "source_name": "Mitchell Chase",
+    "date_shown": "2027-01-02",
+    "final_score": 2.5,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 2.5,
+    "depth": 4.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://mitchchase.substack.com/p/its-2027happy-new-year",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5,
+      "voice": -2.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.desiringgod.org/articles/how-can-a-father-lead-his-family",
+    "title": "How Can a Father Lead His Family?",
+    "original_title": "How Can a Father Lead His Family?",
+    "source_name": "Desiring God",
+    "date_shown": "2027-01-02",
+    "final_score": 2.5,
+    "tags": [
+      "family",
+      "devotional"
+    ],
+    "topic_cluster": "fatherhood_leadership",
+    "base_score": 4.0,
+    "importance": 2.5,
+    "depth": 4.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://desiringgod.org/articles/how-can-a-father-lead-his-family",
+    "perspective": "neutral",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": -2.0,
+      "voice": 0.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://firstthings.com/how-to-win-the-war-on-america/",
+    "title": "How to Win America's Cultural War",
+    "original_title": "How to Win the War on America",
+    "source_name": "First Things",
+    "date_shown": "2027-01-02",
+    "final_score": 2.25,
+    "tags": [
+      "culture",
+      "theology"
+    ],
+    "topic_cluster": "american_conflict_commentary",
+    "base_score": 5.0,
+    "importance": 2.25,
+    "depth": 1.0,
+    "base_importance": 5.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://firstthings.com/how-to-win-the-war-on-america",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "voice": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mereorthodoxy.com/from-babel-to-belonging-c-s-lewiss-fairy-tale-cure-for-the-modern-machine/",
+    "title": "How C.S. Lewis's Fairy Tales Address Modern Chaos and Tyranny",
+    "original_title": "From Babel to Belonging: C. S. Lewis’s Fairy-Tale Cure for the Modern Machine",
+    "source_name": "Mere Orthodoxy",
+    "date_shown": "2027-01-02",
+    "final_score": 2.25,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 2.25,
+    "depth": 3.0,
+    "base_importance": 5.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://mereorthodoxy.com/from-babel-to-belonging-c-s-lewiss-fairy-tale-cure-for-the-modern-machine",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25,
+      "previously_shown": -4.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://jemartisby.substack.com/p/freedoms-eve-the-watch-night-service-6d9",
+    "title": "Black Churches Keep Watch on New Year's Eve",
+    "original_title": "Freedom's Eve: The Watch Night Service That Welcomed Emancipation",
+    "source_name": "Jemar Tisby",
+    "date_shown": "2027-01-02",
+    "final_score": 2.25,
+    "tags": [
+      "theology",
+      "church life"
+    ],
+    "topic_cluster": "black_church_history",
+    "base_score": 5.0,
+    "importance": 2.25,
+    "depth": 2.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://jemartisby.substack.com/p/freedoms-eve-the-watch-night-service-6d9",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://reformation21.org/was-calvin-woke/",
+    "title": "Was Calvin Woke?",
+    "original_title": "Was Calvin Woke?",
+    "source_name": "Reformation21",
+    "date_shown": "2027-01-02",
+    "final_score": 1.85,
+    "tags": [
+      "theology",
+      "culture"
+    ],
+    "topic_cluster": "calvin_reformed_theology",
+    "base_score": 5.0,
+    "importance": 1.85,
+    "depth": 1.0,
+    "base_importance": 5.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://reformation21.org/was-calvin-woke",
+    "perspective": "neutral",
+    "rewrite_status": "kept",
+    "boosts": {
+      "tier": 0.1,
+      "recency": 0.75,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://garythomas.com/2026/12/30/i-am-the-god-who-hears/",
+    "title": "God Hears Your Cries",
+    "original_title": "I Am…The God Who Hears",
+    "source_name": "Gary Thomas",
+    "date_shown": "2027-01-02",
+    "final_score": 1.75,
+    "tags": [
+      "theology",
+      "devotional",
+      "prayer"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 4.0,
+    "importance": 1.75,
+    "depth": 4.0,
+    "base_importance": 4.0,
+    "base_depth": 8.0,
+    "canonical_url": "https://garythomas.com/2026/12/30/i-am-the-god-who-hears",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.5,
+      "previously_shown": -4.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://seanmcdowell.org/podcasts/episode/bonus-the-extraordinary-life-of-john-lennox",
+    "title": "Podcast: BONUS: The Extraordinary Life of John Lennox",
+    "original_title": "Podcast: BONUS: The Extraordinary Life of John Lennox",
+    "source_name": "Sean McDowell",
+    "date_shown": "2027-01-02",
+    "final_score": 1.25,
+    "tags": [
+      "apologetics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.25,
+    "depth": 2.0,
+    "base_importance": 3.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://seanmcdowell.org/podcasts/episode/bonus-the-extraordinary-life-of-john-lennox",
+    "perspective": "news",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5,
+      "voice": -3.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://danielkwilliams.substack.com/p/americans-shift-in-moral-reasoning",
+    "title": "Why Many Americans See Christian Faith as Irrational",
+    "original_title": "Americans’ Shift in Moral Reasoning Led Some to Think Christianity Is Irrational",
+    "source_name": "Daniel K. Williams",
+    "date_shown": "2027-01-02",
+    "final_score": 1.25,
+    "tags": [
+      "apologetics",
+      "culture"
+    ],
+    "topic_cluster": "christian_rationality_culture",
+    "base_score": 7.0,
+    "importance": 1.25,
+    "depth": 2.0,
+    "base_importance": 7.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://danielkwilliams.substack.com/p/americans-shift-in-moral-reasoning",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.25,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://ajswoboda.substack.com/p/dont-be-afraid",
+    "title": "How to Handle the Puppet Kings in Your Life",
+    "original_title": "Don’t Be Afraid",
+    "source_name": "A.J. Swoboda",
+    "date_shown": "2027-01-02",
+    "final_score": 1.25,
+    "tags": [
+      "theology",
+      "devotional"
+    ],
+    "topic_cluster": "advent_anxiety_series",
+    "base_score": 4.0,
+    "importance": 1.25,
+    "depth": 3.0,
+    "base_importance": 4.0,
+    "base_depth": 7.0,
+    "canonical_url": "https://ajswoboda.substack.com/p/dont-be-afraid",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://aimeebyrd.substack.com/p/the-art-of-shaking",
+    "title": "Thin Cocktails and Thin Narratives",
+    "original_title": "The Art of Shaking",
+    "source_name": "Aimee Byrd",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://aimeebyrd.substack.com/p/the-art-of-shaking",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.25,
+      "previously_shown": 0.75,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://faithfullymagazine.com/plantation-preachings-legacy-home-worship-in-court-and-womanist-wonder-gets-2-5m-grant/",
+    "title": "Home Churches Face Zoning Rules and Rising Costs",
+    "original_title": "Plantation Preaching’s Legacy, Home Worship in Court, and ‘Womanist Wonder’ Gets Grant",
+    "source_name": "Faithfully Magazine",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "church life"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 5.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://faithfullymagazine.com/plantation-preachings-legacy-home-worship-in-court-and-womanist-wonder-gets-2-5m-grant",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -4.0,
+      "previously_shown": -1.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://scotmcknight.substack.com/p/peace-prayer",
+    "title": "Peace Prayer",
+    "original_title": "Peace Prayer",
+    "source_name": "Scot McKnight",
+    "date_shown": "2027-01-02",
+    "final_score": 1.5,
+    "tags": [
+      "prayer",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.5,
+    "depth": 3.0,
+    "base_importance": 2.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://scotmcknight.substack.com/p/peace-prayer",
+    "perspective": "neutral",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 1.0,
+      "voice": -2.5,
+      "trending": 0.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://joyclarkson.substack.com/p/stained-glass-saints",
+    "title": "Stained Glass Saints",
+    "original_title": "Stained Glass Saints",
+    "source_name": "Joy Clarkson",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://joyclarkson.substack.com/p/stained-glass-saints",
+    "perspective": "neutral",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "previously_shown": 3.75,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.chrismartin.fyi/p/the-joy-in-the-doing-and-the-weight",
+    "title": "The Joy in the Doing and the Weight of Intentionality",
+    "original_title": "The Joy in the Doing and the Weight of Intentionality",
+    "source_name": "Chris Martin",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://chrismartin.fyi/p/the-joy-in-the-doing-and-the-weight",
+    "perspective": "neutral",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 4.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://dandarling.substack.com/p/the-beauty-and-audacity-of-christmas",
+    "title": "The Beauty and Audacity of Christmas",
+    "original_title": "The Beauty and Audacity of Christmas",
+    "source_name": "Daniel Darling",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://dandarling.substack.com/p/the-beauty-and-audacity-of-christmas",
+    "perspective": "neutral",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.25,
+      "previously_shown": 1.75,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://newsletter.oalannoble.com/p/stories-im-watching-in-2027",
+    "title": "How Christians Can Flourish in 2027",
+    "original_title": "Stories I’m Watching in 2027",
+    "source_name": "O. Alan Noble",
+    "date_shown": "2027-01-02",
+    "final_score": 5.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 5.0,
+    "depth": 4.0,
+    "base_importance": 5.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://newsletter.oalannoble.com/p/stories-im-watching-in-2027",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5,
+      "voice": -2.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianitytoday.com/2026/12/disappearance-dorothy-arnold/",
+    "title": "Dorothy Arnold Vanished in 1910, Mystery Unsolved",
+    "original_title": "The Disappearance of Dorothy Arnold",
+    "source_name": "Christianity Today",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://christianitytoday.com/2026/12/disappearance-dorothy-arnold",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "voice": 1.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://karenswallowprior.substack.com/p/merry-christmas-and-happy-new-year",
+    "title": "Christian Recommendations for the New Year",
+    "original_title": "A Miscellany of Recommendations for the New Year",
+    "source_name": "Karen Swallow Prior",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://karenswallowprior.substack.com/p/merry-christmas-and-happy-new-year",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.5,
+      "previously_shown": -0.5,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.digitalliturgies.net/p/what-you-say-vs-what-your-publisher",
+    "title": "What You Say vs What Your Publisher Hears",
+    "original_title": "What You Say vs What Your Publisher Hears",
+    "source_name": "Samuel James",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.0,
+    "depth": 1.0,
+    "base_importance": 3.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://digitalliturgies.net/p/what-you-say-vs-what-your-publisher",
+    "perspective": "neutral",
+    "rewrite_rejected": "REWRITE_INVENTED_NOUN",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.5,
+      "voice": 0.5,
+      "previously_shown": -4.0,
+      "trending": 0.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://bonniekristian.substack.com/p/we-dont-have-enough-karens-because",
+    "title": "Not enough children means not enough workers for churches",
+    "original_title": "We don’t have enough Karens because we don’t have enough kids",
+    "source_name": "Bonnie Kristian",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://bonniekristian.substack.com/p/we-dont-have-enough-karens-because",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25,
+      "frequency": 0.5,
+      "previously_shown": -2.75,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://thecommon.place/p/ep208",
+    "title": "Happy Holidays (& What's Next for the Podcast)",
+    "original_title": "Happy Holidays (& What's Next for the Podcast)",
+    "source_name": "Tsh Oxenreider",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://thecommon.place/p/ep208",
+    "perspective": "news",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.5,
+      "previously_shown": 4.5,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.aaronrenn.com/p/not-a-self-made-man",
+    "title": "J. Irwin Miller: How Faith Shaped a Civic Leader",
+    "original_title": "Not a Self-Made Man",
+    "source_name": "Aaron Renn",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://aaronrenn.com/p/not-a-self-made-man",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.75,
+      "voice": 0.25,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://firstthings.com/our-year-in-books-2026/",
+    "title": "First Things Editors Pick the Year's Most Memorable Books",
+    "original_title": "Our Year in Books—2026",
+    "source_name": "First Things",
+    "date_shown": "2027-01-02",
+    "final_score": 0.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "media_year_review",
+    "base_score": 1.0,
+    "importance": 0.5,
+    "depth": 2.0,
+    "base_importance": 1.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://firstthings.com/our-year-in-books-2026",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://nadyawilliams.substack.com/p/happy-new-year-1991",
+    "title": "Three Decades Can Mean Everything or Nothing",
+    "original_title": "Happy New Year, 1991!",
+    "source_name": "Nadya Williams",
+    "date_shown": "2027-01-02",
+    "final_score": 0.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.5,
+    "depth": 2.0,
+    "base_importance": 1.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://nadyawilliams.substack.com/p/happy-new-year-1991",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.25,
+      "voice": -2.5,
+      "trending": 0.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/dune-without-providence-a-review",
+    "title": "Dune: Part Three Lacks a Sense of Providence",
+    "original_title": "Dune Without Providence: A Review of Dune: Part 3",
+    "source_name": "American Reformer",
+    "date_shown": "2027-01-02",
+    "final_score": 0.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://americanreformer.org/p/dune-without-providence-a-review",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://laurawifler.substack.com/p/the-best-exercise-is-the-exercise",
+    "title": "Keeping Your Priorities When Life Gets Busy",
+    "original_title": "The Best Exercise is the Exercise You’ll Do",
+    "source_name": "Laura Wifler",
+    "date_shown": "2027-01-02",
+    "final_score": 0.0,
+    "tags": [
+      "culture",
+      "work"
+    ],
+    "topic_cluster": "health_priorities_lifestyle",
+    "base_score": 3.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://laurawifler.substack.com/p/the-best-exercise-is-the-exercise",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "tier": 0.06,
+      "recency": -6.0,
+      "previously_shown": 2.94
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://research.lifeway.com/2026/12/29/more-than-half-of-americans-have-made-resolutions-on-their-health/",
+    "title": "Health Resolutions Top List for American Adults",
+    "original_title": "More Than Half of Americans Have Made Resolutions on Their Health",
+    "source_name": "Lifeway Research",
+    "date_shown": "2027-01-02",
+    "final_score": 0.0,
+    "tags": [
+      "data"
+    ],
+    "topic_cluster": "health_resolutions",
+    "base_score": 2.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://research.lifeway.com/2026/12/29/more-than-half-of-americans-have-made-resolutions-on-their-health",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://firstthings.com/fragments-of-the-year-just-past/",
+    "title": "Catholicism Lost Two of Its Noblest Elders",
+    "original_title": "Fragments of the Year Just Past",
+    "source_name": "First Things",
+    "date_shown": "2027-01-02",
+    "final_score": -0.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": -0.5,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://firstthings.com/fragments-of-the-year-just-past",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "trending": 1.0,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://joyclarkson.substack.com/p/austen-without-irony",
+    "title": "Pride and Prejudice Loses Its Irony in Netflix Adaptation",
+    "original_title": "Austen without Irony",
+    "source_name": "Joy Clarkson",
+    "date_shown": "2027-01-02",
+    "final_score": -0.75,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://joyclarkson.substack.com/p/austen-without-irony",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.25,
+      "voice": 1.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://nadyawilliams.substack.com/p/its-becoming-harder-to-write-as-a",
+    "title": "Why Human Writers Matter More Than Ever",
+    "original_title": "It’s Becoming Harder to Write as a Human",
+    "source_name": "Nadya Williams",
+    "date_shown": "2027-01-02",
+    "final_score": -0.75,
+    "tags": [
+      "culture",
+      "work"
+    ],
+    "topic_cluster": "ai_and_creativity",
+    "base_score": 5.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 5.0,
+    "base_depth": 6.0,
+    "canonical_url": "https://nadyawilliams.substack.com/p/its-becoming-harder-to-write-as-a",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "previously_shown": 0.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://danielkwilliams.substack.com/p/ai-cant-replace-a-good-historian",
+    "title": "AI Cannot Replace the Professional Historian",
+    "original_title": "AI Can’t Replace a Good Historian",
+    "source_name": "Daniel K. Williams",
+    "date_shown": "2027-01-02",
+    "final_score": -0.75,
+    "tags": [
+      "culture",
+      "work"
+    ],
+    "topic_cluster": "ai_and_creativity",
+    "base_score": 5.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 5.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://danielkwilliams.substack.com/p/ai-cant-replace-a-good-historian",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "previously_shown": 0.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/many-paths-off-the-same-cliff",
+    "title": "Zemmour's Case for France's Civilizational Decline",
+    "original_title": "Many Paths Off the Same Cliff",
+    "source_name": "American Reformer",
+    "date_shown": "2027-01-02",
+    "final_score": -1.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": -1.25,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://americanreformer.org/p/many-paths-off-the-same-cliff",
+    "perspective": "critical",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 3.0,
+      "trending": 1.0,
+      "diversity_penalty": -2.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/culture/kevin-hart-says-his-mom-hid-rent-checks-in-a-bible-to-get-him-to-read-it/",
+    "title": "Kevin Hart's Mother Hid Rent Checks in a Bible",
+    "original_title": "Kevin Hart Says His Mom Hid Rent Checks in a Bible to Get Him to Read It",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2027-01-02",
+    "final_score": -1.5,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "celebrity_anecdotes",
+    "base_score": 1.0,
+    "importance": -1.5,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://relevantmagazine.com/culture/kevin-hart-says-his-mom-hid-rent-checks-in-a-bible-to-get-him-to-read-it",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -4.0,
+      "voice": 2.0,
+      "previously_shown": 1.0,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://thebardowl.substack.com/p/a-shortcut-to-writing-in-a-flow-state",
+    "title": "A Shortcut to Writing in a Flow State",
+    "original_title": "A Shortcut to Writing in a Flow State",
+    "source_name": "Nicholas McDonald",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "work"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://thebardowl.substack.com/p/a-shortcut-to-writing-in-a-flow-state",
+    "perspective": "neutral",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.25,
+      "previously_shown": 2.75,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://karenswallowprior.substack.com/p/frances-burneys-evelina-fortnight-bc8",
+    "title": "Frances Burney’s Evelina: Fortnight 5",
+    "original_title": "Frances Burney’s Evelina: Fortnight 5",
+    "source_name": "Karen Swallow Prior",
+    "date_shown": "2027-01-02",
+    "final_score": 0.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://karenswallowprior.substack.com/p/frances-burneys-evelina-fortnight-bc8",
+    "perspective": "neutral",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": 2.5,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://bonniekristian.substack.com/p/q-and-a-i-would-be-surprised-if-donald",
+    "title": "‘I Would Be Surprised If Donald Trump Ended up as Important as Nero’",
+    "original_title": "‘I would be surprised if Donald Trump ended up as important as Nero’",
+    "source_name": "Bonnie Kristian",
+    "date_shown": "2027-01-02",
+    "final_score": 0.25,
+    "tags": [
+      "politics"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://bonniekristian.substack.com/p/q-and-a-i-would-be-surprised-if-donald",
+    "perspective": "neutral",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.5,
+      "previously_shown": 1.5,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.dennyburk.com/top-10-youtubes-of-2026/",
+    "title": "Top 10 YouTubes of 2026",
+    "original_title": "Top 10 YouTubes of 2026",
+    "source_name": "Denny Burk",
+    "date_shown": "2027-01-02",
+    "final_score": -1.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": -1.25,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://dennyburk.com/top-10-youtubes-of-2026",
+    "perspective": "neutral",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -4.0,
+      "trending": 1.0,
+      "stale_source": 0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://wng.org/sift/appeals-court-gives-parents-win-in-transgender-case-1798816643",
+    "title": "Appeals Court Gives Parents Win in Transgender Case",
+    "original_title": "Appeals court gives parents win in transgender case",
+    "source_name": "World Magazine",
+    "date_shown": "2027-01-02",
+    "final_score": 8.64,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "transgender_parental_rights_court",
+    "base_score": 7.0,
+    "importance": 8.64,
+    "depth": 2.0,
+    "base_importance": 7.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://wng.org/sift/appeals-court-gives-parents-win-in-transgender-case-1798816643",
+    "perspective": "news",
+    "rewrite_status": "no_summary",
+    "boosts": {
+      "tier": 0.14,
+      "recency": 1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.christianpost.com/news/trump-signs-law-targeting-forced-organ-harvesting-in-china.html",
+    "title": "Trump Signs Law Targeting Forced Organ Harvesting in China",
+    "original_title": "Trump signs law targeting forced organ harvesting in China",
+    "source_name": "The Christian Post",
+    "date_shown": "2027-01-02",
+    "final_score": 8.05,
+    "tags": [
+      "politics",
+      "news"
+    ],
+    "topic_cluster": "trump_organ_harvesting_bill",
+    "base_score": 7.0,
+    "importance": 8.05,
+    "depth": 2.0,
+    "base_importance": 7.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://christianpost.com/news/trump-signs-law-targeting-forced-organ-harvesting-in-china.html",
+    "perspective": "news",
+    "rewrite_status": "unchanged",
+    "boosts": {
+      "tier": -0.7,
+      "recency": 0.75,
+      "voice": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.thefp.com/p/my-father-and-hero-ben-sasse#skip_deep_link",
+    "title": "Ben Sasse's Daughter Reflects on His Private Life",
+    "original_title": "The Heroism of My Dad, Ben Sasse",
+    "source_name": "thefp.com",
+    "date_shown": "2027-01-02",
+    "final_score": 5.75,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "ben_sasse_cancer",
+    "base_score": 5.0,
+    "importance": 5.75,
+    "depth": 3.0,
+    "base_importance": 5.0,
+    "base_depth": 3.0,
+    "canonical_url": "https://thefp.com/p/my-father-and-hero-ben-sasse",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "stale_source": 0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://religionnews.com/2026/12/31/how-to-make-new-years-resolutions-you-can-keep-3-lessons-from-jain-vows/",
+    "title": "How to Keep New Year's Resolutions: Lessons From Jain Vows",
+    "original_title": "How to make New Year’s resolutions you can keep: 3 lessons from Jain vows",
+    "source_name": "Religion News Service",
+    "date_shown": "2027-01-02",
+    "final_score": 5.0,
+    "tags": [
+      "culture",
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 5.0,
+    "depth": 4.0,
+    "base_importance": 3.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://religionnews.com/2026/12/31/how-to-make-new-years-resolutions-you-can-keep-3-lessons-from-jain-vows",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "voice": 1.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://religionnews.com/2026/12/31/hello-muslim-wants-to-answer-your-wild-questions-about-islam/",
+    "title": "Hello Muslim Website Answers Questions About Islam",
+    "original_title": "Hello Muslim wants to answer your ‘wild questions’ about Islam",
+    "source_name": "Religion News Service",
+    "date_shown": "2027-01-02",
+    "final_score": 4.0,
+    "tags": [
+      "apologetics",
+      "culture"
+    ],
+    "topic_cluster": "interfaith_dialogue",
+    "base_score": 4.0,
+    "importance": 4.0,
+    "depth": 5.0,
+    "base_importance": 4.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://religionnews.com/2026/12/31/hello-muslim-wants-to-answer-your-wild-questions-about-islam",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://roysreport.com/texas-district-attorney-declines-to-prosecute-christian-authors-seth-and-heather-thompson-day/",
+    "title": "Texas Drops Charges Against Christian Authors Thompson Day",
+    "original_title": "Texas district attorney declines to prosecute Christian authors Seth and Heather Thompson Day",
+    "source_name": "The Roys Report",
+    "date_shown": "2027-01-02",
+    "final_score": 3.25,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "seth_heather_day_prosecution",
+    "base_score": 6.0,
+    "importance": 3.25,
+    "depth": 1.0,
+    "base_importance": 6.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://roysreport.com/texas-district-attorney-declines-to-prosecute-christian-authors-seth-and-heather-thompson-day",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.crossway.org/articles/introducing-the-podcast-beholding-christ-with-nancy-guthrie/",
+    "title": "Nancy Guthrie Launches Daily Podcast on Christ in Scripture",
+    "original_title": "Introducing the Podcast ‘Beholding Christ with Nancy Guthrie’",
+    "source_name": "Crossway",
+    "date_shown": "2027-01-02",
+    "final_score": 3.25,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 3.25,
+    "depth": 1.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://crossway.org/articles/introducing-the-podcast-beholding-christ-with-nancy-guthrie",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://feeds.ligonier.org/~/978348899/0/ligonierministriesblog",
+    "title": "Grow App Offers Daily Bible Study Tools",
+    "original_title": "Take Your Faith Deeper in 2027 with the Grow App",
+    "source_name": "Ligonier Ministries",
+    "date_shown": "2027-01-02",
+    "final_score": 2.75,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 2.75,
+    "depth": 1.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://feeds.ligonier.org/~/978348899/0/ligonierministriesblog",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.75,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://matthewleeanderson.substack.com/p/a-new-year",
+    "title": "What to Expect From the Church in 2027",
+    "original_title": "A New Year.",
+    "source_name": "Matthew Lee Anderson",
+    "date_shown": "2027-01-02",
+    "final_score": 2.5,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 2.5,
+    "depth": 1.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://matthewleeanderson.substack.com/p/a-new-year",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 1.5,
+      "frequency": 0.5,
+      "voice": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://carmenjoyimes.substack.com/p/a-grand-adventure",
+    "title": "Carmen Heads to Egypt to Climb Mt. Sinai",
+    "original_title": "A Grand Adventure",
+    "source_name": "Carmen Joy Imes",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://carmenjoyimes.substack.com/p/a-grand-adventure",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "frequency": 0.25,
+      "voice": 0.75,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://relevantmagazine.com/culture/movies/denis-villeneuve-says-dune-is-a-warning-about-people-who-weaponize-religion/",
+    "title": "Denis Villeneuve: Dune Warns Against Weaponized Religion",
+    "original_title": "Denis Villeneuve Says ‘Dune’ Is a Warning About People Who Weaponize Religion",
+    "source_name": "Relevant Magazine",
+    "date_shown": "2027-01-02",
+    "final_score": 0.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://relevantmagazine.com/culture/movies/denis-villeneuve-says-dune-is-a-warning-about-people-who-weaponize-religion",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 4.0,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://faithfullymagazine.com/innocent-yet-sentenced-to-die-newsletter/",
+    "title": "Execution Set for Woman Judge Found Innocent",
+    "original_title": "‘Actually Innocent’ Yet Sentenced to Die, Muslim Hero, Druski Misses the Mark",
+    "source_name": "Faithfully Magazine",
+    "date_shown": "2027-01-02",
+    "final_score": 0.25,
+    "tags": [
+      "culture",
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 5.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 5.0,
+    "base_depth": 4.0,
+    "canonical_url": "https://faithfullymagazine.com/innocent-yet-sentenced-to-die-newsletter",
+    "perspective": "neutral",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 1.0,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+    "title": "China Intensifies Crackdown on Unregistered Christian Groups",
+    "original_title": "China accused of crackdown on unofficial Christian groups in 2026",
+    "source_name": "The Guardian",
+    "date_shown": "2027-01-02",
+    "final_score": 0.0,
+    "tags": [
+      "news",
+      "suffering"
+    ],
+    "topic_cluster": "china_christian_persecution",
+    "base_score": 7.0,
+    "importance": 0.0,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "tier": -1.4,
+      "recency": 0.75,
+      "previously_shown": -4.0,
+      "duplicate_topic": -2.35
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.graphsaboutreligion.com/p/detroits-catholic-churches-are-burying",
+    "title": "Detroit’s Catholic Churches Are Burying More People Than They’re Baptizing",
+    "original_title": "Detroit’s Catholic Churches Are Burying More People Than They’re Baptizing",
+    "source_name": "Ryan Burge",
+    "date_shown": "2027-01-02",
+    "final_score": -0.75,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "catholic_institutional_decline",
+    "base_score": 2.0,
+    "importance": -0.75,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://graphsaboutreligion.com/p/detroits-catholic-churches-are-burying",
+    "perspective": "news",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": 0.75,
+      "frequency": 0.75,
+      "previously_shown": -3.5,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://mereorthodoxy.com/eliot-awards-2026/",
+    "title": "Excellence in Periodical Writing Honored at Eliot Awards",
+    "original_title": "Eliot Awards 2026",
+    "source_name": "Mere Orthodoxy",
+    "date_shown": "2027-01-02",
+    "final_score": -1.25,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": -1.25,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://mereorthodoxy.com/eliot-awards-2026",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -2.0,
+      "trending": 1.0,
+      "diversity_penalty": -2.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.crossway.org/articles/crossway-special-annual-ebook-and-audiobook-sale-2027/",
+    "title": "Crossway+ Special: Annual Ebook and Audiobook Sale",
+    "original_title": "Crossway+ Special: Annual Ebook and Audiobook Sale",
+    "source_name": "Crossway",
+    "date_shown": "2027-01-02",
+    "final_score": 1.5,
+    "tags": [
+      "devotional"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.5,
+    "depth": 1.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://crossway.org/articles/crossway-special-annual-ebook-and-audiobook-sale-2027",
+    "perspective": "news",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": 1.5,
+      "trending": 0.5,
+      "diversity_penalty": -1.5
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.americanreformer.org/p/the-end-is-almost-here",
+    "title": "The End is Almost Here!",
+    "original_title": "The End is Almost Here!",
+    "source_name": "American Reformer",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://americanreformer.org/p/the-end-is-almost-here",
+    "perspective": "news",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": 0.25,
+      "voice": -1.25,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://albertmohler.com/2026/12/11/he-has-brought-down-the-mighty-from-their-thrones/",
+    "title": "He Has Brought Down the Mighty From Their Thrones",
+    "original_title": "He Has Brought Down the Mighty From Their Thrones",
+    "source_name": "Albert Mohler",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 1.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 1.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://albertmohler.com/2026/12/11/he-has-brought-down-the-mighty-from-their-thrones",
+    "perspective": "news",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -6.0,
+      "previously_shown": 5.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://carmenjoyimes.substack.com/p/best-12-books-of-2026",
+    "title": "Best 12 Books of 2026",
+    "original_title": "Best 12 Books of 2026",
+    "source_name": "Carmen Joy Imes",
+    "date_shown": "2027-01-02",
+    "final_score": 0.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 2.0,
+    "canonical_url": "https://carmenjoyimes.substack.com/p/best-12-books-of-2026",
+    "perspective": "news",
+    "rewrite_rejected": "META_REPLY",
+    "rewrite_status": "rejected",
+    "boosts": {
+      "recency": -6.0,
+      "frequency": 0.25,
+      "previously_shown": 3.75,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://roysreport.com/former-louisiana-youth-pastor-charged-with-sexually-abusing-teen-two-decades-ago/",
+    "title": "Former Louisiana Youth Pastor Charged in Decades-Old Abuse Case",
+    "original_title": "Former Louisiana youth pastor charged with sexually abusing teen two decades ago",
+    "source_name": "The Roys Report",
+    "date_shown": "2027-01-02",
+    "final_score": 5.25,
+    "tags": [
+      "news"
+    ],
+    "topic_cluster": "clergy_abuse_cases",
+    "base_score": 5.0,
+    "importance": 5.25,
+    "depth": 1.0,
+    "base_importance": 5.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://roysreport.com/former-louisiana-youth-pastor-charged-with-sexually-abusing-teen-two-decades-ago",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": 0.25
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=bn6du7ICZCA",
+    "title": "You Cannot Enter the Kingdom of God Unless... (Don Carson on Nicodemus)",
+    "original_title": "You Cannot Enter the Kingdom of God Unless... (Don Carson on Nicodemus)",
+    "source_name": "The Gospel Coalition (Video)",
+    "date_shown": "2027-01-02",
+    "final_score": 0,
+    "tags": [],
+    "topic_cluster": "",
+    "base_score": null,
+    "importance": null,
+    "depth": null,
+    "base_importance": null,
+    "base_depth": null,
+    "canonical_url": "https://youtube.com/watch?v=bn6du7ICZCA",
+    "perspective": null,
+    "boosts": {},
+    "scored_by": "media",
+    "clicks": 0
+  },
+  {
+    "url": "https://wng.org/podcasts/friday-morning-news-january-1-2027-1798747287",
+    "title": "Friday morning news: January 1, 2027",
+    "original_title": "Friday morning news: January 1, 2027",
+    "source_name": "World Magazine",
+    "date_shown": "2027-01-02",
+    "final_score": 0,
+    "tags": [],
+    "topic_cluster": "",
+    "base_score": null,
+    "importance": null,
+    "depth": null,
+    "base_importance": null,
+    "base_depth": null,
+    "canonical_url": "https://wng.org/podcasts/friday-morning-news-january-1-2027-1798747287",
+    "perspective": null,
+    "boosts": {},
+    "scored_by": "media",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/",
+    "title": "Most Americans Have Been to a Concert; Fewer Play Instruments",
+    "original_title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
+    "source_name": "Pew Research",
+    "date_shown": "2027-01-02",
+    "final_score": 1.0,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 2.0,
+    "importance": 1.0,
+    "depth": 0.0,
+    "base_importance": 2.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -4.0,
+      "previously_shown": 2.0,
+      "trending": 1.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+    "title": "News Following Among Americans Drops Sharply Since 2016",
+    "original_title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
+    "source_name": "Pew Research",
+    "date_shown": "2027-01-02",
+    "final_score": 0.25,
+    "tags": [
+      "culture"
+    ],
+    "topic_cluster": "unique",
+    "base_score": 3.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 3.0,
+    "base_depth": 1.0,
+    "canonical_url": "https://pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news",
+    "perspective": "news",
+    "rewrite_status": "accepted",
+    "boosts": {
+      "recency": -4.0,
+      "voice": 1.0,
+      "trending": 1.0,
+      "diversity_penalty": -0.75
+    },
+    "scored_by": "claude",
+    "clicks": 0
+  },
+  {
+    "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
+    "title": "How Much Do You Have to Believe to Go to Church?",
+    "original_title": "How Much Do You Have to Believe to Go to Church?",
+    "source_name": "Ryan Burge",
+    "date_shown": "2027-01-02",
+    "final_score": 0.25,
+    "tags": [
+      "data",
+      "theology"
+    ],
+    "topic_cluster": "religious_demographics",
+    "base_score": 7.0,
+    "importance": 0.25,
+    "depth": 0.0,
+    "base_importance": 7.0,
+    "base_depth": 5.0,
+    "canonical_url": "https://graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
+    "perspective": "neutral",
+    "rewrite_status": "kept",
+    "boosts": {
+      "recency": -4.0,
+      "frequency": 0.75,
+      "voice": 0.5,
+      "previously_shown": -4.0
+    },
+    "scored_by": "claude",
+    "clicks": 0
   }
 ]

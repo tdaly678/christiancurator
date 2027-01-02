@@ -1,37 +1,61 @@
 {
-  "run_at": "2027-01-01T10:06:37Z",
-  "sent": 131,
-  "skipped": 18,
-  "accepted": 116,
+  "run_at": "2027-01-02T10:06:39Z",
+  "sent": 125,
+  "skipped": 21,
+  "accepted": 101,
   "unchanged": 1,
-  "rejected": 14,
+  "rejected": 23,
   "errors": 0,
-  "retried": 17,
-  "retry_accepted": 17,
+  "retried": 12,
+  "retry_accepted": 11,
   "rejected_by_reason": {
-    "META_REPLY": 13,
-    "REWRITE_LISTICLE": 1
+    "META_REPLY": 20,
+    "REWRITE_INVENTED_NOUN": 1,
+    "REWRITE_LISTICLE": 2
   },
-  "accepted_rate": 0.885,
+  "accepted_rate": 0.808,
   "warn_below": 0.6,
   "visible": {
     "slots": 19,
-    "rewritten": 14,
-    "kept": 5,
-    "unchanged": 0,
-    "fallback": 0,
-    "raw": 0,
-    "ok_share": 1.0,
+    "rewritten": 13,
+    "kept": 2,
+    "unchanged": 1,
+    "fallback": 2,
+    "raw": 1,
+    "ok_share": 0.789,
     "lead_status": "rewritten",
     "lead_is_fallback": false,
     "lead_block": {
-      "rewritten": 2,
-      "kept": 2,
+      "rewritten": 3,
+      "kept": 0,
       "unchanged": 0,
-      "fallback": 0,
+      "fallback": 1,
       "raw": 0
     },
     "per_column": 5,
-    "not_rewritten": []
+    "not_rewritten": [
+      {
+        "slot": "sublead-1",
+        "status": "fallback",
+        "title": "Editor\u2019s Pick: 7 Books to Deepen Your Love for Scripture",
+        "reason": "REWRITE_LISTICLE"
+      },
+      {
+        "slot": "commentary-4",
+        "status": "fallback",
+        "title": "What You Say vs What Your Publisher Hears",
+        "reason": "REWRITE_INVENTED_NOUN"
+      },
+      {
+        "slot": "news-1",
+        "status": "raw",
+        "title": "Appeals Court Gives Parents Win in Transgender Case"
+      },
+      {
+        "slot": "news-2",
+        "status": "unchanged",
+        "title": "Trump Signs Law Targeting Forced Organ Harvesting in China"
+      }
+    ]
   }
 }

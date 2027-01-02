@@ -392,12 +392,6 @@
     ],
     "evangelicalism": [
       {
-        "date": "2026-12-02",
-        "title": "The State of Theology 2026",
-        "url": "https://feeds.ligonier.org/~/975381017/0/ligonierministriesblog",
-        "source": "Ligonier Ministries"
-      },
-      {
         "date": "2026-12-08",
         "title": "How Evangelical Are You?",
         "url": "https://www.graphsaboutreligion.com/p/how-evangelical-are-you",
@@ -425,12 +419,6 @@
       }
     ],
     "biblical-literacy": [
-      {
-        "date": "2026-12-02",
-        "title": "Christmas with Spurgeon: A 5-Day Plan in the Bible App",
-        "url": "https://www.spiritualtheology.net/p/christmas-with-spurgeon-a-5-day-plan",
-        "source": "J.A. Medders"
-      },
       {
         "date": "2026-12-07",
         "title": "10 Bible Studies to Propel Bible Literacy in Your Church",
@@ -461,14 +449,6 @@
         "date": "2026-12-14",
         "title": "5 Things a Discipleship Ministry Leader Needs to Do",
         "url": "https://research.lifeway.com/2026/12/14/5-things-a-discipleship-ministry-leader-needs-to-do/",
-        "source": "Lifeway Research"
-      }
-    ],
-    "pastoral-ministry": [
-      {
-        "date": "2026-12-02",
-        "title": "9 Things Every Pastor Can Do to Move Ministry Forward",
-        "url": "https://research.lifeway.com/2026/12/02/9-things-every-pastor-can-do-to-move-ministry-forward/",
         "source": "Lifeway Research"
       }
     ],
@@ -712,9 +692,9 @@
       }
     ]
   },
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "last_run": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "stories": [
       {
         "title": "What We Learned About AI in 2026",
@@ -725,17 +705,15 @@
             "Pew Research Center"
           ],
           "figures": [],
-          "words": [
-            "data"
-          ],
+          "words": [],
           "data_tag": true
         },
         "topics": [
           "technology-and-discipleship",
           "artificial-intelligence"
         ],
-        "trend": 9.25,
-        "outlets": 7,
+        "trend": 3.25,
+        "outlets": 3,
         "on_digest": true,
         "actions": [
           "linked in Fresh From the Digest",
@@ -743,45 +721,19 @@
         ]
       },
       {
-        "title": "Detroit’s Catholic Churches Are Burying More People Than They’re Baptizing",
-        "url": "https://www.graphsaboutreligion.com/p/detroits-catholic-churches-are-burying",
-        "source": "Ryan Burge",
+        "title": "Podcast: Thinking Biblically about Statistics (With Jason Wilson)",
+        "url": "https://seanmcdowell.org/podcasts/episode/thinking-biblically-about-statistics-with-jason-wilson",
+        "source": "Sean McDowell",
         "signals": {
-          "publishers": [
-            "Ryan Burge"
-          ],
+          "publishers": [],
           "figures": [],
           "words": [
-            "data"
+            "statistics"
           ],
-          "data_tag": true
+          "data_tag": false
         },
         "topics": [],
-        "trend": 5.0,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
-        "title": "More Than Half of Americans Have Made Resolutions on Their Health",
-        "url": "https://research.lifeway.com/2026/12/29/more-than-half-of-americans-have-made-resolutions-on-their-health/",
-        "source": "Lifeway Research",
-        "signals": {
-          "publishers": [
-            "Lifeway Research"
-          ],
-          "figures": [
-            "53%"
-          ],
-          "words": [
-            "study finds"
-          ],
-          "data_tag": true
-        },
-        "topics": [],
-        "trend": 2.25,
+        "trend": 2.5,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -832,26 +784,6 @@
         ]
       },
       {
-        "title": "Podcast: Thinking Biblically about Statistics (With Jason Wilson)",
-        "url": "https://seanmcdowell.org/podcasts/episode/thinking-biblically-about-statistics-with-jason-wilson",
-        "source": "Sean McDowell",
-        "signals": {
-          "publishers": [],
-          "figures": [],
-          "words": [
-            "statistics"
-          ],
-          "data_tag": false
-        },
-        "topics": [],
-        "trend": 1.25,
-        "outlets": 1,
-        "on_digest": true,
-        "actions": [
-          "no topic page matched"
-        ]
-      },
-      {
         "title": "How Much Do You Have to Believe to Go to Church?",
         "url": "https://www.graphsaboutreligion.com/p/how-much-do-you-have-to-believe-to",
         "source": "Ryan Burge",
@@ -866,7 +798,7 @@
           "data_tag": true
         },
         "topics": [],
-        "trend": 0.5,
+        "trend": 1.25,
         "outlets": 1,
         "on_digest": true,
         "actions": [
@@ -874,12 +806,58 @@
         ]
       },
       {
-        "title": "4 Hard Questions to Ask Before You Plant a Church",
-        "url": "https://research.lifeway.com/2026/12/22/4-hard-questions-to-ask-before-you-plant-a-church/",
+        "title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "source": "Pew Research",
+        "signals": {
+          "publishers": [
+            "Pew Research Center"
+          ],
+          "figures": [
+            "31%"
+          ],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": 1.25,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "More Than Half of Americans Have Made Resolutions on Their Health",
+        "url": "https://research.lifeway.com/2026/12/29/more-than-half-of-americans-have-made-resolutions-on-their-health/",
         "source": "Lifeway Research",
         "signals": {
           "publishers": [
             "Lifeway Research"
+          ],
+          "figures": [
+            "53%"
+          ],
+          "words": [
+            "study finds"
+          ],
+          "data_tag": true
+        },
+        "topics": [],
+        "trend": 1.0,
+        "outlets": 1,
+        "on_digest": true,
+        "actions": [
+          "no topic page matched"
+        ]
+      },
+      {
+        "title": "Detroit’s Catholic Churches Are Burying More People Than They’re Baptizing",
+        "url": "https://www.graphsaboutreligion.com/p/detroits-catholic-churches-are-burying",
+        "source": "Ryan Burge",
+        "signals": {
+          "publishers": [
+            "Ryan Burge"
           ],
           "figures": [],
           "words": [],
@@ -912,10 +890,30 @@
         "actions": [
           "no topic page matched"
         ]
+      },
+      {
+        "title": "4 Hard Questions to Ask Before You Plant a Church",
+        "url": "https://research.lifeway.com/2026/12/22/4-hard-questions-to-ask-before-you-plant-a-church/",
+        "source": "Lifeway Research",
+        "signals": {
+          "publishers": [
+            "Lifeway Research"
+          ],
+          "figures": [],
+          "words": [],
+          "data_tag": false
+        },
+        "topics": [],
+        "trend": -0.75,
+        "outlets": 1,
+        "on_digest": false,
+        "actions": [
+          "no topic page matched"
+        ]
       }
     ],
     "pages": [],
     "fetched": 0,
-    "hits": 9
+    "hits": 10
   }
 }

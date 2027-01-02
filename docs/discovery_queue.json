@@ -149,7 +149,94 @@
    "status": "failed",
    "attempts": 2,
    "error": "HTTP 403"
+  },
+  "https://ca.thegospelcoalition.org/article/what-swiping-does-to-your-soul": {
+   "url": "https://ca.thegospelcoalition.org/article/what-swiping-does-to-your-soul/",
+   "canonical_url": "https://ca.thegospelcoalition.org/article/what-swiping-does-to-your-soul",
+   "anchor": "What Swiping Does to Your Soul",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-january-2-2027/",
+   "found_on": "2027-01-02",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2027-01-02",
+   "title": "What Swiping Does to Your Soul",
+   "source_name": "The Gospel Coalition"
+  },
+  "https://desiringgod.org/articles/how-can-a-father-lead-his-family": {
+   "url": "https://www.desiringgod.org/articles/how-can-a-father-lead-his-family",
+   "canonical_url": "https://desiringgod.org/articles/how-can-a-father-lead-his-family",
+   "anchor": "How Can a Father Lead His Family?",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-january-2-2027/",
+   "found_on": "2027-01-02",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2027-01-02",
+   "title": "How Can a Father Lead His Family?",
+   "source_name": "Desiring God"
+  },
+  "https://theshadowedarchive.substack.com/p/an-existential-guide-to-fighting": {
+   "url": "https://theshadowedarchive.substack.com/p/an-existential-guide-to-fighting",
+   "canonical_url": "https://theshadowedarchive.substack.com/p/an-existential-guide-to-fighting",
+   "anchor": "An Existential Guide to: Fighting the Phone and Getting Your Life Back",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-january-2-2027/",
+   "found_on": "2027-01-02",
+   "status": "pending",
+   "attempts": 1,
+   "error": "HTTP 403"
+  },
+  "https://thefp.com/p/my-father-and-hero-ben-sasse": {
+   "url": "https://www.thefp.com/p/my-father-and-hero-ben-sasse#skip_deep_link",
+   "canonical_url": "https://thefp.com/p/my-father-and-hero-ben-sasse",
+   "anchor": "The Heroism of My Dad, Ben Sasse",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-january-2-2027/",
+   "found_on": "2027-01-02",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2027-01-02",
+   "title": "The Heroism of My Dad, Ben Sasse",
+   "source_name": "thefp.com"
+  },
+  "https://wsj.com/opinion/canadas-death-wish-comes-true-54c748ac?reflink=desktopwebshare_permalink&st=Xh542B": {
+   "url": "https://www.wsj.com/opinion/canadas-death-wish-comes-true-54c748ac?st=Xh542B&reflink=desktopwebshare_permalink",
+   "canonical_url": "https://wsj.com/opinion/canadas-death-wish-comes-true-54c748ac?reflink=desktopwebshare_permalink&st=Xh542B",
+   "anchor": "Canada’s Death Wish Comes True",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-january-2-2027/",
+   "found_on": "2027-01-02",
+   "status": "pending",
+   "attempts": 1,
+   "error": "HTTP 401"
+  },
+  "https://dennyburk.com/top-10-youtubes-of-2026": {
+   "url": "https://www.dennyburk.com/top-10-youtubes-of-2026/",
+   "canonical_url": "https://dennyburk.com/top-10-youtubes-of-2026",
+   "anchor": "Top 10 YouTubes of 2026",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-january-2-2027/",
+   "found_on": "2027-01-02",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2027-01-02",
+   "title": "Top 10 YouTubes of 2026",
+   "source_name": "Denny Burk"
+  },
+  "https://music.apple.com/us/album/the-psalms-vol-1/1872697838": {
+   "url": "https://music.apple.com/us/album/the-psalms-vol-1/1872697838",
+   "canonical_url": "https://music.apple.com/us/album/the-psalms-vol-1/1872697838",
+   "anchor": "Ayanda Khumalo and the Shoshbin",
+   "found_via": "Tim Challies",
+   "found_in": "https://www.challies.com/a-la-carte/weekend-a-la-carte-january-2-2027/",
+   "found_on": "2027-01-02",
+   "status": "graduated",
+   "attempts": 1,
+   "graduated_on": "2027-01-02",
+   "title": "The Psalms, Vol. 1 by Ayanda Khumalo & The Shoshbin on Apple Music",
+   "source_name": "AppleÂ Music - Web Player"
   }
  },
- "updated": "2027-01-01T10:01:22+00:00"
+ "updated": "2027-01-02T10:01:40+00:00"
 }
